@@ -1,0 +1,49 @@
+---
+title: "Saída por trailing stop"
+lesson: "06.29"
+question: "Como funciona o trailing stop?"
+description: "O stop segue o preço e nunca recua. Pega os movimentos longos e devolve uma parte de todos."
+level: essential
+minutes: 5
+tags: ["price action", "saída"]
+synonyms: ["trailing stop", "stop móvel", "stop que acompanha"]
+prerequisites: ["06.14", "06.28"]
+---
+
+import { ExitLab, Mistake, Exercise } from '@lesson';
+
+**O trailing stop acompanha o preço a favor e nunca volta atrás.** Você não escolhe onde sair. O mercado escolhe, quando recua o bastante.
+
+## Mude a distância
+
+<ExitLab mode="trail" />
+
+Repare na coluna "Maior": é nela que o trailing se destaca. Repare também quantas operações terminam com um ganho pequeno.
+
+## Três jeitos de mover o stop
+
+1. **Pela estrutura:** abaixo de cada novo fundo confirmado. Lento e lógico.
+2. **Por uma distância:** duas vezes o ATR abaixo do topo, por exemplo (aula 07.11).
+3. **Por uma média:** sair no fechamento abaixo dela.
+
+Escolha um e use em todas as operações.
+
+## A dificuldade
+
+O trailing depende de **poucos ganhos grandes** para pagar muitos resultados pequenos. Se você sai antes em metade dos casos, tira justamente os que sustentam a conta. É a saída que mais exige disciplina.
+
+## Quando faz sentido
+
+Em tendências com espaço, em swing e position. Em range, ele devolve quase tudo o que ganhou.
+
+<Mistake>
+Apertar o trailing assim que há lucro. Com distância menor do que um recuo normal, você sai no primeiro respiro.
+</Mistake>
+
+<Exercise>
+Alta com fundos em 50, 53 e 56. O preço está em 60. Pelo método da estrutura, onde fica o stop? E se cair a 57?
+
+<Fragment slot="answer">
+Um pouco abaixo de 56. Em 57, nada acontece: o stop não foi atingido e também não se move para baixo.
+</Fragment>
+</Exercise>
