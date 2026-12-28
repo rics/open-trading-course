@@ -1,0 +1,47 @@
+---
+title: "Anatomy of a candle: open, high, low and close"
+lesson: "02.05"
+question: "What does each part of a candle tell you?"
+description: "A candle sums up a period in four prices: open, high, low and close. Build one and watch the drawing change."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["OHLC", "candlestick", "open and close", "vela"]
+prerequisites: ["02.03"]
+sourceHash: "1c40e467a72c"
+---
+
+import { LessonChart, CandleLab, Mistake, Exercise } from '@lesson';
+
+**A candle sums up everything traded in a period using only four prices**: open, high, low and close.
+
+## From the path to the candle
+
+<LessonChart scene="inside-a-candle" />
+
+## The parts
+
+- **Body**: from the open to the close.
+- **Upper wick**: from the body to the high.
+- **Lower wick**: from the body to the low.
+- **Color**: shows whether the close was above or below the open. In this course, a bullish candle is hollow and a bearish candle is solid.
+
+## Build your own
+
+<CandleLab />
+
+## What the candle hides
+
+It does not say which came first, the high or the low, nor how many times price went back and forth. To find out, look at a smaller timeframe.
+
+<Mistake>
+Deciding before the close. Until the period ends, the drawing can still change: a candle that looked strong may close with a huge wick.
+</Mistake>
+
+<Exercise>
+Build this in the simulator: open 60, high 75, low 20 and close 65. Say in one sentence what happened in the period.
+
+<Fragment slot="answer">
+Price opened at 60, fell as low as 20, recovered everything and closed slightly above the open, at 65. The long lower wick records that return.
+</Fragment>
+</Exercise>

@@ -1,0 +1,46 @@
+---
+title: "Anatomia de um candle: abertura, máxima, mínima e fechamento"
+lesson: "02.05"
+question: "O que cada parte do candle conta?"
+description: "Um candle resume um período em quatro preços: abertura, máxima, mínima e fechamento. Monte um e veja o desenho mudar."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["OHLC", "candlestick", "vela", "abertura e fechamento"]
+prerequisites: ["02.03"]
+---
+
+import { LessonChart, CandleLab, Mistake, Exercise } from '@lesson';
+
+**Um candle resume tudo o que foi negociado em um período usando só quatro preços**: abertura, máxima, mínima e fechamento.
+
+## Do caminho ao candle
+
+<LessonChart scene="inside-a-candle" />
+
+## As partes
+
+- **Corpo**: da abertura ao fechamento.
+- **Pavio superior**: do corpo até a máxima.
+- **Pavio inferior**: do corpo até a mínima.
+- **Cor**: indica se o fechamento ficou acima ou abaixo da abertura. Neste curso, candle de alta é vazado e candle de baixa é cheio.
+
+## Monte o seu
+
+<CandleLab />
+
+## O que o candle esconde
+
+Ele não diz o que veio primeiro, a máxima ou a mínima, nem quantas vezes o preço foi e voltou. Para saber, olhe um timeframe menor.
+
+<Mistake>
+Decidir antes do fechamento. Enquanto o período não termina, o desenho ainda muda: um candle que parecia forte pode fechar com um pavio enorme.
+</Mistake>
+
+<Exercise>
+Monte no simulador: abertura 60, máxima 75, mínima 20 e fechamento 65. Conte em uma frase o que aconteceu no período.
+
+<Fragment slot="answer">
+O preço abriu em 60, chegou a cair até 20, recuperou tudo e fechou um pouco acima da abertura, em 65. O pavio inferior longo registra essa volta.
+</Fragment>
+</Exercise>
