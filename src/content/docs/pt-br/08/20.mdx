@@ -1,0 +1,52 @@
+---
+title: "Ilha de reversão"
+lesson: "08.20"
+question: "O que é uma ilha de reversão?"
+description: "Um grupo de candles isolado por dois gaps em direções contrárias. Raro, claro, e com um ponto de falha bem definido."
+level: essential
+minutes: 3
+tags: ["padrões", "gap", "reversão"]
+synonyms: ["island reversal", "ilha de reversão"]
+prerequisites: ["08.19"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A ilha é um grupo de candles separado do resto por dois gaps: um na ida e outro na volta.** Todos que negociaram ali ficaram do lado errado ao mesmo tempo.
+
+## O mesmo padrão, dois finais
+
+<LessonChart scene="island-reversal" />
+
+## Ficha
+
+| | |
+| --- | --- |
+| **O que define** | Dois gaps em direções contrárias, mais ou menos na mesma faixa de preço |
+| **Confirma** | O segundo gap, no fechamento do dia |
+| **Falha** | O segundo gap é fechado |
+| **Alvo de referência** | Próximo nível do gráfico |
+
+## Onde existe
+
+Precisa de gaps, então precisa de um mercado que **fecha**. Aparece em ações, no diário. Em forex e cripto, que quase não param, é raríssimo.
+
+## O que costuma causar
+
+Duas notícias em sequência: um resultado que animou e uma revisão que decepcionou, por exemplo. O gráfico mostra a mudança, e não o motivo.
+
+## Um cuidado
+
+A abertura do segundo gap pode ser muito longe do stop. Calcule o risco com o **preço de abertura real**, e não com o que você viu no fechamento.
+
+<Mistake>
+Chamar de ilha dois gaps pequenos dentro de uma lateral. Eles são comuns em ações com pouca liquidez e não querem dizer nada.
+</Mistake>
+
+<Exercise>
+Gap de alta entre 40 e 41, seis dias acima, e uma abertura em 40,2 com máxima do dia em 40,6. É uma ilha?
+
+<Fragment slot="answer">
+Sim. Nenhum negócio aconteceu entre 40,6 e a mínima da ilha, que ficou acima de 41. Falha se o preço voltar a ela.
+</Fragment>
+</Exercise>

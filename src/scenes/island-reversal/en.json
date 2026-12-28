@@ -1,0 +1,12 @@
+{
+  "title": "Island reversal at a high",
+  "tab.ok": "It turned",
+  "tab.fail": "It failed",
+  "alt.ok": "An upward gap, five isolated candles and a downward gap, followed by a fall.",
+  "alt.fail": "The same drawing, with the second gap closed and another rise.",
+  "island": "island",
+  "s1": "<strong>An upward gap, and price stays still up there.</strong>",
+  "s2": "<strong>Another gap, downward, in the same band.</strong> The candles above were isolated, like an island.",
+  "a3": "<strong>Those who bought on the island were trapped at a loss.</strong> Their exits helped the fall.",
+  "f3": "<strong>The gap was closed, and the rise returned.</strong> The island ended there."
+}

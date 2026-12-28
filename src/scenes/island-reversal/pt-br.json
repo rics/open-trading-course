@@ -1,0 +1,12 @@
+{
+  "title": "Ilha de reversão no topo",
+  "tab.ok": "Virou",
+  "tab.fail": "Falhou",
+  "alt.ok": "Gap de alta, cinco candles isolados e gap de baixa, seguidos de queda.",
+  "alt.fail": "O mesmo desenho, com o segundo gap fechado e nova alta.",
+  "island": "ilha",
+  "s1": "<strong>Um gap de alta, e o preço fica parado lá em cima.</strong>",
+  "s2": "<strong>Outro gap, para baixo, na mesma faixa.</strong> Os candles de cima ficaram isolados, como uma ilha.",
+  "a3": "<strong>Quem comprou na ilha ficou preso com prejuízo.</strong> As saídas ajudaram a queda.",
+  "f3": "<strong>O gap foi fechado, e a alta voltou.</strong> A ilha acabou ali."
+}
