@@ -1,0 +1,17 @@
+{
+  "title": "What happened at the resistance?",
+  "ask": "Use the criterion of a close outside the band.",
+  "q": " ",
+  "zone": "resistance",
+  "opt.0": "Broke out and is outside",
+  "opt.1": "Broke out and came back: false",
+  "opt.2": "Did not break out",
+  "alt.a": "A candle closes at 35.7, well above the band.",
+  "alt.b": "The wick goes past the band, but the close is at 33.9.",
+  "alt.c": "Price closes above the band for two candles and comes back down.",
+  "alt.d": "Three candles close inside the band.",
+  "why.a": "The close at 35.7 is clearly outside. In this example, price went on.",
+  "why.b": "Only the wick went through. The close, at 33.9, stayed inside the band.",
+  "why.c": "There were two closes outside, and the third candle came back in. It is a false breakout.",
+  "why.d": "All three closes stayed inside the band, which goes up to 34.6. Resting on the edge is not breaking out."
+}

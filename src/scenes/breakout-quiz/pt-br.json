@@ -1,0 +1,17 @@
+{
+  "title": "O que aconteceu na resistência?",
+  "ask": "Use o critério do fechamento fora da faixa.",
+  "q": " ",
+  "zone": "resistência",
+  "opt.0": "Rompeu e está fora",
+  "opt.1": "Rompeu e voltou: falso",
+  "opt.2": "Não rompeu",
+  "alt.a": "Um candle fecha em 35,7, bem acima da faixa.",
+  "alt.b": "O pavio passa da faixa, mas o fechamento é em 33,9.",
+  "alt.c": "O preço fecha acima da faixa por dois candles e volta para baixo.",
+  "alt.d": "Três candles fecham dentro da faixa.",
+  "why.a": "O fechamento em 35,7 está claramente fora. Neste exemplo, o preço continuou.",
+  "why.b": "Só o pavio passou. O fechamento, em 33,9, ficou dentro da faixa.",
+  "why.c": "Houve dois fechamentos fora, e o terceiro candle voltou para dentro. É um rompimento falso.",
+  "why.d": "Os três fechamentos ficaram dentro da faixa, até 34,6. Encostar na borda não é romper."
+}
