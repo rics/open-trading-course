@@ -1,0 +1,55 @@
+---
+title: "Rompimento como estilo de operação"
+lesson: "10.17"
+question: "Como é operar só rompimentos?"
+description: "Entrar quando o preço sai de uma faixa. Muitos falham, e os que andam precisam pagar a conta."
+level: essential
+minutes: 4
+tags: ["estilos", "rompimento"]
+synonyms: ["breakout trading", "operar rompimento"]
+prerequisites: ["04.12", "07.16"]
+---
+
+import { RuleLab, Mistake, Exercise } from '@lesson';
+
+**O estilo de rompimento entra no começo de um movimento, quando ele ainda pode ser falso.** Paga por isso com muitas perdas pequenas e vive dos que continuam.
+
+## Siga a regra em três mercados
+
+<RuleLab rule="breakout" />
+
+Na lateral, quase todos falham. É o preço de estar lá quando a tendência nasce.
+
+## Rompimento ou recuo?
+
+| | Rompimento | Recuo a favor |
+| --- | --- | --- |
+| **Entrada** | Preço pior, movimento andando | Preço melhor, movimento parado |
+| **Perde quando** | É falso | Não recua, ou recua demais |
+| **Slippage** | Maior: todos entram juntos | Menor: ordem limitada |
+
+## Como melhorar as chances
+
+1. Faixa **clara e longa** antes, com volatilidade em queda.
+2. A favor da tendência maior.
+3. Espaço até o próximo nível.
+4. Um horário com volume.
+5. Saída rápida se o preço voltar para dentro.
+
+Nenhum desses pontos elimina os falsos. Cada um tira alguns.
+
+## A execução decide
+
+O preço no rompimento corre. Uma ordem stop já posicionada costuma sair melhor que um clique com pressa. Conte o slippage no teste.
+
+<Mistake>
+Entrar três candles depois, com o preço longe da linha, por medo de perder. O stop fica enorme, e a primeira volta normal tira você.
+</Mistake>
+
+<Exercise>
+No último mês, 9 de 12 rompimentos falharam, com perda média de 0,8R. Quanto os outros três precisam render em média para empatar?
+
+<Fragment slot="answer">
+9 × 0,8 = 7,2R. Dividido por 3: 2,4R cada.
+</Fragment>
+</Exercise>
