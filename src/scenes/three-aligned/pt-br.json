@@ -1,0 +1,12 @@
+{
+  "title": "De cima para baixo, o mesmo ativo",
+  "tab.long": "Diário",
+  "tab.mid": "4 horas",
+  "tab.short": "1 hora",
+  "alt.long": "Doze candles em alta, de 40 a 66.",
+  "alt.mid": "Trinta e seis candles com topos e fundos ascendentes.",
+  "alt.short": "Trinta e seis candles em alta, de 54,5 a 66.",
+  "long": "<strong>Diário: alta.</strong> Os recuos são só um ou dois candles.",
+  "mid": "<strong>4 horas: alta.</strong> Aqui você vê a estrutura: topos em 50, 60 e 66, fundos em 45,5 e 54,5.",
+  "short": "<strong>1 hora: alta.</strong> Os três concordam. Mas repare: o preço já andou 11 pontos sem recuo. Concordância não quer dizer bom preço."
+}

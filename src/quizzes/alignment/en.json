@@ -1,0 +1,36 @@
+{
+  "title": "What do the two charts allow?",
+  "ask": "The larger one gives direction, the smaller one gives timing.",
+  "options": [
+    "Look for a buy",
+    "Look for a sell",
+    "Wait"
+  ],
+  "items": [
+    {
+      "q": "Larger one rising. Smaller one fell to a support and has just made a higher low.",
+      "answer": 0,
+      "why": "The pullback is over, and the smaller one agrees with the larger one again."
+    },
+    {
+      "q": "Larger one rising. Smaller one falling, far from any support.",
+      "answer": 2,
+      "why": "The pullback is still standing. The direction is up, but there is no timing."
+    },
+    {
+      "q": "Larger one sideways, with price in the middle of the range. Smaller one rising.",
+      "answer": 2,
+      "why": "With no direction on the larger one, the smaller one only goes from edge to edge."
+    },
+    {
+      "q": "Larger one falling. Smaller one rose to the resistance and lost its last low.",
+      "answer": 1,
+      "why": "The bounce ended in the right area, and both point down."
+    },
+    {
+      "q": "Larger one rising and stretched. Smaller one rising for 20 candles with no pullback.",
+      "answer": 2,
+      "why": "Both agree, but the stop would be far away. Wait for a pullback."
+    }
+  ]
+}
