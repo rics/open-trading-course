@@ -1,0 +1,16 @@
+{
+  "title": "O mesmo gráfico, com e sem a sua entrada",
+  "tab.holder": "Comprado em 56",
+  "tab.free": "Sem posição",
+  "alt.holder": "Queda de 56 a 48,80 com a linha da compra em 56.",
+  "alt.free": "A mesma queda, com a linha de tendência de baixa.",
+  "in": "minha compra",
+  "wait": "\"só saio no zero\"",
+  "down": "topos mais baixos",
+  "holder1": "<strong>Você comprou a 56.</strong> A linha azul passa a ser o centro do gráfico.",
+  "holder2": "<strong>O preço cai a 50.</strong> A pergunta na cabeça é: quando volta a 56?",
+  "holder3": "<strong>Em 48,80, o plano virou esperar.</strong> Só que 56 importa para uma pessoa: você.",
+  "free1": "<strong>Sem posição, é só um topo.</strong>",
+  "free2": "<strong>Topos e fundos mais baixos.</strong> Uma tendência de baixa comum.",
+  "free3": "<strong>Você compraria aqui?</strong> Quase ninguém diria que sim. A resposta vale para quem está comprado."
+}
