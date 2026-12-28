@@ -1,0 +1,55 @@
+---
+title: "Como usar Fibonacci sem desenhar o gráfico inteiro"
+lesson: "07.31"
+question: "Os níveis de Fibonacci são especiais?"
+description: "Teste em milhares de recuos sorteados e veja o que um estudo com o índice Dow encontrou. Depois, três regras de uso."
+level: essential
+minutes: 5
+tags: ["fibonacci", "senso crítico"]
+synonyms: ["Fibonacci crítica", "does Fibonacci work"]
+prerequisites: ["07.30"]
+---
+
+import { FibLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Não há boa evidência de que o preço respeite 38,2% ou 61,8% mais do que outros números.** Fibonacci serve como régua comum. O erro é encher o gráfico até alguma linha acertar.
+
+## O teste
+
+<FibLab />
+
+Se os números fossem especiais, haveria picos. Em preços sorteados, **não há**, como se espera. A pergunta é se o mercado real é diferente.
+
+## O que se encontrou no mercado real
+
+Roy Batchelor e Richard Ramyar estudaram pontos de virada do **índice Dow Jones** e procuraram proporções que aparecessem mais do que o acaso. Algumas pareceram especiais, mas não mais do que se esperaria ao testar tantas. A conclusão foi contrária aos "números mágicos".
+
+## Por que parece funcionar
+
+- As linhas cobrem boa parte do caminho. Com seis níveis, o preço está quase sempre perto de um.
+- Lembramos do toque exato e esquecemos os outros.
+- Muita gente olha as mesmas linhas, o que pode criar alguma reação.
+
+## Três regras para usar bem
+
+1. **Uma perna só**, a mais recente e clara.
+2. **Três linhas no máximo:** 38,2%, 50% e 61,8%.
+3. **Nunca sozinha.** A linha só conta se houver um nível do gráfico no mesmo lugar.
+
+<Mistake>
+Traçar Fibonacci em cinco pernas e chamar de confluência o lugar onde as linhas se juntam. Com trinta linhas, elas sempre se juntam em algum lugar.
+</Mistake>
+
+<Exercise>
+Sorteie de novo cinco vezes e compare os dois números do resultado. Fibonacci venceu sempre?
+
+<Fragment slot="answer">
+Não. As duas porcentagens ficam próximas e trocam de lugar. É o que se vê quando não há nada especial.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultado em 28 de dezembro de 2026:
+
+- [Magic numbers in the Dow](https://openaccess.city.ac.uk/id/eprint/16276/) (Batchelor e Ramyar, City University London).
+</Sources>
