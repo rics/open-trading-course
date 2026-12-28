@@ -1,0 +1,11 @@
+{
+  "title": "Six weeks of a stock",
+  "alt.main": "A calm stock jumps up on earnings and, weeks later, opens lower on news.",
+  "e1": "earnings",
+  "e2": "shareholder meeting",
+  "e3": "unexpected news",
+  "s1": "<strong>On ordinary days, the stock moves about 1% a day.</strong> The ATR looks small.",
+  "s2": "<strong>Earnings come out with the market closed.</strong> The next open jumps 8%, eight ordinary days at once.",
+  "s3": "<strong>The meeting was scheduled, and nothing happened.</strong> Not every event moves price.",
+  "s4": "<strong>The news was on no calendar.</strong> The stock opens 8% lower. No indicator warned about it."
+}
