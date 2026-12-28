@@ -44,7 +44,7 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 - [x] Módulo 0 completo
 - [x] Módulo 1 completo
 - [x] Módulo 2 completo
-- [ ] Módulo 3 completo (16 aulas a fazer)
+- [x] Módulo 3 completo
 - [ ] Módulo 4 completo (10 aulas a fazer)
 - [ ] Módulo 6 completo (20 aulas a fazer)
 - [ ] Módulo 7 completo (28 aulas a fazer)

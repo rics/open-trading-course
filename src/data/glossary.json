@@ -1373,5 +1373,159 @@
       "term": "Exhaustion candle",
       "definition": "A very large candle at the end of a long move, without continuation."
     }
+  },
+  {
+    "id": "log-scale",
+    "lessons": [
+      "03.01"
+    ],
+    "pt-br": {
+      "term": "Escala logarítmica",
+      "definition": "Escala em que distâncias iguais representam porcentagens iguais."
+    },
+    "en": {
+      "term": "Logarithmic scale",
+      "definition": "A scale on which equal distances represent equal percentages."
+    }
+  },
+  {
+    "id": "ohlc",
+    "lessons": [
+      "03.03"
+    ],
+    "pt-br": {
+      "term": "OHLC",
+      "definition": "Abertura, máxima, mínima e fechamento: os quatro preços de cada período."
+    },
+    "en": {
+      "term": "OHLC",
+      "definition": "Open, high, low and close: the four prices of each period."
+    }
+  },
+  {
+    "id": "heikin-ashi",
+    "lessons": [
+      "03.05"
+    ],
+    "pt-br": {
+      "term": "Heikin Ashi",
+      "definition": "Gráfico de candles calculados com médias, que suaviza a tendência e não mostra preços reais."
+    },
+    "en": {
+      "term": "Heikin Ashi",
+      "definition": "A chart of candles calculated from averages, which smooths the trend and does not show real prices."
+    }
+  },
+  {
+    "id": "renko",
+    "lessons": [
+      "03.06"
+    ],
+    "pt-br": {
+      "term": "Renko",
+      "definition": "Gráfico de blocos de tamanho fixo, que só avança quando o preço anda essa distância."
+    },
+    "en": {
+      "term": "Renko",
+      "definition": "A chart of fixed-size bricks that only moves forward when price travels that distance."
+    }
+  },
+  {
+    "id": "range-bar",
+    "lessons": [
+      "03.07"
+    ],
+    "pt-br": {
+      "term": "Range bar",
+      "definition": "Barra que fecha quando a distância entre a mínima e a máxima chega a um valor fixo."
+    },
+    "en": {
+      "term": "Range bar",
+      "definition": "A bar that closes when the distance from low to high reaches a fixed value."
+    }
+  },
+  {
+    "id": "tick-chart",
+    "lessons": [
+      "03.08"
+    ],
+    "pt-br": {
+      "term": "Tick chart",
+      "definition": "Gráfico em que cada barra junta um número fixo de negócios."
+    },
+    "en": {
+      "term": "Tick chart",
+      "definition": "A chart in which each bar gathers a fixed number of trades."
+    }
+  },
+  {
+    "id": "volume-bars",
+    "lessons": [
+      "03.09"
+    ],
+    "pt-br": {
+      "term": "Volume bars",
+      "definition": "Gráfico em que cada barra fecha depois de uma quantidade fixa negociada."
+    },
+    "en": {
+      "term": "Volume bars",
+      "definition": "A chart in which each bar closes after a fixed quantity has traded."
+    }
+  },
+  {
+    "id": "point-and-figure",
+    "lessons": [
+      "03.10"
+    ],
+    "pt-br": {
+      "term": "Ponto e figura",
+      "definition": "Gráfico de colunas de X (alta) e O (queda), sem eixo de tempo."
+    },
+    "en": {
+      "term": "Point and figure",
+      "definition": "A chart of columns of X (rises) and O (falls), with no time axis."
+    }
+  },
+  {
+    "id": "kagi",
+    "lessons": [
+      "03.11"
+    ],
+    "pt-br": {
+      "term": "Kagi",
+      "definition": "Gráfico de uma linha que vira depois de um recuo mínimo e muda de grossura ao passar de um topo ou fundo."
+    },
+    "en": {
+      "term": "Kagi",
+      "definition": "A chart of one line that turns after a minimum pullback and changes thickness when it passes a high or low."
+    }
+  },
+  {
+    "id": "three-line-break",
+    "lessons": [
+      "03.12"
+    ],
+    "pt-br": {
+      "term": "Three Line Break",
+      "definition": "Gráfico que só muda de lado quando o fechamento rompe as três últimas linhas."
+    },
+    "en": {
+      "term": "Three Line Break",
+      "definition": "A chart that only changes sides when the close breaks the last three lines."
+    }
+  },
+  {
+    "id": "equivolume",
+    "lessons": [
+      "03.13"
+    ],
+    "pt-br": {
+      "term": "Equivolume",
+      "definition": "Gráfico de caixas em que a altura é a amplitude e a largura é o volume."
+    },
+    "en": {
+      "term": "Equivolume",
+      "definition": "A chart of boxes in which height is the range and width is the volume."
+    }
   }
 ]

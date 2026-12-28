@@ -1,0 +1,85 @@
+{
+  "title": "Oito perguntas sobre o Módulo 3",
+  "items": [
+    {
+      "q": "Em escala logarítmica, qual movimento ocupa mais altura?",
+      "options": [
+        "De 100 a 120",
+        "De 10 a 15",
+        "Os dois iguais"
+      ],
+      "answer": 1,
+      "why": "50% contra 20%. A altura segue a porcentagem. (Aula 03.01)"
+    },
+    {
+      "q": "O que o gráfico de linha não mostra?",
+      "options": [
+        "O fechamento",
+        "A tendência",
+        "Máximas e mínimas"
+      ],
+      "answer": 2,
+      "why": "Por isso ele não serve para testar um stop. (Aula 03.02)"
+    },
+    {
+      "q": "O fechamento do Heikin Ashi é",
+      "options": [
+        "Uma média de quatro preços",
+        "O último preço negociado",
+        "A máxima do candle"
+      ],
+      "answer": 0,
+      "why": "Não use os preços dele em ordens. (Aula 03.05)"
+    },
+    {
+      "q": "Blocos Renko de 1, com o último de alta terminando em 30. Quando nasce um de queda?",
+      "options": [
+        "Em 29",
+        "Em 28",
+        "Em 27"
+      ],
+      "answer": 1,
+      "why": "São dois tamanhos a partir do fim do bloco. (Aula 03.06)"
+    },
+    {
+      "q": "Qual destes conta quantidade, e não número de negócios?",
+      "options": [
+        "Tick chart",
+        "Volume bars",
+        "Kagi"
+      ],
+      "answer": 1,
+      "why": "Uma ordem grande pesa mais nas volume bars. (Aulas 03.08 e 03.09)"
+    },
+    {
+      "q": "Uma caixa baixa e larga no Equivolume mostra",
+      "options": [
+        "Muito volume e pouco avanço",
+        "Pouco volume e muito avanço",
+        "Pouco interesse"
+      ],
+      "answer": 0,
+      "why": "Muito esforço, pouco resultado. (Aula 03.13)"
+    },
+    {
+      "q": "O que um gráfico atemporal esconde?",
+      "options": [
+        "O preço",
+        "A direção",
+        "O relógio"
+      ],
+      "answer": 2,
+      "why": "Deixe um gráfico de tempo ao lado. (Aula 03.14)"
+    },
+    {
+      "q": "Qual é o melhor ponto de partida para montar a tela?",
+      "options": [
+        "Cinco indicadores",
+        "Candles e poucas regiões",
+        "Renko e footprint"
+      ],
+      "answer": 1,
+      "why": "Acrescente só o que muda uma decisão. (Aula 03.17)"
+    }
+  ]
+}
