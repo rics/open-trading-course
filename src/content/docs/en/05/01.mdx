@@ -1,0 +1,49 @@
+---
+title: "Risk per trade: the most important decision"
+lesson: "05.01"
+question: "How much can I lose in a single trade?"
+description: "Risk per trade is the only part of the result you control. Decide the amount before looking at the target."
+level: essential
+minutes: 4
+tags: ["risk"]
+synonyms: ["risk management", "trade risk", "gestão de risco"]
+prerequisites: ["00.10", "01.11"]
+sourceHash: "ee78e0fc6adf"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Risk per trade is how much you lose if the stop is hit, as a percentage of the account.** It is the most important decision in the course, because it is the only part of the result that is in your hands.
+
+## The ten-loss test
+
+<LessonChart scene="ten-losses" />
+
+Do ten losses in a row sound extreme? A rule that wins 40% of the time goes through such a streak in about 1 of every 5 groups of 100 trades. Lesson 05.08 shows the math.
+
+## What you control
+
+| You control | You do not control |
+| --- | --- |
+| How much to risk | Whether you will win |
+| Where to put the stop | How far price will go |
+| Whether to enter | When the bad streak will come |
+
+## How to set it
+
+1. Choose a **fixed, small** percentage. For beginners, this course uses **1% at most**.
+2. Turn it into money: 1% of $5,000 is $50.
+3. Ask whether losing that amount ten times in a row would change your day. If so, lower it.
+4. Write the number down and do not change it during the day.
+
+<Mistake>
+Confusing the value of the position with the risk. A position of $10,000 with a stop that costs $50 risks $50, not $10,000. A gap is the exception that can increase that loss.
+</Mistake>
+
+<Exercise>
+Your account has $3,000, and you accept 1% per trade. How much can you lose on each one? If you lose five in a row, how much is left, roughly?
+
+<Fragment slot="answer">
+$30 on the first. After five losses of 1%, about 95% is left, or $2,853.
+</Fragment>
+</Exercise>
