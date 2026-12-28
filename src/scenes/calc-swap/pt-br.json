@@ -1,0 +1,14 @@
+{
+  "title": "Quem paga para dormir posicionado",
+  "ask": "0,1 lote, com par cotado perto de 1. Escolha os juros das duas moedas.",
+  "base": "Juros da moeda base",
+  "quote": "Juros da moeda cotada",
+  "keep": "O que a corretora retém",
+  "nights": "Noites",
+  "longBar": "Comprado",
+  "shortBar": "Vendido",
+  "long": "<strong>Comprado, você recebe {long}. Vendido, paga {short}.</strong> A diferença de juros é de {gap} ao ano.",
+  "short": "<strong>Vendido, você recebe {short}. Comprado, paga {long}.</strong> A diferença de juros é de {gap} ao ano.",
+  "both": "<strong>Os dois lados pagam: {long} na compra e {short} na venda.</strong> A diferença de {gap} não cobre o que a corretora retém.",
+  "note": "Conta simplificada. Cada corretora publica a sua tabela de swap, e uma das noites da semana costuma contar três vezes."
+}

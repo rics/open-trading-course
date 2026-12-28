@@ -161,8 +161,9 @@ class View {
 		const d = c.svg.dataset;
 		const [min, max, top, bottom] = [d.min, d.max, d.top, d.bottom].map(Number);
 		const price = max - ((y - top) / (bottom - top)) * (max - min);
+		const digits = max - min < 0.2 ? 3 : 1;
 		c.tag.setAttribute('transform', `translate(0 ${y.toFixed(1)})`);
-		c.tagText.textContent = price.toLocaleString(document.documentElement.lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+		c.tagText.textContent = price.toLocaleString(document.documentElement.lang, { minimumFractionDigits: digits, maximumFractionDigits: digits });
 	}
 	private paint() {
 		for (const m of this.marks) {

@@ -113,4 +113,82 @@ export const CALCS: Record<string, Calc> = {
 			};
 		},
 	},
+	/** Base and quote: what 1,000 euros cost in dollars before and after EUR/USD moves from 1.1000. */
+	pair: {
+		fields: [f('price', 1, 1.2, 0.005, 1.12, 'dec4')],
+		solve: ({ price }) => {
+			const gain = (price - 1.1) * 1000;
+			return {
+				bars: [{ id: 'before', amount: [1100, 'usd'], tone: 'level' }, { id: 'after', amount: [1000 * price, 'usd'], tone: 'entry' }],
+				text: Math.abs(gain) < 0.01 ? 'same' : gain > 0 ? 'up' : 'down', out: { gain: [Math.abs(gain), 'usd'], pct: [Math.abs(gain) / 11, 'pct1'], price: [price, 'dec4'] },
+			};
+		},
+	},
+	/** The same lot and the same pips are worth different money in each pair. */
+	pip: {
+		fields: [f('lots', 0.01, 2, 0.01, 0.1, 'dec2'), f('pips', 1, 100, 1, 25, 'int'), f('yen', 80, 200, 1, 150, 'int')],
+		solve: ({ lots, pips, yen }) => {
+			const [euro, jpy] = [lots * 10 * pips, (lots * 1000 * pips) / yen];
+			return { bars: [{ id: 'euroBar', amount: [euro, 'usd'], tone: 'entry' }, { id: 'yenBar', amount: [jpy, 'usd'], tone: 'level' }], text: 'verdict', out: { one: [lots * 10, 'usd'], oneYen: [(lots * 1000) / yen, 'usd'], units: [lots * 100000, 'int'] } };
+		},
+	},
+	/** Spread and commission of a currency trade, in pips, against its target. */
+	fxcost: {
+		fields: [f('spread', 0, 5, 0.1, 1.2, 'dec1'), f('fee', 0, 10, 0.5, 6, 'usd'), f('target', 3, 150, 1, 12, 'int')],
+		solve: ({ spread, fee, target }) => {
+			const cost = spread + fee / 10;
+			const share = (100 * cost) / target;
+			return { bars: [{ id: 'costBar', amount: [cost, 'dec1'], tone: 'down' }, { id: 'targetBar', amount: [target, 'dec1'], tone: 'up' }], text: share >= 100 ? 'all' : share > 10 ? 'heavy' : 'light', out: { cost: [cost, 'dec1'], share: [share, 'pct'], money: [cost, 'usd'] } };
+		},
+	},
+	/** A small balance holding a large currency position. EUR/USD at 1.10. */
+	fxlev: {
+		fields: [f('balance', 200, 10000, 100, 1000, 'usd0'), f('lots', 0.01, 1, 0.01, 0.3, 'dec2'), f('max', 5, 500, 5, 100, 'int'), f('move', 5, 400, 5, 60, 'int')],
+		solve: ({ balance, lots, max, move }) => {
+			const exposure = lots * 110000;
+			const [margin, loss] = [exposure / max, lots * 10 * move];
+			return {
+				bars: [{ id: 'balanceBar', amount: [balance, 'usd0'], tone: 'level' }, { id: 'exposureBar', amount: [exposure, 'usd0'], tone: 'entry' }, { id: 'lossBar', amount: [loss, 'usd0'], tone: 'down' }],
+				text: margin > balance ? 'refused' : loss >= balance ? 'wiped' : 'verdict',
+				out: { times: [exposure / balance, 'dec1'], margin: [margin, 'usd0'], loss: [loss, 'usd0'], pct: [(100 * loss) / balance, 'pct'], wipe: [balance / (lots * 10), 'int'] },
+			};
+		},
+	},
+	/** Overnight interest on 0.1 lot (10,000 units): the rate gap, minus what the broker keeps on each side. */
+	swap: {
+		fields: [f('base', 0, 15, 0.25, 4, 'pct2'), f('quote', 0, 15, 0.25, 1.5, 'pct2'), f('keep', 0, 3, 0.25, 1, 'pct2'), f('nights', 1, 90, 1, 30, 'int')],
+		solve: ({ base, quote, keep, nights }) => {
+			const interest = (rate: number) => (10000 * rate * nights) / 36000;
+			const [long, short] = [interest(base - quote - keep), interest(quote - base - keep)];
+			return { bars: [{ id: 'longBar', amount: [long, 'usd'], tone: long < 0 ? 'down' : 'up' }, { id: 'shortBar', amount: [short, 'usd'], tone: short < 0 ? 'down' : 'up' }], text: long > 0 ? 'long' : short > 0 ? 'short' : 'both', out: { long: [Math.abs(long), 'usd'], short: [Math.abs(short), 'usd'], gap: [Math.abs(base - quote), 'pct2'] } };
+		},
+	},
+	/** The dollar index: a weighted product of six currencies. The four smallest move together here. */
+	dxy: {
+		fields: [f('euro', -5, 5, 0.5, 2, 'pct1'), f('yen', -5, 5, 0.5, -3, 'pct1'), f('pound', -5, 5, 0.5, 0.5, 'pct1'), f('rest', -5, 5, 0.5, 0, 'pct1')],
+		solve: (v) => {
+			const weights = { euro: 57.6, yen: 13.6, pound: 11.9, rest: 16.9 };
+			const bars = Object.entries(weights).map(([id, w]) => ({ id: `${id}Bar`, amount: [(w * v[id]) / 100, 'dec2'] as Amount, tone: v[id] < 0 ? 'down' as const : 'up' as const }));
+			const total = 100 * (Object.entries(weights).reduce((p, [id, w]) => p * Math.pow(1 + v[id] / 100, w / 100), 1) - 1);
+			return { bars, text: v.euro * total < 0 ? 'against' : 'verdict', out: { total: [total, 'pct2'], index: [100 + total, 'dec2'] } };
+		},
+	},
+	/** Lots from the risk: money at risk divided by the stop in pips. EUR/USD at 1.10. */
+	fxsize: {
+		fields: [f('balance', 200, 20000, 100, 2000, 'usd0'), f('risk', 0.25, 5, 0.25, 1, 'pct2'), f('stop', 5, 150, 1, 25, 'int')],
+		solve: ({ balance, risk, stop }) => {
+			const money = (balance * risk) / 100;
+			const lots = Math.floor(money / (stop * 10) * 100 + 1e-9) / 100;
+			const exposure = lots * 110000;
+			return { bars: [{ id: 'balanceBar', amount: [balance, 'usd0'], tone: 'level' }, { id: 'exposureBar', amount: [exposure, 'usd0'], tone: 'entry' }], text: lots === 0 ? 'none' : exposure / balance > 10 ? 'big' : 'verdict', out: { money: [money, 'usd'], lots: [lots, 'dec2'], real: [lots * 10 * stop, 'usd'], times: [exposure / balance, 'dec1'], least: [stop * 0.1, 'usd'] } };
+		},
+	},
+	/** Mini dollar futures on B3: 10,000 dollars per contract, 10 reais per point. */
+	minidollar: {
+		fields: [f('contracts', 1, 10, 1, 1, 'int'), f('points', -100, 100, 0.5, -30, 'dec1'), f('money', 500, 50000, 500, 5000, 'brl0')],
+		solve: ({ contracts, points, money }) => {
+			const result = contracts * 10 * points;
+			return { bars: [{ id: 'moneyBar', amount: [money, 'brl0'], tone: 'level' }, { id: 'resultBar', amount: [result, 'brl0'], tone: result < 0 ? 'down' : 'up' }], text: result < 0 && -result >= money ? 'wiped' : 'verdict', out: { size: [contracts * 10000, 'usd0'], result: [result, 'brl0'], pct: [(100 * result) / money, 'pct1'] } };
+		},
+	},
 };

@@ -2,7 +2,7 @@ import { walk, type CandleScene } from '../../lib/chart';
 
 const before = walk(100, [[6, 112], [5, 104], [7, 120]], { seed: 4, wick: 1.2, noise: 0.45 });
 const after = walk(30, [[5, 31.8], [4, 30.4], [5, 32.6]], { seed: 6, wick: 0.3, noise: 0.45 });
-const cut = (k: Candle): Candle => ({ o: k.o / 4, h: k.h / 4, l: k.l / 4, c: k.c / 4 });
+const cut = before.map((k) => ({ o: k.o / 4, h: k.h / 4, l: k.l / 4, c: k.c / 4 }));
 export const views: { id: string; scene: CandleScene }[] = [
 	{
 		id: 'raw',
@@ -21,7 +21,7 @@ export const views: { id: string; scene: CandleScene }[] = [
 		id: 'adjusted',
 		scene: {
 			kind: 'candles',
-			candles: [...before.map(cut), ...after],
+			candles: [...cut, ...after],
 			range: [23, 35],
 			ticks: [24, 26, 28, 30, 32, 34],
 			marks: [

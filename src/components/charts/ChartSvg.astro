@@ -19,6 +19,9 @@ const { x, y, slot } = scales(scene.range, n, L);
 const bw = Math.min(46, Math.max(3, Math.round(slot * 0.62 * 10) / 10));
 const right = L.w - L.right;
 const num = (v: number) => v.toLocaleString(lang, { maximumFractionDigits: 1 });
+/** Currency pairs move within a few thousandths, so their axis shows three decimals. */
+const decimals = scene.range[1] - scene.range[0] < 0.2 ? 3 : 0;
+const price = (v: number) => (decimals ? v.toLocaleString(lang, { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) : num(v));
 const text = (key?: string) => {
 	if (!key) return undefined;
 	if (!t[key]) throw new Error(`Missing chart text "${key}" for ${lang}`);
@@ -50,7 +53,7 @@ const last = scene.candles[n - 1];
 		{scene.ticks.map((p) => (
 			<Fragment>
 				<line x1={L.left} x2={right} y1={y(p)} y2={y(p)} />
-				<text x={L.w - 2} y={y(p) + 4} text-anchor="end">{num(p)}</text>
+				<text x={L.w - 2} y={y(p) + 4} text-anchor="end">{price(p)}</text>
 			</Fragment>
 		))}
 	</g>
@@ -105,7 +108,7 @@ const last = scene.candles[n - 1];
 	<g class="price-tag" transform={`translate(0 ${y(last.c)})`}>
 		<line x1={L.left} x2={right} y1="0" y2="0" />
 		<rect x={right + 2} y="-9" width={L.right - 2} height="18" rx="4" />
-		<text x={L.w - 4} y="4" text-anchor="end">{num(last.c)}</text>
+		<text x={L.w - 4} y="4" text-anchor="end">{price(last.c)}</text>
 	</g>
 	<g class="labels">
 		{scene.marks.map((m, i) => {

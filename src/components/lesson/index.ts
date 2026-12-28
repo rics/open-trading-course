@@ -52,5 +52,6 @@ export { default as BrokenLab } from '../charts/BrokenLab.astro';
 export { default as TradeSheet } from '../charts/TradeSheet.astro';
 export { default as CalcLab } from '../charts/CalcLab.astro';
 export { default as OptionLab } from '../charts/OptionLab.astro';
+export { default as SessionLab } from '../charts/SessionLab.astro';
 export { default as Quiz } from './Quiz.astro';
 export { default as Checklist } from './Checklist.astro';

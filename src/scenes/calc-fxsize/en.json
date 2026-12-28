@@ -1,0 +1,13 @@
+{
+  "title": "How many lots for this risk?",
+  "ask": "EUR/USD at 1.10. Size comes from the balance, the risk and the stop.",
+  "balance": "Balance",
+  "risk": "Risk per trade",
+  "stop": "Stop, in pips",
+  "balanceBar": "Your money",
+  "exposureBar": "What you control",
+  "verdict": "<strong>{lots} lots: the stop costs {real}.</strong> Exposure is {times} times the balance.",
+  "big": "<strong>{lots} lots: the stop costs {real}, but exposure is {times} times the balance.</strong> A weekend jump can cost much more than the stop.",
+  "none": "<strong>It does not fit: the smallest lot already risks {least}, and your limit is {money}.</strong> Use a tighter stop that makes sense on the chart, or do not trade.",
+  "note": "An example with made-up numbers."
+}

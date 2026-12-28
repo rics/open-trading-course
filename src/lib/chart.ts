@@ -123,6 +123,9 @@ function random(seed: number) {
  */
 export function walk(start: number, legs: [count: number, to: number][], { seed = 1, wick = 0.4, noise = 0.5 } = {}): Candle[] {
 	const next = random(seed);
+	/** Currency prices need five decimals; a tiny wick gives them away. */
+	const unit = wick < 0.01 ? 1e5 : 100;
+	const round = (v: number) => Math.round(v * unit) / unit;
 	const out: Candle[] = [];
 	let from = start;
 	for (const [count, to] of legs) {
@@ -134,7 +137,6 @@ export function walk(start: number, legs: [count: number, to: number][], { seed 
 			const c = i === count ? to : Math.min(high - pace * 0.15, Math.max(low + pace * 0.15, straight + (next() - 0.5) * 2 * noise * pace * 2));
 			const [up, down] = i === count ? [wick, wick] : [wick * (0.2 + 0.7 * next()), wick * (0.2 + 0.7 * next())];
 			const limit = i === count ? wick : wick * 0.8;
-			const round = (v: number) => Math.round(v * 100) / 100;
 			out.push({ o: round(o), c: round(c), h: round(Math.max(o, c, Math.min(high + limit, Math.max(o, c) + up))), l: round(Math.min(o, c, Math.max(low - limit, Math.min(o, c) - down))) });
 			o = c;
 		}

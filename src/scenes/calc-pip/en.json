@@ -1,0 +1,11 @@
+{
+  "title": "What the move is worth",
+  "ask": "Choose the lots, the pips and the yen rate.",
+  "lots": "Lots",
+  "pips": "Pips of movement",
+  "yen": "USD/JPY rate",
+  "euroBar": "In EUR/USD",
+  "yenBar": "In USD/JPY",
+  "verdict": "<strong>You are moving {units} units. Each pip is worth {one} in EUR/USD and {oneYen} in USD/JPY.</strong> The same number of pips is not the same money.",
+  "note": "An example with made-up numbers."
+}

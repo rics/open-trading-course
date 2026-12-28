@@ -1,0 +1,13 @@
+{
+  "title": "How much of the target goes to cost",
+  "ask": "One lot of EUR/USD. Add the spread and the commission, and compare with the target.",
+  "spread": "Spread, in pips",
+  "fee": "Commission per lot, round trip",
+  "target": "Target, in pips",
+  "costBar": "Cost, in pips",
+  "targetBar": "Target, in pips",
+  "light": "<strong>The cost is {cost} pips, or {share} of the target.</strong> It weighs little in this trade.",
+  "heavy": "<strong>The cost is {cost} pips, or {share} of the target.</strong> It is paid on every trade, winners and losers.",
+  "all": "<strong>The cost is {cost} pips, and the target does not cover it.</strong> Even when right, you lose.",
+  "note": "An example with made-up numbers."
+}

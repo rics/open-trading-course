@@ -1,0 +1,11 @@
+{
+  "title": "What EUR/USD is saying",
+  "ask": "You bought 1,000 euros with the pair at 1.1000. Move the price.",
+  "price": "EUR/USD now",
+  "before": "The 1,000 euros cost",
+  "after": "The 1,000 euros are worth now",
+  "up": "<strong>The pair rose {pct}: the euro costs more dollars.</strong> You gain {gain}.",
+  "down": "<strong>The pair fell {pct}: the euro costs fewer dollars.</strong> You lose {gain}.",
+  "same": "<strong>Nothing changed.</strong> One euro still costs {price} dollars.",
+  "note": "An example with made-up numbers."
+}

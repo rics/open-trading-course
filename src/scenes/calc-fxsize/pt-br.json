@@ -1,0 +1,13 @@
+{
+  "title": "Quantos lotes para este risco?",
+  "ask": "EUR/USD a 1,10. O tamanho sai do saldo, do risco e do stop.",
+  "balance": "Saldo",
+  "risk": "Risco por operação",
+  "stop": "Stop, em pips",
+  "balanceBar": "Seu dinheiro",
+  "exposureBar": "O que você controla",
+  "verdict": "<strong>{lots} lote: o stop custa {real}.</strong> A exposição é de {times} vezes o saldo.",
+  "big": "<strong>{lots} lote: o stop custa {real}, mas a exposição é de {times} vezes o saldo.</strong> Um salto de fim de semana pode custar muito mais do que o stop.",
+  "none": "<strong>Não dá: o menor lote já arrisca {least}, e o seu limite é {money}.</strong> Use um stop mais curto que faça sentido no gráfico, ou não opere.",
+  "note": "Exemplo com números fictícios."
+}

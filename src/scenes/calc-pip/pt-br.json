@@ -1,0 +1,11 @@
+{
+  "title": "Quanto vale o movimento",
+  "ask": "Escolha os lotes, os pips e a cotação do iene.",
+  "lots": "Lotes",
+  "pips": "Pips de movimento",
+  "yen": "Cotação do USD/JPY",
+  "euroBar": "No EUR/USD",
+  "yenBar": "No USD/JPY",
+  "verdict": "<strong>Você move {units} unidades. Cada pip vale {one} no EUR/USD e {oneYen} no USD/JPY.</strong> O mesmo número de pips não é o mesmo dinheiro.",
+  "note": "Exemplo com números fictícios."
+}

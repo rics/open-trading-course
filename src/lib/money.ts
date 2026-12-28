@@ -6,7 +6,7 @@ const DIGITS: Record<Unit, number> = { cur: 2, cur0: 0, brl: 2, brl0: 0, usd: 2,
 export function formatAmount([value, unit]: Amount, lang: string): string {
 	const d = DIGITS[unit];
 	const pt = lang.startsWith('pt');
-	const text = Math.abs(value).toLocaleString(lang, { minimumFractionDigits: unit.startsWith('pct') || unit.startsWith('dec') ? 0 : d, maximumFractionDigits: d });
+	const text = Math.abs(value).toLocaleString(lang, { minimumFractionDigits: unit === 'dec4' ? 4 : unit.startsWith('pct') || unit.startsWith('dec') ? 0 : d, maximumFractionDigits: d });
 	const sign = value < 0 && /[1-9]/.test(text) ? '\u2212' : '';
 	const real = pt ? 'R$\u00a0' : 'R$';
 	const dollar = pt ? 'US$\u00a0' : '$';
