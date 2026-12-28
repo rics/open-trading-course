@@ -1,0 +1,10 @@
+{
+  "title": "Um minuto de notícia",
+  "alt.main": "Preço parado perto de 40,1. No minuto da notícia, um candle vai de 41,7 a 38,2 e fecha em 38,7. Depois o preço volta para 41.",
+  "entry": "compra 40,1",
+  "stop": "stop 39,6",
+  "news": "saiu o dado",
+  "s1": "<strong>Antes do dado, o preço quase para.</strong> Muita gente retira as ordens, e o livro fica vazio.",
+  "s2": "<strong>No minuto do anúncio, o preço vai aos dois lados.</strong> O stop em 39,6 é atravessado e pode executar bem abaixo.",
+  "s3": "<strong>Depois, o preço volta e sobe.</strong> A compra estava \"certa\", e mesmo assim perdeu mais do que o planejado."
+}
