@@ -1,0 +1,16 @@
+{
+  "title": "Fundo duplo",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Dois fundos perto de 50, fechamento acima de 54,4 e alta até 59,4.",
+  "alt.fail": "O mesmo desenho, seguido de queda até 48.",
+  "s1": "<strong>Dois fundos na mesma região, com um topo entre eles.</strong>",
+  "s2": "<strong>O fechamento acima do topo do meio confirma.</strong> Stop abaixo dos fundos.",
+  "line": "linha",
+  "stop": "stop",
+  "target": "projeção",
+  "a": "fundo 1",
+  "b": "fundo 2",
+  "e.ok": "<strong>Testou a linha por cima e chegou à projeção.</strong>",
+  "e.fail": "<strong>A alta parou logo depois da linha, e o preço perdeu os fundos.</strong> A tendência de queda seguiu."
+}
