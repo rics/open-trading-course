@@ -1,0 +1,51 @@
+---
+title: "Fibonacci: extension and projection"
+lesson: "07.30"
+question: "How do I project a target with Fibonacci?"
+description: "Add the size of the previous leg to the end of the pullback. It helps when there is no level ahead, and it is only an estimate."
+level: essential
+minutes: 4
+tags: ["fibonacci", "target"]
+synonyms: ["Fibonacci extension", "Fibonacci projection", "AB=CD", "measured move"]
+prerequisites: ["07.29"]
+sourceHash: "e4c66cf5880d"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A projection uses the size of the previous leg to estimate the next one.** It is useful when price is at an all-time high and there is no level ahead. In other cases, the level comes first (lesson 06.15).
+
+## Add the leg to the pullback
+
+<LessonChart scene="fib-extension" />
+
+## Two calculations with similar names
+
+| | Points used | Calculation in a rise |
+| --- | --- | --- |
+| **Extension** | Two: start and end of the leg | Start + leg × 1.272 or 1.618 |
+| **Projection** | Three: the leg and the end of the pullback | End of the pullback + leg × 1 or 1.618 |
+
+Platforms swap the names. Check how many points the tool asks for.
+
+## The most useful is the simplest
+
+The **100%** projection says: the second leg may be the size of the first. It is the idea of the *measured move*, also used in the patterns of Module 8. It does not need Fibonacci to exist.
+
+## How to use it
+
+- As a **partial target**, or to check whether the trade has room.
+- Discount a little: place the order before the number.
+- If the projection falls just past a resistance, the resistance prevails.
+
+<Mistake>
+Choosing among 127%, 138%, 161% and 200% after seeing where price stopped. With so many options, one always hits.
+</Mistake>
+
+<Exercise>
+A leg from 20 to 26, a pullback to 23. What are the 100% and 161.8% projections?
+
+<Fragment slot="answer">
+23 + 6 = 29, and 23 + 9.7 = 32.7.
+</Fragment>
+</Exercise>

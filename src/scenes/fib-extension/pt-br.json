@@ -1,0 +1,10 @@
+{
+  "title": "Projetar a próxima perna a partir da anterior",
+  "alt.main": "Alta de 50 a 60, recuo a 55 e nova alta até 65.",
+  "leg": "+10",
+  "p100": "100%: 65",
+  "p162": "161,8%: 71,2",
+  "s1": "<strong>Primeira perna: 10 pontos. O recuo termina em 55.</strong>",
+  "s2": "<strong>Some a perna ao fundo do recuo.</strong> 55 + 10 = 65, e 55 + 16,2 = 71,2.",
+  "s3": "<strong>A segunda perna chegou a 65, do mesmo tamanho da primeira.</strong> Podia ter parado antes. É uma referência para o alvo."
+}
