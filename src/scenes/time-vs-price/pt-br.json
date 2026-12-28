@@ -1,0 +1,12 @@
+{
+  "title": "O mesmo dia, com e sem relógio",
+  "tab.time": "Por tempo",
+  "tab.price": "Por preço",
+  "alt.time": "Quarenta candles: alta, um longo trecho parado perto de 56 e queda até 49.",
+  "alt.price": "O mesmo dia em blocos Renko de 1: alta e queda, quase sem trecho parado.",
+  "lunch": "horas paradas",
+  "t1": "<strong>De manhã, muito movimento em 10 candles.</strong>",
+  "t2": "<strong>No almoço, 18 candles e quase nada.</strong> O gráfico por tempo dedica a eles a maior parte da tela.",
+  "t3": "<strong>À tarde, a queda de quase 7 pontos ocupa só 12 candles.</strong>",
+  "p1": "<strong>Por preço, o almoço quase desaparece.</strong> Só sobram a alta e a queda. Em troca, você não sabe mais a que horas cada coisa aconteceu."
+}
