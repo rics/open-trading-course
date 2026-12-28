@@ -1,0 +1,16 @@
+{
+  "title": "High, low or neither?",
+  "ask": "Apply the rule of two candles on each side to the circled point.",
+  "q": " ",
+  "opt.0": "High",
+  "opt.1": "Low",
+  "opt.2": "Neither, for now",
+  "alt.a": "A circle on the high of a candle, with two lower candles on each side.",
+  "alt.b": "A circle on the low of a candle, with two candles with higher lows on each side.",
+  "alt.c": "A circle on the high of a candle in the middle of a fall.",
+  "alt.d": "A circle on the last candle of the chart.",
+  "why.a": "The two candles on each side have lower highs.",
+  "why.b": "The two candles on each side have higher lows.",
+  "why.c": "The candle is in the middle of the fall. The ones before it have higher highs.",
+  "why.d": "It is the last candle on the chart. The two on the right are missing to confirm it."
+}
