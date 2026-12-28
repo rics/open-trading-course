@@ -1,0 +1,13 @@
+{
+  "title": "Uma operação, planejada de manhã",
+  "alt.main": "Depois de uma alta, o preço recua até um nível, dá entrada a 167.750 com stop em 167.200 e chega ao alvo de 168.850.",
+  "lvl": "nível da manhã",
+  "entry": "entrada 167.750",
+  "stop": "stop 167.200",
+  "target": "alvo 168.850",
+  "s1": "<strong>O dia sobe e recua até um nível que já importava.</strong>",
+  "s2": "<strong>Um candle de força fecha acima.</strong> A entrada fica na máxima dele.",
+  "s3": "<strong>Stop de 550 pontos e alvo de 1.100.</strong> São R$ 110 de risco por contrato, para buscar R$ 220.",
+  "s4": "<strong>O preço anda e recua um pouco.</strong> O plano não muda. Esta é a parte difícil.",
+  "s5": "<strong>Alvo atingido uma hora depois.</strong> Neste exemplo. Muitas vezes o fim é o stop, e ele já estava pago no plano."
+}

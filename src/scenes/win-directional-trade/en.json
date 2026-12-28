@@ -1,0 +1,13 @@
+{
+  "title": "One trade, planned in the morning",
+  "alt.main": "After a rise, price pulls back to a level, gives an entry at 167,750 with a stop at 167,200 and reaches the target of 168,850.",
+  "lvl": "morning level",
+  "entry": "entry 167,750",
+  "stop": "stop 167,200",
+  "target": "target 168,850",
+  "s1": "<strong>The day rises and pulls back to a level that already mattered.</strong>",
+  "s2": "<strong>A strong candle closes above it.</strong> The entry goes at its high.",
+  "s3": "<strong>A 550-point stop and a 1,100-point target.</strong> That is R$110 of risk per contract, to seek R$220.",
+  "s4": "<strong>Price moves and pulls back a little.</strong> The plan does not change. This is the hard part.",
+  "s5": "<strong>Target reached an hour later.</strong> In this example. Often the end is the stop, and the plan had already paid for it."
+}
