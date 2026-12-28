@@ -1,5 +1,5 @@
 {
-  "title": "Five questions on the core of Module 20",
+  "title": "Ten questions on Module 20",
   "ask": "Each answer points to the lesson to review.",
   "items": [
     {
@@ -51,6 +51,56 @@
       ],
       "answer": 1,
       "why": "The market will be open next week. (Lesson 20.13)"
+    },
+    {
+      "q": "You can make 2 trades a week. How long until 100?",
+      "options": [
+        "About two months",
+        "About a year",
+        "Ten years"
+      ],
+      "answer": 1,
+      "why": "That is why the historical test matters more for slow styles. (Lesson 20.02)"
+    },
+    {
+      "q": "How do you know your plan is clear?",
+      "options": [
+        "It has many pages",
+        "Another person marks the same entries",
+        "It has made money"
+      ],
+      "answer": 1,
+      "why": "At least eight out of ten. (Lesson 20.04)"
+    },
+    {
+      "q": "Can a good rule have seven losses in a row within 100 trades?",
+      "options": [
+        "No, that proves it broke",
+        "Yes, it is normal",
+        "Only in crypto"
+      ],
+      "answer": 1,
+      "why": "Half of the simulations reached seven or more. (Lesson 20.08)"
+    },
+    {
+      "q": "In 90 days you made a profit, with 58% of trades within the rule. What do you adjust?",
+      "options": [
+        "The target",
+        "The execution",
+        "Nothing, it made money"
+      ],
+      "answer": 1,
+      "why": "Part of the profit came from outside the plan. (Lesson 20.09)"
+    },
+    {
+      "q": "When can mentoring be worth its price?",
+      "options": [
+        "In the first month",
+        "With a journal and a specific problem",
+        "When the discount is ending"
+      ],
+      "answer": 1,
+      "why": "Before that, it repeats the basics. (Lesson 20.10)"
     }
   ]
 }

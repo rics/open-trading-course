@@ -3364,5 +3364,34 @@
       "term": "IOF",
       "definition": "Brazil's tax on financial transactions. In trading, it shows up when you buy foreign currency."
     }
+  },
+  {
+    "id": "review-partner",
+    "lessons": [
+      "20.11"
+    ],
+    "pt-br": {
+      "term": "Dupla de revisão",
+      "definition": "Pessoa com quem você troca operações toda semana, para que uma aponte os erros que a outra não vê."
+    },
+    "en": {
+      "term": "Review partner",
+      "definition": "Someone you go over trades with every week, so that each points out the mistakes the other cannot see."
+    }
+  },
+  {
+    "id": "trading-window",
+    "lessons": [
+      "20.06",
+      "20.02"
+    ],
+    "pt-br": {
+      "term": "Janela de operação",
+      "definition": "Horário fixo em que você aceita operar. Fora dele, a plataforma fica fechada."
+    },
+    "en": {
+      "term": "Trading window",
+      "definition": "The fixed hours in which you accept trading. Outside them, the platform stays closed."
+    }
   }
 ]

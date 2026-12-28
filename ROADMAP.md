@@ -60,7 +60,7 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 - [x] Módulo 17 completo
 - [x] Módulo 18 completo
 - [x] Módulo 19 completo
-- [ ] Módulo 20 completo (9 aulas a fazer)
+- [x] Módulo 20 completo
 - [ ] Revisão do Módulo 19 por um contador
 - [ ] Conferir de novo as aulas com data de revisão
 - [ ] Mudar `LAUNCHED` para `true`, publicar e divulgar

@@ -1,5 +1,5 @@
 {
-  "title": "Cinco perguntas sobre o núcleo do Módulo 20",
+  "title": "Dez perguntas sobre o Módulo 20",
   "ask": "Cada resposta aponta a aula para rever.",
   "items": [
     {
@@ -51,6 +51,56 @@
       ],
       "answer": 1,
       "why": "O mercado estará aberto na semana que vem. (Aula 20.13)"
+    },
+    {
+      "q": "Você consegue fazer 2 operações por semana. Quanto falta para 100?",
+      "options": [
+        "Uns dois meses",
+        "Cerca de um ano",
+        "Dez anos"
+      ],
+      "answer": 1,
+      "why": "Por isso o teste no histórico importa mais nos estilos lentos. (Aula 20.02)"
+    },
+    {
+      "q": "Como saber se o seu plano está claro?",
+      "options": [
+        "Ele tem muitas páginas",
+        "Outra pessoa marca as mesmas entradas",
+        "Ele já deu lucro"
+      ],
+      "answer": 1,
+      "why": "Pelo menos oito de dez. (Aula 20.04)"
+    },
+    {
+      "q": "Uma regra boa pode ter sete perdas seguidas em 100 operações?",
+      "options": [
+        "Não, isso prova que quebrou",
+        "Sim, é o normal",
+        "Só em cripto"
+      ],
+      "answer": 1,
+      "why": "Metade das simulações chegou a sete ou mais. (Aula 20.08)"
+    },
+    {
+      "q": "Em 90 dias você lucrou, com 58% das operações na regra. O que ajustar?",
+      "options": [
+        "O alvo",
+        "A execução",
+        "Nada, deu lucro"
+      ],
+      "answer": 1,
+      "why": "O lucro veio, em parte, de fora do plano. (Aula 20.09)"
+    },
+    {
+      "q": "Quando uma mentoria pode valer o preço?",
+      "options": [
+        "No primeiro mês",
+        "Com diário e um problema específico",
+        "Quando a promoção está acabando"
+      ],
+      "answer": 1,
+      "why": "Antes disso, ela repete o básico. (Aula 20.10)"
     }
   ]
 }
