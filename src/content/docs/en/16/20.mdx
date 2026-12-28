@@ -1,0 +1,59 @@
+---
+title: "Risk management specific to Forex"
+lesson: "16.20"
+question: "What care does Forex need beyond 1% per trade?"
+description: "Measuring total exposure, counting the weekend and not placing the same bet in three pairs. Calculate your size."
+level: essential
+minutes: 5
+tags: ["forex", "risk"]
+synonyms: ["forex risk management", "forex position size", "position size calculator"]
+prerequisites: ["16.08", "16.10", "05.05"]
+reviewed: 2026-12-28
+sourceHash: "034a548b26e8"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Three things: total exposure, the weekend and the broker.** Size is calculated as always: money at risk divided by the stop (lesson 05.05). What changes is what it hides.
+
+<CalcLab kind="fxsize" />
+
+## A tight stop hides a huge position
+
+With a 5-pip stop and 1% risk, you control about 22 times your balance. The stop works while price passes through every level. On Sunday night or in a surprise decision, it jumps.
+
+On 15 January 2015, the Swiss National Bank dropped an exchange rate limit without warning. The franc shot up in minutes, stops found no price, and clients ended up owing money to their brokers.
+
+## Limits that fit in the plan
+
+| Limit | Starting point |
+| --- | --- |
+| Risk per trade | 0.5% to 1% |
+| Total exposure | Up to 10 times the balance |
+| Same currency in several pairs | Counts as a single trade |
+| Weekend | Half the size, or nothing |
+| Money at the broker | Only what you accept losing if it disappears |
+
+The last one does not exist in other modules. In a contract with the broker, its risk is yours (lesson 16.03).
+
+## A sign that the account is too small
+
+If the smallest lot already exceeds your risk, the tool says "it does not fit". The way out is **not** to raise the risk. It is to practice on a demo account, save more, or choose a smaller stop that makes sense on the chart.
+
+<Mistake>
+Tightening the stop until the lot you want fits. Size must come from the stop, never the other way around.
+</Mistake>
+
+<Exercise>
+A balance of $1,500, 1% risk. You want to buy EUR/USD and GBP/USD today, both with a 30-pip stop. What size in each?
+
+<Fragment slot="answer">
+It is a single bet against the dollar: $15 in total, $7.50 in each. 7.50 ÷ 30 = $0.25 per pip, or 0.02 lots in each.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Discontinuation of the minimum exchange rate](https://www.snb.ch/en/publications/communication/press-releases/2015/pre_20150115) (Swiss National Bank, 15 January 2015).
+</Sources>

@@ -1,0 +1,58 @@
+---
+title: "Gestão de risco específica do Forex"
+lesson: "16.20"
+question: "Que cuidados o Forex pede além do 1% por operação?"
+description: "Medir a exposição total, contar o fim de semana e não deixar a mesma aposta em três pares. Calcule o seu tamanho."
+level: essential
+minutes: 5
+tags: ["forex", "risco"]
+synonyms: ["gestão de risco forex", "tamanho de posição forex", "position size calculator"]
+prerequisites: ["16.08", "16.10", "05.05"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Três: a exposição total, o fim de semana e a corretora.** O cálculo do tamanho é o de sempre: risco em dinheiro dividido pelo stop (aula 05.05). O que muda é o que ele esconde.
+
+<CalcLab kind="fxsize" />
+
+## Um stop curto esconde uma posição enorme
+
+Com stop de 5 pips e risco de 1%, você controla cerca de 22 vezes o seu saldo. O stop funciona enquanto o preço passa por todos os níveis. No domingo à noite ou em uma decisão surpresa, ele salta.
+
+Em 15 de janeiro de 2015, o Banco da Suíça abandonou sem aviso um limite de câmbio. O franco disparou em minutos, stops não encontraram preço, e clientes terminaram devendo às corretoras.
+
+## Limites que cabem no plano
+
+| Limite | Ponto de partida |
+| --- | --- |
+| Risco por operação | 0,5% a 1% |
+| Exposição total | Até 10 vezes o saldo |
+| Mesma moeda em vários pares | Conta como uma operação só |
+| Fim de semana | Metade do tamanho, ou nada |
+| Dinheiro na corretora | Só o que você aceita perder se ela sumir |
+
+O último não existe em outros módulos. Em um contrato com a corretora, o risco dela é seu (aula 16.03).
+
+## Sinal de conta pequena demais
+
+Se o menor lote já passa do seu risco, a ferramenta diz "não dá". A saída **não** é aumentar o risco. É praticar em conta demo, juntar mais, ou escolher um stop menor que faça sentido no gráfico.
+
+<Mistake>
+Apertar o stop até o lote desejado caber. O tamanho deve sair do stop, e nunca o contrário.
+</Mistake>
+
+<Exercise>
+Saldo de US$ 1.500, risco de 1%. Você quer comprar EUR/USD e GBP/USD hoje, os dois com stop de 30 pips. Que tamanho em cada um?
+
+<Fragment slot="answer">
+É uma aposta só contra o dólar: US$ 15 no total, US$ 7,50 em cada. 7,50 ÷ 30 = US$ 0,25 por pip, ou 0,02 lote em cada.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Discontinuation of the minimum exchange rate](https://www.snb.ch/en/publications/communication/press-releases/2015/pre_20150115) (Banco Nacional da Suíça, 15 de janeiro de 2015, em inglês).
+</Sources>
