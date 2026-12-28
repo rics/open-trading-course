@@ -1,0 +1,49 @@
+---
+title: "Footprint: lendo compra e venda dentro do candle"
+lesson: "09.13"
+question: "Como ler um footprint?"
+description: "Ele abre o candle e mostra, em cada preço, quanto foi vendido e comprado a mercado."
+level: essential
+minutes: 4
+tags: ["fluxo", "footprint"]
+synonyms: ["footprint chart", "cluster chart", "bid x ask", "desequilíbrio", "imbalance"]
+prerequisites: ["09.06", "03.15"]
+---
+
+import { FlowMap, Mistake, Exercise } from '@lesson';
+
+**O footprint mostra dentro de cada candle quanto se vendeu e quanto se comprou a mercado, preço por preço.** À esquerda, vendas agressivas. À direita, compras agressivas.
+
+## Abra três candles
+
+<FlowMap kind="footprint" />
+
+## O que procurar
+
+- **Preço mais negociado:** onde o candle trabalhou mais. No meio, equilíbrio. Na ponta, esforço que pode ter sido absorvido.
+- **Desequilíbrio (imbalance):** um lado muito maior que o outro.
+- **Extremo sem negócios de um lado:** ninguém quis continuar.
+
+## Por que na diagonal?
+
+Quem compra a mercado paga o preço de venda, um degrau acima. Por isso, compara-se a compra em um preço com a venda no **degrau de baixo**. Um critério comum é 3 para 1.
+
+## Vários seguidos
+
+Um desequilíbrio isolado é ruído: até o mercado sorteado acima tem vários. Três ou mais empilhados mostram uma região em que um lado dominou. Se o preço volta ali, vale observar.
+
+## O custo
+
+Muitos números por minuto e, em geral, dados pagos. Use em **um nível por vez**, e não no gráfico inteiro.
+
+<Mistake>
+Procurar desequilíbrios em todos os candles. Eles aparecem em todos. Primeiro o nível, depois o footprint.
+</Mistake>
+
+<Exercise>
+Um candle de alta fecha na máxima, e o preço mais negociado dele está no topo, com compra agressiva enorme. É força?
+
+<Fragment slot="answer">
+Pode ser força ou absorção. O candle seguinte decide: se ele não avança, os compradores do topo ficaram presos.
+</Fragment>
+</Exercise>

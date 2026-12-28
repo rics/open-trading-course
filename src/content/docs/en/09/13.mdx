@@ -1,0 +1,50 @@
+---
+title: "Footprint: reading buying and selling inside the candle"
+lesson: "09.13"
+question: "How do I read a footprint?"
+description: "It opens the candle and shows, at each price, how much was sold and bought at market."
+level: essential
+minutes: 4
+tags: ["order flow", "footprint"]
+synonyms: ["footprint chart", "cluster chart", "bid x ask", "imbalance"]
+prerequisites: ["09.06", "03.15"]
+sourceHash: "4fdce4d90594"
+---
+
+import { FlowMap, Mistake, Exercise } from '@lesson';
+
+**The footprint shows inside each candle how much was sold and how much was bought at market, price by price.** On the left, aggressive selling. On the right, aggressive buying.
+
+## Open three candles
+
+<FlowMap kind="footprint" />
+
+## What to look for
+
+- **Most traded price:** where the candle worked hardest. In the middle, balance. At the tip, effort that may have been absorbed.
+- **Imbalance:** one side much larger than the other.
+- **An extreme with no trades on one side:** nobody wanted to continue.
+
+## Why diagonal?
+
+Whoever buys at market pays the ask, one step above. That is why buying at one price is compared with selling at the **step below**. A common criterion is 3 to 1.
+
+## Several in a row
+
+An isolated imbalance is noise: even the random market above has several. Three or more stacked show an area where one side dominated. If price returns there, it is worth watching.
+
+## The cost
+
+Many numbers per minute and, usually, paid data. Use it at **one level at a time**, not on the whole chart.
+
+<Mistake>
+Looking for imbalances in every candle. They appear in all of them. First the level, then the footprint.
+</Mistake>
+
+<Exercise>
+A bullish candle closes at its high, and its most traded price is at the top, with huge aggressive buying. Is it strength?
+
+<Fragment slot="answer">
+It may be strength or absorption. The next candle decides: if it does not advance, the buyers at the top were trapped.
+</Fragment>
+</Exercise>
