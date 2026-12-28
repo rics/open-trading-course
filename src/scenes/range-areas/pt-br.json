@@ -1,0 +1,19 @@
+{
+  "title": "Onde a conta fecha dentro de um range",
+  "tab.edge": "Perto do fundo",
+  "tab.middle": "No meio",
+  "alt.edge": "Entrada em 44,8, perto do fundo, com risco de 1,4 e ganho possível de 2,4.",
+  "alt.middle": "Entrada em 46, no meio, com risco de 2,6 e ganho possível de 1,2.",
+  "top": "topo do range",
+  "bottom": "fundo do range",
+  "r1": "risco 1,4",
+  "g1": "ganho 2,4",
+  "r2": "risco 2,6",
+  "g2": "ganho 1,2",
+  "a1": "<strong>O preço vai e volta entre 44 e 48.</strong> Há duas bordas claras.",
+  "a2": "<strong>A reação no fundo permite entrar em 44,8.</strong> O stop fica abaixo da faixa, e o alvo, antes do topo.",
+  "a3": "<strong>O ganho possível é 1,7 vez o risco.</strong> Neste exemplo, o preço chegou lá.",
+  "b1": "<strong>O mesmo range, com o preço no meio.</strong> Ele poderia ir para qualquer lado.",
+  "b2": "<strong>Entrar em 46 com o mesmo stop e o mesmo alvo.</strong> O risco é 2,6, e o ganho, 1,2.",
+  "b3": "<strong>Você arrisca o dobro do que pode ganhar.</strong> E, no meio, nenhuma região ajuda o preço a reagir."
+}
