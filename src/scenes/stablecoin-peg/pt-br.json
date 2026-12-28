@@ -1,0 +1,10 @@
+{
+  "title": "Duas moedas de \"um dólar\", em centavos",
+  "alt.main": "Uma cai a 88 centavos e volta a 100. A outra cai de 100 a 1.",
+  "x": "dias",
+  "a": "com reservas",
+  "b": "com algoritmo",
+  "s1": "<strong>A primeira tem dinheiro e títulos guardados.</strong> Parte fica presa em um banco com problemas, e o preço cai a 88 centavos.",
+  "s2": "<strong>Quando o acesso volta, ela retorna a um dólar.</strong> Foi parecido com o USDC em março de 2023.",
+  "s3": "<strong>A segunda só tinha uma fórmula e outra moeda como apoio.</strong> Quando a confiança acabou, foi a zero, como a TerraUSD em maio de 2022."
+}

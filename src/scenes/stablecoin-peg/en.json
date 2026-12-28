@@ -1,0 +1,10 @@
+{
+  "title": "Two \"one dollar\" coins, in cents",
+  "alt.main": "One falls to 88 cents and returns to 100. The other falls from 100 to 1.",
+  "x": "days",
+  "a": "with reserves",
+  "b": "with an algorithm",
+  "s1": "<strong>The first holds cash and bonds.</strong> Part gets stuck in a troubled bank, and price falls to 88 cents.",
+  "s2": "<strong>When access returns, it goes back to one dollar.</strong> It was similar to USDC in March 2023.",
+  "s3": "<strong>The second had only a formula and another coin behind it.</strong> When trust ended, it went to zero, like TerraUSD in May 2022."
+}
