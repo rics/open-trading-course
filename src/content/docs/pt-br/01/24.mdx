@@ -1,0 +1,56 @@
+---
+title: "À vista, termo, futuro e opções: visão geral das diferenças"
+lesson: "01.24"
+question: "Qual a diferença entre à vista, termo, futuro e opções?"
+description: "Quatro formas de negociar o mesmo ativo, com prazos e riscos diferentes. Veja o ganho e a perda de cada uma."
+level: essential
+minutes: 5
+tags: ["mercado"]
+synonyms: ["spot", "forward", "futures", "options", "derivativos"]
+prerequisites: ["01.23"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**À vista você troca agora. A termo e no futuro você combina agora e troca depois. Na opção você paga para poder escolher.**
+
+## Os quatro, lado a lado
+
+| | O que é | Obrigação |
+| --- | --- | --- |
+| **À vista** | Compra e recebe o ativo em poucos dias | Pagar o valor inteiro |
+| **Termo** | Acordo para uma data, entre duas partes | Cumprir na data |
+| **Futuro** | Acordo padronizado, negociado em bolsa | Ajuste diário de ganhos e perdas |
+| **Opção** | Direito de comprar ou vender a um preço | Só quem **vende** a opção tem |
+
+## O formato do risco
+
+<LessonChart scene="payoffs" />
+
+## O futuro, em mais detalhe
+
+A diferença para o termo está no **ajuste diário**: todo dia, o ganho ou a perda entra ou sai da sua conta em dinheiro. Assim o prejuízo não se acumula em silêncio até o vencimento. É também por isso que a margem pode acabar antes de o preço voltar.
+
+## As opções, em mais detalhe
+
+- **Call**: direito de comprar. **Put**: direito de vender.
+- O preço pago se chama **prêmio**, e perde valor com a passagem do tempo.
+- Você pode acertar a direção e perder, se o movimento for pequeno ou demorar.
+
+Este curso não ensina a operar opções. A aula 15.18 mostra uma visão geral e os riscos.
+
+## Para quem está começando
+
+À vista é o mais simples: sem vencimento e sem dívida. Futuros vêm depois, com a gestão de risco do Módulo 5 já praticada.
+
+<Mistake>
+Comprar opções muito baratas porque "a perda é pequena". Quase todas vencem sem valor. Perdas pequenas repetidas também esvaziam a conta.
+</Mistake>
+
+<Exercise>
+Você pagou 4 pelo direito de comprar a 100, e o ativo fechou a 103 no vencimento. Você ganhou ou perdeu?
+
+<Fragment slot="answer">
+Perdeu 1. O direito vale 3, mas custou 4. Você acertou a direção e ainda assim perdeu.
+</Fragment>
+</Exercise>
