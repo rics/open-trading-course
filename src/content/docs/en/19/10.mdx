@@ -1,0 +1,71 @@
+---
+title: "Trading abroad, including Forex: Law 14,754/2023, exchange rates and remittances"
+lesson: "19.10"
+question: "How does Brazil tax Forex and investments at a foreign broker?"
+description: "15% of the year's result, in reais, with no monthly exemption. The exchange rate counts, and losses pass to later years."
+level: specialization
+minutes: 6
+tags: ["taxes", "abroad", "Forex"]
+synonyms: ["Law 14,754", "forex tax Brazil", "IOF remittance", "foreign broker tax"]
+prerequisites: ["19.02", "16.01"]
+reviewed: 2026-12-28
+sourceHash: "1dac1f9e88d1"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+For a tax resident of Brazil, **a gain abroad pays 15%, once a year, in the tax return, with no exemption.** It applies to stocks, ETFs, Forex and crypto at a foreign platform, since 2024.
+
+<CalcLab kind="abroad" />
+
+## How the calculation works
+
+- **In reais.** The cost is converted at the Central Bank rate on the purchase date. The amount received, at the rate on the sale date. If the dollar rose, there is a gain even if the asset stood still.
+- **When it closes.** An open position pays nothing. What was sold, redeemed or received in the year pays.
+- **All added up.** Gains and losses at several foreign brokers offset each other. Any loss left over passes to later years.
+- **Separate from Brazil.** A loss abroad does not offset a gain on B3, or the other way round.
+- **Tax paid there** can be deducted, if there is a treaty or reciprocity with that country.
+
+Money sitting in an account that earns nothing is an exception: the change in the dollar on that balance is still exempt.
+
+## Forex
+
+The tax authority treats Forex under this same rule. The old exemption for sales up to R$35,000 **ended in 2024**.
+
+Paying tax does not make the broker trustworthy. The CVM, Brazil's securities regulator, warns that no Forex broker is authorized to seek clients in Brazil (lesson 16.01). The tax is due all the same.
+
+## Sending the money
+
+A tax called **IOF** applies to the remittance. In December 2026:
+
+| Purpose | IOF |
+| --- | --- |
+| Investment abroad | 1.1% |
+| Your own account abroad, for other uses | 3.5% |
+| International card | 3.5% |
+
+These rates come from a decree still under discussion in the Supreme Court. Check on the day. The purpose is recorded in the exchange contract, and it has to be **true**.
+
+The total cost is the IOF plus the gap between the rate you are charged and the market rate. Ask for the **VET**, the total effective rate, before you confirm.
+
+<Mistake>
+Calculating the gain in dollars and converting at the end. Someone who bought with the dollar at R$5.00 and sold with it at R$5.60 has a gain in reais that does not show on the broker's statement.
+</Mistake>
+
+<Exercise>
+You invested US$2,000 with the dollar at R$5.50 and lost 5% in dollars. You redeemed with the dollar at R$6.00. Is there tax?
+
+<Fragment slot="answer">
+The cost was R$11,000. You received US$1,900, or R$11,400. The gain in reais is R$400, and 15% is R$60, if there are no losses to deduct.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026. All sources are in Portuguese:
+
+- [Questions and answers on Law 14,754/2023, questions 16 to 23 and 45](https://www.gov.br/fazenda/pt-br/acesso-a-informacao/perguntas-frequentes/tributacao-offshore/perguntas-e-respostas-offshores-in-rfb-2-180-22-05-24.pdf) (Ministério da Fazenda).
+- [Income tax Q&A 2026, questions 473, 653 and 680](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [IOF table for 2026](https://www.barbieriadvogados.com/iof/) (Barbieri Advogados).
+- [IOF in 2026: card, cash and remittance](https://ouviram.com.br/economia/iof-2026-aliquotas-cartao-internacional-remessa-cambio) (Ouviram).
+- [Alert about Forex](https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/alertas/alerta_cvm_forex_2024.pdf/@@download/file) (CVM).
+</Sources>
