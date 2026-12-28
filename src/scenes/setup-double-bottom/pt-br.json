@@ -1,0 +1,23 @@
+{
+  "title": "Fundo duplo: só depois da confirmação",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Dois fundos perto de 50,5 e um topo entre eles em 55,2. Um candle fecha acima da linha, em 56. Compra a 56,3, stop em 54,0 e alvo em 60,1, atingido.",
+  "alt.bad": "Dois fundos perto de 50,5 e um topo entre eles em 55,2. Um candle fecha acima da linha, em 56. Compra a 56,3. O preço volta e aciona o stop em 54,0.",
+  "alt.skip": "O preço toca a linha de confirmação, fecha abaixo dela e perde os dois fundos.",
+  "entry": "compra 56,3",
+  "stop": "stop 54,0",
+  "target": "alvo 60,1",
+  "zone": "dois fundos",
+  "neck": "linha de confirmação",
+  "s1": "<strong>Contexto.</strong> Depois de uma queda, dois fundos na mesma região e um topo entre eles.",
+  "s2": "<strong>Sinal.</strong> Um candle fecha acima do topo do meio. Agora o fundo duplo existe.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da máxima do sinal.",
+  "s4": "<strong>Stop abaixo do candle de confirmação, alvo pela altura do padrão.</strong> Risco de 2,3 e ganho de 3,8, ou 1,7R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,7R, menos os custos.",
+  "b5": "<strong>O preço volta para baixo da linha e aciona o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>Dois fundos parecidos.</strong> Ainda é só uma suspeita.",
+  "k2": "<strong>O preço toca a linha e fecha abaixo dela.</strong> Não confirmou. Não há operação.",
+  "k3": "<strong>Os dois fundos são perdidos.</strong> Quem comprou \"o segundo fundo\" operou um padrão que nunca existiu."
+}

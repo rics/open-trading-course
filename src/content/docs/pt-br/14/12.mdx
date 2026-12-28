@@ -1,0 +1,68 @@
+---
+title: "Topo/fundo duplo: entrada na confirmação"
+lesson: "14.12"
+question: "Onde entrar, colocar o stop e mirar em um fundo ou topo duplo?"
+description: "Regra completa do topo e do fundo duplo com entrada na confirmação: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "padrões", "reversão"]
+synonyms: ["fundo duplo", "topo duplo", "double bottom", "double top"]
+prerequisites: ["08.02", "08.03", "08.04", "14.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **entra quando o preço passa do topo que fica entre os dois fundos**. Entrar antes, no segundo fundo, é outro setup: o de compra em suporte (aula 14.04).
+
+O exemplo é um fundo duplo. No topo duplo, inverta.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-double-bottom" />
+
+## Contexto em que vale
+
+1. **Uma queda antes.** Sem ela, não há o que reverter.
+2. **Dois fundos na mesma faixa**, separados por pelo menos cinco candles.
+3. **Um topo claro entre eles**: a linha de confirmação.
+
+## Gatilho de entrada
+
+1. Um candle **fecha** acima da linha.
+2. Ordem stop de compra um tick acima da máxima dele, em 56,3, válida para o candle seguinte.
+
+## Stop
+
+Abaixo do candle de confirmação: 54,0, com risco de 2,3.
+
+O stop dos livros costuma ficar abaixo dos dois fundos. Faça a conta aqui: em 50,0, o risco seria de 6,3 para ganhar 3,8. A operação pagaria 0,6R. Se só o stop distante faz sentido para você, pule os padrões altos.
+
+## Alvo
+
+A **altura do padrão**, de 50,3 até 55,2, projetada para cima da linha. São 4,9 pontos, o que dá 60,1. O ganho é de 3,8, ou 1,7R.
+
+## Quando não operar
+
+- O preço tocou a linha sem fechar acima dela.
+- Os dois fundos estão colados, com um ou dois candles entre eles.
+- O gráfico maior está em queda forte, com resistência logo acima.
+- O candle de confirmação já andou mais de um terço da altura do padrão além da linha.
+
+## Como testar
+
+1. Defina a diferença máxima entre os fundos, por exemplo meio ATR.
+2. Anote todos os fundos duplos **em formação**, também os que não confirmaram.
+3. Compare os dois stops, o curto e o abaixo dos fundos, em R.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Dizer que o fundo duplo "acerta muito" contando só os que confirmaram e subiram. Os que não confirmaram também estavam no seu gráfico, com a mesma aparência.
+</Mistake>
+
+<Exercise>
+O segundo fundo ficou bem acima do primeiro. A linha de confirmação foi rompida. Ainda é um fundo duplo?
+
+<Fragment slot="answer">
+Depende da sua definição, e por isso ela precisa de um número. Se a diferença passa do limite que você escreveu, não conte como fundo duplo. A subida pode acontecer do mesmo jeito.
+</Fragment>
+</Exercise>
