@@ -1,0 +1,20 @@
+{
+  "title": "Opera ou descarta?",
+  "ask": "O plano já está marcado. Ele passa na lista ou qual item o reprova?",
+  "q": " ",
+  "entry": "entrada",
+  "stop": "stop",
+  "target": "alvo",
+  "opt.0": "Passa na lista",
+  "opt.1": "Falta contexto",
+  "opt.2": "O alvo paga pouco",
+  "opt.3": "Stop dentro do ruído",
+  "alt.a": "Tendência de alta, recuo a um suporte, com stop abaixo dele e alvo antes do topo.",
+  "alt.b": "Queda forte, com uma compra no meio do movimento, sem nível marcado.",
+  "alt.c": "Range estreito, com o alvo mais perto da entrada do que o stop.",
+  "alt.d": "Tendência de alta e suporte, mas com o stop muito perto da entrada.",
+  "why.a": "Direção, lugar, stop fora da faixa e alvo de 1,8R. E mesmo assim deu errado. Passar na lista permite operar, e não garante o ganho.",
+  "why.b": "O preço vem caindo, e a compra não está em nenhum nível marcado. Desta vez subiu. O resultado não conserta a falta de regra.",
+  "why.c": "São 1,3 de ganho para 1,5 de risco. Mesmo chegando ao alvo, uma perda apaga mais do que um acerto.",
+  "why.d": "O stop está a 0,4 da entrada, e os candles têm mais de 1,0 de tamanho. Ele é acionado, e depois o preço vai ao alvo."
+}
