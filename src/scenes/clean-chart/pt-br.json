@@ -1,0 +1,17 @@
+{
+  "title": "O mesmo gráfico, com e sem enfeites",
+  "tab.full": "Cheio",
+  "tab.clean": "Limpo",
+  "alt.full": "Gráfico coberto por quatro médias e um painel com dois osciladores.",
+  "alt.clean": "O mesmo gráfico só com candles, uma região marcada e o último topo.",
+  "m1": "média 3",
+  "m2": "média 6",
+  "m3": "média 9",
+  "m4": "média 14",
+  "osc": "dois osciladores",
+  "zone": "topo anterior, agora testado",
+  "high": "último topo",
+  "a1": "<strong>Quatro médias e dois osciladores.</strong> Tudo aqui é calculado a partir do mesmo preço. Há mais linhas, e não mais informação.",
+  "b1": "<strong>Os mesmos candles, sozinhos.</strong> Dá para ver a alta em degraus.",
+  "b2": "<strong>Duas marcações bastam.</strong> O preço recuou até a região do topo anterior, e o último topo está logo acima."
+}

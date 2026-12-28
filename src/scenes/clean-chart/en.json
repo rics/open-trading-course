@@ -1,0 +1,17 @@
+{
+  "title": "The same chart, with and without decoration",
+  "tab.full": "Crowded",
+  "tab.clean": "Clean",
+  "alt.full": "A chart covered by four averages and a panel with two oscillators.",
+  "alt.clean": "The same chart with only candles, one marked area and the last high.",
+  "m1": "average 3",
+  "m2": "average 6",
+  "m3": "average 9",
+  "m4": "average 14",
+  "osc": "two oscillators",
+  "zone": "previous high, now tested",
+  "high": "last high",
+  "a1": "<strong>Four averages and two oscillators.</strong> Everything here is calculated from the same price. There are more lines, not more information.",
+  "b1": "<strong>The same candles, on their own.</strong> You can see the rise in steps.",
+  "b2": "<strong>Two marks are enough.</strong> Price pulled back to the area of the previous high, and the last high is just above."
+}
