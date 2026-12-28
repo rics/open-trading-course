@@ -1121,5 +1121,19 @@
       "term": "Forward test",
       "definition": "Testing a rule in real time, on a demo account, without changing anything."
     }
+  },
+  {
+    "id": "invalidation",
+    "lessons": [
+      "14.01"
+    ],
+    "pt-br": {
+      "term": "Invalidação",
+      "definition": "Fato que tira o sentido de uma ideia de operação, antes da entrada ou sem chegar ao stop."
+    },
+    "en": {
+      "term": "Invalidation",
+      "definition": "A fact that takes the meaning out of a trade idea, before the entry or without reaching the stop."
+    }
   }
 ]

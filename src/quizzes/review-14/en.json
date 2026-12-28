@@ -1,0 +1,56 @@
+{
+  "title": "Five questions on the core of Module 14",
+  "ask": "Each answer points to the lesson to review.",
+  "items": [
+    {
+      "q": "The candle closed on the other side of the area before your order was filled. What is that?",
+      "options": [
+        "A stop",
+        "An invalidation",
+        "A trigger"
+      ],
+      "answer": 1,
+      "why": "The idea lost its meaning before the entry, and the order is cancelled. (Lesson 14.01)"
+    },
+    {
+      "q": "In a breakout with a retest, the returning candle closed inside the area. What do you do?",
+      "options": [
+        "Buy it cheaper",
+        "Do not trade",
+        "Tighten the stop"
+      ],
+      "answer": 1,
+      "why": "Without a close above the area, there was no rejection. (Lesson 14.03)"
+    },
+    {
+      "q": "In the pullback to support, how long is the entry order valid?",
+      "options": [
+        "Only for the next candle",
+        "Until the end of the day",
+        "Until it is filled"
+      ],
+      "answer": 0,
+      "why": "If the trigger does not come soon, the situation has changed. (Lesson 14.04)"
+    },
+    {
+      "q": "The target pays 1.1R, and your minimum is 1.5R. What do you do?",
+      "options": [
+        "Move the target away",
+        "Bring the stop closer",
+        "Discard it"
+      ],
+      "answer": 2,
+      "why": "Prices come from the chart, not from the math you would like. (Lesson 14.30)"
+    },
+    {
+      "q": "A plan your list rejected would have made money. What does that prove?",
+      "options": [
+        "That the list is bad",
+        "Almost nothing, on its own",
+        "That you should have entered"
+      ],
+      "answer": 1,
+      "why": "One case is luck. Judge the list by many recorded discards. (Lesson 14.30)"
+    }
+  ]
+}
