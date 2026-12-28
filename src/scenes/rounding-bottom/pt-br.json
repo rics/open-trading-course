@@ -1,0 +1,14 @@
+{
+  "title": "Fundo arredondado",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Queda que desacelera, base perto de 50, subida gradual e alta até 65.",
+  "alt.fail": "O mesmo desenho, seguido de queda até 53.",
+  "s1": "<strong>A queda perde ritmo, para e vira aos poucos.</strong> Não há um candle que marque a virada.",
+  "s2": "<strong>Fechou acima do ponto em que tudo começou.</strong> É a confirmação mais usada, e vem tarde.",
+  "line": "borda",
+  "stop": "stop",
+  "base": "base",
+  "e.ok": "<strong>Seguiu.</strong> Quem esperou a confirmação entrou dez pontos acima do fundo.",
+  "e.fail": "<strong>Voltou para a metade da curva.</strong>"
+}
