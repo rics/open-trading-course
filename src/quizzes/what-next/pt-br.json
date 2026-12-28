@@ -1,0 +1,46 @@
+{
+  "title": "Qual é o próximo passo?",
+  "ask": "O diário aponta a lacuna. Escolha o estudo que a preenche.",
+  "items": [
+    {
+      "q": "Perco quase sempre em dias de mercado parado.",
+      "options": [
+        "Tipos de dia e lateralidade",
+        "Um indicador novo",
+        "Um segundo mercado"
+      ],
+      "answer": 0,
+      "why": "O problema é de contexto. Volte às aulas 04.04 e 06.26."
+    },
+    {
+      "q": "A regra dá lucro na demo e prejuízo na conta real.",
+      "options": [
+        "Outro setup",
+        "Execução, custos e psicologia",
+        "Programar um robô"
+      ],
+      "answer": 1,
+      "why": "O que mudou foi você e o custo. Aulas 13.10, 13.16 e Módulo 12."
+    },
+    {
+      "q": "Tenho 200 operações, com bom resultado e boa execução.",
+      "options": [
+        "Dobrar o risco",
+        "Ficar igual e estudar correlação e dimensionamento",
+        "Aprender opções hoje"
+      ],
+      "answer": 1,
+      "why": "O próximo degrau é o Módulo 11."
+    },
+    {
+      "q": "Quero testar ideias mais rápido.",
+      "options": [
+        "Um curso de programação para dados",
+        "Mais telas",
+        "Uma sala de sinais"
+      ],
+      "answer": 0,
+      "why": "Uma planilha já ajuda. Programar vem depois."
+    }
+  ]
+}

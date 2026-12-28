@@ -1,0 +1,46 @@
+{
+  "title": "What is the next step?",
+  "ask": "The journal shows the gap. Choose the study that fills it.",
+  "items": [
+    {
+      "q": "I almost always lose on days when the market is flat.",
+      "options": [
+        "Types of day and sideways markets",
+        "A new indicator",
+        "A second market"
+      ],
+      "answer": 0,
+      "why": "The problem is context. Go back to lessons 04.04 and 06.26."
+    },
+    {
+      "q": "The rule makes money in demo and loses in the real account.",
+      "options": [
+        "Another setup",
+        "Execution, costs and psychology",
+        "Coding a robot"
+      ],
+      "answer": 1,
+      "why": "What changed was you and the cost. Lessons 13.10, 13.16 and Module 12."
+    },
+    {
+      "q": "I have 200 trades, with a good result and good execution.",
+      "options": [
+        "Double the risk",
+        "Stay the same and study correlation and sizing",
+        "Learn options today"
+      ],
+      "answer": 1,
+      "why": "The next step is Module 11."
+    },
+    {
+      "q": "I want to test ideas faster.",
+      "options": [
+        "A course in programming for data",
+        "More screens",
+        "A signal room"
+      ],
+      "answer": 0,
+      "why": "A spreadsheet already helps. Programming comes later."
+    }
+  ]
+}
