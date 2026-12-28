@@ -1,0 +1,16 @@
+{
+  "title": "O mesmo gráfico, duas atividades",
+  "tab.invest": "Quem investe",
+  "tab.trade": "Quem faz trading",
+  "alt.invest": "Uma única compra perto de 20,5, mantida enquanto o preço oscila e chega a 28,3.",
+  "alt.trade": "No mesmo gráfico, quatro operações curtas: duas com ganho e duas com perda.",
+  "buy": "compra",
+  "win": "ganho",
+  "loss": "perda",
+  "i1": "<strong>Uma compra.</strong> Quem investe escolhe a empresa pelo que ela pode valer em anos.",
+  "i2": "<strong>O preço cai no caminho.</strong> A queda só muda a decisão se o motivo do investimento mudou.",
+  "i3": "<strong>O resultado depende do longo prazo.</strong> Vem da valorização e dos proventos. Também pode ser negativo.",
+  "t1": "<strong>Uma operação curta.</strong> Entrada, saída e perda máxima estavam definidas.",
+  "t2": "<strong>Outra operação, com perda.</strong> O preço foi contra, e a regra mandou sair.",
+  "t3": "<strong>Várias decisões no mesmo período.</strong> O resultado é a soma dos ganhos e das perdas, menos os custos de cada operação."
+}
