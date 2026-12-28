@@ -1,0 +1,44 @@
+---
+title: "Take profit: the exit order at the target"
+lesson: "01.13"
+question: "How do you decide where to take the profit?"
+description: "The order at the target is a limit order that closes the trade with a gain. See what it solves and what it costs."
+level: essential
+minutes: 4
+tags: ["orders", "target"]
+synonyms: ["TP", "profit target", "closing order", "realizar lucro"]
+prerequisites: ["01.10", "01.11"]
+sourceHash: "179dd5c61cd1"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Take profit is the order that closes a trade at the target, with a gain.** If you are long, it is a sell limit above the entry price. If you are short, it is a buy limit below it.
+
+## One plan, three endings
+
+<LessonChart scene="target-order" />
+
+## Where to put it
+
+1. Find the **next barrier** on the chart: a high, a resistance.
+2. Put the target **a little before** it, because price may turn before touching.
+3. Compare it with the stop. If the possible gain does not make up for the risk, the trade is not worth it.
+
+Do not choose the target by how much money you would like to make. The market does not know that number.
+
+## Target and stop together
+
+Ideally the two orders are linked: when one is filled, the other is cancelled. That is called OCO and is the subject of lesson 01.14. Without the link, a forgotten order can open a position you did not want.
+
+<Mistake>
+Moving the target away when price gets close, because "it will go further". If you want to follow the move, that must be a rule written beforehand, not a decision in the heat of the moment.
+</Mistake>
+
+<Exercise>
+Buy at 18.00, stop at 17.40 and resistance at 19.30. Where would you put the target, and what would be the ratio of gain to risk?
+
+<Fragment slot="answer">
+A little before the resistance, for example at 19.20. The gain would be 1.20 for a risk of 0.60, which is 2 to 1, before costs.
+</Fragment>
+</Exercise>
