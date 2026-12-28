@@ -1,0 +1,13 @@
+{
+  "title": "A new high with less aggression",
+  "tab.turned": "It turned",
+  "tab.kept": "It continued",
+  "alt.turned": "Price with a higher high, cumulative delta with a lower high, and a fall.",
+  "alt.kept": "The same divergence, followed by another rise.",
+  "cvd": "cumulative delta",
+  "price": "rising highs",
+  "s1": "<strong>First high, with a lot of aggressive buying.</strong>",
+  "s2": "<strong>A higher high, a lower cumulative delta.</strong> Price rose without the same hurry.",
+  "a3": "<strong>This time, sellers appeared, and price fell.</strong>",
+  "b3": "<strong>Here, aggression returned after the pullback.</strong> The divergence was worth nothing."
+}
