@@ -1,0 +1,46 @@
+{
+  "title": "Does the platform do the job?",
+  "ask": "Four scenes. What matters in each?",
+  "items": [
+    {
+      "q": "The platform has 140 indicators. You use two.",
+      "options": [
+        "A good reason to pay",
+        "It changes nothing for you",
+        "A sign of quality"
+      ],
+      "answer": 1,
+      "why": "Pay for what you use: orders with a stop, a stable chart, a record."
+    },
+    {
+      "q": "You send the entry, and the stop must be typed afterwards.",
+      "options": [
+        "Fine, there is time",
+        "Find the mode that sends both together",
+        "Use a mental stop"
+      ],
+      "answer": 1,
+      "why": "Between the entry and the stop, you have no protection. Good platforms send both."
+    },
+    {
+      "q": "In the simulator, your limit order fills every time price touches it.",
+      "options": [
+        "The real market is the same",
+        "In real life, there is a queue",
+        "The simulator is broken"
+      ],
+      "answer": 1,
+      "why": "Only those at the front fill. The simulator is optimistic."
+    },
+    {
+      "q": "The internet goes down with a position open.",
+      "options": [
+        "Pray",
+        "Call the desk or use your phone, with the plan already written",
+        "Wait for it to return"
+      ],
+      "answer": 1,
+      "why": "The stop was already on the platform, and the broker’s number was written down."
+    }
+  ]
+}

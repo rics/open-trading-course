@@ -1,0 +1,60 @@
+---
+title: "Platforms in Brazil: Profit and alternatives"
+lesson: "18.22"
+question: "Which platform should you use for the Brazilian minis?"
+description: "The one your broker offers with automatic stop orders and a simulator. Profit is the most common, and there are others. None improves your rule."
+level: essential
+minutes: 4
+tags: ["futures", "platform", "Brazil"]
+synonyms: ["Profit platform", "Tryd", "MetaTrader", "trading platform"]
+prerequisites: ["18.09"]
+reviewed: 2026-12-28
+sourceHash: "9dfd401cb4ad"
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+**One that sends entry and stop together, has a simulator and does not freeze.** Profit, by Nelogica, is the most used in Brazil. Tryd, MetaTrader 5 and the brokers' own platforms also do the job. The list of what to look for works in any country.
+
+<Quiz set="platform-choice" />
+
+## Comparing
+
+| | Profit | Tryd | MetaTrader 5 | Broker's own or TradingView |
+| --- | --- | --- | --- | --- |
+| Where it is common | Almost every broker in Brazil | Several | Some | It depends |
+| Strength | Order flow, book, community | Book and fast orders | Robots | Simple chart, in the browser |
+| Caution | Many versions, different prices | Dated look | Fewer order flow tools for B3 | Tape and full book may be missing |
+| Robots | NTSL | Limited | MQL5, also Python | Pine, almost always alerts only |
+
+Prices change often. Many brokers give the paid version if you trade a minimum number of contracts a month or accept RLP. **Do not trade more just to earn the platform.**
+
+## What it must have
+
+1. **OCO** orders: entry, stop and target together (lesson 01.14).
+2. A daily loss limit that blocks the account.
+3. A simulator with the same data.
+4. Export of your history for your record.
+5. A phone app, for emergencies.
+
+## Before real money
+
+Make 20 trades in the simulator just to learn the buttons: open, move the stop, close half, close everything. A misclick is the silliest way to lose.
+
+<Mistake>
+Changing platforms after a bad week. The problem is rarely the chart.
+</Mistake>
+
+<Exercise>
+Your broker gives the platform for free to those who trade 20 contracts a month. You trade 12. Is it worth doing 8 more?
+
+<Fragment slot="answer">
+Only if the cost and risk of 8 trades without a reason are lower than the monthly fee. They almost never are.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Brokers and platforms for day trading](https://www.idinheiro.com.br/investimentos/corretoras/melhores-corretoras-para-day-trade/) (iDinheiro, in Portuguese).
+</Sources>

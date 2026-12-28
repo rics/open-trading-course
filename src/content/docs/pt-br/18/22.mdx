@@ -1,0 +1,59 @@
+---
+title: "Plataformas no Brasil: Profit e alternativas"
+lesson: "18.22"
+question: "Qual plataforma usar para operar mini no Brasil?"
+description: "A que sua corretora oferece com ordem de stop automática e simulador. Profit é a mais comum, e existem outras. Nenhuma melhora a sua regra."
+level: essential
+minutes: 4
+tags: ["futuros", "plataforma", "Brasil"]
+synonyms: ["Profit", "Tryd", "MetaTrader", "plataforma de trading"]
+prerequisites: ["18.09"]
+reviewed: 2026-12-28
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+**Uma que envie entrada e stop juntos, tenha simulador e não trave.** O Profit, da Nelogica, é o mais usado por aqui. Tryd, MetaTrader 5 e plataformas das próprias corretoras também atendem.
+
+<Quiz set="platform-choice" />
+
+## Comparando
+
+| | Profit | Tryd | MetaTrader 5 | Da corretora ou TradingView |
+| --- | --- | --- | --- | --- |
+| Onde é comum | Quase todas as corretoras | Várias | Algumas | Depende |
+| Ponto forte | Fluxo, livro, comunidade | Livro e ordens rápidas | Robôs | Gráfico simples, navegador |
+| Atenção | Muitas versões, preços diferentes | Aparência antiga | Menos recursos de fluxo da B3 | Pode faltar tape e livro completo |
+| Robôs | NTSL | Limitado | MQL5, em Python também | Pine, quase sempre só alertas |
+
+Os preços mudam com frequência. Muitas corretoras dão a versão paga se você operar um mínimo de contratos por mês ou aceitar o RLP. **Não opere mais só para ganhar a plataforma.**
+
+## O que precisa ter
+
+1. Ordem **OCO**: entrada, stop e alvo juntos (aula 01.14).
+2. Um limite de perda diária que bloqueia a conta.
+3. Simulador com os mesmos dados.
+4. Exportar o histórico para o seu registro.
+5. Aplicativo no celular, para emergência.
+
+## Antes do dinheiro de verdade
+
+Faça 20 operações no simulador só para aprender os botões: abrir, mudar o stop, sair de metade, zerar tudo. Erro de clique é o jeito mais bobo de perder.
+
+<Mistake>
+Trocar de plataforma depois de uma semana ruim. O problema raramente é o gráfico.
+</Mistake>
+
+<Exercise>
+A sua corretora dá a plataforma de graça a quem opera 20 contratos por mês. Você opera 12. Vale fazer mais 8?
+
+<Fragment slot="answer">
+Só se o custo e o risco de 8 operações sem motivo forem menores do que a mensalidade. Quase nunca são.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Corretoras e plataformas para day trade](https://www.idinheiro.com.br/investimentos/corretoras/melhores-corretoras-para-day-trade/) (iDinheiro).
+</Sources>
