@@ -1,0 +1,35 @@
+{
+  "title": "Que estilo mais incomoda?",
+  "ask": "Diga em qual dos dois cada traço atrapalha mais.",
+  "options": [
+    "Day trade",
+    "Swing trade"
+  ],
+  "items": [
+    {
+      "q": "\"Não aguento esperar dias para saber se acertei.\"",
+      "answer": 1,
+      "why": "No swing, a espera é a maior parte do trabalho."
+    },
+    {
+      "q": "\"Demoro para decidir e gosto de conferir tudo.\"",
+      "answer": 0,
+      "why": "No day trade, a decisão tem segundos ou minutos."
+    },
+    {
+      "q": "\"Se tenho posição aberta, não durmo.\"",
+      "answer": 1,
+      "why": "O swing atravessa noites e fins de semana."
+    },
+    {
+      "q": "\"Depois de perder, preciso de um tempo para voltar ao normal.\"",
+      "answer": 0,
+      "why": "No day trade, a próxima decisão vem logo depois da perda."
+    },
+    {
+      "q": "\"Esqueço de seguir rotinas chatas.\"",
+      "answer": 0,
+      "why": "Atrapalha nos dois, mas no day trade a rotina é diária e o custo, imediato."
+    }
+  ]
+}
