@@ -1,0 +1,15 @@
+{
+  "title": "Dá para montar um plano?",
+  "ask": "Procure direção, lugar e espaço. Se faltar um, a resposta é não.",
+  "q": " ",
+  "opt.0": "Dá para montar um plano",
+  "opt.1": "Melhor ficar de fora",
+  "alt.a": "Tendência de alta, com preço em um suporte.",
+  "alt.b": "Candles sobrepostos, sem direção.",
+  "alt.c": "Range definido, com preço no fundo.",
+  "alt.d": "Preço espremido logo abaixo de uma resistência, com pouco espaço.",
+  "why.a": "Há direção, um lugar marcado e espaço até o topo anterior. Isso permite um plano, e não garante o resultado.",
+  "why.b": "Não há direção nem lugar. Qualquer entrada seria um palpite.",
+  "why.c": "O mercado está lateral, mas as bordas são claras. No fundo do range há lugar para o stop e espaço até o topo.",
+  "why.d": "O preço está colado em uma resistência, com um suporte logo abaixo. Não há espaço para nenhum dos lados."
+}
