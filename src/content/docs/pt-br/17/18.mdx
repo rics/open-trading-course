@@ -1,0 +1,56 @@
+---
+title: "Gestão de risco específica de cripto"
+lesson: "17.18"
+question: "Quanto do seu dinheiro pode ir para cripto?"
+description: "Uma parte pequena, que você aceita ver cair 80%. Defina três limites: no total, por operação e por exchange."
+level: essential
+minutes: 5
+tags: ["cripto", "risco"]
+synonyms: ["gestão de risco cripto", "tamanho de posição cripto", "quanto investir em cripto"]
+prerequisites: ["05.05", "17.13"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Checklist, Mistake, Exercise } from '@lesson';
+
+**Só o que você aceita ver cair 80% sem mudar a sua vida.** Em cripto, o risco não está só no preço. Está também na exchange, na senha e na moeda que some.
+
+<CalcLab kind="cryptosize" />
+
+## Três limites, nesta ordem
+
+1. **No total.** Uma parte pequena do dinheiro que não é de reserva. Muita gente começa com até 5%.
+2. **Por operação.** De 0,5% a 1% do saldo da conta de trading, com o stop marcado.
+3. **Por lugar.** Nunca tudo em uma exchange, nem tudo em uma carteira.
+
+## O que ajustar em relação às ações
+
+| | Ações grandes | Cripto |
+| --- | --- | --- |
+| Movimento de um dia comum | 1% a 2% | 2% a 8% |
+| Stop em swing | 3% a 6% | 8% a 20% |
+| Tamanho para o mesmo risco | Maior | Duas a quatro vezes menor |
+| Posições parecidas | Alguns setores | Quase tudo cai junto |
+
+Some o risco de todas as posições. Três altcoins com 1% cada são, na prática, 3% na mesma ideia.
+
+## Regras para o dia ruim
+
+- **Limite do dia**, como em qualquer mercado (aula 05.10).
+- **Limite do mês:** com 6% de perda, parar até o próximo mês.
+- **Sem repor.** Não tire da poupança para "recuperar".
+- **Realizar para fora.** Parte do lucro volta para o banco. Lucro que fica na exchange ainda corre risco.
+
+<Checklist title="Antes da próxima operação em cripto" pending="Faltam {n}." done="Você limitou o que pode dar errado. Agora pode pensar no gráfico." items={["O total em cripto cabe no limite que escrevi", "O tamanho saiu do stop, e não da vontade", "O stop está na exchange", "Nenhuma alavancagem", "Sei quanto perco se todas as minhas moedas caírem juntas"]} />
+
+<Mistake>
+Aumentar a parte de cripto porque ela subiu. Se era 5% e virou 20% do que você tem, o risco quadruplicou sem você decidir.
+</Mistake>
+
+<Exercise>
+Saldo de R$ 5.000, risco de 1%, stop de 12%. Qual o tamanho? E se o preço saltar o stop e parar em −30%?
+
+<Fragment slot="answer">
+R$ 50 ÷ 0,12 = R$ 417. Com −30%, a perda é de R$ 125, ou 2,5% do saldo. Dói, mas a conta continua.
+</Fragment>
+</Exercise>
