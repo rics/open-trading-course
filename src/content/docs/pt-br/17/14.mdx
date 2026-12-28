@@ -1,0 +1,59 @@
+---
+title: "Liquidez por par e por exchange"
+lesson: "17.14"
+question: "Como saber se um par de cripto tem liquidez de verdade?"
+description: "Olhe o livro, e não o volume anunciado. Boa parte do volume de exchanges sem supervisão pode ser falsa."
+level: essential
+minutes: 5
+tags: ["cripto", "liquidez"]
+synonyms: ["liquidez cripto", "volume falso", "wash trading", "profundidade"]
+prerequisites: ["17.04"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Olhe o spread e a profundidade do livro. O volume anunciado pode ser inventado.** Um estudo de 2022 estimou que, nas exchanges sem supervisão analisadas, mais de **70%** do volume era de negócios falsos, feitos pela própria pessoa dos dois lados.
+
+<LessonChart scene="crypto-depth" />
+
+## Veja o custo da sua ordem
+
+<CalcLab kind="depth" />
+
+## O teste de dois minutos
+
+1. Abra o livro **daquele par**, naquela exchange. BTC/USDT e BTC/BRL são livros diferentes.
+2. Meça o **spread**, em porcentagem. Acima de 0,2%, já pesa.
+3. Some as ordens até **1%** abaixo do preço. Esse é o dinheiro que existe para você sair.
+4. A sua posição deve ser uma parte pequena disso, 1% ou menos.
+5. Repita em outro horário. À noite e no fim de semana, o livro encolhe.
+
+## Sinais de volume falso
+
+- Volume enorme e livro quase vazio.
+- Negócios de tamanhos parecidos, em ritmo de relógio.
+- Pouca reação do preço a dias de "recorde de volume".
+
+## Em *exchanges* descentralizadas
+
+Ali não há livro, e sim um fundo com duas moedas. Quanto menor o fundo, mais o preço foge na sua ordem. Quem criou a moeda pode tirar o fundo e deixar todos sem saída.
+
+<Mistake>
+Confiar na posição da moeda em um ranking de volume. O ranking mostra o que a exchange informou.
+</Mistake>
+
+<Exercise>
+Uma moeda mostra US$ 40 milhões de volume por dia. No livro, há US$ 15 mil a até 1% do preço. Você quer pôr US$ 5.000. Entra?
+
+<Fragment slot="answer">
+Não. A sua saída seria um terço de tudo o que há no livro. O volume e o livro também não combinam, o que sugere negócios falsos.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Crypto Wash Trading](https://nber.org/papers/w30783) (NBER, 2022, em inglês).
+- [How institutions made Bitcoin a weekday market](https://cryptoslate.com/how-institutions-made-bitcoin-a-weekday-market-so-retail-takes-on-all-the-weekend-risk/) (CryptoSlate, com dados da Kaiko, abril de 2026, em inglês).
+</Sources>
