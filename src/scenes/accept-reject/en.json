@@ -1,0 +1,10 @@
+{
+  "title": "Two visits to the same price",
+  "alt.main": "Price goes past 55 for a moment and falls. Later it returns, goes past 55 and stays there for eight candles before rising to 58.4.",
+  "lvl": "55",
+  "rej": "rejected",
+  "acc": "accepted",
+  "s1": "<strong>First visit: a wick and back.</strong> The price above 55 attracted sellers at once. It was rejected.",
+  "s2": "<strong>Second visit: eight candles above 55.</strong> Buyers and sellers trade there without hurry. The price was accepted.",
+  "s3": "<strong>Once accepted, it serves as a base for the next move.</strong> It could also have gone back: acceptance is no promise."
+}

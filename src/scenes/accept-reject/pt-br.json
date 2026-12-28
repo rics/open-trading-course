@@ -1,0 +1,10 @@
+{
+  "title": "Duas visitas ao mesmo preço",
+  "alt.main": "O preço passa de 55 por um instante e cai. Depois volta, passa de 55 e fica oito candles ali antes de subir a 58,4.",
+  "lvl": "55",
+  "rej": "rejeitado",
+  "acc": "aceito",
+  "s1": "<strong>Primeira visita: um pavio e a volta.</strong> O preço acima de 55 atraiu vendedores na hora. Foi rejeitado.",
+  "s2": "<strong>Segunda visita: oito candles acima de 55.</strong> Compradores e vendedores negociam ali sem pressa. O preço foi aceito.",
+  "s3": "<strong>Aceito, ele serve de base para o próximo movimento.</strong> Poderia também ter voltado: aceitação não é promessa."
+}
