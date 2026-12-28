@@ -1,0 +1,55 @@
+---
+title: "Leverage and position size together"
+lesson: "11.11"
+question: "If I risk 1%, does leverage matter?"
+description: "It matters when price does not respect the stop. The planned risk is 1%, and exposure says how much a jump can cost."
+level: essential
+minutes: 4
+tags: ["risk", "leverage"]
+synonyms: ["leverage and position size", "exposure"]
+prerequisites: ["05.05", "01.17"]
+sourceHash: "1d382cb7b3bf"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Planned risk is what you lose if the stop works. Exposure is what you lose if it does not.** Leverage raises the second without touching the first.
+
+## The same 1% risk, four exposures
+
+Shorter stops need larger positions for the same 1%. See what happens when price jumps 3% over the stop:
+
+<LessonChart scene="gap-by-leverage" />
+
+## Do both calculations
+
+> Exposure = position value ÷ account
+>
+> Worst case = exposure × possible jump
+
+| A 10,000 account | A | B |
+| --- | --- | --- |
+| **Stop** | 5% | 0.25% |
+| **Position to risk 1%** | 2,000 | 40,000 |
+| **Exposure** | 0.2x | 4x |
+| **3% jump** | −0.6% | −12% |
+
+## Three limits
+
+1. **Risk per trade**, by the stop.
+2. **Maximum exposure**, for the jump. One example: a worst case of up to 5% of the account.
+3. **Lower exposure** to hold overnight or through news.
+
+The final size is the **smallest** the three allow.
+
+<Mistake>
+Shortening the stop to be able to increase the position. The risk on paper stays at 1%, and exposure doubles with each cut.
+</Mistake>
+
+<Exercise>
+An account of 20,000, a position of 100,000, a 0.2% stop. What are the planned risk, the exposure and the loss in a 2% jump?
+
+<Fragment slot="answer">
+A risk of 200, or 1%. Exposure of 5x. In the jump: 2,000, or 10% of the account.
+</Fragment>
+</Exercise>
