@@ -1,0 +1,13 @@
+{
+  "title": "As partes de um setup, em uma venda",
+  "alt.main": "Tendência de baixa, retorno a uma faixa entre 54,6 e 55,5, rejeição, venda a 53,7, stop em 55,8 e alvo em 50,3.",
+  "zone": "antigo suporte",
+  "entry": "venda 53,7",
+  "stop": "stop 55,8",
+  "target": "alvo 50,3",
+  "s1": "<strong>Contexto.</strong> O preço cai, e agora volta até uma faixa que era suporte. Sem isso, o resto nem é olhado.",
+  "s2": "<strong>Sinal.</strong> O candle entra na faixa e é rejeitado. Aqui a ideia ainda pode morrer: um fechamento acima da faixa a invalida antes da entrada.",
+  "s3": "<strong>Gatilho.</strong> O preço passa da mínima do sinal, e a venda a 53,7 é executada.",
+  "s4": "<strong>Stop.</strong> Acima da faixa e do pavio, em 55,8. São 2,1 de risco.",
+  "s5": "<strong>Alvo.</strong> Pouco antes do último fundo, em 50,3. São 3,4 de ganho, ou 1,6R. Neste exemplo ele foi atingido."
+}

@@ -1,0 +1,51 @@
+---
+title: "Como ler um setup: contexto, gatilho, stop, alvo e invalidação"
+lesson: "14.01"
+question: "Como ler a receita de um setup?"
+description: "Todo setup deste curso tem cinco partes: contexto, gatilho, stop, alvo e invalidação. Aprenda a reconhecer cada uma."
+level: essential
+minutes: 4
+tags: ["setups", "método"]
+synonyms: ["anatomia de um setup", "trade setup", "regra de entrada"]
+prerequisites: ["06.03", "06.04", "06.05"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Um setup é uma regra completa para uma situação que se repete.** Ele tem cinco partes. Se faltar uma, o que você tem é uma opinião sobre o gráfico.
+
+## As cinco partes
+
+<LessonChart scene="setup-anatomy" />
+
+| Parte | Pergunta que responde |
+| --- | --- |
+| **Contexto** | Onde e quando a regra vale? |
+| **Gatilho** | Que evento exato faz a ordem ser executada? |
+| **Stop** | Em que preço eu saio se estiver errado? |
+| **Alvo** | Em que preço eu realizo o ganho? |
+| **Invalidação** | O que cancela a ideia **antes** da entrada, ou sem chegar ao stop? |
+
+## Stop não é invalidação
+
+O stop é uma **ordem em um preço**. A invalidação é um **fato** que tira o sentido da ideia, e pode vir antes:
+
+- o candle fecha do outro lado da faixa, e a ordem é cancelada;
+- o gatilho não acontece no candle seguinte;
+- uma notícia muda a situação.
+
+## Como ler as aulas deste módulo
+
+Cada aula traz a regra, um caso que chega ao alvo, um que para no stop e um que **não deve ser operado**. Os números são pontos de partida para o seu teste (aula 13.05). Nenhum setup vem com taxa de acerto, porque ela depende do ativo, do período e dos custos.
+
+<Mistake>
+Decorar só a figura da entrada. O desenho é a parte mais fácil e a menos importante. O contexto e a conta entre stop e alvo decidem mais.
+</Mistake>
+
+<Exercise>
+"Compro quando o preço toca a média e o candle fica verde." Quais das cinco partes faltam?
+
+<Fragment slot="answer">
+Só há um sinal, e vago. Faltam o contexto (que tendência, que gráfico), o gatilho exato (a que preço), o stop, o alvo e a invalidação.
+</Fragment>
+</Exercise>

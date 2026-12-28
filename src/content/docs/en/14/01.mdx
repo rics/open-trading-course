@@ -1,0 +1,52 @@
+---
+title: "How to read a setup: context, trigger, stop, target and invalidation"
+lesson: "14.01"
+question: "How do you read a setup's recipe?"
+description: "Every setup in this course has five parts: context, trigger, stop, target and invalidation. Learn to recognize each one."
+level: essential
+minutes: 4
+tags: ["setups", "method"]
+synonyms: ["setup anatomy", "trade setup", "entry rule"]
+prerequisites: ["06.03", "06.04", "06.05"]
+sourceHash: "12d52cf4b351"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A setup is a complete rule for a situation that repeats.** It has five parts. If one is missing, what you have is an opinion about the chart.
+
+## The five parts
+
+<LessonChart scene="setup-anatomy" />
+
+| Part | Question it answers |
+| --- | --- |
+| **Context** | Where and when does the rule apply? |
+| **Trigger** | Which exact event gets the order filled? |
+| **Stop** | At what price do I leave if I am wrong? |
+| **Target** | At what price do I take the gain? |
+| **Invalidation** | What cancels the idea **before** the entry, or without reaching the stop? |
+
+## A stop is not an invalidation
+
+The stop is an **order at a price**. Invalidation is a **fact** that takes the meaning out of the idea, and it can come earlier:
+
+- the candle closes on the other side of the area, and the order is cancelled;
+- the trigger does not happen on the next candle;
+- a news item changes the situation.
+
+## How to read the lessons in this module
+
+Each lesson brings the rule, a case that reaches the target, one that hits the stop and one that **should not be traded**. The numbers are starting points for your test (lesson 13.05). No setup comes with a win rate, because it depends on the asset, the period and the costs.
+
+<Mistake>
+Memorizing only the picture of the entry. The drawing is the easiest part and the least important. The context and the math between stop and target decide more.
+</Mistake>
+
+<Exercise>
+"I buy when price touches the average and the candle turns green." Which of the five parts are missing?
+
+<Fragment slot="answer">
+There is only a signal, and a vague one. The context (which trend, which chart), the exact trigger (at what price), the stop, the target and the invalidation are all missing.
+</Fragment>
+</Exercise>

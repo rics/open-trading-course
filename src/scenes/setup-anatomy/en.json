@@ -1,0 +1,13 @@
+{
+  "title": "The parts of a setup, in a short sale",
+  "alt.main": "A downtrend, a return to an area between 54.6 and 55.5, a rejection, a sale at 53.7, a stop at 55.8 and a target at 50.3.",
+  "zone": "former support",
+  "entry": "sell 53.7",
+  "stop": "stop 55.8",
+  "target": "target 50.3",
+  "s1": "<strong>Context.</strong> Price is falling, and now returns to an area that used to be support. Without this, nothing else is looked at.",
+  "s2": "<strong>Signal.</strong> The candle enters the area and is rejected. The idea can still die here: a close above the area invalidates it before the entry.",
+  "s3": "<strong>Trigger.</strong> Price goes past the low of the signal, and the sale at 53.7 is filled.",
+  "s4": "<strong>Stop.</strong> Above the area and the wick, at 55.8. That is 2.1 of risk.",
+  "s5": "<strong>Target.</strong> Just before the last low, at 50.3. That is 3.4 of gain, or 1.6R. In this example it was reached."
+}
