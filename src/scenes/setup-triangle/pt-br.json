@@ -1,0 +1,22 @@
+{
+  "title": "Triângulo ascendente: três saídas",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Topo perto de 56 e fundos cada vez mais altos. Um candle fecha acima do topo, em 56,8. Compra a 57,1, stop em 55,0 e alvo em 60,8, atingido.",
+  "alt.bad": "Topo perto de 56 e fundos cada vez mais altos. Um candle fecha acima do topo, em 56,8. Compra a 57,1. O preço volta e aciona o stop em 55,0.",
+  "alt.skip": "O preço continua apertado até quase a ponta do triângulo e depois sai por baixo, sem força.",
+  "entry": "compra 57,1",
+  "stop": "stop 55,0",
+  "target": "alvo 60,8",
+  "top": "topo",
+  "s1": "<strong>Contexto.</strong> Um topo reto, tocado três vezes, e fundos cada vez mais altos.",
+  "s2": "<strong>Sinal.</strong> Um candle fecha acima do topo, ainda longe da ponta do triângulo.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da máxima do sinal.",
+  "s4": "<strong>Stop abaixo do candle de sinal, alvo pela altura do triângulo.</strong> Risco de 2,1 e ganho de 3,7, ou 1,8R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,8R, menos os custos.",
+  "b5": "<strong>O preço volta para dentro do triângulo e aciona o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>O mesmo triângulo.</strong>",
+  "k2": "<strong>O preço chega perto da ponta sem romper.</strong> O espaço acabou, e a disputa esfriou. O setup venceu.",
+  "k3": "<strong>A saída vem por baixo, sem força.</strong> Perto da ponta, qualquer lado diz pouco."
+}

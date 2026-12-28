@@ -1,0 +1,66 @@
+---
+title: "Triangle: entering on the breakout"
+lesson: "14.11"
+question: "When and where do you enter on a triangle breakout?"
+description: "Complete rule for entering on a triangle breakout: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "patterns", "breakout"]
+synonyms: ["ascending triangle breakout", "triangle breakout"]
+prerequisites: ["08.08", "08.10", "14.02"]
+sourceHash: "32485e79f131"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **enters on the close outside the triangle, while there is still room inside it**. The example is an ascending triangle. For a symmetrical one, the rule is the same, on whichever side breaks first.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-triangle" />
+
+## Context where it applies
+
+1. **At least two touches on each line**, with the lines drawn before the breakout.
+2. **Price is between half and three quarters** of the way to the tip.
+3. **With the larger trend**, when there is one.
+
+## Entry trigger
+
+1. A candle closes beyond the line.
+2. Buy stop order one tick above its high, at 57.1, valid for the next candle.
+3. Only the first breakout counts. If it fails, the triangle is over.
+
+## Stop
+
+Below the low of the signal candle: 55.0, with a risk of 2.1. The other option is below the last low of the triangle, near 54.0. The risk becomes 3.1, and the same target pays 1.2R.
+
+## Target
+
+The **height of the triangle** at its widest part: from 51.3 to 56.1, 4.8 points. Projected from the top, that gives 60.9. The target is at 60.8: 3.7 of gain, or 1.8R.
+
+## When not to trade
+
+- Price has gone past three quarters of the way to the tip.
+- The lines only fit if you ignore several wicks.
+- The breakout candle has already covered half the height of the triangle.
+- There is resistance on the larger chart before the target.
+
+## How to test it
+
+1. Draw the lines with a single rule, by closes or by wicks.
+2. Note where in the triangle the breakout happened, as a percentage.
+3. Record both sides, including those that broke against the trend.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Choosing the side before the breakout because the triangle is "bullish". The name describes the shape. Price is what tells you the side.
+</Mistake>
+
+<Exercise>
+A triangle starts at candle 10, and its tip is at candle 50. Price breaks out at candle 44. Does the rule accept it?
+
+<Fragment slot="answer">
+No. The way is 40 candles long, and three quarters of it end at candle 40. At 44, price is already too squeezed against the tip.
+</Fragment>
+</Exercise>
