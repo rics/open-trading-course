@@ -1,0 +1,57 @@
+---
+title: "Leilão de abertura no WIN e no WDO"
+lesson: "18.12"
+question: "Como funciona o leilão de abertura no WIN e no WDO?"
+description: "Minutos antes das 9h, as ordens se acumulam sem negócio. O preço que fecha o maior volume vira a abertura."
+level: essential
+minutes: 4
+tags: ["futuros", "leilão", "Brasil"]
+synonyms: ["leilão de abertura", "pré-abertura", "preço teórico"]
+prerequisites: ["01.21"]
+reviewed: 2026-12-28
+---
+
+import { AuctionLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Alguns minutos antes das 9h, todos enviam ordens, mas nada é negociado.** A bolsa calcula o preço que atende ao maior volume, e todos os negócios da abertura saem por ele. É o que evita um primeiro preço absurdo.
+
+<AuctionLab />
+
+## O que você vê na tela
+
+- **Preço teórico:** onde a abertura sairia se fosse agora. Muda a cada ordem.
+- **Quantidade teórica:** quanto seria negociado.
+- **Sobra:** o lado que ficou sem par.
+
+Ordens entram e saem até o último segundo. O preço das 8h56 diz pouco sobre o das 9h00.
+
+## O que decide a abertura
+
+O que aconteceu enquanto a B3 estava fechada: bolsas da Ásia e da Europa, futuros americanos, petróleo, minério e notícias de Brasília. A diferença para o fechamento de ontem é o **gap** (aula 01.16).
+
+## Para quem está começando
+
+1. **Não envie ordem a mercado no leilão.** Você aceita qualquer preço que sair.
+2. Anote o preço teórico e o ajuste de ontem. A distância entre eles diz se o dia começa nervoso.
+3. Espere a negociação normal começar. A primeira hora é a próxima aula.
+
+Durante o dia, um movimento muito rápido pode parar os negócios e abrir um novo leilão. E a abertura pode atrasar: em 31 de julho de 2026, uma falha técnica adiou o começo de WIN e WDO.
+
+<Mistake>
+Comprar no leilão porque o preço teórico está subindo. Alguém pode cancelar uma ordem grande um segundo antes.
+</Mistake>
+
+<Exercise>
+Às 8h58, o teórico do WIN é 167.900. O ajuste de ontem foi 166.800. O que isso indica, e o que não indica?
+
+<Fragment slot="answer">
+Indica abertura perto de 1.100 pontos acima, se nada mudar. Não indica se o preço vai continuar subindo ou fechar o gap.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Ofício Circular 055/2026: novos horários de negociação](https://www.b3.com.br/data/files/BE/16/C1/59/2F881A10F75B881AAC094EA8/OC%20055-2026-VNC%20NOVOS%20HORARIOS%20DE%20NEGOCIACAO_PT.pdf) (B3).
+- [Aviso de 31 de julho de 2026: abertura adiada](https://b3.com.br/pt_br/noticias/aviso-ao-mercado-8AE490C99FB04F9C019FB7FB2C5953F7.htm) (B3).
+</Sources>
