@@ -1,0 +1,56 @@
+---
+title: "Volume Profile: POC, value area, HVN and LVN"
+lesson: "09.17"
+question: "How do I read a volume profile?"
+description: "It shows how much traded at each price. POC, value area, high and low nodes, in a single drawing."
+level: essential
+minutes: 5
+tags: ["order flow", "volume"]
+synonyms: ["Volume Profile", "POC", "value area", "HVN", "LVN"]
+prerequisites: ["03.15", "06.02"]
+sourceHash: "9449ab3c4d44"
+---
+
+import { FlowMap, Mistake, Exercise } from '@lesson';
+
+**The volume profile puts volume on the price axis. It shows where the market traded a lot and where it rushed through.** A long bar: interest. A short bar: little dispute.
+
+## Draw and read
+
+<FlowMap kind="profile" />
+
+## The vocabulary
+
+| Acronym | What it is |
+| --- | --- |
+| **POC** | The price with the most volume (*point of control*) |
+| **Value area** | A band around the POC with about 70% of the volume |
+| **VAH and VAL** | Top and bottom of the value area |
+| **HVN** | High volume node: a bulge in the profile |
+| **LVN** | Low volume node: a valley between bulges |
+
+## Choose the period first
+
+The profile changes with the stretch used. The most common:
+
+- **Session:** one day.
+- **Fixed period:** the week, the month, a whole sideways range.
+- **Visible range:** what is on screen. Careful: it changes when you drag the chart.
+
+## The shape
+
+- **One bulge in the middle:** balance.
+- **A bulge at the top or bottom:** price was accepted at one end.
+- **Two bulges:** two balances, with a valley between them.
+
+<Mistake>
+Using the visible range profile and treating the POC as a fixed level. Zoom, and it moves.
+</Mistake>
+
+<Exercise>
+Yesterday's value area ran from 1,020 to 1,060. Today opened at 1,085. What does that say?
+
+<Fragment slot="answer">
+It opened outside what was accepted yesterday. Either the market accepts the new prices, or it returns inside. That is what to observe in the first hour.
+</Fragment>
+</Exercise>
