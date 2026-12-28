@@ -1,0 +1,62 @@
+---
+title: "Day trade em ações x swing em ações"
+lesson: "15.19"
+question: "Em ações, é melhor day trade ou swing?"
+description: "Para a maioria de quem começa, swing: o custo pesa menos e sobra tempo para pensar. Compare os dois antes de escolher."
+level: essential
+minutes: 5
+tags: ["ações", "estilos"]
+synonyms: ["day trade", "swing trade", "estilo operacional"]
+prerequisites: ["10.01", "10.07"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Para a maioria de quem começa, swing.** O custo pesa menos, há menos decisões por dia e dá para ter um emprego ao mesmo tempo. O preço disso é dormir com a posição aberta.
+
+<LessonChart scene="day-or-swing" />
+
+## Lado a lado
+
+| | Day trade | Swing |
+| --- | --- | --- |
+| Tempo por dia | Horas de tela | Minutos |
+| Custo por operação | Pesa muito | Pesa pouco |
+| Risco da noite | Não tem | Tem |
+| Eventos da empresa | Evita quase todos | Precisa de calendário |
+| Alavancagem oferecida | Alta | Baixa ou nenhuma |
+| Venda a descoberto | Sem aluguel | Com aluguel |
+| Imposto no Brasil | Regra própria | Outra regra |
+
+O imposto do day trade e o do swing são calculados separados, com alíquotas e isenções diferentes (aula 19.05).
+
+## O que os dados dizem
+
+Um estudo da FGV acompanhou quem começou a fazer day trade de minicontratos no Brasil. Entre os que insistiram por mais de 300 pregões, **97% perderam dinheiro**. O estudo é de futuros, e não de ações, mas o problema é o mesmo: custo e concorrência em prazos curtos.
+
+## Perguntas para decidir
+
+1. Quantas horas do pregão você tem livres, sem reunião no meio?
+2. O spread das ações que você opera cabe em um alvo de poucos centavos?
+3. Uma abertura 10% contra você, no swing, caberia no seu risco?
+
+Se a resposta da primeira for "nenhuma", o assunto está resolvido.
+
+<Mistake>
+Transformar um day trade perdedor em swing para não assumir a perda. A operação dorme com tamanho de day trade e com risco de swing.
+</Mistake>
+
+<Exercise>
+Você faz 8 day trades por dia, com custo total de R$ 6 cada. Quanto precisa ganhar por mês, em 21 pregões, só para pagar os custos? E com 10 swings por mês, a R$ 6?
+
+<Fragment slot="answer">
+Day trade: 8 × 6 × 21 = R$ 1.008. Swing: R$ 60.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Day trading for a living?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3423101) (Chague, De-Losso e Giovannetti, FGV e USP, em inglês).
+</Sources>

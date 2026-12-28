@@ -1,0 +1,13 @@
+{
+  "title": "A mesma ação, dois prazos",
+  "tab.day": "Day trade",
+  "tab.swing": "Swing",
+  "alt.day": "Um pregão. O movimento aproveitado é de 24 centavos.",
+  "alt.swing": "Seis semanas. O movimento aproveitado é de 2,70.",
+  "gd": "24 centavos",
+  "gs": "2,70",
+  "a1": "<strong>Um pregão, em candles de 15 minutos.</strong> A ação inteira andou 40 centavos no dia.",
+  "a2": "<strong>Uma boa operação pegou 24 centavos.</strong> Com 4 centavos de custo, um sexto do ganho vai embora.",
+  "b1": "<strong>Seis semanas, em candles diários.</strong>",
+  "b2": "<strong>Uma boa operação pegou 2,70.</strong> Os mesmos 4 centavos são 1,5% do ganho. Em troca, ela passou 14 noites exposta."
+}
