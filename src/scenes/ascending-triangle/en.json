@@ -1,0 +1,15 @@
+{
+  "title": "Ascending triangle",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "A ceiling at 56.4 with rising lows, a breakout and a rise to 62.2.",
+  "alt.fail": "The same drawing, followed by a fall to 50.",
+  "s1": "<strong>A still ceiling, higher and higher lows.</strong> Buyers accept paying more at each pullback.",
+  "s2": "<strong>A close above the ceiling: confirmed.</strong> The stop goes below the last low.",
+  "line": "ceiling",
+  "stop": "stop",
+  "target": "projection",
+  "lows": "rising lows",
+  "e.ok": "<strong>It returned to the line and moved the height of the triangle.</strong>",
+  "e.fail": "<strong>It went back inside and lost the line of the lows.</strong> Buying pressure is not a guarantee."
+}

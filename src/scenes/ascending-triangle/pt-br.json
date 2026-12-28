@@ -1,0 +1,15 @@
+{
+  "title": "Triângulo ascendente",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Teto em 56,4 com fundos subindo, rompimento e alta até 62,2.",
+  "alt.fail": "O mesmo desenho, seguido de queda até 50.",
+  "s1": "<strong>Teto parado, fundos cada vez mais altos.</strong> Os compradores aceitam pagar mais a cada recuo.",
+  "s2": "<strong>Fechamento acima do teto: confirmado.</strong> O stop vai abaixo do último fundo.",
+  "line": "teto",
+  "stop": "stop",
+  "target": "projeção",
+  "lows": "fundos subindo",
+  "e.ok": "<strong>Voltou à linha e andou a altura do triângulo.</strong>",
+  "e.fail": "<strong>Voltou para dentro e perdeu a linha dos fundos.</strong> Pressão compradora não é garantia."
+}
