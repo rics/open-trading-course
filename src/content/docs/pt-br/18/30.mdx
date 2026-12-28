@@ -1,0 +1,56 @@
+---
+title: "Stop em pontos no WDO: dimensionando pelo ATR"
+lesson: "18.30"
+question: "Quantos pontos de stop usar no WDO?"
+description: "A mesma lógica do ATR, com números pequenos e caros: cada ponto vale R$ 10. Cuidado nos dias em que o dólar acorda."
+level: essential
+minutes: 4
+tags: ["futuros", "stop", "ATR"]
+synonyms: ["stop WDO", "ATR", "stop em pontos"]
+prerequisites: ["18.08", "18.29"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**Entre 1 e 2 ATRs do seu gráfico, atrás de um nível.** Em um dia comum, isso pode ser de 5 a 12 pontos em 5 minutos, ou R$ 50 a R$ 120 por contrato.
+
+<CalcLab kind="wdosize" />
+
+## O que muda em relação ao WIN
+
+- **O número engana.** Oito pontos parecem pouco, e são R$ 80, como 400 pontos no WIN.
+- **O tick é grosso.** O spread de meio ponto já é uma parte do stop. Em stop de 3 pontos, é um sexto dele.
+- **O ATR é calmo até não ser.** Depois de uma hora parada, ele fica baixo demais e sugere um stop que a primeira rajada atravessa.
+
+## Um piso contra a calmaria
+
+Use o **maior** entre estes dois:
+
+1. 1,5 vez o ATR de agora.
+2. 1 vez o ATR médio daquele horário nos últimos cinco dias.
+
+Assim, um almoço parado não faz você entrar com o dobro dos contratos às 13h30.
+
+## Comparando o risco dos dois
+
+| | WIN | WDO |
+| --- | --- | --- |
+| ATR de 5 minutos, exemplo | 250 pontos | 6 pontos |
+| Stop de 1,5 ATR | 375 pontos | 9 pontos |
+| Por contrato | R$ 75 | R$ 90 |
+| Conta para 1 contrato a 1% | R$ 7.500 | R$ 9.000 |
+
+Os valores são um exemplo. Meça os seus.
+
+<Mistake>
+Levar o stop de um dia calmo para o dia da decisão de juros. O ATR do mês passado não sabe da agenda de hoje.
+</Mistake>
+
+<Exercise>
+ATR atual de 3 pontos, no almoço. A média do horário é de 5,5. Conta de R$ 12.000 e risco de 1%. Qual o stop, e quantos contratos?
+
+<Fragment slot="answer">
+O maior entre 4,5 e 5,5 é 5,5 pontos, ou R$ 55. R$ 120 ÷ 55 = 2 contratos.
+</Fragment>
+</Exercise>
