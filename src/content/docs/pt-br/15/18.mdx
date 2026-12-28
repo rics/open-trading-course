@@ -1,0 +1,62 @@
+---
+title: "Operações estruturadas e opções: visão geral e risco"
+lesson: "15.18"
+question: "O que é uma opção e por que tanta gente perde com elas?"
+description: "É o direito de comprar ou vender por um preço fixo até uma data. Você pode acertar o lado e perder tudo mesmo assim."
+level: intermediate
+minutes: 6
+tags: ["ações", "opções", "derivativos"]
+synonyms: ["opções", "call", "put", "venda coberta", "options", "operações estruturadas"]
+prerequisites: ["15.01"]
+reviewed: 2026-12-28
+---
+
+import { OptionLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Uma opção é um direito com prazo de validade.** Quem compra uma *call* paga um prêmio e pode comprar a ação por um preço fixo. Quem compra uma *put* pode vender por um preço fixo. No vencimento, ou o direito vale algo, ou vira pó.
+
+<OptionLab />
+
+## Por que é difícil
+
+Para ganhar comprando uma opção, você precisa acertar **três coisas**: o lado, o tamanho do movimento e o prazo. A ação que sobe um dia depois do vencimento não serve para nada.
+
+Além disso, o preço da opção muda com a **volatilidade**. Antes de um resultado, os prêmios sobem. Depois dele, caem. Dá para acertar o lado e ver a opção perder valor.
+
+## Quem vende
+
+Recebe o prêmio e assume a obrigação. O ganho é pequeno e frequente, e a perda é rara e enorme. **Vender uma call sem ter a ação tem perda sem limite.** Uma sequência de meses lucrativos não prova que o risco era pequeno.
+
+## Operações estruturadas
+
+Combinam opções entre si ou com a ação. Exemplos:
+
+- **Trava:** comprar uma opção e vender outra, limitando ganho e perda.
+- **Venda coberta:** ter a ação e vender uma call.
+- **Colar:** ter a ação, comprar uma put e vender uma call.
+
+Algumas chegam prontas da corretora, com nomes bonitos. Peça sempre a tabela do resultado para cada preço final, os custos e quem está do outro lado.
+
+## No Brasil
+
+Há vencimentos mensais, na terceira sexta-feira, e semanais, nas outras. Opções que terminam com valor são exercidas automaticamente, então encerre a posição antes se não quiser as ações.
+
+Este curso **não ensina a operar opções**. Quem está começando pode passar anos sem elas.
+
+<Mistake>
+Comprar opções muito baratas, de centavos, porque "o risco é pequeno". O risco é perder 100% do que pagou, quase sempre.
+</Mistake>
+
+<Exercise>
+A ação está a 50. Você compra uma call de exercício 50 por 2. No vencimento, ela está a 51. Quanto você ganhou?
+
+<Fragment slot="answer">
+Nada: a opção vale 1 e custou 2. Você acertou o lado e perdeu metade do valor.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Ofício Circular 006/2026-VPC](https://www.b3.com.br/data/files/D7/A3/54/6B/45E2C91076A8EEB9AC094EA8/OC%20006-2026-VPC%20ALTERACOES%20CONTRATOS%20OPCAO%20DE%20COMPRA%20E%20VENDA%20VENCIMENTOS%20SEMANAIS%20ACAO%20UNIT%20ETF%20BDR_PT.pdf) (B3): vencimentos mensais e semanais e exercício automático.
+</Sources>
