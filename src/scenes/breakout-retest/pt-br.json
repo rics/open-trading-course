@@ -1,0 +1,22 @@
+{
+  "title": "Rompimento com reteste em três situações",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Range com topo entre 52,0 e 52,8. O preço rompe, volta até a faixa, é rejeitado e sobe. Compra a 53,7, stop em 51,7 e alvo em 56,9, atingido.",
+  "alt.bad": "O mesmo rompimento, reteste e entrada. O preço sobe pouco, perde a faixa e aciona o stop em 51,7.",
+  "alt.skip": "O preço rompe e, dois candles depois, fecha de volta dentro da faixa. Não há rejeição, e a ideia é cancelada.",
+  "zone": "topo do range",
+  "entry": "compra 53,7",
+  "stop": "stop 51,7",
+  "target": "alvo 56,9",
+  "s1": "<strong>Contexto.</strong> Um range com topo testado duas vezes, e um candle que fecha acima da faixa inteira.",
+  "s2": "<strong>Reteste.</strong> O preço volta, entra na faixa e fecha acima dela, com pavio inferior. A antiga resistência segurou desta vez.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da máxima do reteste, e a ordem em 53,7 é executada.",
+  "s4": "<strong>Stop abaixo da faixa, alvo pela altura do range.</strong> Risco de 2,0 e ganho de 3,2, ou 1,6R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,6R, menos os custos.",
+  "b5": "<strong>O preço volta para dentro do range e aciona o stop.</strong> O resultado é −1R, mais os custos. O plano foi seguido.",
+  "k1": "<strong>O rompimento parece igual</strong>, com um fechamento acima da faixa.",
+  "k2": "<strong>O candle do reteste fecha dentro da faixa.</strong> Sem rejeição, não há sinal, e a ordem nunca é enviada.",
+  "k3": "<strong>O preço volta para dentro do range.</strong> Era um rompimento falso. Quem esperou o reteste não perdeu nada."
+}

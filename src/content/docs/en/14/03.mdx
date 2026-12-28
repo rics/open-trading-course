@@ -1,0 +1,71 @@
+---
+title: "Breakout with retest"
+lesson: "14.03"
+question: "How do you enter a breakout without buying the peak?"
+description: "The complete rule for a breakout with a retest: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "breakout"]
+synonyms: ["breakout and retest", "break and retest", "throwback", "reteste"]
+prerequisites: ["04.12", "04.14", "05.03", "14.01"]
+sourceHash: "a5c865c8556c"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **waits for price to break a level, return to it and be rejected** before entering. In exchange, you miss the breakouts that run without coming back.
+
+The rule describes a buy. For a sale, flip everything: a break of the low, a return from below and a stop above the area.
+
+## See the rule work and fail
+
+<LessonChart scene="breakout-retest" />
+
+## When it applies
+
+1. **A range or a resistance** with at least two touches, marked beforehand.
+2. **A close above the whole area**, not just a wick.
+3. **Room up to the next obstacle** on the larger chart, of at least 1.5 times the risk.
+
+## Entry trigger
+
+1. Wait for price to return to the area within **ten candles at most**.
+2. A candle must enter it and **close above**. That is the signal.
+3. Place a buy stop order one tick above its high, valid only for the next candle.
+
+## Stop
+
+Below the area and the low of the signal, with some slack. In the example, the entry is 53.7 and the stop 51.7: a risk of 2.0. If price goes back into the range, the breakout has failed.
+
+## Target
+
+One reference is the **height of the range**, projected from the breakout. In the example, that is about 4 points above 52.8, with the target at 56.9. The gain is 3.2, or 1.6R. If there is a resistance before that, the target goes before it.
+
+## When not to trade
+
+- The retest candle **closes inside** the area or below it.
+- The breakout came from a news item, and the spread is wide.
+- Price took more than ten candles to return.
+- The range is so narrow that its height does not pay 1.5R.
+- The larger chart is falling, with a resistance right above.
+
+## How to test it
+
+1. Define it in numbers: how many touches, how much slack for the stop, how many candles to wait.
+2. Record **every** breakout, including those that did not come back. They show the price of waiting.
+3. Compare it, over the same period, with entering directly on the breakout.
+4. Gather at least 100 cases, in R and with costs.
+
+The values in this lesson are starting points, not numbers proven for every market.
+
+<Mistake>
+Placing the buy order directly in the area, without waiting for the rejection. In a false breakout, price goes straight through it, and you buy precisely the bad cases.
+</Mistake>
+
+<Exercise>
+Price broke out and rose without coming back, reaching your target. You stayed out. Did the rule fail?
+
+<Fragment slot="answer">
+No. It trades some missed gains for fewer false breakouts. Only the test tells whether the exchange pays off in your market. Chasing price is not part of it.
+</Fragment>
+</Exercise>
