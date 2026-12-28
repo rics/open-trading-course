@@ -1,0 +1,47 @@
+---
+title: "Linear scale vs logarithmic scale"
+lesson: "03.01"
+question: "When should I use a logarithmic scale?"
+description: "On a linear scale, 10 dollars always take up the same height. On a logarithmic one, 10% does. See when that changes the reading."
+level: essential
+minutes: 3
+tags: ["charts", "scale"]
+synonyms: ["log scale", "arithmetic scale", "semi-log chart"]
+prerequisites: ["02.02"]
+sourceHash: "e0c45a482c8b"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**On a linear scale, equal distances are equal amounts. On a logarithmic one, they are equal percentages.** The more price changed over the period, the more the difference shows.
+
+## The same asset, two scales
+
+<ChartTypeLab type="log" />
+
+## Why it matters
+
+From 10 to 20, you double your money. From 100 to 110, you gain 10%. On a linear scale, both moves have the same height. On a logarithmic one, the first is seven times taller, because the gain was also very different.
+
+## Which to use
+
+| Situation | Scale |
+| --- | --- |
+| Day trades and swings of a few weeks | Linear. The difference is barely visible |
+| Years of history | Logarithmic |
+| An asset that multiplied or lost almost everything | Logarithmic |
+| Measuring points or dollars to the stop | Linear |
+
+A long **trend line** may be broken on one scale and still intact on the other. Choose one and do not switch in the middle of an analysis.
+
+<Mistake>
+Looking at decades on a linear scale and concluding that the asset has only now become volatile. The old falls may have been larger in percentage and hardly show in the drawing.
+</Mistake>
+
+<Exercise>
+An asset went from 5 to 10 and later from 50 to 60. Which stretch looks larger on each scale?
+
+<Fragment slot="answer">
+On the linear one, the second: 10 against 5. On the logarithmic one, the first: 100% against 20%.
+</Fragment>
+</Exercise>
