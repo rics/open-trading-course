@@ -1,0 +1,48 @@
+---
+title: "Book de ofertas: o que ele mostra"
+lesson: "09.02"
+question: "O que o book de ofertas mostra?"
+description: "A quantidade que espera em cada preço, dos dois lados. É intenção, e pode mudar antes de você piscar."
+level: essential
+minutes: 4
+tags: ["fluxo", "book"]
+synonyms: ["order book", "livro de ofertas", "depth of market", "profundidade"]
+prerequisites: ["09.01", "01.10"]
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**O book mostra as ordens limitadas que ainda não foram executadas, por preço.** À esquerda, quem quer comprar. À direita, quem quer vender. É uma lista de espera, e não de negócios.
+
+## Observe as filas
+
+<FlowLab show="book" />
+
+## Como ler
+
+- **Melhor compra e melhor venda:** os dois preços do meio. A distância entre eles é o spread.
+- **Profundidade:** quantidade nos níveis seguintes. Mostra quanto uma ordem grande moveria o preço (aula 01.15).
+- **Equilíbrio:** há muito mais de um lado? É um dado fraco, porque muda o tempo todo.
+
+## Por preço ou por oferta
+
+| Visão | Mostra |
+| --- | --- |
+| **Agrupada por preço** | A soma de cada nível |
+| **Oferta por oferta** | Cada ordem na fila e, em alguns mercados, a corretora |
+
+## O que concluir
+
+Que há **liquidez** para o seu tamanho. Isso é concreto e útil. Concluir direção pelo lado mais cheio é bem mais difícil: a próxima aula mostra por quê.
+
+<Mistake>
+Achar que o lado com mais ordens vai ganhar. Muitas vezes o preço anda em direção à fila maior, porque ali há com quem negociar.
+</Mistake>
+
+<Exercise>
+Você quer vender 150 a mercado. O book de compra tem 60 a 20,00, 50 a 19,99 e 80 a 19,98. Em que preços vende?
+
+<Fragment slot="answer">
+60 a 20,00, 50 a 19,99 e 40 a 19,98.
+</Fragment>
+</Exercise>
