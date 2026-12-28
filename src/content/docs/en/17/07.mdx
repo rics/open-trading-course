@@ -1,0 +1,56 @@
+---
+title: "Spot: buying and selling the asset"
+lesson: "17.07"
+question: "What is buying crypto on the spot market?"
+description: "It is buying the actual coin, with the money you have. Without leverage, nobody closes your position for you."
+level: essential
+minutes: 4
+tags: ["crypto", "costs"]
+synonyms: ["spot trading", "maker", "taker", "trading fee"]
+prerequisites: ["17.04"]
+reviewed: 2026-12-28
+sourceHash: "815710037061"
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**It is buying the coin itself, outright, with the money you have.** If price falls 50%, you have half the value and the same number of coins. There is no liquidation, and no cost per night.
+
+<CalcLab kind="spotfee" />
+
+## Why start here
+
+| | Spot | Perpetual |
+| --- | --- | --- |
+| What you own | The coin | A contract |
+| Worst case | Losing what you put in | Losing it all in minutes |
+| Someone closes for you | No | Yes, liquidation |
+| Cost of waiting | Zero | Funding (lesson 17.09) |
+| Profit from a fall | No | Yes |
+
+## Maker and taker
+
+- **Taker:** your order fills right away and removes offers from the book. It pays the higher fee.
+- **Maker:** your limit order waits in the book. It pays less, but may not fill.
+
+The "quick buy" button in apps usually hides a spread much larger than the fee in the book. Look for the advanced trading screen.
+
+## The pair matters
+
+BTC/USD is quoted in dollars. BTC/USDT, in a coin pegged to the dollar. If your money is in another currency, your account also changes with the exchange rate. Look at the volume of each pair before choosing.
+
+## Minimum quantity
+
+You do not need to buy one bitcoin. It divides into 100 million parts, called satoshis, and exchanges accept orders of a few dollars.
+
+<Mistake>
+Buying with the quick button and finding out the cost only when selling. Compare the price you paid with the one in the book in the same minute.
+</Mistake>
+
+<Exercise>
+A bitcoin is at $50,000 in the book. The app shows "$51,000, no fee". What does this purchase cost, as a percentage?
+
+<Fragment slot="answer">
+2%. The fee is inside the price.
+</Fragment>
+</Exercise>
