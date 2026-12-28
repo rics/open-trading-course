@@ -1,0 +1,10 @@
+{
+  "title": "O que acontece enquanto você descansa",
+  "alt.main": "O preço fecha a semana em 70,4, cai no sábado e no domingo até perto de 65 e abre a segunda em 66,6.",
+  "we": "fim de semana",
+  "fri": "sexta à noite",
+  "stop": "seu stop",
+  "s1": "<strong>Sexta à noite. A posição está perto do preço de entrada.</strong> Em ações, você só veria o próximo preço na segunda.",
+  "s2": "<strong>No sábado e no domingo, com menos ordens no livro, uma notícia derruba o preço.</strong> O stop na exchange executa. Um stop \"na cabeça\" dorme com você.",
+  "s3": "<strong>Na segunda, o preço está 5% abaixo.</strong> O mercado não esperou."
+}
