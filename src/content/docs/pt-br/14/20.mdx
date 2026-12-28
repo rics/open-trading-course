@@ -1,0 +1,77 @@
+---
+title: "VWAP: reversão nos desvios"
+lesson: "14.20"
+question: "Quando apostar que o preço volta para a VWAP?"
+description: "Regra completa da reversão nos desvios da VWAP: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "vwap", "reversão à média", "day trade"]
+synonyms: ["VWAP reversion", "desvio padrão da VWAP", "VWAP bands"]
+prerequisites: ["07.12", "14.16", "14.19"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **compra um preço muito abaixo da VWAP, em um dia sem direção, e sai antes de chegar nela**. É a mesma ideia das Bandas de Bollinger (aula 14.16), medida pelo preço médio do dia.
+
+A linha de 2 desvios é a VWAP menos duas vezes a distância típica dos preços do dia. No desvio de cima, inverta.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-vwap-deviation" />
+
+## Contexto em que vale
+
+1. **VWAP plana** há pelo menos uma hora.
+2. **O preço já cruzou a VWAP** algumas vezes no dia. É sinal de que ele volta.
+3. **Nenhuma notícia** por trás do afastamento.
+
+## Gatilho de entrada
+
+1. O preço passa da linha de −2 desvios.
+2. Um candle fecha de volta acima dela.
+3. Ordem stop de compra um tick acima da máxima dele, em 49,1, válida para o candle seguinte.
+
+## Stop
+
+Abaixo da mínima do sinal: 48,0, com risco de 1,1.
+
+## Alvo
+
+Antes da VWAP: 50,0. São 0,9 de ganho, ou 0,8R. Com menos de 1R por acerto, seria preciso acertar cerca de 55% só para empatar, antes dos custos. Muita gente opera este setup sem fazer essa conta.
+
+## Quando não operar
+
+- A VWAP está inclinada.
+- O preço está fora da linha há três candles ou mais.
+- O dia abriu com gap e seguiu na mesma direção.
+- O custo de ida e volta passa de um décimo do risco. O alvo é curto demais para isso.
+
+## Os dois setups da VWAP são opostos
+
+| | Pullback (14.19) | Desvios (esta aula) |
+| --- | --- | --- |
+| Tipo de dia | Com direção | Lateral |
+| Compra | Na VWAP | Longe dela |
+| Alvo | Máxima do dia | A VWAP |
+
+Por isso, a primeira decisão é o tipo do dia. Se você não sabe dizer qual é, nenhum dos dois serve.
+
+## Como testar
+
+1. Classifique o dia **no horário do sinal**, só com o que já dava para ver. Usar o fim do dia é viés de antecipação (aula 13.09).
+2. Some os custos antes de qualquer conclusão.
+3. Compare −2 com −2,5 desvios: menos sinais, alvo um pouco maior.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Aumentar a posição a cada novo desvio, porque agora está "ainda mais esticado". No dia de tendência, isso junta a maior posição com a maior perda.
+</Mistake>
+
+<Exercise>
+Em um dia lateral, o risco é de 1,1 e o ganho é de 0,9. A cada 100 operações, você acerta 52. Qual é o resultado, sem custos?
+
+<Fragment slot="answer">
+São 52 ganhos de 0,9, ou 46,8, e 48 perdas de 1,1, ou 52,8. O total é −6,0 pontos. Acertar mais da metade não bastou.
+</Fragment>
+</Exercise>
