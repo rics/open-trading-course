@@ -1,0 +1,12 @@
+{
+  "title": "Screen minutes on an ordinary day",
+  "alt.main": "Example: scalping 180 minutes, day trading 120, swing trading 25 and position trading 10.",
+  "scalp": "scalping",
+  "day": "day trading",
+  "swing": "swing trading",
+  "position": "position",
+  "s1": "<strong>Scalping: about three hours of full attention.</strong> That is the whole session or a good part of it.",
+  "s2": "<strong>Day trading: a fixed window of one or two hours.</strong> Plus the preparation before and the journal after.",
+  "s3": "<strong>Swing trading: one review a day, with the market closed.</strong>",
+  "s4": "<strong>Position trading: about an hour a week.</strong> The numbers are examples. Measure yours."
+}

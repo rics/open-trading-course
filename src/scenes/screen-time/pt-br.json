@@ -1,0 +1,12 @@
+{
+  "title": "Minutos de tela em um dia comum",
+  "alt.main": "Exemplo: scalp 180 minutos, day trade 120, swing trade 25 e position trade 10.",
+  "scalp": "scalp",
+  "day": "day trade",
+  "swing": "swing trade",
+  "position": "position trade",
+  "s1": "<strong>Scalp: cerca de três horas de atenção total.</strong> É o pregão inteiro ou uma boa parte dele.",
+  "s2": "<strong>Day trade: uma janela fixa, de uma ou duas horas.</strong> Mais o preparo antes e o diário depois.",
+  "s3": "<strong>Swing trade: uma revisão por dia, com o mercado fechado.</strong>",
+  "s4": "<strong>Position trade: uma hora por semana.</strong> Os números são exemplos. Meça os seus."
+}
