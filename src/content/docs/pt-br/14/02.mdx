@@ -1,0 +1,77 @@
+---
+title: "Rompimento de topo/fundo"
+lesson: "14.02"
+question: "Como operar o rompimento sem esperar o reteste?"
+description: "Regra completa do rompimento direto de topo ou fundo: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "rompimento"]
+synonyms: ["breakout", "rompimento de resistência", "rompimento de suporte"]
+prerequisites: ["04.12", "04.13", "14.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **entra logo depois do fechamento além do nível**, sem esperar o preço voltar. Ele pega os rompimentos que saem andando. Em troca, compra mais caro e sofre mais com os falsos.
+
+A regra descreve a compra. Na venda, inverta: fechamento abaixo do fundo e stop acima do candle.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-breakout" />
+
+## Contexto em que vale
+
+1. **Um topo com pelo menos dois toques**, marcado antes do rompimento.
+2. **O preço passou tempo perto dele.** Uma pausa logo abaixo do topo é melhor do que uma subida vertical até ele.
+3. **Espaço até o próximo obstáculo** do gráfico maior, de pelo menos 1,5 vez o risco.
+
+## Gatilho de entrada
+
+1. Um candle fecha acima da faixa inteira, no terço superior da própria amplitude.
+2. Coloque uma ordem stop de compra um tick acima da máxima dele, em 53,8.
+3. A ordem vale só para o candle seguinte.
+
+## Stop
+
+Abaixo da mínima do candle de sinal, com folga: 51,7. O risco é de 2,1. Um candle de sinal muito grande deixa o stop longe demais. Nesse caso, o reteste (aula 14.03) costuma ser a escolha melhor.
+
+## Alvo
+
+A **altura do range**, projetada a partir do topo. O range tem 4,4 pontos, e 52,6 mais 4,4 dá 57. São 3,2 de ganho, ou 1,5R.
+
+## Quando não operar
+
+- O candle fecha dentro da faixa, por mais alto que seja o pavio.
+- O preço já vem de vários candles grandes seguidos, longe de qualquer base.
+- O candle de sinal é tão grande que o alvo paga menos de 1,5R.
+- O rompimento sai junto com uma notícia.
+
+## Direto ou com reteste?
+
+| | Direto | Com reteste |
+| --- | --- | --- |
+| Pega os que não voltam | Sim | Não |
+| Preço de entrada | Pior | Melhor |
+| Rompimentos falsos | Entra em mais | Evita uma parte |
+
+Nenhum dos dois é o certo em todos os mercados. Escolha um antes e meça.
+
+## Como testar
+
+1. Marque todos os ranges de um período, com a mesma regra de dois toques.
+2. Em cada rompimento, anote o resultado das duas entradas: direta e com reteste.
+3. Registre também o tamanho do candle de sinal. Veja se os maiores pagam menos.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Comprar no instante em que o preço toca a linha, antes de o candle fechar. Muitos candles passam do topo e voltam antes do fechamento.
+</Mistake>
+
+<Exercise>
+O candle de rompimento fechou em 53,5, mas a mínima dele foi 50,1. O alvo continua em 57,0. O que muda?
+
+<Fragment slot="answer">
+O stop correto vai para perto de 50,0, e o risco sobe para 3,8. O ganho de 3,2 já não paga nem 1R. O plano não passa no mínimo de 1,5R. É caso de esperar um reteste ou deixar passar.
+</Fragment>
+</Exercise>
