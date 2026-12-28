@@ -1,0 +1,11 @@
+{
+  "title": "The same 2-point cost, for each target size",
+  "alt.main": "A cost of 2 points takes 25% of a target of 8, 5% of a target of 40, 0.7% of one of 300 and 0.1% of one of 1,500.",
+  "scalp": "8 points",
+  "day": "40",
+  "swing": "300",
+  "position": "1,500",
+  "s1": "<strong>On a target of 8 points, the cost takes 25% of the gain.</strong>",
+  "s2": "<strong>On a target of 40, it takes 5%.</strong>",
+  "s3": "<strong>On long targets, it almost disappears.</strong> On the other hand, the stop is also farther, and other costs show up, such as holding the position."
+}

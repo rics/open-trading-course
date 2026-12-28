@@ -1,0 +1,12 @@
+{
+  "title": "A five-minute trade",
+  "alt.main": "A buy at 106, a stop at 101 and a target at 114, hit within four minutes.",
+  "zone": "one-minute support",
+  "entry": "buy 106",
+  "stop": "stop 101",
+  "target": "target 114",
+  "s1": "<strong>Each candle is one minute.</strong> The marked area formed ten minutes ago.",
+  "s2": "<strong>The buy fills at 106.</strong> A risk of 5 points, a target of 8.",
+  "s3": "<strong>Four minutes later, the target is hit.</strong> You had seconds to decide each step.",
+  "s4": "<strong>If costs and slippage add up to 2 points, the gain falls from 8 to 6, and the loss rises from 5 to 7.</strong> This is where scalping is decided."
+}

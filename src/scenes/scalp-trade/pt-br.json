@@ -1,0 +1,12 @@
+{
+  "title": "Uma operação de cinco minutos",
+  "alt.main": "Compra a 106, stop em 101 e alvo em 114, atingido em quatro minutos.",
+  "zone": "suporte do minuto",
+  "entry": "compra 106",
+  "stop": "stop 101",
+  "target": "alvo 114",
+  "s1": "<strong>Cada candle vale um minuto.</strong> A região marcada se formou há dez.",
+  "s2": "<strong>A compra sai a 106.</strong> Risco de 5 pontos, alvo de 8.",
+  "s3": "<strong>Quatro minutos depois, o alvo é atingido.</strong> Você teve segundos para decidir cada passo.",
+  "s4": "<strong>Se custos e slippage somam 2 pontos, o ganho cai de 8 para 6, e a perda sobe de 5 para 7.</strong> É aqui que o scalp se decide."
+}

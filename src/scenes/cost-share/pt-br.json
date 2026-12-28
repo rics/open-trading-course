@@ -1,0 +1,11 @@
+{
+  "title": "O mesmo custo de 2 pontos, para cada tamanho de alvo",
+  "alt.main": "O custo de 2 pontos leva 25% de um alvo de 8, 5% de um alvo de 40, 0,7% de um de 300 e 0,1% de um de 1.500.",
+  "scalp": "8 pontos",
+  "day": "40",
+  "swing": "300",
+  "position": "1.500",
+  "s1": "<strong>Em um alvo de 8 pontos, o custo leva 25% do ganho.</strong>",
+  "s2": "<strong>Em um alvo de 40, leva 5%.</strong>",
+  "s3": "<strong>Em alvos longos, quase desaparece.</strong> Em compensação, o stop também fica mais longe, e outros custos aparecem, como o de manter a posição."
+}
