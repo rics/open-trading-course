@@ -1,0 +1,53 @@
+---
+title: "A primeira hora: volatilidade e armadilhas"
+lesson: "18.13"
+question: "Vale a pena operar a primeira hora?"
+description: "Ela tem mais movimento e também mais armadilhas. Comece observando, e só opere com uma regra testada para ela."
+level: essential
+minutes: 4
+tags: ["futuros", "rotina"]
+synonyms: ["primeira hora", "abertura", "volatilidade"]
+prerequisites: ["18.11"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**No começo, só para observar.** A abertura junta ordens da noite, stops, robôs e curiosos. O preço anda muito, e em várias direções.
+
+<LessonChart scene="first-hour" />
+
+## Três armadilhas
+
+1. **O primeiro candle grande.** Parece um rompimento. Às vezes é só o leilão se acomodando.
+2. **O gap que "tem de fechar".** Às vezes fecha, às vezes o dia inteiro segue sem voltar (aulas 14.22 e 14.23).
+3. **As 10h.** As ações abrem, o índice ganha preço de verdade, e o movimento da primeira hora pode virar.
+
+## O que fazer nesse tempo
+
+- Marcar máxima e mínima de ontem, ajuste e abertura.
+- Marcar a máxima e a mínima dos primeiros 15 ou 30 minutos.
+- Medir se o dia está mais agitado do que o normal: compare com a média das aberturas anteriores.
+
+## Se quiser operar a abertura
+
+Trate como um setup à parte, com regra e registro próprios, como o rompimento do range inicial (aula 14.21). Stop maior pede **menos contratos**. E não junte esses resultados com os do resto do dia, ou você não vai saber o que funciona.
+
+<Mistake>
+Começar o dia com uma operação às 9h01 para "pegar o movimento". Um stop nos primeiros cinco minutos estraga a cabeça para as outras horas.
+</Mistake>
+
+<Exercise>
+A sua regra pede stop de 200 pontos. Nos primeiros 15 minutos, os candles de 5 minutos têm 500 pontos. O que fazer?
+
+<Fragment slot="answer">
+Ou espera o mercado acalmar, ou usa stop maior com menos contratos. Com 200 pontos, você sai por ruído.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Ofício Circular 055/2026: novos horários de negociação](https://www.b3.com.br/data/files/BE/16/C1/59/2F881A10F75B881AAC094EA8/OC%20055-2026-VNC%20NOVOS%20HORARIOS%20DE%20NEGOCIACAO_PT.pdf) (B3).
+- [Horário da bolsa em dezembro de 2026](https://www.traderbrasil.com/blog/horario-bolsa-de-valores-b3-que-horas-abre-e-fecha.php) (Trader Brasil).
+</Sources>
