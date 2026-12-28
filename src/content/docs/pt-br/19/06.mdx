@@ -1,0 +1,72 @@
+---
+title: "Preço médio, custos, IRRF e compensação de prejuízos na B3"
+lesson: "19.06"
+question: "Como calcular o ganho e usar os prejuízos na B3?"
+description: "O custo é a média ponderada das compras, as taxas entram na conta e o prejuízo abate ganhos futuros, sempre dentro da mesma espécie."
+level: specialization
+minutes: 6
+tags: ["tributação", "B3", "preço médio"]
+synonyms: ["preço médio de ações", "compensação de prejuízo", "IRRF 0,005%", "custos dedutíveis"]
+prerequisites: ["19.04", "19.05"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Quatro peças formam a conta: preço médio, custos, prejuízos guardados e imposto já retido.** Todas são responsabilidade sua, e não da corretora.
+
+## 1. Preço médio
+
+O custo é a **média ponderada** das compras. Não vale escolher vender "as ações que comprei mais caro".
+
+<CalcLab kind="avgcost" />
+
+A venda não muda o preço médio do que ficou. E a média é por ativo, **somando todas as corretoras**. Depois de um desdobramento, o valor total continua igual, com mais ações.
+
+## 2. Custos
+
+Corretagem, emolumentos e taxas da nota **somam ao preço de compra** e **saem do preço de venda**. Quem opera muito paga imposto a mais quando esquece deles.
+
+Curso, plataforma, computador e internet não aparecem na nota e não entram nessa conta.
+
+## 3. Prejuízos
+
+<LessonChart scene="loss-carry" />
+
+- A perda abate ganhos do **mesmo mês ou dos seguintes**, nunca dos anteriores.
+- **Day trade abate day trade. Comum abate comum.**
+- Dentro da operação comum, vale entre mercados: uma perda em opções abate um ganho em ETF.
+- Não há prazo para usar, mas a perda precisa estar na declaração, no mês em que ocorreu.
+
+## 4. O que já foi retido
+
+| | Retenção | Pode abater |
+| --- | --- | --- |
+| Operação comum | 0,005% da venda | Nos meses seguintes ou na declaração anual |
+| Day trade | 1% do ganho do dia | Até dezembro do mesmo ano |
+
+Na operação comum, a corretora não retém quando o valor é de até R$ 1.
+
+## Nos minis
+
+O resultado de um futuro é a **soma dos ajustes diários** entre a abertura e o fechamento da posição (aula 18.10). Ele entra no mês em que a posição foi encerrada.
+
+<Mistake>
+Usar o prejuízo do day trade para zerar o ganho do swing. São duas gavetas. Se fizer isso, o DARF sai menor do que deveria, e a diferença volta com multa.
+</Mistake>
+
+<Exercise>
+Você comprou 100 ações a R$ 30 e mais 300 a R$ 26. Vendeu 200 a R$ 28. Sem custos, qual foi o ganho? E o preço médio do que sobrou?
+
+<Fragment slot="answer">
+O preço médio é (3.000 + 7.800) ÷ 400 = R$ 27. O ganho é 200 × R$ 1 = R$ 200. As 200 que ficaram continuam com preço médio de R$ 27.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Perguntas e Respostas IRPF 2026, perguntas 706, 708 a 715, 719, 720, 722 e 728](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Compensações](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/compensacoes) (Receita Federal).
+- [Retenções](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/retencoes) (Receita Federal).
+</Sources>

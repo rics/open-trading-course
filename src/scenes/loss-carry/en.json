@@ -1,0 +1,11 @@
+{
+  "title": "January's loss travels across the months",
+  "alt.main": "Bars with the result of three months of day trades: January, minus one thousand reais; February, plus 600; March, plus 900. Tax only appears in March, on 500 reais.",
+  "m1": "January",
+  "m2": "February",
+  "m3": "March",
+  "s1": "<strong>January: a loss of R$1,000.</strong> There is no tax. The loss is kept.",
+  "s2": "<strong>February: a gain of R$600.</strong> The loss covers all of it. There is no tax, and R$400 of losses remains.",
+  "s3": "<strong>March: a gain of R$900.</strong> The R$400 is deducted, and the tax is 20% of R$500: R$100.",
+  "source": "A made-up day trade example, in reais, costs included."
+}

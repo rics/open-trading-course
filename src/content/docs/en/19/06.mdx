@@ -1,0 +1,73 @@
+---
+title: "Average cost, trading costs, withholding tax and offsetting losses on B3"
+lesson: "19.06"
+question: "How do you work out the gain and use losses on B3?"
+description: "The cost is the weighted average of your purchases, fees count, and losses offset future gains, always within the same kind of trade."
+level: specialization
+minutes: 6
+tags: ["taxes", "B3", "average cost"]
+synonyms: ["average cost of shares", "offsetting losses", "withholding 0.005%", "deductible costs"]
+prerequisites: ["19.04", "19.05"]
+reviewed: 2026-12-28
+sourceHash: "54e8aeb84299"
+---
+
+import { CalcLab, LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+In Brazil, **four pieces make up the calculation: average cost, trading costs, losses carried forward and tax already withheld.** All of them are your responsibility, not the broker's.
+
+## 1. Average cost
+
+The cost is the **weighted average** of your purchases. You cannot choose to sell "the shares I paid more for".
+
+<CalcLab kind="avgcost" />
+
+A sale does not change the average cost of what is left. And the average is per asset, **adding up all your brokers**. After a split, the total stays the same, with more shares.
+
+## 2. Costs
+
+Commission, exchange fees and the other charges on the statement are **added to the purchase price** and **taken from the selling price**. Frequent traders pay too much tax when they forget them.
+
+Courses, platforms, computers and internet are not on the statement and do not enter this calculation.
+
+## 3. Losses
+
+<LessonChart scene="loss-carry" />
+
+- A loss offsets gains of the **same month or later ones**, never earlier ones.
+- **Day trades offset day trades. Regular trades offset regular trades.**
+- Within regular trades, it works across markets: a loss in options offsets a gain in an ETF.
+- There is no deadline to use it, but the loss must be in the tax return, in the month it happened.
+
+## 4. What was already withheld
+
+| | Withheld | Can be deducted |
+| --- | --- | --- |
+| Regular trade | 0.005% of the sale | In later months or in the annual return |
+| Day trade | 1% of the day's gain | Until December of the same year |
+
+In regular trades, the broker withholds nothing when the amount is R$1 or less.
+
+## In the minis
+
+The result of a futures trade is the **sum of the daily settlements** between opening and closing the position (lesson 18.10). It belongs to the month in which the position was closed.
+
+<Mistake>
+Using a day trade loss to cancel a swing trade gain. They are two separate drawers. If you do that, the DARF comes out smaller than it should, and the difference returns with a fine.
+</Mistake>
+
+<Exercise>
+You bought 100 shares at R$30 and 300 more at R$26. You sold 200 at R$28. Without costs, what was the gain? And the average cost of what is left?
+
+<Fragment slot="answer">
+The average cost is (3,000 + 7,800) ÷ 400 = R$27. The gain is 200 × R$1 = R$200. The 200 you kept still have an average cost of R$27.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026. All sources are in Portuguese:
+
+- [Income tax Q&A 2026, questions 706, 708 to 715, 719, 720, 722 and 728](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Offsetting losses](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/compensacoes) (Receita Federal).
+- [Withholding](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/retencoes) (Receita Federal).
+</Sources>

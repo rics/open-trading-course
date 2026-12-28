@@ -1,0 +1,11 @@
+{
+  "title": "O prejuízo de janeiro atravessa os meses",
+  "alt.main": "Barras com o resultado de três meses de day trade: janeiro, menos mil reais; fevereiro, mais 600; março, mais 900. O imposto só aparece em março, sobre 500 reais.",
+  "m1": "Janeiro",
+  "m2": "Fevereiro",
+  "m3": "Março",
+  "s1": "<strong>Janeiro: prejuízo de R$ 1.000.</strong> Não há imposto. A perda fica guardada.",
+  "s2": "<strong>Fevereiro: ganho de R$ 600.</strong> A perda cobre tudo. Não há imposto, e sobram R$ 400 de prejuízo.",
+  "s3": "<strong>Março: ganho de R$ 900.</strong> Os R$ 400 abatem, e o imposto é de 20% sobre R$ 500: R$ 100.",
+  "source": "Exemplo fictício de day trade, em reais, já com os custos."
+}
