@@ -1,0 +1,71 @@
+---
+title: "VWAP: pullback to the VWAP"
+lesson: "14.19"
+question: "How do you join a rising day when price returns to the VWAP?"
+description: "Complete rule for the VWAP pullback in day trading: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "vwap", "day trading"]
+synonyms: ["VWAP pullback", "VWAP bounce", "VWAP hold"]
+prerequisites: ["07.12", "14.05"]
+sourceHash: "725c52b7875a"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This day trading setup **buys the pullback to the average price of the day, once the day has shown a direction**. The VWAP is a reference for many large participants, who measure their executions against it. That explains the interest in the area. It does not guarantee that it holds.
+
+On a falling day, flip it.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-vwap-pullback" />
+
+## Context where it applies
+
+1. **At least half an hour of the session has passed.** Before that, the VWAP jumps with any trade.
+2. **The VWAP is rising**, and price has been above it almost all the time.
+3. **It is the first or second pullback** to it that day.
+
+## Entry trigger
+
+1. A candle touches the VWAP, or comes very close, and closes above it.
+2. Buy stop order one tick above its high, at 53.2, valid for the next candle.
+
+## Stop
+
+Below the low of the signal: 52.0, with a risk of 1.2.
+
+## Target
+
+Before the high of the day: 55.0. That is 1.8 of gain, or 1.5R. At the end of the session, the position is closed anyway.
+
+## When not to trade
+
+- The VWAP is flat, and price has crossed it more than three times.
+- Less than an hour is left before the close. There is no time for the target.
+- It is the third or fourth pullback.
+- News comes out in the next few minutes.
+
+## What about yesterday's VWAP?
+
+The VWAP starts over every day. Yesterday's value is a different indicator. If you want to start from an event, use the anchored VWAP (lesson 07.13) and test it as a separate setup.
+
+## How to test it
+
+1. Note the time of each signal and separate morning from afternoon.
+2. Number the pullbacks of the day. Compare the first with the others.
+3. Use real day trading costs: they weigh more on short targets (lesson 10.07).
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Buying on any touch of the VWAP, all day long. On a sideways day, that produces one small loss after another.
+</Mistake>
+
+<Exercise>
+It is twenty minutes after the open, and price has already returned to the VWAP and closed above it. Does the rule accept it?
+
+<Fragment slot="answer">
+No. After twenty minutes, the VWAP is still calculated from few trades, and the day has not shown a direction. The first context item is missing.
+</Fragment>
+</Exercise>

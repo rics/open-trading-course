@@ -1,0 +1,22 @@
+{
+  "title": "A rising VWAP and a flat one",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "A rising day, with price above the VWAP. It returns to it and closes at 53, above it. Buy at 53.2, stop at 52.0 and target at 55.0, which is reached.",
+  "alt.bad": "A rising day, with price above the VWAP. It returns to it and closes at 53, above it. Buy at 53.2. Price turns back and hits the stop at 52.0.",
+  "alt.skip": "A sideways day. Price crosses the VWAP several times, and a touch that closes above it leads nowhere.",
+  "entry": "buy 53.2",
+  "stop": "stop 52.0",
+  "target": "target 55.0",
+  "vwap": "VWAP of the day",
+  "s1": "<strong>Context.</strong> It is a rising day: the VWAP goes up, and price has been above it since the open.",
+  "s2": "<strong>Signal.</strong> Price returns to the VWAP and closes above it.",
+  "s3": "<strong>Trigger.</strong> The next candle passes the high of the signal.",
+  "s4": "<strong>Stop below the signal candle, target before the high of the day.</strong> Risk of 1.2 and gain of 1.8, or 1.5R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.5R, minus costs.",
+  "b5": "<strong>Price breaks the VWAP and hits the stop. The day has changed.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>A day without direction.</strong> The VWAP is flat, and price goes from one side to the other.",
+  "k2": "<strong>The same touch of the VWAP.</strong> Here, it happens every few candles.",
+  "k3": "<strong>Price crosses again.</strong> The VWAP of a sideways day is the middle of the range."
+}

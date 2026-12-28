@@ -1,0 +1,22 @@
+{
+  "title": "VWAP que sobe e VWAP plana",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Dia de alta, com o preço acima da VWAP. Ele volta até ela e fecha em 53, acima. Compra a 53,2, stop em 52,0 e alvo em 55,0, atingido.",
+  "alt.bad": "Dia de alta, com o preço acima da VWAP. Ele volta até ela e fecha em 53, acima. Compra a 53,2. O preço volta e aciona o stop em 52,0.",
+  "alt.skip": "Dia lateral. O preço cruza a VWAP várias vezes, e um toque com fechamento acima não leva a nada.",
+  "entry": "compra 53,2",
+  "stop": "stop 52,0",
+  "target": "alvo 55,0",
+  "vwap": "VWAP do dia",
+  "s1": "<strong>Contexto.</strong> O dia é de alta: a VWAP sobe, e o preço ficou acima dela desde a abertura.",
+  "s2": "<strong>Sinal.</strong> O preço volta até a VWAP e fecha acima dela.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da máxima do sinal.",
+  "s4": "<strong>Stop abaixo do candle de sinal, alvo antes da máxima do dia.</strong> Risco de 1,2 e ganho de 1,8, ou 1,5R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,5R, menos os custos.",
+  "b5": "<strong>O preço perde a VWAP e aciona o stop. O dia mudou.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>Dia sem direção.</strong> A VWAP está plana, e o preço passa de um lado para o outro.",
+  "k2": "<strong>O mesmo toque na VWAP.</strong> Aqui, ele acontece a cada poucos candles.",
+  "k3": "<strong>O preço cruza de novo.</strong> A VWAP de um dia lateral é o meio do range."
+}
