@@ -1,0 +1,11 @@
+{
+  "title": "Uma liquidação empurra a outra",
+  "alt.main": "O preço cai um pouco, atinge uma faixa de liquidações, acelera, atinge outra e despenca antes de voltar em parte.",
+  "z25": "liquidação de quem usa 25x",
+  "z15": "liquidação de quem usa 12x",
+  "end": "todos foram embora",
+  "s1": "<strong>O preço cai 2%, como em qualquer dia.</strong> Logo abaixo está a zona em que as posições mais alavancadas são fechadas.",
+  "s2": "<strong>Ao tocar nela, a exchange vende à força.</strong> Essas vendas derrubam o preço até a próxima zona.",
+  "s3": "<strong>Em três candles, a queda chega a 14%.</strong> Não houve notícia nova. Foram ordens automáticas.",
+  "s4": "<strong>O preço volta metade do caminho.</strong> Quem foi liquidado já não está na operação."
+}

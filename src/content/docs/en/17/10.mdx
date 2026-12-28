@@ -1,0 +1,60 @@
+---
+title: "Liquidation in leveraged crypto"
+lesson: "17.10"
+question: "What does it mean to be liquidated in crypto?"
+description: "The exchange closes your position by force because the margin ran out. See how far away that is at each level of leverage."
+level: essential
+minutes: 5
+tags: ["crypto", "leverage", "risk"]
+synonyms: ["liquidation", "margin call", "crypto leverage"]
+prerequisites: ["17.08", "01.17"]
+reviewed: 2026-12-28
+sourceHash: "72d8db9f3d09"
+---
+
+import { CalcLab, LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**It is when the exchange closes your position on its own, because the margin no longer covers the loss.** You lose the whole margin, and sometimes pay a fee for it too.
+
+<CalcLab kind="liquidation" />
+
+## The mental math
+
+Divide 100 by the leverage. With 10 times, a fall of about 10% wipes you out. With 50, about 2%. With 100, less than 1%. Bitcoin often moves more than that on an ordinary day.
+
+## Why falls turn into avalanches
+
+<LessonChart scene="liquidation-cascade" />
+
+On 10 and 11 October 2025, more than **19 billion dollars** in positions were closed by force, from 1.6 million accounts. Bitcoin fell 14.5%. Some coins lost more than 40% in minutes and came back soon after.
+
+## Does a stop help?
+
+It does, if it is well **before** the liquidation and if you chose the size from the risk. In an avalanche, it may fill far away. The only protection that does not depend on the book is a small position.
+
+## If you use it anyway
+
+1. Real leverage of up to 2 or 3 times the balance you set aside.
+2. **Isolated** margin.
+3. A stop at less than a third of the distance to liquidation.
+4. Never add margin to "save" the position. It is averaging down in a hurry (lesson 11.08).
+
+Check first whether these contracts can be offered where you live.
+
+<Mistake>
+Using 50 times "with only $100". You are not risking little: you risk 100% of what you put in, with a high chance, and you repeat it.
+</Mistake>
+
+<Exercise>
+You are long with 20 times, at 50,000, with a 0.5% maintenance margin. At what price are you liquidated? If the stop is at 48,800, does it come first?
+
+<Fragment slot="answer">
+100 ÷ 20 − 0.5 = 4.5%, or 47,750. The stop, at 2.4%, comes first, but an ordinary day already goes past it.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [October 10 crypto crash explained](https://www.coingecko.com/learn/october-10-crypto-crash-explained) (CoinGecko).
+</Sources>

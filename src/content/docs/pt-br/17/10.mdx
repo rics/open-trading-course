@@ -1,0 +1,59 @@
+---
+title: "Liquidação em cripto alavancada"
+lesson: "17.10"
+question: "O que é ser liquidado em cripto?"
+description: "É a exchange fechar a sua posição à força porque a garantia acabou. Veja a que distância isso acontece em cada alavancagem."
+level: essential
+minutes: 5
+tags: ["cripto", "alavancagem", "risco"]
+synonyms: ["liquidação", "liquidation", "margin call", "alavancagem cripto"]
+prerequisites: ["17.08", "01.17"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**É quando a exchange fecha a sua posição sozinha, porque a garantia não cobre mais a perda.** Você perde a garantia inteira, e às vezes ainda paga uma taxa por isso.
+
+<CalcLab kind="liquidation" />
+
+## A conta de cabeça
+
+Divida 100 pela alavancagem. Com 10 vezes, uma queda de cerca de 10% zera você. Com 50, cerca de 2%. Com 100, menos de 1%. O bitcoin costuma andar mais do que isso em um dia comum.
+
+## Por que as quedas viram avalanche
+
+<LessonChart scene="liquidation-cascade" />
+
+Em 10 e 11 de outubro de 2025, mais de **19 bilhões de dólares** em posições foram fechados à força, de 1,6 milhão de contas. O bitcoin caiu 14,5%. Algumas moedas perderam mais de 40% em minutos e voltaram logo depois.
+
+## O stop ajuda?
+
+Ajuda, se ele estiver bem **antes** da liquidação e se você tiver escolhido o tamanho pelo risco. Em uma avalanche, ele pode executar longe. A única proteção que não depende do livro é uma posição pequena.
+
+## Se for usar mesmo assim
+
+1. Alavancagem real de até 2 ou 3 vezes o saldo que você separou.
+2. Margem **isolada**.
+3. Stop a menos de um terço da distância até a liquidação.
+4. Nunca colocar mais garantia para "salvar" a posição. É preço médio com pressa (aula 11.08).
+
+Lembre que, no Brasil, a oferta desses contratos depende da CVM (aula 17.03).
+
+<Mistake>
+Usar 50 vezes "com só R$ 100". Você não arrisca pouco: arrisca 100% do que pôs, com chance alta, e repete.
+</Mistake>
+
+<Exercise>
+Você está comprado com 20 vezes, a 50.000, com margem de manutenção de 0,5%. A que preço é liquidado? Se o stop está a 48.800, ele vem antes?
+
+<Fragment slot="answer">
+100 ÷ 20 − 0,5 = 4,5%, ou 47.750. O stop, a 2,4%, vem antes, mas um dia comum já passa por ele.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [October 10 crypto crash explained](https://www.coingecko.com/learn/october-10-crypto-crash-explained) (CoinGecko, em inglês).
+</Sources>
