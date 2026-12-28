@@ -1,0 +1,46 @@
+---
+title: "V de reversão"
+lesson: "08.18"
+question: "Dá para operar uma reversão em V?"
+description: "É difícil: não há base, nível nem segundo teste. O V só fica claro depois de recuperar boa parte da queda."
+level: essential
+minutes: 3
+tags: ["padrões", "reversão"]
+synonyms: ["V reversal", "V bottom", "spike reversal", "dead cat bounce"]
+prerequisites: ["08.04"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O V é uma queda rápida seguida de uma recuperação igualmente rápida, sem parada no fundo.** Na hora, ele é idêntico a um repique comum. Por isso é o padrão que mais atrai e mais machuca.
+
+## Iguais até quase a metade
+
+<LessonChart scene="v-reversal" />
+
+## Por que é difícil
+
+- **Não há linha de confirmação.** Falta um topo no meio para romper.
+- **O stop fica longe.** O fundo já está distante quando dá para suspeitar.
+- **O risco do outro lado é grande.** Quedas rápidas têm volatilidade alta.
+
+## Duas formas mais seguras
+
+1. Esperar **passar da metade da queda** e entrar no primeiro recuo que segure ali.
+2. Deixar passar. Haverá outros movimentos com estrutura.
+
+## De onde vêm
+
+Em geral, de uma notícia desmentida, de um excesso de ordens forçadas ou de uma fuga que acabou. Nada disso aparece no gráfico antes. O repique que falha tem até apelido em inglês: *dead cat bounce*.
+
+<Mistake>
+Comprar durante a queda porque "caiu demais". Não existe demais. Existe o ponto em que o preço para, e ele ainda não aconteceu.
+</Mistake>
+
+<Exercise>
+Uma queda de 80 a 60. O preço está em 68. Já passou da metade?
+
+<Fragment slot="answer">
+Não. A metade é 70. Recuperou 40%, o que um repique comum também faz.
+</Fragment>
+</Exercise>

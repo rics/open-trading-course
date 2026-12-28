@@ -1,0 +1,12 @@
+{
+  "title": "V reversal",
+  "tab.ok": "A real V",
+  "tab.fail": "Only a bounce",
+  "alt.ok": "A quick fall to 50 and a quick recovery to 60.5.",
+  "alt.fail": "A quick fall to 50, a bounce to 54.4 and another fall to 46.4.",
+  "s1": "<strong>A quick fall, without a pause.</strong> The candle at the low only looks special afterwards.",
+  "s2": "<strong>It recovered almost half.</strong> At this point, both charts are identical.",
+  "half": "half of the fall",
+  "e.ok": "<strong>It passed the middle and returned to the start.</strong>",
+  "e.fail": "<strong>It stopped before the middle and made a new low.</strong>"
+}
