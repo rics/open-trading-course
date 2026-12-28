@@ -1,0 +1,58 @@
+---
+title: "Full index (IND) and full dollar (DOL): when they make sense"
+lesson: "18.04"
+question: "When should you use the full contract instead of the mini?"
+description: "When your size is already dozens of minis and the cost per contract matters. For almost every reader of this course, not now."
+level: essential
+minutes: 4
+tags: ["futures", "Brazil"]
+synonyms: ["IND", "DOL", "full index", "full dollar"]
+prerequisites: ["18.02", "18.03"]
+reviewed: 2026-12-28
+sourceHash: "c2b3927ce410"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**When you already trade dozens of minis with proven results.** Before that, the full contract only takes away your chance to adjust size.
+
+<LessonChart scene="contract-values" />
+
+## The difference
+
+| | Mini | Full |
+| --- | --- | --- |
+| Index | WIN: R$0.20 per point | IND: R$1.00 per point |
+| Dollar | WDO: US$10,000 | DOL: US$50,000 |
+| Minimum lot in the book | 1 contract | 5 contracts |
+| Who uses it most | Individuals and robots | Banks, funds and companies |
+
+With a minimum lot of 5, the smallest DOL position represents more than **R$1.4 million**. A 1% move is R$14,000.
+
+## What the mini gives you
+
+With 5 minis, you can close 2 and keep 3. You can trade half on a bad day. With a minimum lot of the full contract, it is all or nothing.
+
+## Why look at the full contract, then?
+
+Many people follow the **DOL** and **IND** books to see large orders, even when trading the mini. Prices move together, because robots buy one and sell the other in the same instant if they drift apart. The flow in the full contract can give context. It does not put you ahead of the price: others saw it first.
+
+<Mistake>
+Moving to the full contract to "look professional". Being professional is having the size your risk allows.
+</Mistake>
+
+<Exercise>
+Your account allows 7 WIN in a trade. What is the equivalent in IND?
+
+<Fragment slot="answer">
+1.4 contracts, which does not exist, and the minimum lot is larger. Stay with the 7 minis.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Ibovespa futures and mini index](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3, in Portuguese).
+- [Mini dollar futures](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3, in Portuguese).
+- [Close of 23 December 2026](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/) (InfoMoney, in Portuguese).
+</Sources>
