@@ -1,0 +1,77 @@
+---
+title: "Gap: continuação (gap and go)"
+lesson: "14.23"
+question: "Como entrar em um gap que continua andando?"
+description: "Regra completa do gap and go: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "day trade", "gap"]
+synonyms: ["gap and go", "gap de continuação", "gap com notícia"]
+prerequisites: ["08.19", "14.10", "14.22"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **compra a primeira pausa de um gap que tem motivo para continuar**. É o contrário da aula anterior, e o que separa os dois é a notícia e o comportamento logo depois da abertura.
+
+No gap de baixa, inverta.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-gap-and-go" />
+
+## Contexto em que vale
+
+1. **Um motivo novo**: resultado, contrato, decisão que muda o valor da empresa.
+2. **Volume muito acima do normal** já nos primeiros minutos.
+3. **O preço não devolve o gap.** A pausa acontece na metade de cima do movimento do dia.
+
+## Gatilho de entrada
+
+1. Uma pausa de 3 a 8 candles, com candles menores do que o primeiro.
+2. Um candle fecha acima da pausa.
+3. Ordem stop de compra um tick acima da máxima dele, em 55,9.
+
+## Stop
+
+Abaixo da pausa: 54,6, com risco de 1,3. Conte com slippage. Nesses minutos, o spread abre e o preço pula.
+
+## Alvo
+
+2R, em 58,5. Outra opção é vender metade ali e levar o resto com trailing até o fim do pregão.
+
+## Quando não operar
+
+- Não há notícia, e o volume é comum. Olhe a aula 14.22.
+- O preço já devolveu mais da metade do gap.
+- O papel tem poucos negócios. A execução pode ficar muito longe da ordem.
+- A primeira pausa já passou, e você está correndo atrás.
+
+## Gap fill ou gap and go?
+
+| | Fecha (14.22) | Continua (esta aula) |
+| --- | --- | --- |
+| Notícia | Não | Sim |
+| Volume na abertura | Comum | Muito alto |
+| Depois da abertura | Perde a mínima | Segura perto da máxima |
+
+Se os sinais se misturam, fique de fora.
+
+## Como testar
+
+1. Defina "volume alto" com um número, como 3 vezes a média do mesmo horário.
+2. Inclua os papéis que abriram com gap e fracassaram. Listas de "maiores altas do dia" já escondem esses casos.
+3. Some um slippage maior do que o normal.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Comprar na abertura por medo de perder o movimento. O primeiro candle ainda não mostrou nada, e o stop não tem onde ficar.
+</Mistake>
+
+<Exercise>
+Você quer testar este setup e baixa a lista das ações que mais subiram em cada dia do ano. Qual é o problema?
+
+<Fragment slot="answer">
+A lista só tem as que terminaram em alta. Os gaps que falharam não estão nela. É viés de antecipação: no horário da entrada, ninguém sabia quais estariam na lista (aula 13.09).
+</Fragment>
+</Exercise>

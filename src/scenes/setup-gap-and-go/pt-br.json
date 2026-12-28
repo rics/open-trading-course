@@ -1,0 +1,23 @@
+{
+  "title": "Gap que continua e gap que devolve",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Fechamento de ontem em 51 e abertura em 54,5. O preço faz uma pausa perto da máxima e rompe para cima. Compra a 55,9, stop em 54,6 e alvo em 58,5, atingido.",
+  "alt.bad": "Fechamento de ontem em 51 e abertura em 54,5. O preço faz uma pausa perto da máxima e rompe para cima. Compra a 55,9. O preço volta e aciona o stop em 54,6.",
+  "alt.skip": "O preço abre com o mesmo gap e cai desde o começo, sem pausa perto da máxima.",
+  "entry": "compra 55,9",
+  "stop": "stop 54,6",
+  "target": "alvo 58,5",
+  "yc": "fechamento de ontem",
+  "pause": "pausa",
+  "s1": "<strong>Contexto.</strong> Gap com notícia. Depois do primeiro impulso, o preço faz uma pausa curta perto da máxima.",
+  "s2": "<strong>Sinal.</strong> Um candle fecha acima da pausa.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da máxima do sinal.",
+  "s4": "<strong>Stop abaixo da pausa, alvo em 2R.</strong> Risco de 1,3 e ganho de 2,6, ou 2R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +2R, menos os custos.",
+  "b5": "<strong>O preço perde a pausa e aciona o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>O mesmo gap.</strong> O primeiro candle deixa um pavio para cima.",
+  "k2": "<strong>O preço perde a mínima da abertura.</strong> Não houve pausa perto da máxima. Quem comprou cedo já está no prejuízo.",
+  "k3": "<strong>O gap é devolvido inteiro.</strong> A regra não deu entrada."
+}

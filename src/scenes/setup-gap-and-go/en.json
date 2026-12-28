@@ -1,0 +1,23 @@
+{
+  "title": "A gap that continues and a gap that gives back",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "Yesterday's close at 51 and an open at 54.5. Price pauses near the high and breaks upward. Buy at 55.9, stop at 54.6 and target at 58.5, which is reached.",
+  "alt.bad": "Yesterday's close at 51 and an open at 54.5. Price pauses near the high and breaks upward. Buy at 55.9. Price turns back and hits the stop at 54.6.",
+  "alt.skip": "Price opens with the same gap and falls from the start, with no pause near the high.",
+  "entry": "buy 55.9",
+  "stop": "stop 54.6",
+  "target": "target 58.5",
+  "yc": "yesterday's close",
+  "pause": "pause",
+  "s1": "<strong>Context.</strong> A gap with news. After the first push, price makes a short pause near the high.",
+  "s2": "<strong>Signal.</strong> A candle closes above the pause.",
+  "s3": "<strong>Trigger.</strong> The next candle passes the high of the signal.",
+  "s4": "<strong>Stop below the pause, target at 2R.</strong> Risk of 1.3 and gain of 2.6, or 2R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +2R, minus costs.",
+  "b5": "<strong>Price breaks the pause and hits the stop.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>The same gap.</strong> The first candle leaves an upper wick.",
+  "k2": "<strong>Price breaks the low of the open.</strong> There was no pause near the high. Whoever bought early is already losing.",
+  "k3": "<strong>The whole gap is given back.</strong> The rule gave no entry."
+}

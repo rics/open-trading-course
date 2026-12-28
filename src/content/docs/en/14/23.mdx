@@ -1,0 +1,78 @@
+---
+title: "Gap: continuation (gap and go)"
+lesson: "14.23"
+question: "How do you enter a gap that keeps going?"
+description: "Complete rule for the gap and go: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "day trading", "gap"]
+synonyms: ["gap and go", "continuation gap", "news gap"]
+prerequisites: ["08.19", "14.10", "14.22"]
+sourceHash: "6e1528347725"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **buys the first pause of a gap that has a reason to continue**. It is the opposite of the previous lesson, and what separates the two is the news and the behavior right after the open.
+
+For a down gap, flip it.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-gap-and-go" />
+
+## Context where it applies
+
+1. **A new reason**: earnings, a contract, a decision that changes the value of the company.
+2. **Volume far above normal** in the very first minutes.
+3. **Price does not give the gap back.** The pause happens in the upper half of the move of the day.
+
+## Entry trigger
+
+1. A pause of 3 to 8 candles, smaller than the first one.
+2. A candle closes above the pause.
+3. Buy stop order one tick above its high, at 55.9.
+
+## Stop
+
+Below the pause: 54.6, with a risk of 1.3. Expect slippage. In those minutes, the spread widens and price jumps.
+
+## Target
+
+2R, at 58.5. Another option is to sell half there and carry the rest with a trailing stop until the end of the session.
+
+## When not to trade
+
+- There is no news, and volume is ordinary. See lesson 14.22.
+- Price has already given back more than half of the gap.
+- The stock trades little. The fill can be very far from the order.
+- The first pause has passed, and you are chasing.
+
+## Gap fill or gap and go?
+
+| | Fills (14.22) | Continues (this lesson) |
+| --- | --- | --- |
+| News | No | Yes |
+| Volume at the open | Ordinary | Very high |
+| After the open | Breaks the low | Holds near the high |
+
+If the signs are mixed, stay out.
+
+## How to test it
+
+1. Define "high volume" with a number, such as 3 times the average for that time of day.
+2. Include the stocks that gapped up and failed. Lists of "top gainers of the day" already hide those cases.
+3. Add more slippage than usual.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Buying at the open for fear of missing the move. The first candle has not shown anything yet, and the stop has nowhere to go.
+</Mistake>
+
+<Exercise>
+You want to test this setup and download the list of stocks that rose the most on each day of the year. What is the problem?
+
+<Fragment slot="answer">
+The list only has those that ended higher. The gaps that failed are not in it. It is look-ahead bias: at the time of the entry, nobody knew which ones would be on the list (lesson 13.09).
+</Fragment>
+</Exercise>
