@@ -1,0 +1,70 @@
+---
+title: "Bollinger: volatility breakout (squeeze)"
+lesson: "14.17"
+question: "How do you trade the exit from a period of very low volatility?"
+description: "Complete rule for the Bollinger squeeze: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "bollinger", "volatility"]
+synonyms: ["Bollinger squeeze", "volatility contraction", "squeeze breakout"]
+prerequisites: ["07.14", "14.02", "14.16"]
+sourceHash: "019b13113c72"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **waits for the bands to become very narrow and enters when price leaves the squeeze**. The idea, from John Bollinger, is that calm and agitated periods alternate. It says a larger move may come. It does not say which way.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-squeeze" />
+
+## Context where it applies
+
+1. **Band width at its lowest in the last 100 candles**, or close to it. In the example, it falls from 10% to less than 2%.
+2. **A squeeze of at least ten candles.**
+3. **With the trend of the larger chart**, when there is one.
+
+## Entry trigger
+
+1. A candle closes outside one of the bands.
+2. Stop order one tick beyond its extreme. For the buy, 52.5.
+3. The width must increase on that candle. If it is still falling, it does not count.
+
+## Stop
+
+On the other side of the squeeze: 50.8, with a risk of 1.7. Since price stood still, this distance is usually small compared with the expected move.
+
+## Target
+
+2R, at 55.9. The height of the squeeze is too small to serve as a projection. A partial exit at 2R with a trailing stop on the rest also fits this setup (lesson 06.30).
+
+## When not to trade
+
+- The bands are already wide when price breaks out.
+- News is about to come out. The squeeze is often the wait for it, and the exit comes with a jump.
+- The asset barely trades. Bands that are narrow for lack of liquidity are not a squeeze.
+- The first exit has already failed, and the bands have opened.
+
+## Beware of the first false exit
+
+Bollinger warns that many squeezes begin with a move the wrong way, which he calls a *head fake*. Waiting for the close and placing the order on the next candle avoids some of them, not all.
+
+## How to test it
+
+1. Define the squeeze with a number, such as a width among the lowest 5% of the last 100 candles.
+2. Record both directions and that of the larger chart.
+3. Record how many times the first exit was false.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Choosing a side during the squeeze because price "looks like" it will rise. Entering before the exit means paying to wait without knowing the direction.
+</Mistake>
+
+<Exercise>
+Band width is the lowest in 100 candles, and an interest rate decision comes out in ten minutes. Price breaks upward now. Do you enter?
+
+<Fragment slot="answer">
+No. The news item rejects it. The jump can go either way and pass through the stop.
+</Fragment>
+</Exercise>
