@@ -1,0 +1,12 @@
+{
+  "title": "Bitcoins novos por bloco",
+  "alt.main": "50 em 2009, 25 em 2012, 12,5 em 2016, 6,25 em 2020 e 3,125 em 2024.",
+  "a": "2009",
+  "b": "2012",
+  "c": "2016",
+  "d": "2020",
+  "e": "2024",
+  "source": "Kraken, histórico de halvings. Os dois últimos valores exatos são 6,25 e 3,125.",
+  "s1": "<strong>A cada 210 mil blocos, perto de quatro anos, a recompensa cai pela metade.</strong>",
+  "s2": "<strong>Desde abril de 2024, são 3,125 por bloco.</strong> O próximo corte é esperado para 2028."
+}
