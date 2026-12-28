@@ -1,0 +1,69 @@
+---
+title: "Swing: weekly breakout"
+lesson: "14.28"
+question: "How do you trade a breakout on the weekly chart?"
+description: "Complete rule for swing trading a weekly breakout: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "swing trading", "breakout"]
+synonyms: ["weekly breakout", "swing breakout"]
+prerequisites: ["10.01", "14.02", "14.27"]
+sourceHash: "edecb6a34e63"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **waits for the entire week to close above a high that has held for months**. You look at the chart on Friday evening or over the weekend and decide calmly. The trade usually lasts weeks or months.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-weekly-breakout" />
+
+## Context where it applies
+
+1. **A range of at least fifteen weeks**, with two or more touches of the top.
+2. **The company or asset trades every day.**
+3. **The market as a whole is not falling.** Most stocks follow it.
+
+## Entry trigger
+
+1. The week **closes** above the area, in the upper third of its range.
+2. Buy stop order above its high, at 29.6, valid for the following week.
+
+## Stop
+
+Below the low of the signal week: 27.5, with a risk of 2.1. As a percentage, that is about 7% of price. The stop is wide, so the position is small. The risk in money stays the same.
+
+## Target
+
+The height of the range, 4.3 points, projected from the top: 32.8. That is 3.2 of gain, or 1.5R. Since there is nothing above, many people prefer to leave with a trailing stop (lesson 14.29).
+
+## When not to trade
+
+- The week is not over yet.
+- The breakout came from a single day of news, with the rest of the week standing still.
+- The signal week moved more than two ordinary weeks.
+- The target depends on you not looking at the account for months, and you know you will look.
+
+## Few signals, a lot of waiting
+
+A stock may give one of these signals a year, or none. To have enough trades, you need to follow dozens of assets with the same rule. A list reviewed once a week does the job.
+
+## How to test it
+
+1. Run the rule on at least thirty stocks, over ten years.
+2. Compare with buying and holding the index over the same period, after taxes and costs.
+3. See how many signals appeared at the same time. They are not independent.
+4. Repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Buying on Wednesday to "lock in the price". The weekly candle only exists on Friday. Until then, you are trading a different rule.
+</Mistake>
+
+<Exercise>
+Your rule gave six signals in the same week, all in banks. Do you enter all six, with 1% risk on each?
+
+<Fragment slot="answer">
+They are almost the same trade. If banks fall, all six stops can be hit together, with a loss near 6%. Treat the group as a single position: split the risk or choose one (lesson 11.10).
+</Fragment>
+</Exercise>

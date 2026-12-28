@@ -1,0 +1,22 @@
+{
+  "title": "Semana que fecha acima e semana que volta",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Gráfico semanal com topo perto de 28,2 tocado três vezes. Uma semana fecha em 29,3. Compra a 29,6, stop em 27,5 e alvo em 32,8, atingido.",
+  "alt.bad": "Gráfico semanal com topo perto de 28,2 tocado três vezes. Uma semana fecha em 29,3. Compra a 29,6. O preço volta e aciona o stop em 27,5.",
+  "alt.skip": "A semana passa de 29 na quarta-feira, mas fecha em 27,6. O preço volta a cair.",
+  "entry": "compra 29,6",
+  "stop": "stop 27,5",
+  "target": "alvo 32,8",
+  "zone": "topo de meses",
+  "s1": "<strong>Contexto.</strong> Cada candle é uma semana. Há meses o preço para na mesma região.",
+  "s2": "<strong>Sinal.</strong> A semana fecha acima da região inteira.",
+  "s3": "<strong>Gatilho.</strong> Na semana seguinte, o preço passa da máxima do sinal.",
+  "s4": "<strong>Stop abaixo da semana de sinal, alvo pela altura do range.</strong> Risco de 2,1 e ganho de 3,2, ou 1,5R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,5R, menos os custos.",
+  "b5": "<strong>Semanas depois, o preço volta para dentro do range e aciona o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>O mesmo range de meses.</strong>",
+  "k2": "<strong>Na quarta-feira, parecia um rompimento.</strong> Na sexta, a semana fechou lá dentro, com um pavio.",
+  "k3": "<strong>O preço volta a cair.</strong> Quem esperou a sexta-feira não entrou."
+}
