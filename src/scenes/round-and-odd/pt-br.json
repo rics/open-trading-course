@@ -1,0 +1,8 @@
+{
+  "title": "A mesma ação, dois livros",
+  "alt.main": "Spread de 1 centavo no lote padrão e de 4 centavos no fracionário.",
+  "a": "lote padrão, em centavos",
+  "b": "fracionário, em centavos",
+  "s1": "<strong>No lote padrão, o spread desta ação é de 1 centavo.</strong> Há muita gente dos dois lados.",
+  "s2": "<strong>No fracionário, é de 4 centavos.</strong> É outra fila, com menos ordens. Em ações pouco negociadas, a diferença cresce."
+}
