@@ -1,0 +1,13 @@
+{
+  "title": "Duas pontas no mesmo preço",
+  "tab.bottom": "Pinça de fundo",
+  "tab.top": "Pinça de topo",
+  "alt.bottom": "Depois de uma queda, dois candles vizinhos fazem mínima em 53,0. O preço sobe em seguida.",
+  "alt.top": "Depois de uma alta, dois candles vizinhos fazem máxima em 61,0. O preço cai em seguida.",
+  "low": "mesma mínima",
+  "high": "mesma máxima",
+  "s1": "<strong>O segundo candle desce até a mesma mínima e para.</strong> O preço foi recusado duas vezes no mesmo ponto.",
+  "s2": "<strong>A virada só apareceu nos candles seguintes.</strong> Duas mínimas iguais, sozinhas, são pouca coisa.",
+  "t1": "<strong>No topo, as duas máximas coincidem.</strong>",
+  "t2": "<strong>Neste exemplo, o preço caiu.</strong> Em muitos outros, a terceira tentativa passa."
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Two tips at the same price",
+  "tab.bottom": "Tweezer bottom",
+  "tab.top": "Tweezer top",
+  "alt.bottom": "After a fall, two neighboring candles have their low at 53.0. Price rises next.",
+  "alt.top": "After a rise, two neighboring candles have their high at 61.0. Price falls next.",
+  "low": "same low",
+  "high": "same high",
+  "s1": "<strong>The second candle goes down to the same low and stops.</strong> Price was refused twice at the same point.",
+  "s2": "<strong>The turn only showed in the following candles.</strong> Two equal lows are not much on their own.",
+  "t1": "<strong>At the top, the two highs match.</strong>",
+  "t2": "<strong>In this example, price fell.</strong> In many others, the third attempt goes through."
+}
