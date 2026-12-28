@@ -1,0 +1,15 @@
+{
+  "title": "Opening and closing on the same day",
+  "alt.main": "A buy at 81.0 after the open, with a target at 84.6 hit the same day. The next day, price opens at 80.8.",
+  "open": "open",
+  "entry": "buy 81.0",
+  "stop": "stop 79.4",
+  "target": "target 84.6",
+  "close": "close",
+  "next": "next day",
+  "s1": "<strong>The session opens with large moves.</strong> Many plans start by waiting.",
+  "s2": "<strong>Price pulls back, and the buy fills at 81.0.</strong> Stop at 79.4, target at 84.6.",
+  "s3": "<strong>The target is hit in the middle of the day.</strong> That is 2.25R, before costs.",
+  "s4": "<strong>The session closes, and nothing is open.</strong> That is the rule that defines the style.",
+  "s5": "<strong>The next day, price opens 3.6 lower.</strong> Those who had closed did not feel it. They would not have gained either, had the gap been in their favor."
+}
