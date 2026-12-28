@@ -1,0 +1,37 @@
+{
+  "title": "Que gráfico combina?",
+  "ask": "Escolha para cada situação. A explicação aparece em seguida.",
+  "options": [
+    "Candles por tempo",
+    "Linha",
+    "Escala logarítmica",
+    "Atemporal, com um de tempo ao lado"
+  ],
+  "items": [
+    {
+      "q": "Swing trade, olhando uma vez por dia depois do fechamento.",
+      "answer": 0,
+      "why": "O candle diário mostra corpo, pavio e gap, e muita gente olha o mesmo gráfico."
+    },
+    {
+      "q": "Comparar o desempenho de cinco ativos no ano.",
+      "answer": 1,
+      "why": "Cinco conjuntos de candles sobrepostos não dão para ler. Cinco linhas dão."
+    },
+    {
+      "q": "Estudar 30 anos de um índice que multiplicou por dez.",
+      "answer": 2,
+      "why": "Sem ela, os primeiros anos viram uma linha reta no chão."
+    },
+    {
+      "q": "Day trade em um futuro muito líquido, com horas agitadas e horas paradas.",
+      "answer": 3,
+      "why": "Tick chart ou range bars dão um ritmo parecido a cada barra. O relógio continua importante."
+    },
+    {
+      "q": "Escolher onde colocar o stop.",
+      "answer": 0,
+      "why": "Você precisa das máximas e mínimas reais, com os pavios."
+    }
+  ]
+}

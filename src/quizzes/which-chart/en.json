@@ -1,0 +1,37 @@
+{
+  "title": "Which chart fits?",
+  "ask": "Choose for each situation. The explanation follows.",
+  "options": [
+    "Time-based candles",
+    "Line",
+    "Logarithmic scale",
+    "Non-time-based, with a time chart beside it"
+  ],
+  "items": [
+    {
+      "q": "Swing trading, looking once a day after the close.",
+      "answer": 0,
+      "why": "The daily candle shows body, wick and gap, and many people look at the same chart."
+    },
+    {
+      "q": "Comparing how five assets did over the year.",
+      "answer": 1,
+      "why": "Five overlapping sets of candles cannot be read. Five lines can."
+    },
+    {
+      "q": "Studying 30 years of an index that multiplied by ten.",
+      "answer": 2,
+      "why": "Without it, the first years become a flat line on the floor."
+    },
+    {
+      "q": "Day trading a very liquid future, with busy and quiet hours.",
+      "answer": 3,
+      "why": "A tick chart or range bars give each bar a similar pace. The clock still matters."
+    },
+    {
+      "q": "Choosing where to place the stop.",
+      "answer": 0,
+      "why": "You need the real highs and lows, with the wicks."
+    }
+  ]
+}
