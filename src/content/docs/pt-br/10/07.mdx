@@ -1,0 +1,48 @@
+---
+title: "Custo de operar em cada estilo"
+lesson: "10.07"
+question: "Que estilo sofre mais com os custos?"
+description: "Quanto menor o alvo, maior a mordida. Mude o custo e veja o acerto necessário em cada estilo."
+level: essential
+minutes: 4
+tags: ["estilos", "custos"]
+synonyms: ["trading costs by style", "custo do scalp"]
+prerequisites: ["10.06", "01.19"]
+---
+
+import { StyleCosts, Mistake, Exercise } from '@lesson';
+
+**O mesmo custo pesa muito em um alvo pequeno e quase nada em um grande.** Por isso, o scalp começa cada operação bem atrás, e o position mal percebe.
+
+## Mude o custo
+
+<StyleCosts />
+
+Suba para 0,10% e veja o scalp: seria preciso acertar mais de 80% só para empatar.
+
+## O que entra na conta
+
+- **Corretagem e taxas da bolsa.**
+- **Spread:** você compra um pouco acima e vende um pouco abaixo.
+- **Slippage:** a diferença entre o preço esperado e o executado.
+- **Imposto**, que incide sobre o ganho. No Brasil, day trade tem alíquota maior (Módulo 19).
+
+Quem opera prazos longos tem outros custos: aluguel em venda a descoberto, *swap* em forex e o gap, que não aparece na nota.
+
+## Como usar
+
+1. Some o seu custo real de ida e volta, com slippage.
+2. Divida pelo seu alvo médio.
+3. Passou de 10%? O método precisa ser muito bom, ou o alvo, maior.
+
+<Mistake>
+Escolher corretora só pela corretagem zero. O spread e a execução ruim podem custar mais do que a taxa que sumiu.
+</Mistake>
+
+<Exercise>
+Alvo de 200 pontos e custo total de 15 pontos. Que parte do alvo vai embora? E com alvo de 60?
+
+<Fragment slot="answer">
+7,5% no primeiro caso. 25% no segundo.
+</Fragment>
+</Exercise>
