@@ -1,0 +1,8 @@
+{
+  "title": "The same stock, two books",
+  "alt.main": "A spread of 1 cent for round lots and 4 cents for odd lots.",
+  "a": "round lot, in cents",
+  "b": "odd lot, in cents",
+  "s1": "<strong>In round lots, the spread of this stock is 1 cent.</strong> There are many people on both sides.",
+  "s2": "<strong>In the odd-lot market, it is 4 cents.</strong> It is another queue, with fewer orders. In thinly traded stocks, the difference grows."
+}

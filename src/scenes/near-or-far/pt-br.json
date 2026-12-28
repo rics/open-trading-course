@@ -1,0 +1,15 @@
+{
+  "title": "Dois alvos, dois finais possíveis",
+  "tab.turns": "O preço vira",
+  "tab.runs": "O preço corre",
+  "alt.turns": "O preço passa do alvo curto e volta até o stop.",
+  "alt.runs": "O preço passa do alvo curto e segue até o alvo longo.",
+  "entry": "compra 40,0",
+  "stop": "stop 38,5",
+  "near": "alvo curto 41,5",
+  "far": "alvo longo 44,5",
+  "s1": "<strong>Uma compra e dois alvos possíveis: 1R e 3R.</strong> A escolha precisa ser feita agora.",
+  "s2": "<strong>O preço chega a 41,5.</strong> Quem escolheu o alvo curto sai com +1R.",
+  "t3": "<strong>O preço vira e vai até o stop.</strong> Quem escolheu o longo viu +1R virar −1R.",
+  "r3": "<strong>O preço segue até 44,5.</strong> Quem escolheu o longo sai com +3R. O curto ficou com um terço disso."
+}

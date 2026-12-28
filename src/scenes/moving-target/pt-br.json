@@ -1,0 +1,12 @@
+{
+  "title": "O alvo que anda",
+  "alt.main": "Compra a 50,80 com alvo em 56. O preço chega ao alvo, que é trocado para 58,60, e depois volta a 50,40.",
+  "in": "compra",
+  "stop": "stop",
+  "plan": "alvo do plano",
+  "new": "alvo novo",
+  "s1": "<strong>Compra a 50,80, stop em 49,60, alvo em 56.</strong> São mais de 4R.",
+  "s2": "<strong>O preço chega ao alvo.</strong> O plano terminou aqui, com o lucro no bolso.",
+  "s3": "<strong>\"Está forte. Vai a 58,60.\"</strong> O novo alvo não vem do gráfico. Vem da vontade.",
+  "s4": "<strong>Volta tudo.</strong> Um ganho de 4R vira uma perda pequena, e uma lembrança enorme."
+}

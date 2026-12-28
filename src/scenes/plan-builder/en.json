@@ -1,0 +1,45 @@
+{
+  "title": "Build your plan on one page",
+  "ask": "Fill it in with your own rules. The gray examples are only a model.",
+  "fields": [
+    [
+      "Market and asset",
+      "one index future, front contract only"
+    ],
+    [
+      "Chart and hours",
+      "15 minutes, from 10:00 to 11:30 am"
+    ],
+    [
+      "Context",
+      "uptrend, price at a support marked beforehand"
+    ],
+    [
+      "Trigger",
+      "one tick above the high of the rejection candle"
+    ],
+    [
+      "Stop",
+      "below support and the wick, with 0.25 ATR of slack"
+    ],
+    [
+      "Target",
+      "before the last high, at least 1.5R"
+    ],
+    [
+      "Risk per trade",
+      "0.5% of the account"
+    ],
+    [
+      "When I stop",
+      "−2R in a day or 3 trades"
+    ]
+  ],
+  "heading": "My trading plan",
+  "copy": "Copy the plan",
+  "copied": "Copied",
+  "pending": "{n} fields to go. An incomplete plan leaves the decision for the wrong moment.",
+  "last": "1 field to go.",
+  "done": "<strong>The plan is complete.</strong> Copy it, date it and keep it next to the screen.",
+  "note": "The text stays only on this page and disappears when you leave. Copy it to keep it."
+}

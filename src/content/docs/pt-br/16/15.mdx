@@ -1,0 +1,58 @@
+---
+title: "Horário de verão e mudança das sessões"
+lesson: "16.15"
+question: "Por que a abertura de Nova York mudou de hora no meu relógio?"
+description: "Porque os Estados Unidos e a Europa trocam de horário em semanas diferentes. Veja as datas de 2027 e os dias em que as contas saem erradas."
+level: essential
+minutes: 4
+tags: ["forex", "horários"]
+synonyms: ["horário de verão", "daylight saving time", "DST", "fuso horário"]
+prerequisites: ["16.13"]
+reviewed: 2026-12-28
+---
+
+import { SessionLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Porque Estados Unidos e Europa adiantam o relógio, e o Brasil não.** Para quem está em Brasília, as sessões andam uma hora duas vezes por ano. E elas não andam juntas.
+
+<SessionLab season />
+
+## As datas de 2027
+
+| Mudança | Estados Unidos | Europa |
+| --- | --- | --- |
+| Adiantam o relógio | 14 de março | 28 de março |
+| Atrasam o relógio | 7 de novembro | 31 de outubro |
+
+Entre 14 e 28 de março, e entre 31 de outubro e 7 de novembro, a diferença entre as duas cidades cai de cinco para quatro horas. A sobreposição ganha uma hora.
+
+O Japão e a China não mudam o relógio. O Brasil não usa horário de verão desde 2019. A Austrália usa, no sentido contrário, porque o verão de lá é em dezembro.
+
+## O que conferir nessas semanas
+
+1. O **calendário econômico**: a notícia das 8h30 de Nova York sai às 10h30 em janeiro e às 9h30 em julho, em Brasília.
+2. O **horário da B3**, que acompanha a mudança americana.
+3. Os seus **alarmes** e robôs, se usam hora fixa.
+4. O **servidor da corretora**. O candle diário pode mudar de hora (aula 16.19).
+
+## No backtest
+
+Se a sua regra é "das 10h às 11h", em Brasília, ela pega momentos diferentes no verão e no inverno. Escreva a regra no horário do mercado: "primeira hora de Nova York".
+
+<Mistake>
+Perder a notícia do mês porque ela saiu uma hora antes. Acontece com muita gente na segunda metade de março.
+</Mistake>
+
+<Exercise>
+Em 17 de março de 2027, a que horas, em Brasília, abre o horário comercial de Nova York? E o de Londres?
+
+<Fragment slot="answer">
+Nova York já adiantou o relógio: 8h de lá são 9h em Brasília. Londres ainda não: 8h de lá são 5h aqui.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Daylight Saving Time Around the World 2027](https://timeanddate.com/time/dst/2027.html) (timeanddate.com, em inglês).
+</Sources>

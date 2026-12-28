@@ -1,0 +1,60 @@
+---
+title: "Opening and closing auctions"
+lesson: "01.21"
+question: "What happens in the opening and closing auctions?"
+description: "Orders pile up, and a single price comes out for everyone. Understand how it is chosen and which order to use."
+level: essential
+minutes: 4
+tags: ["market", "orders"]
+synonyms: ["opening auction", "closing auction", "indicative price", "leilão"]
+prerequisites: ["01.02", "01.20"]
+reviewed: 2026-12-28
+sourceHash: "10635011fa17"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**In an auction, orders gather for a few minutes and, at the end, they all fill at the same time and at the same price.** It exists so the day starts and ends at a fair price, and not at that of the first order to arrive.
+
+## How the price is chosen
+
+<LessonChart scene="auction-price" />
+
+The value shown during the auction is called the **indicative price**. It is not a trade yet: it is a preview, which changes until the last second.
+
+## The moments
+
+- **Open:** sets the first price, after a night of news. This is where gaps are born.
+- **Close:** sets the official closing price, used in indexes, funds and daily charts.
+- **During the day:** the exchange may send an asset to auction when it moves too much or a very large order shows up.
+
+## Rules that surprise people
+
+Details vary by exchange. On Brazil's B3, for example, at the date of this lesson:
+
+- **Market-on-auction** orders have priority over limit orders.
+- Near the end, a change in the indicative price can **extend** the auction. After a few extensions, it ends at a random moment.
+- After an initial phase, orders taking part in the price **cannot be freely cancelled**.
+
+## If you are starting out
+
+Let the auctions go by. If you need to take part, use a **limit** order with the worst price you accept. Your stop may fill at the auction price, far from the trigger.
+
+<Mistake>
+Reading the indicative price ten minutes before the open as if it were the opening price. Large orders enter and change in the last seconds, and the final value can be quite different.
+</Mistake>
+
+<Exercise>
+In the lesson's chart, you sent a limit order to buy at 30.10. At what price does it fill? And a buy at 29.90?
+
+<Fragment slot="answer">
+The one at 30.10 fills at 30.00, the auction's single price. The one at 29.90 does not fill, because it was below it. It moves on to the book when trading starts.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on December 28, 2026:
+
+- [Rules for the pre-open, pre-close and fixing](https://www.b3.com.br/data/files/65/22/B2/BD/62CD9810746C7D98AC094EA8/202308%20-%20Regras%20de%20Pre-Abertura_%20Pre-fechamento_%20Fixing.pdf) (B3, in Portuguese).
+- [Trading hours for stocks](https://www.b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/horario-de-negociacao/acoes/) (B3, in Portuguese).
+</Sources>

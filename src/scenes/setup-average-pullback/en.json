@@ -1,0 +1,22 @@
+{
+  "title": "A pullback to the average, in a trend and in a range",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "An uptrend above the 10-period average. Price touches the average and closes at 50.3, above it. Buy at 50.5, stop at 49.1 and target at 53.3, which is reached.",
+  "alt.bad": "An uptrend above the 10-period average. Price touches the average and closes at 50.3, above it. Buy at 50.5. Price turns back and hits the stop at 49.1.",
+  "alt.skip": "Sideways price crosses a nearly flat 10-period average. A touch that closes above it leads nowhere.",
+  "entry": "buy 50.5",
+  "stop": "stop 49.1",
+  "target": "target 53.3",
+  "avg": "10-period average",
+  "s1": "<strong>Context.</strong> The 10-period average is rising, and price spends most of its time above it.",
+  "s2": "<strong>Signal.</strong> The correction reaches the average. The candle pierces it and closes above.",
+  "s3": "<strong>Trigger.</strong> The next candle passes the high of the signal.",
+  "s4": "<strong>Stop below the signal candle, target at 2R.</strong> Risk of 1.4 and gain of 2.8, or 2R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +2R, minus costs.",
+  "b5": "<strong>The correction was deeper than it looked, and the stop is hit.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>A sideways market.</strong> The average is nearly flat, and price crosses it all the time.",
+  "k2": "<strong>The same signal shows up:</strong> a touch of the average and a close above it.",
+  "k3": "<strong>Price crosses again.</strong> In a range, the average runs through the middle. Touching it means nothing."
+}

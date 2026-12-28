@@ -1,0 +1,15 @@
+{
+  "title": "Rectangle",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "A band between 51.6 and 56.4, an upward exit and a rise to 61.4.",
+  "alt.fail": "The same band, with a false exit and a fall to 50.6.",
+  "s1": "<strong>Highs at the same height, lows at the same height.</strong> A balance with visible edges.",
+  "s2": "<strong>It closed above the ceiling.</strong> The stop can go inside the band, near the middle.",
+  "line": "ceiling",
+  "stop": "stop",
+  "target": "projection",
+  "box": "band",
+  "e.ok": "<strong>It tested the ceiling from above and moved the height of the band.</strong>",
+  "e.fail": "<strong>It came back, crossed the whole band and left downward.</strong>"
+}

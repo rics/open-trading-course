@@ -1,0 +1,20 @@
+{
+  "title": "Tick what happened in the last four weeks",
+  "ask": "Only you can see this. Nothing is stored or sent.",
+  "items": [
+    "I thought about trades almost all the time, even when I did not want to",
+    "I needed larger and larger amounts to feel the same",
+    "I tried to stop or cut down and could not",
+    "I got irritable or restless when I could not trade",
+    "I traded to escape a problem or a low mood",
+    "I came back soon after a loss to win the money back",
+    "I lied about or hid how much I traded or lost",
+    "I used borrowed money, bill money or someone else's money",
+    "I neglected work, study, sleep or people I care about"
+  ],
+  "none": "If none of this happened, good. Come back to this list from time to time, especially after a bad phase.",
+  "few": "<strong>A break is worth it.</strong> Spend a week without trading and talk to someone you trust. If the break is hard to keep, that already tells you something important.",
+  "many": "<strong>It is worth seeking help now, and stop trading in the meantime.</strong> This is not weakness or a lack of discipline, and free support exists.",
+  "link": "See where to seek help",
+  "note": "This list does not make a diagnosis. It is inspired by the signs used for gambling problems."
+}

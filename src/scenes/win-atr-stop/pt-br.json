@@ -1,0 +1,12 @@
+{
+  "title": "Stop dentro e fora do ruído",
+  "alt.main": "Um stop de 250 pontos é atingido por uma oscilação comum; um de 850 pontos fica fora dela, e o preço sobe.",
+  "atr": "candle médio: 500 pontos",
+  "entry": "entrada",
+  "tight": "stop de 250",
+  "wide": "stop de 850",
+  "s1": "<strong>Neste gráfico, um candle comum anda perto de 500 pontos.</strong> Esse é o ATR.",
+  "s2": "<strong>Você compra, com stop de 250 pontos.</strong> É metade de um candle comum.",
+  "s3": "<strong>Uma oscilação normal leva o stop.</strong> A ideia não estava errada. O stop estava.",
+  "s4": "<strong>Com 1,7 ATR, a operação aguenta.</strong> Mas cada contrato arrisca três vezes mais, então são menos contratos."
+}

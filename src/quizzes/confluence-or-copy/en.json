@@ -1,0 +1,30 @@
+{
+  "title": "New factor or a repeat?",
+  "ask": "You already have an uptrend and a support. Does each item below add information?",
+  "options": [
+    "Adds",
+    "Repeats"
+  ],
+  "items": [
+    {
+      "q": "The daily chart is also rising.",
+      "answer": 0,
+      "why": "It is another scale, and it answers a question the smaller chart cannot."
+    },
+    {
+      "q": "A second line, drawn at the same support.",
+      "answer": 1,
+      "why": "It is the same level, marked again."
+    },
+    {
+      "q": "Volume fell during the pullback.",
+      "answer": 0,
+      "why": "Volume is information that is not in the prices."
+    },
+    {
+      "q": "Three oscillators show \"oversold\" at the same time.",
+      "answer": 1,
+      "why": "All three do similar math with the same prices. They count as one."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "The currency moves before the rates",
+  "alt.main": "The currency starts rising three months before the first rate hike and falls after the last.",
+  "x": "months",
+  "r": "interest rate, in %",
+  "c": "currency (own scale)",
+  "s1": "<strong>The central bank stands still, starts raising rates and stops at 4%.</strong>",
+  "s2": "<strong>The currency rises months before the first hike.</strong> The market was already expecting it.",
+  "s3": "<strong>At the last hike, the currency falls.</strong> There was nothing left to expect."
+}

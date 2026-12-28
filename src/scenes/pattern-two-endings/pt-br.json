@@ -1,0 +1,14 @@
+{
+  "title": "O mesmo desenho, dois finais",
+  "tab.works": "Funciona",
+  "tab.fails": "Falha",
+  "alt.works": "Topo duplo, perda da linha e queda até 40,2.",
+  "alt.fails": "O mesmo topo duplo e a mesma perda da linha, mas o preço volta e sobe até 50,2.",
+  "t1": "topo 1",
+  "t2": "topo 2",
+  "neck": "linha do padrão 44,2",
+  "s1": "<strong>Dois topos quase iguais e um fundo entre eles.</strong> O nome do desenho é topo duplo.",
+  "s2": "<strong>O preço fecha abaixo da linha de 44,2.</strong> Pela definição do livro, o padrão está completo.",
+  "w3": "<strong>Desta vez, a queda continuou até 40,2.</strong> É o exemplo que aparece nos livros.",
+  "f3": "<strong>Desta vez, o preço voltou e subiu até 50,2.</strong> Este aparece menos, e acontece muito."
+}

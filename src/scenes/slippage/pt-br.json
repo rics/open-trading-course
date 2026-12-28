@@ -1,0 +1,14 @@
+{
+  "bidHead": "querem comprar",
+  "askHead": "querem vender",
+  "title": "Um stop de 400 unidades em 10,00",
+  "alt.main": "Um stop de venda em 10,00 dispara. Há 100 unidades a 10,00, 100 a 9,99 e 200 a 9,97. O preço médio fica em 9,9825.",
+  "n1": "stop de venda acionado",
+  "n2": "100 saem a 10,00",
+  "n3": "300 saem abaixo",
+  "n4": "preço médio: 9,9825",
+  "s1": "<strong>O preço chega a 10,00, e o stop dispara.</strong> São 400 unidades para vender.",
+  "s2": "<strong>Só há 100 unidades sendo compradas a 10,00.</strong> Elas acabam na hora.",
+  "s3": "<strong>O resto procura os próximos compradores.</strong> São 100 a 9,99 e 200 a 9,97.",
+  "s4": "<strong>A média ficou em 9,9825.</strong> O slippage foi de 0,0175 por unidade, ou 7,00 no total."
+}

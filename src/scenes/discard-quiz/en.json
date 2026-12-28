@@ -1,0 +1,20 @@
+{
+  "title": "Trade it or discard it?",
+  "ask": "The plan is already marked. Does it pass the list, or which item rejects it?",
+  "q": " ",
+  "entry": "entry",
+  "stop": "stop",
+  "target": "target",
+  "opt.0": "Passes the list",
+  "opt.1": "No context",
+  "opt.2": "The target pays too little",
+  "opt.3": "Stop inside the noise",
+  "alt.a": "An uptrend, a pullback to support, with the stop below it and the target before the high.",
+  "alt.b": "A strong fall, with a buy in the middle of the move and no marked level.",
+  "alt.c": "A narrow range, with the target closer to the entry than the stop.",
+  "alt.d": "An uptrend and a support, but with the stop very close to the entry.",
+  "why.a": "Direction, place, a stop outside the area and a 1.8R target. And it still went wrong. Passing the list allows the trade, and does not guarantee the gain.",
+  "why.b": "Price is falling, and the buy is not at any marked level. This time it rose. The result does not fix the missing rule.",
+  "why.c": "That is 1.3 of gain for 1.5 of risk. Even when it reaches the target, one loss erases more than one win.",
+  "why.d": "The stop is 0.4 from the entry, and the candles are more than 1.0 in size. It is hit, and then price goes to the target."
+}

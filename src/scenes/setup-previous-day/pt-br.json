@@ -1,0 +1,22 @@
+{
+  "title": "Na máxima de ontem: volta ou segue?",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "O preço passa da máxima de ontem, em 53,8, e fecha de volta em 53,2. Venda a 52,8, stop em 54,4 e alvo em 50,4, atingido.",
+  "alt.bad": "O preço passa da máxima de ontem, em 53,8, e fecha de volta em 53,2. Venda a 52,8. O preço volta e aciona o stop em 54,4.",
+  "alt.skip": "O preço passa da máxima de ontem, fecha acima dela e continua subindo.",
+  "entry": "venda 52,8",
+  "stop": "stop 54,4",
+  "target": "alvo 50,4",
+  "yh": "máxima de ontem",
+  "s1": "<strong>Contexto.</strong> A máxima de ontem está marcada em 53,8. O preço de hoje sobe até ela.",
+  "s2": "<strong>Sinal.</strong> O preço passa da máxima de ontem e fecha de volta abaixo dela, com pavio longo.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da mínima do sinal. A venda acontece ali.",
+  "s4": "<strong>Stop acima do pavio, alvo antes da mínima de hoje.</strong> Risco de 1,6 e ganho de 2,4, ou 1,5R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,5R, menos os custos.",
+  "b5": "<strong>O preço passa da máxima de ontem de novo e aciona o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>A mesma chegada</strong> até a máxima de ontem.",
+  "k2": "<strong>O candle fecha acima dela.</strong> Não houve rejeição. A venda está descartada.",
+  "k3": "<strong>O preço segue.</strong> Vender só porque \"chegou na máxima\" teria sido um erro."
+}

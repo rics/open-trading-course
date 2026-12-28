@@ -1,0 +1,11 @@
+{
+  "title": "Time awake vs blood alcohol, in g/L",
+  "alt.main": "Rested equals zero. Awake for 17 to 19 hours, 0.5 g/L. Longer, 1 g/L.",
+  "source": "Williamson and Feyer, 2000. Equivalence seen in some of the performance tests.",
+  "a": "rested",
+  "b": "17 to 19 h",
+  "c": "longer",
+  "s1": "<strong>Rested, performance is normal.</strong>",
+  "s2": "<strong>After 17 to 19 hours awake,</strong> some tests were equal to or worse than with 0.5 g/L of alcohol in the blood (0.05%). Responses were up to 50% slower.",
+  "s3": "<strong>With even longer, it reached the 1 g/L level.</strong> You would not trade after several drinks."
+}

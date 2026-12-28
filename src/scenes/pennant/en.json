@@ -1,0 +1,16 @@
+{
+  "title": "Pennant",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "A quick rise to 58, a small triangle and another rise to 64.",
+  "alt.fail": "The same drawing, followed by a fall to 50.4.",
+  "s1": "<strong>A pole and a small triangle.</strong> Price rests by tightening, in a few candles.",
+  "s2": "<strong>It closed outside, in the direction of the pole.</strong>",
+  "line": "exit",
+  "stop": "stop",
+  "target": "projection",
+  "flag": "pennant",
+  "pole": "pole",
+  "e.ok": "<strong>It went on for almost a whole pole.</strong>",
+  "e.fail": "<strong>It went back inside and lost the bottom of the pennant.</strong>"
+}

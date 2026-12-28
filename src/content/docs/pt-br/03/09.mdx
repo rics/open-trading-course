@@ -1,0 +1,48 @@
+---
+title: "Volume bars"
+lesson: "03.09"
+question: "O que muda em um gráfico por volume?"
+description: "Cada barra fecha depois da mesma quantidade negociada. Ordens grandes passam a contar mais do que pequenas."
+level: essential
+minutes: 4
+tags: ["gráficos", "volume"]
+synonyms: ["volume bar chart", "barras de volume", "constant volume bars"]
+prerequisites: ["03.08"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**Nas volume bars, cada barra fecha quando uma quantidade fixa foi negociada**, por exemplo 1.000 contratos. Não importa se foram dez ordens ou mil.
+
+Não confunda com as **barras de volume** que aparecem embaixo do gráfico comum. Elas medem o volume de cada candle (Módulo 8).
+
+## Mude a quantidade
+
+<ChartTypeLab type="volume" />
+
+## Contra o tick chart
+
+O tick chart conta **negócios**. As volume bars contam **quantidade**. Se uma ordem de 500 contratos entra de uma vez:
+
+- no tick chart, é um negócio;
+- nas volume bars de 1.000, é meia barra.
+
+## Quando ajuda
+
+Como toda barra tem o mesmo volume, compare a **altura** delas. Uma barra alta quer dizer que o preço andou muito com aquela quantidade: havia pouca gente do outro lado. Uma barra baixa quer dizer que alguém segurou.
+
+## Onde falha
+
+Em forex à vista, não há um volume único do mercado inteiro. O que você vê é só o da sua corretora.
+
+<Mistake>
+Usar o mesmo valor o ano todo. O volume normal muda, e no futuro ele cai perto do vencimento. Revise a cada mês ou a cada troca de contrato.
+</Mistake>
+
+<Exercise>
+Em barras de 1.000 contratos, três seguidas ficaram muito baixas em cima de um suporte. O que isso sugere?
+
+<Fragment slot="answer">
+Que 3.000 contratos foram negociados sem o preço ceder: alguém comprou o que era vendido. É uma pista, e o suporte ainda pode cair.
+</Fragment>
+</Exercise>

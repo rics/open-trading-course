@@ -1,0 +1,13 @@
+{
+  "title": "Um dia de operação, em minutos",
+  "alt.main": "Barras com os minutos de um dia: 20 de preparação, 100 de espera, 10 de ação e 15 de fechamento.",
+  "b1": "Preparar",
+  "b2": "Esperar",
+  "b3": "Agir",
+  "b4": "Fechar",
+  "s1": "<strong>Preparar: 20 minutos.</strong> Níveis, notícias, risco e limite do dia.",
+  "s2": "<strong>Esperar: 100 minutos.</strong> É a maior parte do trabalho, e a que mais gente estraga.",
+  "s3": "<strong>Agir: 10 minutos.</strong> Entrar, pôr o stop e sair. O plano já decidiu quase tudo.",
+  "s4": "<strong>Fechar: 15 minutos.</strong> Diário, prints e plataforma desligada.",
+  "source": "Exemplo de day trade com uma janela de cerca de duas horas."
+}

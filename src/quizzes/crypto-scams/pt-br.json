@@ -1,0 +1,66 @@
+{
+  "title": "Golpe ou não?",
+  "ask": "Seis mensagens que chegam de verdade. O que fazer com cada uma?",
+  "items": [
+    {
+      "q": "Alguém que você conheceu em um aplicativo mostra uma plataforma em que ganha todo dia. Você põe R$ 200 e consegue sacar R$ 260.",
+      "options": [
+        "Coloca mais",
+        "É golpe: o saque pequeno é a isca",
+        "Convida os amigos"
+      ],
+      "answer": 1,
+      "why": "Deixar sacar uma vez é parte do roteiro. O próximo depósito não volta."
+    },
+    {
+      "q": "Para liberar o saque, o site pede 15% de \"imposto\" adiantado.",
+      "options": [
+        "Paga, é a lei",
+        "Pede desconto",
+        "É golpe: não pague mais nada"
+      ],
+      "answer": 2,
+      "why": "Imposto não se paga à plataforma para poder sacar."
+    },
+    {
+      "q": "\"Suporte\" liga dizendo que a sua conta foi invadida e que é preciso mover tudo para uma carteira segura.",
+      "options": [
+        "Move rápido",
+        "Desliga e entra pelo aplicativo oficial",
+        "Passa só o código"
+      ],
+      "answer": 1,
+      "why": "A carteira \"segura\" é do golpista."
+    },
+    {
+      "q": "Um vídeo de um empresário famoso promete devolver em dobro o que você enviar.",
+      "options": [
+        "Envia pouco",
+        "Vídeo falso, sempre",
+        "Espera ver outros recebendo"
+      ],
+      "answer": 1,
+      "why": "Ninguém dobra o seu dinheiro. Imagem e voz são fáceis de falsificar."
+    },
+    {
+      "q": "Uma moeda nova subiu 900% hoje. No contrato, só o criador consegue vender.",
+      "options": [
+        "Compra e vende rápido",
+        "Fica fora: não há saída",
+        "Compra pouco"
+      ],
+      "answer": 1,
+      "why": "É a armadilha chamada honeypot."
+    },
+    {
+      "q": "Depois do golpe, uma empresa promete recuperar tudo por uma taxa.",
+      "options": [
+        "Paga",
+        "É o segundo golpe",
+        "Paga metade"
+      ],
+      "answer": 1,
+      "why": "As listas de vítimas são vendidas. Procure a polícia e a exchange."
+    }
+  ]
+}

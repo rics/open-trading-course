@@ -1,0 +1,16 @@
+{
+  "title": "O mesmo candle no começo e no fim do movimento",
+  "tab.start": "Saindo da lateral",
+  "tab.late": "Depois de muita alta",
+  "alt.start": "O preço anda de lado entre 30 e 31 e sai com um candle grande até 33,2. O movimento continua.",
+  "alt.late": "Depois de uma alta longa, um candle grande vai a 34,9 e o preço devolve tudo.",
+  "range": "lateral",
+  "force": "candle de força",
+  "rise": "alta em andamento",
+  "a1": "<strong>O preço anda de lado.</strong> Compradores e vendedores estão equilibrados.",
+  "a2": "<strong>Um corpo de 2,9 com pavios de 0,15.</strong> Os compradores dominaram o período inteiro.",
+  "a3": "<strong>Desta vez, o movimento continuou.</strong> O candle marcou o fim do equilíbrio.",
+  "b1": "<strong>O preço já vem subindo há algum tempo.</strong> Quem comprou cedo está com ganho.",
+  "b2": "<strong>Surge um candle quase igual.</strong> Quem entra agora paga caro, com o stop longe.",
+  "b3": "<strong>O preço devolveu o candle inteiro.</strong> A força era real, mas chegou tarde."
+}

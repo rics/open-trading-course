@@ -1,0 +1,65 @@
+---
+title: "Platforms: MetaTrader 4 and 5"
+lesson: "16.19"
+question: "MetaTrader 4 or 5: which one should you use?"
+description: "5, if you are starting now. See the differences, five settings that prevent mistakes and the detail of server time."
+level: essential
+minutes: 5
+tags: ["forex", "platforms"]
+synonyms: ["MetaTrader", "MT4", "MT5", "MetaQuotes"]
+prerequisites: ["16.08"]
+reviewed: 2026-12-28
+sourceHash: "14ab6a74ec08"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**5, if you are starting now.** Both belong to the same company, MetaQuotes. It no longer sells new licenses for 4 and puts new features only in 5. Version 4 still works at many brokers.
+
+## What changes between them
+
+| | MT4 | MT5 |
+| --- | --- | --- |
+| Timeframes | 9 | 21 |
+| Markets | Forex and CFDs | Also exchanges, such as B3 |
+| Testing robots | One asset at a time | Several assets, faster |
+| Language | MQL4 | MQL5 |
+
+A robot made for one does not run on the other. Indicators also need to be rebuilt.
+
+## Server time changes the chart
+
+<LessonChart scene="server-time" />
+
+The platform shows the time of the **broker's server**, which is not yours. It decides when a daily candle closes. That is why two traders see different candles in the same pair.
+
+## Five settings before the first order
+
+1. **Default size** at 0.01.
+2. **Ask line** visible, so you can see the spread.
+3. **Account type**: in a *netting* account, a sale reduces the purchase. In a *hedging* one, both stay open, paying two spreads.
+4. **Stop in the order**, not in your head. Check whether the unit is points or pips.
+5. **Investor login** if you want to show the account to someone: it can only read, not trade.
+
+## The platform does not vouch for the broker
+
+Any company can rent a server, and there are fake copies of the program that invent prices. Download only from the official website and check the broker as in lesson 16.04.
+
+<Mistake>
+Giving the main password to a "manager" who will trade for you. They can lose everything and earn a commission on every order.
+</Mistake>
+
+<Exercise>
+Your setup uses the daily candle. On broker A's MT5 there are five candles a week, and on B's, six. What do you do before comparing results?
+
+<Fragment slot="answer">
+Use a single cut for the day. Choose the source that closes at 17:00 New York, or redo the test on the server where you will trade.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [MetaTrader 4 brokers](https://www.easytradeweb.com/en/metatrader-4-brokers/) (EasyTradeWeb, December 2026): state of the licenses.
+- [MetaTrader 5](https://www.metatrader5.com/) (MetaQuotes).
+</Sources>

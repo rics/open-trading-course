@@ -1,0 +1,16 @@
+{
+  "title": "O mesmo momento em dois tempos",
+  "tab.small": "15 minutos",
+  "tab.large": "1 hora",
+  "alt.small": "No gráfico menor, o preço cai de 63 a 58,6, com topos e fundos mais baixos.",
+  "alt.large": "No gráfico maior, o preço está em uma tendência de alta e recua até o topo anterior, perto de 58.",
+  "fall": "topos cada vez mais baixos",
+  "h1": "topo",
+  "l1": "fundo",
+  "h2": "topo mais alto",
+  "zone": "topo anterior, agora testado",
+  "a1": "<strong>No gráfico de 15 minutos, o preço faz um topo em 63.</strong> A partir daí, começa a cair.",
+  "a2": "<strong>Topos e fundos mais baixos.</strong> Olhando só para cá, a conclusão seria vender.",
+  "b1": "<strong>No gráfico de 1 hora, é uma alta.</strong> Topos e fundos estão subindo.",
+  "b2": "<strong>Aquela queda é só uma correção.</strong> Ela chega à região do topo anterior, onde compradores podem aparecer. As duas leituras estão certas, cada uma no seu tempo."
+}

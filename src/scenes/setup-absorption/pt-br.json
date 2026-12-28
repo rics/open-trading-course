@@ -1,0 +1,23 @@
+{
+  "title": "Muita venda, e o preço para",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Queda até 44. Três candles de forte venda agressiva não fazem o preço cair mais, e ele fecha em 45,2. Compra a 45,4, stop em 43,2 e alvo em 48,7, atingido.",
+  "alt.bad": "Queda até 44. Três candles de forte venda agressiva não fazem o preço cair mais, e ele fecha em 45,2. Compra a 45,4. O preço volta e aciona o stop em 43,2.",
+  "alt.skip": "A mesma venda agressiva, só que o preço cai a cada candle.",
+  "entry": "compra 45,4",
+  "stop": "stop 43,2",
+  "target": "alvo 48,7",
+  "zone": "região defendida",
+  "delta": "delta: compra menos venda agressiva",
+  "s1": "<strong>Contexto.</strong> O preço cai até uma região marcada, com a venda agressiva aumentando.",
+  "s2": "<strong>Sinal.</strong> O painel mostra a maior venda do gráfico, e o preço não faz nova mínima. Depois, um candle fecha acima da região.",
+  "s3": "<strong>Gatilho.</strong> O preço passa da máxima desse candle.",
+  "s4": "<strong>Stop abaixo da região defendida, alvo antes do último topo.</strong> Risco de 2,2 e ganho de 3,3, ou 1,5R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,5R, menos os custos.",
+  "b5": "<strong>Quem defendia a região saiu, e o preço passa direto.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>A venda aumenta</strong>, como no outro gráfico.",
+  "k2": "<strong>Desta vez, cada onda de venda empurra o preço.</strong> Ninguém está absorvendo. É só uma queda.",
+  "k3": "<strong>A queda continua.</strong> Delta muito negativo, sozinho, não é sinal de compra."
+}

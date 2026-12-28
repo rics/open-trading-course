@@ -1,0 +1,16 @@
+{
+  "title": "O mesmo minuto, em duas exchanges",
+  "tab.near": "Exchange A",
+  "tab.other": "Exchange B",
+  "alt.near": "Um pavio vai de 49 a 43,2 e volta no mesmo candle.",
+  "alt.other": "No mesmo momento, a mínima foi 47,4.",
+  "tight": "stop a 47,6",
+  "low": "mínima: 43,2",
+  "low2": "mínima: 47,4",
+  "a1": "<strong>Comprado, com o stop a 47,6.</strong>",
+  "a2": "<strong>Uma venda grande esvazia o livro desta exchange, e o preço toca 43,2.</strong> O stop a mercado pode executar em qualquer ponto desse pavio.",
+  "a3": "<strong>Depois, o preço segue para cima, sem você.</strong> Agora veja a outra exchange.",
+  "b1": "<strong>A mesma moeda, no mesmo horário.</strong>",
+  "b2": "<strong>Aqui a mínima foi 47,4.</strong> O stop também executou, mas perto do preço marcado.",
+  "b3": "<strong>O pavio de uma exchange não é o mercado inteiro.</strong> Compare antes de concluir algo."
+}

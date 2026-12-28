@@ -1,0 +1,106 @@
+{
+  "title": "Dez perguntas sobre o Módulo 8",
+  "ask": "Responda sem consultar as aulas.",
+  "items": [
+    {
+      "q": "Um padrão está confirmado quando",
+      "options": [
+        "O desenho fica claro",
+        "O preço fecha além da linha",
+        "O volume cai"
+      ],
+      "answer": 1,
+      "why": "Antes disso, está em formação. (Aula 08.02)"
+    },
+    {
+      "q": "Topos em 50 e 50,2, fundo do meio em 46. Projeção do topo duplo?",
+      "options": [
+        "42",
+        "44",
+        "48"
+      ],
+      "answer": 0,
+      "why": "A altura é cerca de 4, a partir de 46. (Aula 08.03)"
+    },
+    {
+      "q": "No ombro-cabeça-ombro, a ideia de venda falha quando o preço passa",
+      "options": [
+        "Da linha",
+        "Do ombro direito",
+        "Do ombro esquerdo"
+      ],
+      "answer": 1,
+      "why": "O stop fica além dele. (Aula 08.06)"
+    },
+    {
+      "q": "Teto fixo e fundos cada vez mais altos formam um",
+      "options": [
+        "Triângulo ascendente",
+        "Triângulo descendente",
+        "Retângulo"
+      ],
+      "answer": 0,
+      "why": "A pressão é de compra. (Aula 08.08)"
+    },
+    {
+      "q": "Para que lado sai um triângulo simétrico?",
+      "options": [
+        "Sempre a favor da tendência",
+        "Para cima",
+        "Não dá para saber"
+      ],
+      "answer": 2,
+      "why": "A saída decide. (Aula 08.10)"
+    },
+    {
+      "q": "O que não pode faltar em uma bandeira?",
+      "options": [
+        "Um mastro forte",
+        "Volume crescente no canal",
+        "Um gap"
+      ],
+      "answer": 0,
+      "why": "Sem mastro, é só um canal. (Aula 08.11)"
+    },
+    {
+      "q": "Na cunha ascendente, cada topo",
+      "options": [
+        "Avança mais",
+        "Avança menos",
+        "Fica na mesma altura"
+      ],
+      "answer": 1,
+      "why": "A alta perde ritmo. (Aula 08.13)"
+    },
+    {
+      "q": "Quando dá para ter certeza de que um gap é de exaustão?",
+      "options": [
+        "Na abertura",
+        "Depois que ele é fechado",
+        "Nunca"
+      ],
+      "answer": 1,
+      "why": "Na hora, ele é igual ao de continuação. (Aula 08.19)"
+    },
+    {
+      "q": "Em preços sorteados, dobrar o alvo do padrão",
+      "options": [
+        "Dobra o ganho médio",
+        "Reduz o acerto e quase não muda a média",
+        "Aumenta o acerto"
+      ],
+      "answer": 1,
+      "why": "Alvo não cria vantagem. (Aula 08.21)"
+    },
+    {
+      "q": "Topo duplo pequeno em 5 minutos contra uma alta forte no diário. O mais provável é",
+      "options": [
+        "O fim da alta",
+        "No máximo, um recuo",
+        "Uma queda igual à alta"
+      ],
+      "answer": 1,
+      "why": "O padrão é pequeno demais para a tendência. (Aula 08.23)"
+    }
+  ]
+}

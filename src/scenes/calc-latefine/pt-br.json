@@ -1,0 +1,11 @@
+{
+  "title": "A multa do DARF atrasado",
+  "ask": "Escolha o imposto e os dias de atraso.",
+  "tax": "Imposto",
+  "days": "Dias de atraso",
+  "taxBar": "Imposto",
+  "fineBar": "Multa de mora",
+  "verdict": "<strong>Multa de {pct}: {fine}. Total de {total}, mais os juros da Selic.</strong>",
+  "cap": "<strong>A multa chegou ao teto de {pct}: {fine}. Total de {total}.</strong> Os juros da Selic continuam correndo.",
+  "note": "0,33% por dia, até 20%, sem os juros. O Sicalc, da Receita, faz a conta completa."
+}

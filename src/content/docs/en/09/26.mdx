@@ -1,0 +1,60 @@
+---
+title: "Centralized vs decentralized markets: where order flow is reliable"
+lesson: "09.26"
+question: "In which markets is order flow reliable?"
+description: "Where everything goes through a single book. In US stocks, forex and crypto, you only see a part."
+level: essential
+minutes: 4
+tags: ["order flow", "markets"]
+synonyms: ["centralized market", "decentralized", "dark pool", "OTC", "over the counter"]
+prerequisites: ["09.03"]
+reviewed: 2026-12-28
+sourceHash: "9ef873f5c0ec"
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+**Order flow only tells the whole story when everyone trades in the same place.** When the asset trades in several, your book shows a part, which may be small.
+
+## Complete, partial or broker only?
+
+<Quiz set="reliable-flow" />
+
+## By market
+
+| Market | Situation |
+| --- | --- |
+| **Futures** (CME, B3) | One book per contract. The best case |
+| **US stocks** | Several exchanges, and about half the volume outside them: 49.9% in October 2026 |
+| **Stocks in Brazil** | Concentrated on B3. Very good |
+| **Spot forex** | Over the counter, with no central exchange. Turnover is 9.6 trillion dollars a day worldwide, adding up all instruments |
+| **Crypto** | Dozens of exchanges. Each with its own flow |
+
+## What to do in the other cases
+
+- **Forex:** if you want flow, look at the currency future in Chicago. It follows the spot price, with real volume.
+- **US stocks:** use consolidated volume and give less weight to the book.
+- **Crypto:** prefer the exchange with the most trading in the pair, or an aggregator.
+
+## A question for the broker
+
+"Is the volume you show the exchange's or yours?" The answer changes what you can conclude.
+
+<Mistake>
+Applying a futures order flow method to MetaTrader volume in forex. That number is usually a count of price changes, not the quantity traded.
+</Mistake>
+
+<Exercise>
+You trade EUR/USD and want to see absorption. Where should you look?
+
+<Fragment slot="answer">
+In the euro futures contract in Chicago, comparing the times. On the spot chart, use only price.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [U.S. Cash Equities October Volume Briefing](https://www.cboe.com/insights/posts/market-metrics-that-matter-u-s-cash-equities-october-volume-briefing) (Cboe, 2026).
+- [OTC foreign exchange turnover in April 2025](https://www.bis.org/statistics/rpfx25_fx.htm) (BIS).
+</Sources>

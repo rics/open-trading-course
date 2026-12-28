@@ -1,0 +1,43 @@
+---
+title: "Bid, ask and spread"
+lesson: "01.03"
+question: "Why are there two prices at the same time?"
+description: "The bid is the best buying price, the ask is the best selling price, and the spread is the distance between them: a cost in every trade."
+level: essential
+minutes: 3
+tags: ["market", "orders", "costs"]
+synonyms: ["best offer", "bid-ask spread", "quote", "melhor oferta"]
+prerequisites: ["01.02"]
+sourceHash: "ec1443337f0c"
+---
+
+import { LessonChart, Mistake, Exercise, Quiz } from '@lesson';
+
+**The bid is the best price from those who want to buy. The ask is the best price from those who want to sell. The spread is the difference between them**, and whoever is in a hurry pays it.
+
+## Both prices on the screen
+
+<LessonChart scene="bid-ask-spread" />
+
+## So you do not mix them up
+
+| You want to | In a hurry, you trade at the | Which is |
+| --- | --- | --- |
+| Buy | Ask | The higher of the two |
+| Sell | Bid | The lower of the two |
+
+The practical rule: in a hurry, you always get the worse price.
+
+## When the spread widens
+
+The spread tends to be small in heavily traded assets and large when few people are trading. It also widens around news and outside the busiest hours.
+
+A trade that aims for a small gain suffers more. If the target is 0.10 and the spread is 0.02, a fifth of the move is already gone on the way in and out.
+
+<Mistake>
+Looking only at the last price and ignoring the spread. In an asset with little liquidity, the last trade may have been at 10.00 while the current ask is 10.30.
+</Mistake>
+
+<Exercise>
+<Quiz set="spread" />
+</Exercise>

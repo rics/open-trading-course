@@ -1,0 +1,12 @@
+{
+  "title": "Oito meses em uma tendência",
+  "alt.main": "Compra a 47,8 no gráfico semanal. O stop sobe de 42,9 para 49,9 e 58,9, onde a posição é encerrada.",
+  "entry": "compra 47,8",
+  "st1": "stop 42,9",
+  "st2": "stop 49,9",
+  "st3": "stop 58,9",
+  "s1": "<strong>Cada candle é uma semana.</strong> A compra sai a 47,8, acima do topo anterior, com stop em 42,9.",
+  "s2": "<strong>Fundo mais alto e topo novo?</strong> O stop sobe para 49,9, abaixo do fundo. O risco acabou, salvo um gap.",
+  "s3": "<strong>Outro degrau: o stop vai para 58,9.</strong> O preço chega a 70.",
+  "s4": "<strong>A tendência perde o fundo, e a posição sai a 58,9: 2,3R.</strong> Do topo até ali, foram 11 pontos devolvidos. É o custo de deixar correr."
+}

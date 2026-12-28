@@ -1,0 +1,16 @@
+{
+  "title": "Going through is not the same as staying",
+  "tab.close": "Closed on the other side",
+  "tab.wick": "Only the wick went through",
+  "alt.close": "Price closes at 25.6, above resistance at 24.5, and goes on to 27.4.",
+  "alt.wick": "Price reaches 25.4, closes at 23.9 and falls to 21.5.",
+  "zone": "resistance",
+  "close": "closed at 25.6",
+  "wick": "reached 25.4, came back",
+  "a1": "<strong>Twice, the rise stopped near 24.</strong> Price arrives for the third time.",
+  "a2": "<strong>A large body closes at 25.6.</strong> Price went past the area and stayed there.",
+  "a3": "<strong>In this example, the move went on.</strong> The resistance was left behind.",
+  "b1": "<strong>The same situation.</strong> Third arrival at resistance.",
+  "b2": "<strong>In the middle of the candle, it looked like a breakout.</strong> Price reached 25.4, but closed at 23.9.",
+  "b3": "<strong>Those who bought in the wick got stuck at the top.</strong> Waiting for the close would have avoided this entry."
+}

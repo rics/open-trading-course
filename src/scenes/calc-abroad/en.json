@@ -1,0 +1,14 @@
+{
+  "title": "The exchange rate is taxed too",
+  "ask": "Choose the amount invested, the result in dollars and the rate at each end.",
+  "put": "Amount invested",
+  "change": "Result in dollars",
+  "buy": "Dollar rate at purchase",
+  "sell": "Dollar rate at sale",
+  "paidBar": "Cost, in reais",
+  "gotBar": "Amount received, in reais",
+  "verdict": "<strong>In reais, the gain is {gain}. The 15% is {tax}.</strong> In dollars, you made {usd}.",
+  "currency": "<strong>In dollars, you did not gain. In reais, the gain is {gain}, and the 15% is {tax}.</strong> The rise of the dollar counts.",
+  "loss": "<strong>In reais, the loss is {gain}. There is no tax on this trade.</strong> It can offset other gains abroad.",
+  "note": "Simplified for study. Do not use it to calculate your own tax. Result of a closed trade."
+}

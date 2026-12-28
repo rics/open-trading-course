@@ -1,0 +1,13 @@
+{
+  "title": "Alavancagem máxima permitida ao público em pares principais",
+  "alt.main": "Estados Unidos 50, Europa 30, Japão 25 e Brasil zero, porque não há oferta autorizada.",
+  "us": "Estados Unidos",
+  "eu": "Europa e Reino Unido",
+  "jp": "Japão",
+  "br": "Brasil",
+  "source": "Limites de reguladores citados por The Industry Spread em junho de 2026. Brasil: CVM.",
+  "s1": "<strong>Nos Estados Unidos, o limite é de 50 vezes.</strong> A corretora precisa de registro.",
+  "s2": "<strong>Na União Europeia e no Reino Unido, 30 vezes.</strong> A Austrália usa o mesmo número.",
+  "s3": "<strong>No Japão, 25.</strong>",
+  "s4": "<strong>No Brasil, zero: nenhuma instituição tem autorização para oferecer.</strong> Anúncio de 500 vezes em português é sinal de oferta irregular."
+}

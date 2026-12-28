@@ -1,0 +1,9 @@
+{
+  "title": "Search, find, trade, search again",
+  "alt.main": "Price swings near 50, rises quickly to 55 and swings again.",
+  "fair": "agreement",
+  "fair2": "new agreement",
+  "s1": "<strong>Balance.</strong> Both sides accept trading near 50, and price rotates.",
+  "s2": "<strong>Imbalance.</strong> There were not enough sellers at this price. It rises until it finds someone to sell.",
+  "s3": "<strong>A new balance, higher up.</strong> The sellers returned, and the auction starts again at another value."
+}

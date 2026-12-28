@@ -1,0 +1,40 @@
+---
+title: "The candle body"
+lesson: "02.06"
+question: "What does the size of the body reveal?"
+description: "The body shows how far price went between the open and the close. Compare it with its neighbors to measure the pace."
+level: essential
+minutes: 3
+tags: ["candles"]
+synonyms: ["real body", "candle size", "corpo do candle"]
+prerequisites: ["02.05"]
+sourceHash: "4a7ccd6d4e9d"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**The body is the distance between the open and the close.** A large body: one side took price far and managed to keep it there. A small body: the period ended near where it began.
+
+## Compare, do not measure alone
+
+<LessonChart scene="candle-body" />
+
+## How to read it
+
+1. **Compare it with its neighbors.** "Large" means larger than the last 10 candles, not a fixed number.
+2. **Look at the sequence.** Growing bodies show acceleration. Shrinking bodies show a loss of pace.
+3. **Add the place.** A large body leaving a sideways market says one thing. At the end of a long rise, it may say another.
+
+Losing pace is not the same as turning. Price can rest sideways and carry on in the same direction.
+
+<Mistake>
+Selling because the bodies got smaller. A loss of pace is a reason to pay attention. You still need to know where price is and where the idea would be wrong.
+</Mistake>
+
+<Exercise>
+A candle opened at 52.0 and closed at 50.8, with a high of 52.3 and a low of 50.5. How large is the body, and what part of the range does it take up?
+
+<Fragment slot="answer">
+The body is 1.2. The range is 52.3 − 50.5 = 1.8. The body takes up two thirds of it, and the candle is bearish.
+</Fragment>
+</Exercise>

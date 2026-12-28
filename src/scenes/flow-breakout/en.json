@@ -1,0 +1,15 @@
+{
+  "title": "What the flow shows at a breakout",
+  "tab.real": "With result",
+  "tab.trap": "Without result",
+  "alt.real": "A resistance breakout with high delta and an advance to 61.",
+  "alt.trap": "A breakout with high delta and little progress, followed by a fall to 52.6.",
+  "line": "resistance",
+  "delta": "delta",
+  "s1": "<strong>Before the level, aggression is mixed.</strong>",
+  "a2": "<strong>Strong aggressive buying, and price advances comfortably.</strong> The passive sellers were consumed.",
+  "a3": "<strong>On the pullback, selling was weak.</strong> That also counts in favor.",
+  "b2": "<strong>The same aggressive buying, with much less progress.</strong>",
+  "b3": "<strong>Three more candles of heavy buying, and price does not move.</strong> Someone is selling everything they ask for.",
+  "b4": "<strong>Those who bought above were trapped.</strong> Their exit became aggressive selling."
+}

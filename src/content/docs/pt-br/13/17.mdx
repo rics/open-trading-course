@@ -1,0 +1,55 @@
+---
+title: "Quando um setup está quebrado de verdade"
+lesson: "13.17"
+question: "Como saber se o setup parou de funcionar?"
+description: "Pelo limite escrito antes, e não pela sensação. Em uma sequência ruim, azar e quebra têm a mesma cara."
+level: essential
+minutes: 4
+tags: ["teste", "setup"]
+synonyms: ["broken strategy", "setup quebrado"]
+prerequisites: ["11.03", "13.14"]
+---
+
+import { BrokenLab, Mistake, Exercise } from '@lesson';
+
+**Um setup quebrado e um setup com azar parecem iguais durante meses.** Tente separar os dois e veja a sua pontuação.
+
+## Você consegue distinguir?
+
+<BrokenLab />
+
+Se ficou perto de metade, está tudo certo com você. Quarenta operações realmente não bastam para saber.
+
+## O que ajuda a decidir
+
+1. **Execução primeiro.** Tire as operações fora do plano. A curva ainda cai?
+2. **O limite do teste.** A queda passou de **1,5 vez** a maior queda do histórico?
+3. **O motivo.** A explicação da regra deixou de valer? Mudou o horário, o custo, a volatilidade, o contrato?
+4. **Outros ativos.** A mesma regra piorou em todos, ou só no seu?
+
+## O que fazer enquanto não sabe
+
+| Situação | Ação |
+| --- | --- |
+| Dentro do pior caso | Seguir igual |
+| Perto do limite | Metade do risco |
+| Passou do limite | Parar com dinheiro, seguir na demo |
+| O motivo sumiu | Encerrar, mesmo com lucro |
+
+A terceira linha é importante: na demo, você descobre se ela **volta** sem pagar para saber.
+
+## Aposente com registro
+
+Escreva a data, o motivo e o que faria você reabrir o caso. Sem isso, daqui a seis meses você redescobre o mesmo setup.
+
+<Mistake>
+Declarar quebrado na quinta perda. Você troca de setup, pega a fase ruim do próximo, e repete.
+</Mistake>
+
+<Exercise>
+A maior queda no teste foi de 9R. A atual é de 11R, e todas as operações seguiram o plano. O que diz a tabela?
+
+<Fragment slot="answer">
+Passou do pior caso, mas não de 13,5R, que é 1,5 vez. Está perto do limite: metade do risco e investigação do motivo.
+</Fragment>
+</Exercise>

@@ -1,0 +1,53 @@
+---
+title: "Spread in Forex and the real cost of a trade"
+lesson: "16.09"
+question: "What does a Forex trade really cost?"
+description: "Add the spread, the commission and the slippage, and compare with the target. With short targets, cost decides the result."
+level: essential
+minutes: 5
+tags: ["forex", "costs"]
+synonyms: ["forex spread", "raw account", "commission", "cost per trade"]
+prerequisites: ["16.07", "16.08"]
+reviewed: 2026-12-28
+sourceHash: "9ca8aba47980"
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**Add the spread, the commission and the slippage, and divide by the target.** The number that matters is not the cost in pips, but the share of the target it takes.
+
+<CalcLab kind="fxcost" />
+
+## The two types of account
+
+- **Spread only:** 1.2 pips, for example, and no commission. It is easier to see.
+- **Low spread plus commission:** 0.2 pips plus $6 per lot. Six dollars are 0.6 pips, so the total is 0.8.
+
+Convert the commission to pips and the two become comparable: in EUR/USD, every $10 per lot is 1 pip.
+
+## The advertised spread is the best of the day
+
+"From 0.0" describes the best moment. It widens:
+
+- at the change of day in New York, when banks pause for a few minutes;
+- seconds before and after news;
+- at night, in minor and exotic pairs;
+- at the Sunday open.
+
+The stop of a long position is filled at the *bid*, and that of a short position at the *ask*. If the spread goes from 1 to 12 pips, it can hit your stop **without the chart getting there**, because most charts show only the bid.
+
+## Measure yours
+
+For 20 trades, write down the price you asked for and the one you got. The real cost is that difference, plus the spread, plus the commission, plus the swap if you held overnight.
+
+<Mistake>
+Choosing a broker by the spread alone and ignoring execution. Half a pip less of spread does not make up for one pip of slippage on every stop.
+</Mistake>
+
+<Exercise>
+You make 100 trades a month with 0.1 lots and a total cost of 1.8 pips. How much do you pay? What share of your $1,000 account is that?
+
+<Fragment slot="answer">
+1.8 × $1 × 100 = $180, or 18% of the account per month, in costs alone.
+</Fragment>
+</Exercise>

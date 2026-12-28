@@ -1,0 +1,86 @@
+{
+  "title": "Eight questions about Forex",
+  "ask": "Each answer points to the lesson to review.",
+  "items": [
+    {
+      "q": "A broker licensed in Cyprus offers Forex to people in Brazil online. For the Brazilian regulator, the offering is…",
+      "options": [
+        "regular",
+        "irregular",
+        "regular, if it accepts local payments"
+      ],
+      "answer": 1,
+      "why": "Offering to residents requires local authorization. (Lessons 16.01 and 16.04)"
+    },
+    {
+      "q": "In a CFD, if you win, who pays?",
+      "options": [
+        "The exchange",
+        "The clearing house",
+        "The broker"
+      ],
+      "answer": 2,
+      "why": "It is a contract with the broker, with the broker's risk. (Lesson 16.03)"
+    },
+    {
+      "q": "USD/JPY rose. What happened?",
+      "options": [
+        "The dollar gained value against the yen",
+        "The yen gained value",
+        "Both rose"
+      ],
+      "answer": 0,
+      "why": "The pair rises when the first currency gains. (Lesson 16.05)"
+    },
+    {
+      "q": "0.1 lots of EUR/USD move 30 pips against you. How much do you lose?",
+      "options": [
+        "$3",
+        "$30",
+        "$300"
+      ],
+      "answer": 1,
+      "why": "A mini lot is worth $1 per pip. (Lessons 16.07 and 16.08)"
+    },
+    {
+      "q": "A cost of 1.5 pips. In which target does it weigh the most?",
+      "options": [
+        "100 pips",
+        "30 pips",
+        "5 pips"
+      ],
+      "answer": 2,
+      "why": "There, cost takes 30% of the target. (Lesson 16.09)"
+    },
+    {
+      "q": "The same position, with an offered leverage of 30 or 500 times. The loss per pip is…",
+      "options": [
+        "the same",
+        "larger with 500",
+        "larger with 30"
+      ],
+      "answer": 0,
+      "why": "Only the required margin changes. (Lesson 16.10)"
+    },
+    {
+      "q": "You buy EUR/USD, GBP/USD and AUD/USD, with 1% each. Your risk is…",
+      "options": [
+        "1%",
+        "close to 3% on the same idea",
+        "zero, because you diversified"
+      ],
+      "answer": 1,
+      "why": "All three are one bet against the dollar. (Lessons 16.16 and 16.20)"
+    },
+    {
+      "q": "Rates rose by what everyone expected, and the currency fell. This is…",
+      "options": [
+        "a chart error",
+        "impossible",
+        "common: the hike was already in the price"
+      ],
+      "answer": 2,
+      "why": "What moves price is the surprise. (Lesson 16.17)"
+    }
+  ]
+}

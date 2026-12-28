@@ -1,0 +1,10 @@
+{
+  "title": "Double tops and bottoms on random prices",
+  "ask": "Entry at the break of the line, stop beyond the extremes. Change the target.",
+  "alt": "Percentage of patterns that reached each target before the stop.",
+  "axis": "Target, relative to the height of the pattern",
+  "setting": "Target",
+  "fresh": "Draw again",
+  "note": "Computer-generated random prices, without costs. Each step goes up or down with the same chance.",
+  "verdict": "<strong>{h} of the {n} patterns reached the target before the stop. Average result: {r}.</strong> A larger target means fewer hits. Without a real edge in the market, the average stays near zero."
+}

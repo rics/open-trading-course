@@ -1,0 +1,54 @@
+---
+title: "Buying a ready-made robot: how to judge it without being scammed"
+lesson: "13.20"
+question: "Is it worth buying a ready-made robot?"
+description: "Almost never. Ask for the largest fall, the real account and the rule. Whoever owns a robot that always wins does not need to sell it."
+level: essential
+minutes: 4
+tags: ["automation", "scam"]
+synonyms: ["buy trading bot", "robot scam"]
+prerequisites: ["13.07", "11.06", "00.16"]
+reviewed: 2026-12-28
+sourceHash: "e3eec5b587ca"
+---
+
+import { LessonChart, Checklist, Mistake, Exercise, Sources } from '@lesson';
+
+**The main question is not how much the robot made. It is what its largest fall was and how it loses.** Whoever does not answer is selling something else.
+
+## The perfect curve
+
+<LessonChart scene="robot-ad" />
+
+## A real case
+
+The CFTC, the US derivatives regulator, tells the story of Mirror Trading International. The company promised **at least 10% a month** from a currency robot, with no experience required. According to the agency, it took more than **1.7 billion dollars** in bitcoin from at least 23,000 people, and almost nothing was traded: money from new clients paid the old ones.
+
+## Where regulators stand
+
+Rules vary by country. In Brazil, for example, the technical staff of the regulator (CVM) stated in July 2025 that regular, paid *copy trading* may count as **securities analysis**, which requires an accredited analyst. Check the registration of whoever offers it to you where you live.
+
+<Checklist title="Ask before paying" pending="{n} to go. Without all of them, the answer is no." done="Even so, run it for three months on demo before using money." items={["A real-account record, verified by a third party","The largest fall and the date it happened","The rule explained in words","Whether it uses martingale, a grid or averaging down","The money stays in my account, at my broker","I can test it on demo for three months"]} />
+
+## The question that settles it
+
+If the robot makes 10% a month, $10,000 becomes almost **$1 million in four years**. Why would anyone sell that for $97?
+
+<Mistake>
+Accepting the seller's backtest as proof. You already know, from lesson 13.07, how easy it is to make one.
+</Mistake>
+
+<Exercise>
+Calculate: $10,000 at 10% a month, for 48 months. How much is it?
+
+<Fragment slot="answer">
+10,000 × 1.1⁴⁸, about $970,000. If that were possible consistently, nobody would need clients.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Customer advisory on trading bots](https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/AITradingBots.html) (CFTC).
+- [Guidance on copy trading services](https://www.gov.br/cvm/pt-br/assuntos/noticias/2025/area-tecnica-da-cvm-orienta-sobre-prestacao-de-servicos-de-copytrade) (CVM, 2025, in Portuguese).
+</Sources>

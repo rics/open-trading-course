@@ -1,0 +1,10 @@
+{
+  "title": "Two prices, one set date",
+  "alt.main": "The future starts four points above the spot price, and the two meet at expiry.",
+  "x": "until expiry",
+  "s": "spot",
+  "f": "future",
+  "s1": "<strong>The spot price is today’s price.</strong>",
+  "s2": "<strong>The future is the price agreed now for a later date.</strong> It is usually higher, because money sitting until then would earn interest.",
+  "s3": "<strong>At expiry, the two meet.</strong> The gap shrinks as the days go by."
+}

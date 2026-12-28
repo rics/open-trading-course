@@ -1,0 +1,49 @@
+---
+title: "Fibonacci: retração"
+lesson: "07.29"
+question: "Como medir um recuo com Fibonacci?"
+description: "Divida a perna em porcentagens e use como régua. 38,2%, 50% e 61,8% são os mais olhados."
+level: essential
+minutes: 4
+tags: ["fibonacci", "recuo"]
+synonyms: ["Fibonacci retracement", "retração de Fibonacci", "61,8%", "golden pocket"]
+prerequisites: ["04.06", "06.11"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A retração de Fibonacci mostra que parte de uma perna o recuo devolveu.** As linhas usuais são 38,2%, 50% e 61,8%. É uma régua para medir recuos, não uma parede para segurá-los.
+
+## Meça uma perna
+
+<LessonChart scene="fib-retracement" />
+
+## De onde vêm os números
+
+Na sequência de Fibonacci (1, 1, 2, 3, 5, 8, 13...), cada número dividido pelo seguinte se aproxima de **0,618**. Dividido pelo segundo seguinte, de **0,382**. Os 50% nem vêm da sequência: entraram por costume.
+
+## Como desenhar
+
+1. Escolha **uma perna clara**, do fundo ao topo confirmados.
+2. Em alta, trace de baixo para cima. Em queda, o contrário.
+3. Use os **extremos dos pavios**, sempre.
+
+## Como ler
+
+- **Até 38,2%:** recuo raso, tendência forte.
+- **De 38,2% a 61,8%:** recuo comum.
+- **Mais que 61,8%:** a perna perdeu quase tudo. A estrutura está em dúvida.
+
+Essas faixas valem mais do que as linhas exatas. A aula 07.31 testa se os números têm algo de especial.
+
+<Mistake>
+Colocar uma ordem de compra em 61,8% sem mais nada. Se ali não há nível, estrutura ou sinal, você está comprando uma porcentagem.
+</Mistake>
+
+<Exercise>
+Queda de 80 a 60, e o preço volta a 68. Quanto recuperou?
+
+<Fragment slot="answer">
+8 de 20: 40%. Fica pouco além de 38,2%, um repique raso.
+</Fragment>
+</Exercise>

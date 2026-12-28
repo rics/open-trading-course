@@ -1,0 +1,15 @@
+{
+  "title": "The limit looks at total sales, not profit",
+  "alt.main": "Bars showing total stock sales in three months and a line at 20 thousand reais. Month A: 18 thousand sold, gain exempt. Month B: 26 thousand sold, gain taxed. Month C: exactly 20 thousand sold, gain exempt.",
+  "limit": "limit: R$20,000",
+  "m1": "Month A",
+  "m2": "Month B",
+  "m3": "Month C",
+  "n1": "exempt",
+  "n2": "taxed",
+  "n3": "exempt",
+  "s1": "<strong>Month A: sales of R$18,000, with a gain of R$3,000.</strong> Total sales stayed within the limit. The gain is exempt.",
+  "s2": "<strong>Month B: sales of R$26,000, with a gain of R$500.</strong> The gain is much smaller, but total sales passed the limit. The whole gain is taxed.",
+  "s3": "<strong>Month C: sales of exactly R$20,000.</strong> The rule says “equal to or below”, so the gain is still exempt.",
+  "source": "Fictional amounts, in Brazilian reais. Spot-market stocks only, no day trades."
+}

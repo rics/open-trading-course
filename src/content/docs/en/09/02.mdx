@@ -1,0 +1,49 @@
+---
+title: "Order book: what it shows"
+lesson: "09.02"
+question: "What does the order book show?"
+description: "The quantity waiting at each price, on both sides. It is intention, and it can change before you blink."
+level: essential
+minutes: 4
+tags: ["order flow", "book"]
+synonyms: ["order book", "depth of market", "market depth"]
+prerequisites: ["09.01", "01.10"]
+sourceHash: "a95aecb143c6"
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**The book shows limit orders that have not been filled yet, by price.** On the left, those who want to buy. On the right, those who want to sell. It is a waiting list, not a list of trades.
+
+## Watch the queues
+
+<FlowLab show="book" />
+
+## How to read it
+
+- **Best bid and best ask:** the two prices in the middle. The distance between them is the spread.
+- **Depth:** the quantity at the following levels. It shows how much a large order would move price (lesson 01.15).
+- **Balance:** is there much more on one side? It is weak evidence, because it changes all the time.
+
+## By price or by order
+
+| View | Shows |
+| --- | --- |
+| **Grouped by price** | The sum of each level |
+| **Order by order** | Each order in the queue and, in some markets, the broker |
+
+## What to conclude
+
+That there is **liquidity** for your size. That is concrete and useful. Concluding direction from the fuller side is much harder: the next lesson shows why.
+
+<Mistake>
+Thinking the side with more orders will win. Price often moves toward the larger queue, because there is someone to trade with there.
+</Mistake>
+
+<Exercise>
+You want to sell 150 at market. The bid side has 60 at 20.00, 50 at 19.99 and 80 at 19.98. At which prices do you sell?
+
+<Fragment slot="answer">
+60 at 20.00, 50 at 19.99 and 40 at 19.98.
+</Fragment>
+</Exercise>

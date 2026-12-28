@@ -1,0 +1,15 @@
+{
+  "title": "Draw the line yourself",
+  "ask": "Choose two lows. The line extends to the last candle.",
+  "alt": "A rising chart with three higher lows and a fall at the end.",
+  "first": "First point: candle",
+  "second": "Second point: candle",
+  "note": "Fictional data, made for this lesson.",
+  "order": "<strong>The second point must come after the first.</strong>",
+  "falling": "<strong>The second low is lower.</strong> There is no rising line here.",
+  "forced": "<strong>A forced line: {n} closes fell below it, between the two points.</strong> Look for lows that price respected.",
+  "loose": "<strong>One of the points is not a low.</strong> It is a candle halfway along. Look for where price turned.",
+  "draft": "<strong>Only {k} touches: it is a draft.</strong> Any two lows make a line.",
+  "tested": "<strong>{k} touches: the market respected this line.</strong> Now it is worth something as a reference.",
+  "broken": "Candle {b} closed below it."
+}

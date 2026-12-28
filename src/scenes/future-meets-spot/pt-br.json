@@ -1,0 +1,10 @@
+{
+  "title": "Dois preços, um encontro marcado",
+  "alt.main": "O futuro começa quatro pontos acima do preço à vista, e os dois se encontram no vencimento.",
+  "x": "até o vencimento",
+  "s": "à vista",
+  "f": "futuro",
+  "s1": "<strong>O preço à vista é o de hoje.</strong>",
+  "s2": "<strong>O futuro é o preço combinado agora para uma data.</strong> Ele costuma ficar acima, porque o dinheiro parado até lá renderia juros.",
+  "s3": "<strong>No vencimento, os dois se encontram.</strong> A diferença encolhe com os dias."
+}

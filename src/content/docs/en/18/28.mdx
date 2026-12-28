@@ -1,0 +1,63 @@
+---
+title: "Day trading WDO: reading dollar order flow"
+lesson: "18.28"
+question: "What is different about day trading WDO?"
+description: "It moves in bursts, pulled by the orders of those who need to exchange dollars, not by opinion. Understand who is on the other side."
+level: essential
+minutes: 5
+tags: ["futures", "day trading", "mini dollar"]
+synonyms: ["day trading WDO", "dollar order flow", "PTAX"]
+prerequisites: ["18.17", "18.23"]
+reviewed: 2026-12-28
+sourceHash: "9be60763bf58"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**The dollar spends hours standing still and moves in bursts.** Many people in this market are not betting: they need to buy or sell dollars that day.
+
+<LessonChart scene="wdo-burst" />
+
+## Who is on the other side
+
+| Who | What they do | When they show up |
+| --- | --- | --- |
+| Exporters | Sell dollars | When price rises |
+| Importers and those paying debt abroad | Buy | When price falls, or on the deadline |
+| Funds | Enter and leave in blocks | On news and rate changes |
+| Banks | Stand in the middle and hedge in DOL | All day |
+| Central Bank | Announced auctions | On days of tension |
+
+## Its hours, in Brasília time
+
+- **9:00 to 10:30:** open and reaction to other markets.
+- **10:00 to 13:00:** PTAX windows, with more dispute at the end of the month.
+- **15:50 to 16:00:** settlement average.
+- **After 16:30:** few orders, wider spread.
+
+## Reading the flow
+
+The question is: **does the burst continue, or was it a single order?** Watch what happens in the rest. If price holds in the upper half of the burst and selling volume dries up, there is still a buyer. If it gives everything back in a few minutes, the order is over.
+
+## Risk
+
+As each point is worth R$10, a 15-point burst against you is R$150 per contract. Use the stop on the platform, always. And do not trade the minutes before rate decisions.
+
+<Mistake>
+Buying in the middle of the burst with a 3-point stop. The normal pullback is larger than that.
+</Mistake>
+
+<Exercise>
+WDO rises from 5,650 to 5,664 in two minutes. Where is the middle of the burst? What do you do if it returns to 5,651?
+
+<Fragment slot="answer">
+The middle is 5,657. If it returns to 5,651, the burst was undone: there is no reason left to buy.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Mini dollar futures](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3, in Portuguese).
+- [Pricing manual: futures](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3, in Portuguese).
+</Sources>

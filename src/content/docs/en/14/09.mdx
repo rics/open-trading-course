@@ -1,0 +1,68 @@
+---
+title: "Engulfing at a level"
+lesson: "14.09"
+question: "How do you trade an engulfing that appears at a level?"
+description: "Complete rule for the engulfing at a level, with a selling example: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "candles", "support and resistance"]
+synonyms: ["bearish engulfing", "engulfing entry"]
+prerequisites: ["06.08", "14.01"]
+sourceHash: "1e58c5cc1f64"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **sells when one candle undoes the previous one inside a resistance**. The example in this lesson is a sale. To buy at support, flip everything.
+
+In the stock market, selling first requires borrowing the asset (lesson 01.08). In futures, it does not.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-engulfing" />
+
+## Context where it applies
+
+1. **A resistance marked beforehand**, with at least one reaction.
+2. **A downtrend or a range** on the larger chart.
+3. **At least 1.5R** to the last low.
+
+## Entry trigger
+
+1. The **body** of the down candle covers the entire body of the previous candle.
+2. One of the two candles touched the zone, and the second closes below it.
+3. Sell stop order one tick below the low of the engulfing, at 59.0, valid for the next candle.
+
+## Stop
+
+Above the zone and the high of both candles: 61.0. The risk is 2.0.
+
+## Target
+
+Just before the last low: 55.6. That is 3.4 of gain, or 1.7R.
+
+## When not to trade
+
+- The engulfing appears halfway, with no level.
+- The first candle is tiny. Any body covers it.
+- The engulfing is so large that price has already covered half the way to the target.
+- The larger chart is in a strong rise.
+
+## How to test it
+
+1. Define the engulfing by the body or by the whole range, and do not change it later.
+2. Require a minimum size, such as a body larger than the average of the last ten.
+3. Compare with selling on any down candle at the same level. The difference is what the engulfing adds.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Selling as soon as the second candle starts to fall, before it closes. The body only exists at the close, and until then the engulfing can vanish.
+</Mistake>
+
+<Exercise>
+The engulfing closed at 57.2, and the target is still 55.6. The entry would be at 57.0, with the same stop. Is the trade worth it?
+
+<Fragment slot="answer">
+No. The risk becomes 4.0, and the gain falls to 1.4, about 0.4R. The signal may well be right, but it arrived late.
+</Fragment>
+</Exercise>

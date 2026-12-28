@@ -1,0 +1,56 @@
+{
+  "title": "Who does this belong to?",
+  "ask": "Choose the body most closely linked to each situation in Brazil.",
+  "items": [
+    {
+      "q": "I want to check whether a stockbroker is authorized.",
+      "options": [
+        "CVM",
+        "B3",
+        "The tax authority"
+      ],
+      "answer": 0,
+      "why": "The public register of market participants is kept by CVM."
+    },
+    {
+      "q": "The Selic rate has changed.",
+      "options": [
+        "CVM",
+        "The Central Bank",
+        "B3"
+      ],
+      "answer": 1,
+      "why": "The Central Bank's monetary policy committee, Copom, sets the rate."
+    },
+    {
+      "q": "Trading hours are about to change.",
+      "options": [
+        "CVM",
+        "The Central Bank",
+        "B3"
+      ],
+      "answer": 2,
+      "why": "The exchange sets and publishes the hours of its markets."
+    },
+    {
+      "q": "My broker executed an order I did not give.",
+      "options": [
+        "The broker's support and then BSM",
+        "The Central Bank",
+        "The tax authority"
+      ],
+      "answer": 0,
+      "why": "Start with the broker and keep the reference number. The MRP fund, run by BSM, can reimburse intermediation failures."
+    },
+    {
+      "q": "I bought a stock and it fell 30%.",
+      "options": [
+        "CVM",
+        "BSM",
+        "Nobody: it is market risk"
+      ],
+      "answer": 2,
+      "why": "No body covers a loss caused by the price."
+    }
+  ]
+}

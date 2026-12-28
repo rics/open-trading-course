@@ -1,0 +1,49 @@
+---
+title: "Bolsa de valores e como uma ação negocia"
+lesson: "15.02"
+question: "O que acontece entre o seu clique e a compra da ação?"
+description: "A bolsa junta quem quer comprar com quem quer vender, por preço e por ordem de chegada. Siga uma ordem do envio até a execução."
+level: essential
+minutes: 4
+tags: ["ações", "bolsa"]
+synonyms: ["bolsa de valores", "livro de ofertas", "como comprar ações", "stock exchange"]
+prerequisites: ["15.01", "01.09"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A bolsa é o lugar onde as ordens de compra e de venda se encontram.** Ela não vende ações para você. Quem vende é outro investidor.
+
+<LessonChart scene="stock-book" />
+
+## Quem faz o quê
+
+| Quem | Papel |
+| --- | --- |
+| Você | Decide e envia a ordem |
+| Corretora | Leva a ordem até a bolsa e controla o seu limite |
+| Bolsa | Junta compra e venda, por preço e depois por tempo |
+| Câmara (clearing) | Garante que um entrega e o outro paga |
+| Depositária | Guarda o registro de quem é dono |
+
+As ações ficam registradas **no seu CPF**, na depositária da B3. Se a corretora fechar, elas continuam suas e podem ser transferidas.
+
+## Dois mercados
+
+No **primário**, a empresa vende ações novas e recebe o dinheiro (aula 15.08). No **secundário**, um investidor vende para outro, e a empresa não recebe nada. Quase tudo o que você vê no gráfico é secundário.
+
+## Quem define o preço
+
+Ninguém em particular. O preço que aparece na tela é o do último negócio. O próximo depende de quem vai ceder primeiro, comprador ou vendedor (aula 06.02).
+
+<Mistake>
+Pensar que a corretora escolhe o preço ou que "a bolsa" está do outro lado. O seu contraparte é outro participante, com um motivo que você não conhece.
+</Mistake>
+
+<Exercise>
+Você quer comprar agora 700 ações. No livro, há 300 à venda a 32,12, 600 a 32,13 e 900 a 32,14. Qual será o seu preço médio com uma ordem a mercado?
+
+<Fragment slot="answer">
+São 300 a 32,12 e 400 a 32,13. A média é de cerca de 32,126. A sua própria ordem moveu o preço.
+</Fragment>
+</Exercise>

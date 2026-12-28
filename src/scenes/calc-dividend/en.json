@@ -1,0 +1,11 @@
+{
+  "title": "The day the stock goes ex",
+  "ask": "Move the price and the amount paid.",
+  "price": "Price on the last day with the right",
+  "paid": "Dividend per share",
+  "before": "Share, before",
+  "after": "Share, at the next open",
+  "cash": "Cash to receive",
+  "verdict": "<strong>{after} in stock plus {paid} to receive add up to the same {sum}.</strong> The dividend is {pct} of the price. It left the company’s cash, and the opening price already reflects that.",
+  "note": "A made-up example. In a real session, price also moves for other reasons."
+}

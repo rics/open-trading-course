@@ -1,0 +1,68 @@
+---
+title: "Open: opening range breakout (ORB)"
+lesson: "14.21"
+question: "How do you use the range of the first minutes to enter the day?"
+description: "Complete rule for the opening range breakout, the ORB: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "day trading", "breakout"]
+synonyms: ["ORB", "opening range breakout", "opening range"]
+prerequisites: ["04.25", "14.02"]
+sourceHash: "5fa10590211e"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **marks the high and low of the first 30 minutes and enters on the side that breaks**. The open concentrates trading, and the range shows where the two sides measured each other.
+
+The best-known study of the idea is Toby Crabel's 1990 book. The length of the range varies: 5, 15, 30 or 60 minutes.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-opening-range" />
+
+## Context where it applies
+
+1. **A complete half hour.** Before that, the range is still changing.
+2. **A normal size**: the range is between 20% and 50% of the average daily range.
+3. **A market with volume** and low costs, because the target fits within a few hours.
+
+## Entry trigger
+
+1. A 5-minute candle closes outside the range.
+2. Stop order one tick beyond its extreme. For the buy, 51.8.
+3. Only the **first** breakout of each side counts, until the middle of the session.
+
+## Stop
+
+In the middle of the range: 50.3, with a risk of 1.5. On the other side of the range, at 49.2, the stop survives more, but the risk becomes 2.6. Both are used. Test before choosing.
+
+## Target
+
+2R, at 54.8, or the end of the session, whichever comes first. Many tests of this setup use only the exit at the close.
+
+## When not to trade
+
+- The first half hour already covered almost the average of an entire day.
+- The range is so narrow that the stop fits inside the noise.
+- Important news is scheduled for right after.
+- The first breakout failed, and you want to enter the other side to recover.
+
+## How to test it
+
+1. Fix the length of the range and the cut-off time before you start.
+2. Calculate the size of the range divided by the average daily range. Separate the results by that number.
+3. Use day trading costs and one tick of slippage on each side.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Changing the length of the range from day to day: 15 minutes when 30 gave no signal. With four possible lengths, there is always one that would have worked.
+</Mistake>
+
+<Exercise>
+An asset usually moves 6 points a day. The first half hour went from 100 to 105. Does the rule accept a breakout of 105?
+
+<Fragment slot="answer">
+No. The range is 5 points, 83% of the average daily range. The limit is 50%. It may rise further, but the rule was made for days with room to spare.
+</Fragment>
+</Exercise>

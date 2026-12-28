@@ -1,0 +1,60 @@
+---
+title: "Daily goal and daily stop in reais per contract"
+lesson: "18.32"
+question: "What should your daily goal and daily stop be in the minis?"
+description: "The daily stop, yes, in money and locked on the platform. A fixed daily goal usually gets in the way. See what to use instead."
+level: essential
+minutes: 4
+tags: ["futures", "risk", "routine"]
+synonyms: ["daily stop", "daily goal", "loss limit"]
+prerequisites: ["05.10", "18.31"]
+reviewed: 2026-12-28
+sourceHash: "25eb1f7109af"
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**Have a daily stop in money, of two or three full losses. A fixed goal, better not.** The market does not know you need R$200 today.
+
+<CalcLab kind="dayloss" />
+
+## The daily stop
+
+1. Calculate the loss of one full stop, with costs.
+2. Multiply it by 2 or 3.
+3. Check: up to 3% of the account.
+4. **Set it on the platform or ask the broker.** A limit that exists only in your head disappears at the second stop.
+
+Once hit, it is over. Close, record, walk away.
+
+## Why a goal gets in the way
+
+- On a bad day, you force trades to reach it.
+- On a good day, you stop early and miss the move that would pay for the week.
+- "R$200 a day" with an R$2,000 account is 10% a day. Nobody manages that for long.
+
+## What to use instead
+
+| Instead of | Use |
+| --- | --- |
+| "Make R$200" | "Take only entries from the plan, at most 3" |
+| "Recover yesterday" | "Same size as yesterday" |
+| "Stop when I hit the goal" | "If I give back half of the day's profit, stop" |
+
+The last rule protects a good day without cutting the gain in the middle.
+
+## Look at the month
+
+Add up the results of 20 days. Some days pay for the others, and that is normal. If two days explain all the profit, cutting gains at R$200 would have ruined the month.
+
+<Mistake>
+Raising the contracts to reach the goal before lunch. The goal becomes the cause of the largest loss of the month.
+</Mistake>
+
+<Exercise>
+You trade 2 WIN, a 300-point stop, a limit of 2 stops a day, an R$10,000 account. What is the limit in money? Is it reasonable?
+
+<Fragment slot="answer">
+300 × 0.20 × 2 = R$120 per stop, R$240 in the day, or 2.4%. It is within the 3%.
+</Fragment>
+</Exercise>

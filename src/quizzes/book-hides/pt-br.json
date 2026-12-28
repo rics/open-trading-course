@@ -1,0 +1,40 @@
+{
+  "title": "Está no book ou não?",
+  "ask": "Diga se a informação aparece na tela de ofertas.",
+  "options": [
+    "Aparece no book",
+    "Não aparece"
+  ],
+  "items": [
+    {
+      "q": "Uma ordem limitada de compra dois preços abaixo",
+      "answer": 0,
+      "why": "É exatamente o que o book lista."
+    },
+    {
+      "q": "Um stop de venda que ainda não disparou",
+      "answer": 1,
+      "why": "Ele só vira ordem quando o preço chega. Até lá, em geral, ninguém vê."
+    },
+    {
+      "q": "O resto de uma ordem iceberg",
+      "answer": 1,
+      "why": "Só a parte aparente está na tela. (Aula 09.09)"
+    },
+    {
+      "q": "Alguém que vai comprar a mercado daqui a um segundo",
+      "answer": 1,
+      "why": "Ordens a mercado não esperam na fila."
+    },
+    {
+      "q": "Se quem pôs a ordem pretende mantê-la",
+      "answer": 1,
+      "why": "A tela mostra quantidade, e não intenção."
+    },
+    {
+      "q": "O spread neste instante",
+      "answer": 0,
+      "why": "É a diferença entre a melhor compra e a melhor venda."
+    }
+  ]
+}

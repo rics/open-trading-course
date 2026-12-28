@@ -1,0 +1,23 @@
+{
+  "title": "O alvo em três finais diferentes",
+  "tab.hit": "Toca e volta",
+  "tab.short": "Quase toca",
+  "tab.beyond": "Toca e segue",
+  "alt.hit": "O preço toca o alvo em 32 e volta para 30,2.",
+  "alt.short": "O preço chega a 31,85, não toca o alvo e cai até o stop.",
+  "alt.beyond": "O preço toca o alvo em 32 e continua até 32,7.",
+  "entry": "entrada 30,3",
+  "target": "alvo 32,0",
+  "stop": "stop 29,3",
+  "gain": "+1,7",
+  "near": "máxima 31,85",
+  "h1": "<strong>Uma venda limitada espera em 32,0.</strong> Ela é o alvo, decidido antes da entrada.",
+  "h2": "<strong>O preço toca 32,0, e a ordem executa.</strong> O ganho de 1,7 deixa de ser flutuante.",
+  "h3": "<strong>Depois, o preço volta tudo.</strong> Quem não tinha alvo devolveu o ganho.",
+  "n1": "<strong>A mesma operação.</strong> Alvo em 32,0 e stop em 29,3.",
+  "n2": "<strong>Desta vez, a máxima é 31,85.</strong> Falta pouco, mas a ordem não executa.",
+  "n3": "<strong>O preço cai até o stop.</strong> Um alvo exatamente no nível que todos olham pode ficar sem execução.",
+  "b1": "<strong>De novo, o mesmo plano.</strong> Alvo em 32,0 e stop em 29,3.",
+  "b2": "<strong>O alvo executa a 32,0.</strong> O plano foi cumprido.",
+  "b3": "<strong>O preço continua até 32,7.</strong> É o custo do alvo fixo: às vezes, ele tira você cedo."
+}

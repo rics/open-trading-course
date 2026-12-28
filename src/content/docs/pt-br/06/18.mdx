@@ -1,0 +1,49 @@
+---
+title: "Liquidez acima do topo e abaixo do fundo"
+lesson: "06.18"
+question: "O que é \"liquidez\" acima de um topo?"
+description: "São ordens de stop e de rompimento esperando no mesmo lugar. Entenda o que é fato e o que é suposição."
+level: essential
+minutes: 4
+tags: ["price action", "liquidez"]
+synonyms: ["buy side liquidity", "sell side liquidity", "BSL", "SSL", "stops acima do topo"]
+prerequisites: ["01.04", "06.14"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Acima de um topo evidente costumam se juntar ordens de compra: stops de quem está vendido e entradas de quem opera rompimento.** Abaixo de um fundo, o contrário. No vocabulário atual, isso é chamado de liquidez.
+
+## Onde elas esperam
+
+<LessonChart scene="resting-stops" />
+
+## Por que isso importa
+
+Quem precisa vender uma quantidade grande precisa de compradores. Um lugar com muitas ordens de compra facilita. Por isso o preço costuma ficar **agitado** ao passar de um extremo conhecido.
+
+## O que é fato e o que não é
+
+| | |
+| --- | --- |
+| **Fato** | Stops existem e se concentram em lugares óbvios. Há estudos sobre isso em moedas (aula 04.23) |
+| **Suposição** | Quantas ordens há naquele ponto. O gráfico não mostra |
+| **Sem prova** | Que alguém empurrou o preço de propósito até o seu stop |
+
+## O que fazer com isso
+
+- Não deixe o seu stop **colado** no topo ou no fundo (aula 06.14).
+- Não compre só porque o preço passou do topo. Espere ver se fica.
+- **Topos iguais** não são uma parede. São um lugar em que muita coisa pode acontecer rápido.
+
+<Mistake>
+Achar que o preço "tem que ir buscar" a liquidez. Muitos topos nunca são visitados de novo. É um lugar possível, não um destino.
+</Mistake>
+
+<Exercise>
+Você vendeu em 48, abaixo de topos iguais em 50. Onde colocaria o stop?
+
+<Fragment slot="answer">
+Acima de 50 com folga, como 50,4, e não em 50,05. Se a distância deixar a conta ruim, a operação não serve.
+</Fragment>
+</Exercise>

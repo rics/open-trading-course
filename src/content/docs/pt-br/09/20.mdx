@@ -1,0 +1,59 @@
+---
+title: "Leilão de abertura no fluxo"
+lesson: "09.20"
+question: "Como o preço de abertura é formado?"
+description: "Antes de abrir, a bolsa procura o preço em que mais ordens se encontram. Mova as ordens e veja o preço teórico mudar."
+level: essential
+minutes: 4
+tags: ["fluxo", "leilão", "abertura"]
+synonyms: ["opening auction", "leilão de abertura", "preço teórico", "fixing"]
+prerequisites: ["09.02", "01.21"]
+reviewed: 2026-12-28
+---
+
+import { AuctionLab, Mistake, Exercise, Sources } from '@lesson';
+
+**No leilão de abertura, a bolsa junta as ordens e escolhe o preço em que a maior quantidade é negociada.** Até lá, o que aparece é um preço teórico, que muda a cada ordem.
+
+## Mova o preço teórico
+
+<AuctionLab />
+
+## As regras da B3
+
+1. Vence o preço que **negocia mais**.
+2. No empate, o que deixa a **menor sobra**.
+3. Persistindo, o mais **perto do último preço**.
+
+Todos negociam pelo mesmo preço. Quem pôs compra acima dele é atendido por inteiro. No preço exato, pode ficar de fora.
+
+Perto do fim, ordens que participam do preço teórico não podem ser retiradas nem piorar. Mudanças nos últimos minutos podem **prorrogar** o leilão.
+
+## O que dá para ler
+
+- **Quantidade teórica:** se é grande, a abertura tem muito interesse.
+- **Sobra (desequilíbrio):** lado que ficou sem atender.
+- **Distância do fechamento anterior:** o tamanho do gap.
+
+## O que não dá
+
+Os primeiros valores mudam muito. O preço teórico só fica informativo nos minutos finais. E saber a abertura não diz o que vem **depois**.
+
+<Mistake>
+Mandar uma ordem a mercado no leilão em um papel de pouca negociação. Você aceita qualquer preço, e a fila pode ser curta.
+</Mistake>
+
+<Exercise>
+No preço de 10,00 há 800 para comprar e 500 para vender. A 10,02, 600 e 600. Qual preço o leilão escolhe?
+
+<Fragment slot="answer">
+10,02: negocia 600. A 10,00, só 500 se encontram.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultados em 28 de dezembro de 2026:
+
+- [Características e regras do mercado de ações](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/caracteristicas-e-regras.htm) (B3).
+- [Regras de pré-abertura, pré-fechamento e fixing](https://www.b3.com.br/data/files/65/22/B2/BD/62CD9810746C7D98AC094EA8/202308%20-%20Regras%20de%20Pre-Abertura_%20Pre-fechamento_%20Fixing.pdf) (B3).
+</Sources>

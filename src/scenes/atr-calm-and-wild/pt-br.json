@@ -1,0 +1,11 @@
+{
+  "title": "O mesmo ativo, duas velocidades",
+  "alt.main": "O ATR fica perto de 0,75 na parte calma e sobe a 2,5 quando os candles crescem.",
+  "atr": "ATR de 10",
+  "calm": "1,5 ATR = 1,1",
+  "wild": "1,5 ATR = 3,7",
+  "s1": "<strong>O ATR é o tamanho médio dos últimos candles.</strong> Aqui, cada um anda perto de 0,7.",
+  "s2": "<strong>Mercado calmo: ATR de 0,75.</strong> Um stop de 1,5 ATR fica a 1,1 de distância.",
+  "s3": "<strong>Os candles crescem, e o ATR sobe junto.</strong> Ele não diz se o preço vai subir ou cair.",
+  "s4": "<strong>Agora o ATR é 2,5.</strong> O mesmo stop de 1,5 ATR fica a 3,7. Com o stop antigo, qualquer candle tiraria você."
+}

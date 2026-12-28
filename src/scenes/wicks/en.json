@@ -1,0 +1,10 @@
+{
+  "title": "Prices visited and abandoned",
+  "alt.main": "A candle with a lower wick down to 38.1 and, later, another with an upper wick up to 44.6.",
+  "low": "fell to 38.1, came back",
+  "high": "rose to 44.6, came back",
+  "s1": "<strong>Short wicks.</strong> Price barely left the area of the bodies.",
+  "s2": "<strong>A long lower wick.</strong> Someone sold down to 38.1, but buyers brought price back before the close.",
+  "s3": "<strong>A long upper wick.</strong> Now the opposite: price reached 44.6 and did not hold.",
+  "s4": "<strong>The wick shows where price did not stay.</strong> It does not guarantee that price will go the other way."
+}

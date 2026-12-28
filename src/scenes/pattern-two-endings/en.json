@@ -1,0 +1,14 @@
+{
+  "title": "The same drawing, two endings",
+  "tab.works": "It works",
+  "tab.fails": "It fails",
+  "alt.works": "A double top, a break of the line and a fall to 40.2.",
+  "alt.fails": "The same double top and the same break of the line, but price comes back and rises to 50.2.",
+  "t1": "top 1",
+  "t2": "top 2",
+  "neck": "pattern line 44.2",
+  "s1": "<strong>Two highs at almost the same price, with a low between them.</strong> The drawing is called a double top.",
+  "s2": "<strong>Price closes below the line at 44.2.</strong> By the textbook definition, the pattern is complete.",
+  "w3": "<strong>This time, the fall went on to 40.2.</strong> This is the example you find in books.",
+  "f3": "<strong>This time, price came back and rose to 50.2.</strong> This one is shown less, and happens a lot."
+}

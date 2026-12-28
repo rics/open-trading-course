@@ -1,0 +1,12 @@
+{
+  "bidHead": "want to buy",
+  "askHead": "want to sell",
+  "title": "A trade happens",
+  "alt.main": "List of offers. Sellers from 10.02 up and buyers up to 10.00. A buyer accepts 10.02, the trade happens and the 200 units at that price leave the list.",
+  "n2": "someone accepts 10.02",
+  "n3": "trade at 10.02",
+  "s1": "<strong>On one side, people who want to buy. On the other, people who want to sell.</strong> The numbers at the edges are quantities. So far, nobody agrees on a price.",
+  "s2": "<strong>A buyer decides to pay 10.02.</strong> It is the lowest price anyone will sell at.",
+  "s3": "<strong>The trade happens.</strong> The 200 units change hands, and 10.02 becomes the last price on the chart.",
+  "s4": "<strong>New offers arrive.</strong> The list fills up again and the process restarts, many times per second."
+}

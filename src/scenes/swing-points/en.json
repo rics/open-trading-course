@@ -1,0 +1,12 @@
+{
+  "title": "When a high becomes a high",
+  "alt.main": "Price makes highs at 54.4 and 56.4 and lows at 51.1 and 52.6. The last candle, at 55, cannot be called a high yet.",
+  "high": "high",
+  "low": "low",
+  "maybe": "too early to tell",
+  "s1": "<strong>Price rises to 54.4.</strong> Is it a high? At this moment, nobody knows.",
+  "s2": "<strong>Two candles later, none has passed 54.4.</strong> Now it is a high, confirmed with a delay.",
+  "s3": "<strong>The same goes for the low at 51.1.</strong> Two candles before and two after, all with higher lows.",
+  "s4": "<strong>The rule goes on.</strong> One more high and one more low, marked the same way.",
+  "s5": "<strong>The current candle is high up, but the next two are missing.</strong> The most recent high is always the least certain."
+}

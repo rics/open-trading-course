@@ -1,0 +1,62 @@
+---
+title: "Currency exposure through B3: the dollar futures alternative"
+lesson: "16.21"
+question: "How do you trade currency on an exchange?"
+description: "With futures. In Brazil, the mini dollar contract on B3 has a clearing house and a single price for everyone. The risk is still large."
+level: essential
+minutes: 5
+tags: ["forex", "Brazil", "futures", "B3"]
+synonyms: ["currency futures", "mini dollar", "WDO", "currency hedge"]
+prerequisites: ["16.01", "16.03"]
+reviewed: 2026-12-28
+sourceHash: "88a0bedf3620"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**With currency futures.** On B3, in Brazil, the mini dollar contract, code **WDO**, is worth 10 thousand dollars. It trades on an exchange, with the same price for everyone, a clearing house and brokers authorized by the regulator. Exchanges in other countries, such as CME in the United States, have similar contracts for the main currencies.
+
+<CalcLab kind="minidollar" />
+
+## What changes compared with broker Forex
+
+| | Mini dollar on B3 | USD/BRL CFD |
+| --- | --- | --- |
+| Other side | B3 clearing house | The broker |
+| Offering in Brazil | Authorized | Irregular |
+| Minimum size | $10,000 | Usually $1,000 |
+| Swap | None. Interest is in the price | Per night |
+| Settlement | Every business day, in cash | Only when you close |
+| Hours | Those of the exchange | Almost 24 hours |
+
+The quote is in reais per thousand dollars: 5,400 means R$5.40. The smallest change is half a point, or R$5 per contract. The contract expires on the first business day of the month.
+
+## Other paths, without leverage
+
+- **ETFs and depositary receipts** of foreign assets move with the currency (lessons 15.10 and 15.11).
+- **An account in foreign currency** at an authorized bank, for those who want to own the currency.
+
+To protect yourself from an expense in another currency, you may not need any futures contract.
+
+## The other side
+
+A regulated market is not an easy market. The Brazilian study that found 97% of losses among those who persisted was made with mini contracts on B3 (lesson 00.05). Regulation protects against scams, not against losses. Module 18 teaches WDO from the beginning.
+
+<Mistake>
+Leaving only the minimum margin in the account. It guarantees that you can enter, not that you can hold on. A bad day takes more than that.
+</Mistake>
+
+<Exercise>
+You buy 2 mini contracts at 5,400 and sell at 5,388. What was the result, without costs?
+
+<Fragment slot="answer">
+12 points × R$10 × 2 contracts = a loss of R$240.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Mini dollar futures](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3, in Portuguese): size, minimum change and expiry.
+- [CFDs and Forex, Alert Series, 2024](https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/alertas/alerta_cvm_forex_2024.pdf/@@download/file) (CVM, in Portuguese).
+</Sources>

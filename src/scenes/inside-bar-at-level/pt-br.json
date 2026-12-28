@@ -1,0 +1,10 @@
+{
+  "title": "A pausa em um lugar que importa",
+  "alt.main": "Alta até 54,8, recuo até o suporte em 52, um inside bar e nova alta.",
+  "zone": "suporte",
+  "in": "entrada",
+  "out": "stop",
+  "s1": "<strong>Alta, recuo e suporte.</strong> O contexto vem antes do candle.",
+  "s2": "<strong>Inside bar: o candle inteiro cabe no anterior.</strong> Os vendedores pararam de avançar. Ainda não há comprador.",
+  "s3": "<strong>A passagem da máxima do candle-mãe dá a direção.</strong> O stop fica abaixo da mínima dele e da região."
+}

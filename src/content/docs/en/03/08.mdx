@@ -1,0 +1,46 @@
+---
+title: "Tick chart"
+lesson: "03.08"
+question: "What is a tick chart for?"
+description: "Each bar gathers a fixed number of trades. The chart speeds up when the market does."
+level: essential
+minutes: 4
+tags: ["charts", "day trade"]
+synonyms: ["trade count chart", "tick bars"]
+prerequisites: ["02.03"]
+sourceHash: "9c0e802b0c3e"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**On a tick chart, each bar gathers a fixed number of trades.** Here, "tick" means one completed trade, not the smallest price change (lesson 18.07).
+
+## Change the number of trades
+
+<ChartTypeLab type="tick" />
+
+## What changes
+
+- At the open, when there is a lot of trading, **many bars** are born.
+- At lunch, **few** are. The quiet stretch takes up less screen.
+- Each bar holds a similar number of decisions.
+
+That is why intraday traders of very liquid futures often use it.
+
+## The limits
+
+- A trade of 1 contract counts **the same** as one of 500.
+- Brokers and platforms may **bundle trades** in different ways. Your chart may not match someone else's.
+- History requires detailed data, which is usually paid for or short.
+
+<Mistake>
+Copying someone else's number of trades, such as 2,000 or 512. It depends on the market and on the data source. Adjust until the screen has a pace you can follow.
+</Mistake>
+
+<Exercise>
+On a 500-tick chart, ten bars were born in 5 minutes and then only one in the next 5. What happened?
+
+<Fragment slot="answer">
+Activity fell from about 5,000 to 500 trades. The chart shows pace, not direction.
+</Fragment>
+</Exercise>

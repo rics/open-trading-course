@@ -1,0 +1,12 @@
+{
+  "bidHead": "querem comprar",
+  "askHead": "querem vender",
+  "title": "Um negócio acontece",
+  "alt.main": "Lista de ofertas. Vendedores a partir de 10,02 e compradores até 10,00. Um comprador aceita 10,02, o negócio acontece e as 200 unidades daquele preço somem da lista.",
+  "n2": "alguém aceita 10,02",
+  "n3": "negócio a 10,02",
+  "s1": "<strong>De um lado, quem quer comprar. Do outro, quem quer vender.</strong> Os números laterais são as quantidades. Por enquanto, ninguém concorda no preço.",
+  "s2": "<strong>Um comprador decide pagar 10,02.</strong> É o menor preço que alguém aceita para vender.",
+  "s3": "<strong>O negócio acontece.</strong> As 200 unidades trocam de mão, e 10,02 passa a ser o último preço do gráfico.",
+  "s4": "<strong>Novas ofertas chegam.</strong> A lista se refaz e o processo recomeça, muitas vezes por segundo."
+}

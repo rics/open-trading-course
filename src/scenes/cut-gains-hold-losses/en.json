@@ -1,0 +1,19 @@
+{
+  "title": "Two opposite impulses",
+  "tab.gain": "When winning",
+  "tab.loss": "When losing",
+  "alt.gain": "The person leaves on the first pullback, at +0.6R, and price goes on to the target.",
+  "alt.loss": "The person ignores the stop at 50.4 and only leaves at 47.2, at −3R.",
+  "entry": "buy 52.0",
+  "stop": "stop 50.4",
+  "target": "target 57.2",
+  "cut": "left here, +0.6R",
+  "moved": "stop 50.4, ignored",
+  "exit": "left here, −3R",
+  "a1": "<strong>Buy at 52.0, with a stop at 50.4 and a target at 57.2.</strong>",
+  "a2": "<strong>Price pulls back a little, and fear speaks: \"lock it in\".</strong> Exit at 52.9, for +0.6R.",
+  "a3": "<strong>The target is hit without you.</strong> It would have been +3.2R.",
+  "b1": "<strong>The same buy, with the same stop.</strong>",
+  "b2": "<strong>Price goes past the stop, and hope speaks: \"it will come back\".</strong> The exit order is cancelled.",
+  "b3": "<strong>The pain only wins at 47.2.</strong> The planned loss of 1R became 3R."
+}

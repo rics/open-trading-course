@@ -1,0 +1,9 @@
+{
+  "title": "O último candle contrário antes da alta",
+  "alt.main": "Uma base perto de 50,5, um candle de queda, uma alta forte até 55,8, a volta até a zona e nova alta.",
+  "ob": "order block",
+  "s1": "<strong>Uma alta forte. O candle marcado é o último de queda antes dela.</strong>",
+  "s2": "<strong>A faixa dele, da mínima à máxima, é chamada de order block.</strong> A tese: grandes compradores montaram posição ali.",
+  "s3": "<strong>O preço volta à faixa.</strong>",
+  "s4": "<strong>E reage.</strong> A mesma área tinha outro nome na aula 06.10: origem do movimento."
+}

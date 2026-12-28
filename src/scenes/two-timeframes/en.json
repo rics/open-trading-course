@@ -1,0 +1,16 @@
+{
+  "title": "The same moment on two timeframes",
+  "tab.small": "15 minutes",
+  "tab.large": "1 hour",
+  "alt.small": "On the smaller chart, price falls from 63 to 58.6, with lower highs and lows.",
+  "alt.large": "On the larger chart, price is in an uptrend and pulls back to the previous high, near 58.",
+  "fall": "lower and lower highs",
+  "h1": "high",
+  "l1": "low",
+  "h2": "higher high",
+  "zone": "previous high, now tested",
+  "a1": "<strong>On the 15-minute chart, price makes a high at 63.</strong> From there, it starts to fall.",
+  "a2": "<strong>Lower highs and lower lows.</strong> Looking only here, the conclusion would be to sell.",
+  "b1": "<strong>On the hourly chart, it is a rise.</strong> Highs and lows are going up.",
+  "b2": "<strong>That fall is only a correction.</strong> It reaches the area of the previous high, where buyers may show up. Both readings are right, each on its own timeframe."
+}

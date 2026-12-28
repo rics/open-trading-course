@@ -1,0 +1,45 @@
+---
+title: "Bandas de Bollinger"
+lesson: "07.14"
+question: "O que quer dizer o preço sair da banda de Bollinger?"
+description: "As bandas mostram o que é comum e o que é raro na volatilidade recente. Sair não é sinal de volta."
+level: essential
+minutes: 4
+tags: ["indicadores", "volatilidade"]
+synonyms: ["Bollinger Bands", "squeeze", "desvio-padrão", "aperto"]
+prerequisites: ["07.06", "07.11"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**As bandas de Bollinger ficam a dois desvios-padrão da média de 20 e se abrem ou fecham conforme a volatilidade.** Tocar a banda diz que o preço está longe do comum recente. Não diz que vai voltar.
+
+Foram criadas por **John Bollinger** nos anos 1980.
+
+## Mude a largura
+
+<IndicatorLab kind="bollinger" />
+
+## Três leituras
+
+1. **Aperto (squeeze):** bandas estreitas mostram calma. Fases calmas costumam terminar em movimento, para qualquer lado.
+2. **Caminhar na banda:** em tendência forte, o preço fecha perto da banda por muitos candles seguidos.
+3. **Volta à média:** em lateral, a banda oposta ou a média do meio costuma ser visitada.
+
+A segunda e a terceira pedem ações contrárias. O que decide entre elas é a **estrutura**, e não a banda.
+
+## Sobre os "95%"
+
+Você vai ler que 95% dos preços ficam dentro das bandas. Isso valeria se o preço seguisse uma curva normal. Não segue: movimentos extremos são mais frequentes. O número real costuma ser menor e varia com o ativo.
+
+<Mistake>
+Vender porque encostou na banda de cima. Em uma alta forte, isso é vender contra a tendência no momento de mais força.
+</Mistake>
+
+<Exercise>
+As bandas estão no ponto mais estreito em meses. Para que lado vem o movimento?
+
+<Fragment slot="answer">
+Não dá para saber. O aperto fala de tamanho, não de direção. Espere o preço escolher e confirme pela estrutura.
+</Fragment>
+</Exercise>

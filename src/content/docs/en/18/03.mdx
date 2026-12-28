@@ -1,0 +1,62 @@
+---
+title: "Mini dollar (WDO): what it represents"
+lesson: "18.03"
+question: "What is the mini dollar (WDO)?"
+description: "A futures contract on 10,000 dollars, quoted in reais per thousand dollars. Each point is worth R$10."
+level: essential
+minutes: 4
+tags: ["futures", "mini dollar", "Brazil"]
+synonyms: ["WDO", "mini dollar", "dollar futures"]
+prerequisites: ["18.01"]
+reviewed: 2026-12-28
+sourceHash: "a495dde799e0"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**It is a futures contract on 10,000 dollars.** The quote is in reais per **thousand** dollars: 5,650 means R$5.65. Each point is worth **R$10**. With the dollar at that price, one contract represents R$56,500.
+
+<CalcLab kind="minidollar" />
+
+## Contract card
+
+| | WDO |
+| --- | --- |
+| Represents | US$10,000 |
+| Minimum move | 0.5 point, or R$5.00 |
+| Expiry | First business day of each month |
+| Closing | In cash |
+| Minimum day trade margin | R$140 per contract |
+
+## It is not "smaller" than WIN
+
+The name misleads. In value, one WDO is larger than one WIN: R$56,000 against R$33,000. And each of its points is worth fifty times more. Whoever switches from one to the other without redoing the contract math gets the risk wrong.
+
+## What moves WDO
+
+- The dollar around the world and US interest rates.
+- Brazilian interest rates, which attract or push away money.
+- Worry about government accounts.
+- Exporters and importers, with their own dates and amounts.
+
+It tends to move opposite to the index: when there is fear, the dollar rises and stocks fall. It tends to, but not always (lesson 18.17).
+
+<Mistake>
+Using in WDO the same number of stop points as in WIN. Twenty points in WIN are R$4. In WDO, they are R$200.
+</Mistake>
+
+<Exercise>
+WDO goes from 5,650 to 5,638. How much does someone short 1 contract make? What is that as a percentage of the dollar?
+
+<Fragment slot="answer">
+12 points × R$10 = R$120. The dollar fell 0.21%.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Mini dollar futures](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3, in Portuguese).
+- [Minimum margin for mini contracts](https://b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/regras-e-parametros-de-negociacao/margem-minima-requerida-e-guia-educacional-para-minicontratos/) (B3, in Portuguese).
+- [Close of 23 December 2026](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/) (InfoMoney, in Portuguese).
+</Sources>

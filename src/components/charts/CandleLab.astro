@@ -1,0 +1,78 @@
+---
+/** Interactive exercise: set open, high, low and close, and see the candle and its shape. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { open?: number; high?: number; low?: number; close?: number }
+const { open = 40, high = 80, low = 25, close = 70 } = Astro.props;
+const t = stringsFor('candle-lab', toLocale(Astro.locals.starlightRoute.locale));
+const fields = [['o', open], ['h', high], ['l', low], ['c', close]] as const;
+---
+<candle-lab class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="bench">
+		<svg class="chart" viewBox="-30 0 250 260" aria-hidden="true">
+			<g class="candle"><line x1="115" x2="115" /><rect x="90" width="50" /></g>
+			{fields.map(([k], i) => <g data-tag={k}><line x1={i % 3 === 0 ? 62 : 119} x2={i % 3 === 0 ? 86 : 144} /><text x={k === 'o' ? 58 : k === 'c' ? 58 : 149} text-anchor={k === 'o' || k === 'c' ? 'end' : 'start'}>{t[k]}</text></g>)}
+		</svg>
+		<div>
+			{fields.map(([k, v]) => <label class="field">{t[k]}<output /><input name={k} type="range" min="0" max="100" value={v} /></label>)}
+		</div>
+	</div>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</candle-lab>
+<script>
+	class CandleLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const [o, h, l, c] = [...this.querySelectorAll('input')];
+			const y = (v: number) => 14 + (100 - v) * 2.32;
+			const update = (moved?: HTMLInputElement) => {
+				// The high and the low always contain the open and the close.
+				if (moved === h || moved === l) {
+					for (const i of [o, c]) i.value = String(Math.min(Math.max(Number(i.value), Number(l.value)), Number(h.value)));
+				}
+				if (moved === h && Number(l.value) > Number(h.value)) l.value = h.value;
+				if (moved === l && Number(h.value) < Number(l.value)) h.value = l.value;
+				h.value = String(Math.max(Number(h.value), Number(o.value), Number(c.value)));
+				l.value = String(Math.min(Number(l.value), Number(o.value), Number(c.value)));
+				const [O, H, Lo, C] = [o, h, l, c].map((i) => Number(i.value));
+				this.querySelectorAll('output').forEach((out, i) => (out.textContent = String([O, H, Lo, C][i])));
+				const up = C >= O;
+				const candle = this.querySelector('.candle')!;
+				candle.setAttribute('class', `candle ${up ? 'up' : 'down'}`);
+				const wick = candle.querySelector('line')!;
+				wick.setAttribute('y1', String(y(H)));
+				wick.setAttribute('y2', String(y(Lo)));
+				const body = candle.querySelector('rect')!;
+				body.setAttribute('y', String(y(Math.max(O, C))));
+				body.setAttribute('height', String(Math.max(2, Math.abs(O - C) * 2.32)));
+				const close = Math.abs(O - C) < 7;
+				for (const [k, v] of Object.entries({ o: O, h: H, l: Lo, c: C })) {
+					const g = this.querySelector(`[data-tag=${k}]`)!;
+					g.querySelectorAll('line').forEach((line) => ['y1', 'y2'].forEach((a) => line.setAttribute(a, String(y(v)))));
+					// Keep the two words on the left apart when open and close are near.
+					const push = close && (k === 'o' || k === 'c') ? ((k === 'c') === up ? -8 : 8) : 0;
+					g.querySelector('text')!.setAttribute('y', String(y(v) + 4 + push));
+				}
+				const range = H - Lo;
+				const share = (v: number) => `${Math.round((v / range) * 100)}%`;
+				const [b, u, d] = [Math.abs(O - C), H - Math.max(O, C), Math.min(O, C) - Lo];
+				const kind = !range ? 'none' : d / range >= 0.6 && u / range <= 0.2 ? 'lower' : u / range >= 0.6 && d / range <= 0.2 ? 'upper' : b / range >= 0.7 ? 'strong' : b / range <= 0.25 ? 'doubt' : 'plain';
+				const dir = kind === 'strong' ? (up ? t.sup : t.sdown) : up ? t.up : t.down;
+				this.querySelector('.verdict')!.innerHTML = t[kind].replace('{dir}', dir) + (range ? ` ${t.size.replace('{b}', share(b)).replace('{u}', share(u)).replace('{d}', share(d))}` : '');
+			};
+			[o, h, l, c].forEach((i) => i.addEventListener('input', () => update(i)));
+			update();
+		}
+	}
+	customElements.define('candle-lab', CandleLab);
+</script>
+<style>
+	.bench { display: grid; grid-template-columns: minmax(0, 250px) 1fr; gap: 1rem 2rem; align-items: center; }
+	.bench svg { display: block; width: 100%; }
+	[data-tag] line { stroke: var(--otc-muted); stroke-dasharray: 2 4; }
+	.bench .field { margin-top: 0.5rem; }
+	@container (max-width: 30rem) { .bench { grid-template-columns: 1fr; justify-items: center; } .bench > div { width: 100%; } .bench svg { max-width: 230px; } }
+</style>

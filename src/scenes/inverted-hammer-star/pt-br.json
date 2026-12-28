@@ -1,0 +1,12 @@
+{
+  "title": "O pavio agora está em cima",
+  "tab.fall": "Depois de uma queda",
+  "tab.rise": "Depois de uma alta",
+  "alt.fall": "Depois de uma queda, um candle com pavio superior longo. O preço sobe em seguida.",
+  "alt.rise": "Depois de uma alta, um candle parecido. O preço cai em seguida.",
+  "shape": "pavio longo em cima",
+  "d1": "<strong>Depois de uma queda, ele se chama martelo invertido.</strong> Os compradores tentaram e não seguraram a alta. É um primeiro sinal fraco.",
+  "d2": "<strong>Ele só ganhou valor com o candle seguinte</strong>, que fechou acima do corpo.",
+  "u1": "<strong>Depois de uma alta, ele se chama shooting star, ou estrela cadente.</strong> A alta foi tentada e devolvida inteira.",
+  "u2": "<strong>A história combina com a queda que veio.</strong> É a versão de baixa da pin bar."
+}

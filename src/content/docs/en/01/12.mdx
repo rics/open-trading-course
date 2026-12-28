@@ -1,0 +1,46 @@
+---
+title: "Stop-limit order"
+lesson: "01.12"
+question: "Does a stop-limit protect better than a regular stop?"
+description: "It controls the price but may not fill. See the same gap with both types and learn when to use each."
+level: essential
+minutes: 4
+tags: ["orders"]
+synonyms: ["stop limit order", "stop with a limit"]
+prerequisites: ["01.10", "01.11", "01.16"]
+sourceHash: "45e814962e5f"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A stop-limit order has two prices: the trigger, which activates it, and the limit, the worst price you accept.** It avoids a bad fill, at the risk of no fill at all.
+
+## The same gap, two results
+
+<LessonChart scene="stop-limit" />
+
+## Which one to use
+
+| Situation | Better choice |
+| --- | --- |
+| Leaving a loss (stop loss) | **Stop market.** Getting out matters more than the price |
+| Entering a breakout | **Stop-limit.** If price jumps far, you do not enter at a high price |
+| An asset with little liquidity | Neither solves it well. Reduce the position or avoid it |
+
+## The slack between the two prices
+
+If the platform only offers stop-limit orders, leave **plenty of slack** between trigger and limit. A limit equal to the trigger fails even in ordinary moves. Slack of several ticks works from day to day, and no slack covers a real gap.
+
+Check your broker's default. On many platforms, the order called "stop" is actually a stop-limit.
+
+<Mistake>
+Choosing a stop-limit "so as not to be filled at a bad price" and forgetting about it. If it does not fill, you have an open loss and no protection.
+</Mistake>
+
+<Exercise>
+You want to buy the break of 30.0 and will not pay more than 30.2. What are the two prices of the order? And what happens if the asset opens at 30.6?
+
+<Fragment slot="answer">
+A trigger at 30.0 (or one tick above) and a limit at 30.2. If it opens at 30.6, the trigger fires and the order sits at 30.2. You only buy if price comes back.
+</Fragment>
+</Exercise>

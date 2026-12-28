@@ -1,0 +1,46 @@
+---
+title: "Capital e margem em cada estilo"
+lesson: "10.11"
+question: "Quanto capital cada estilo pede?"
+description: "O stop curto pede posição grande, e por isso alavancagem. O stop longo pede paciência e um tamanho mínimo que caiba no risco."
+level: essential
+minutes: 4
+tags: ["estilos", "capital"]
+synonyms: ["capital for day trading", "margem day trade"]
+prerequisites: ["10.07", "05.05"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Não há capital mínimo por estilo. Há uma conta: o menor tamanho possível, com o stop do estilo, precisa caber no seu risco por operação.** Se não cabe, falta capital ou o ativo é outro.
+
+## O mesmo risco, posições muito diferentes
+
+<LessonChart scene="position-for-same-risk" />
+
+## O que isso quer dizer
+
+- **Prazos curtos** quase sempre usam alavancagem. O risco planejado é igual, mas um salto do preço custa cinco vezes mais.
+- **Prazos longos** usam pouco do capital por posição. O limite é o tamanho mínimo: uma ação, um contrato.
+
+## Margem de dia e de noite
+
+Em futuros, muitas corretoras pedem pouca margem para operar durante o dia e **muito mais** para virar a noite. Quem decide "deixar para amanhã" pode ser zerado à força. As regras mudam por corretora e por ativo: confira na sua (aula 01.18).
+
+## Faça a conta
+
+> capital mínimo = (stop em dinheiro do menor tamanho) ÷ (risco por operação)
+
+Um contrato com stop de R$ 60 e risco de 1% pede R$ 6.000. Com menos, você arrisca mais do que planejou.
+
+<Mistake>
+Usar a margem mínima como se fosse o capital necessário. A margem diz quanto a corretora exige para abrir. Não diz quanto você aguenta perder.
+</Mistake>
+
+<Exercise>
+Stop de R$ 40 no menor contrato, conta de R$ 2.000. Que parte você arrisca? Quanto precisaria para 1%?
+
+<Fragment slot="answer">
+2%. Para 1%, R$ 4.000. Ou um ativo com contrato menor.
+</Fragment>
+</Exercise>

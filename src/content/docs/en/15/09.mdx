@@ -1,0 +1,62 @@
+---
+title: "Indices: the Ibovespa and what it represents"
+lesson: "15.09"
+question: "The index rose. Does that mean the market rose?"
+description: "A stock index is a weighted average: a few large companies decide the result. See how the Ibovespa is built and how to use an index."
+level: essential
+minutes: 5
+tags: ["stocks", "indices"]
+synonyms: ["stock index", "Ibovespa", "S&P 500", "market index"]
+prerequisites: ["15.03"]
+reviewed: 2026-12-28
+sourceHash: "a50c63f57571"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**It means that the portfolio of the index rose.** An index such as the Ibovespa or the S&P 500 is a weighted average. The largest companies rule, and the small ones barely show.
+
+<CalcLab kind="index" />
+
+## How the Ibovespa is built
+
+The Ibovespa is the main Brazilian index:
+
+- The most traded stocks enter, until they add up to **85%** of a tradability measure, with presence in at least 95% of sessions.
+- The **weight** is the market value of the shares in circulation. No company goes above **20%** at the review.
+- The portfolio is redone **every four months**, in January, May and September.
+- It is a **total return** index: dividends count as if reinvested. The S&P 500 you see in the news does not include them. Remember this before comparing the two.
+
+From the May 2027 review, receipts of Brazilian companies listed abroad may also enter, limited to 10% as a group.
+
+## What points are
+
+The number alone has no unit. What matters is the change. From 100,000 to 101,000 points, the index rose 1%, just like a portfolio that went from $1,000 to $1,010.
+
+## How a trader uses it
+
+1. **Context.** Most stocks follow the index on strong days.
+2. **Comparison.** A stock that does not fall when the index falls shows strength of its own.
+3. **Measure.** If your account made 8% in the year and the index 20%, the work was expensive.
+
+You cannot trade the index directly. To trade it, there are ETFs (lesson 15.10) and futures (lesson 18.02).
+
+<Mistake>
+Looking only at the index and concluding that "everything rose". On many days, it rises with most stocks falling.
+</Mistake>
+
+<Exercise>
+In the simulator, make four of the five companies rise and the index fall. Which one did you have to bring down?
+
+<Fragment slot="answer">
+The miner, which has the largest weight. With it at −10%, there are 3.5 percentage points to make up for. The other four would need to rise more than 5%, on average, to break even.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Ibovespa methodology](https://www.b3.com.br/data/files/9C/15/76/F6/3F6947102255C247AC094EA8/IBOV-Metodologia-pt-br__Novo_.pdf) (B3, in Portuguese).
+- [Ibovespa B3](https://b3.com.br/pt_br/market-data-e-indices/indices/indices-amplos/ibovespa-b3.htm) (B3, in Portuguese): review every four months.
+- [BDRs of Brazilian companies in the Ibovespa from May 2027](https://www.b3.com.br/pt_br/noticias/ibovespa-b3-tera-bdrs-de-empresas-brasileiras-a-partir-de-maio-de-2027-entenda-as-novas-regras.htm) (B3, 2026, in Portuguese).
+</Sources>

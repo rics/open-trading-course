@@ -1,0 +1,14 @@
+{
+  "title": "Forming, until the line is broken",
+  "tab.ok": "It confirmed",
+  "tab.never": "It never confirmed",
+  "alt.ok": "Two lows near 52 and a close above the line at 55.9.",
+  "alt.never": "Two lows near 52 and a fall to 49, without passing the line.",
+  "s1": "<strong>Two similar lows.</strong> You can already suspect a double bottom.",
+  "s2": "<strong>Price rises and has not passed the line yet.</strong> The pattern is forming. There is no pattern trade here.",
+  "line": "confirmation line",
+  "a": "low 1",
+  "b": "low 2",
+  "e.ok": "<strong>It closed above the line: now it is a confirmed double bottom.</strong>",
+  "e.never": "<strong>It fell without confirming.</strong> Whoever bought earlier traded a guess."
+}

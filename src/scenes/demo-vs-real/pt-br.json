@@ -1,0 +1,13 @@
+{
+  "title": "A mesma operação na demo e na conta real",
+  "tab.demo": "Conta demo",
+  "tab.real": "Conta real",
+  "alt.demo": "Compra em 102 com stop em 100. O preço salta para 98,6. Na demo, a saída é registrada em 100.",
+  "alt.real": "A mesma compra em 102 com stop em 100. O preço salta para 98,6, e a saída real acontece em 98,6.",
+  "entry": "compra 102",
+  "stop": "stop 100",
+  "s1": "<strong>Compra em 102, com stop em 100.</strong> O risco planejado é de 2 pontos.",
+  "s2": "<strong>O preço salta de 100,9 para 98,6.</strong> Ninguém negociou em 100.",
+  "d3": "<strong>A demo registra a saída em 100.</strong> Alguns simuladores usam o preço do stop, mesmo sem negócio ali. Perda: 1R.",
+  "r3": "<strong>A saída real acontece em 98,6.</strong> A perda foi de 3,4 pontos, ou 1,7R. O nome disso é slippage."
+}

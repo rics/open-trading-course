@@ -1,0 +1,94 @@
+{
+  "candles": "As candles",
+  "linear": "Linear scale",
+  "fresh": "Draw another chart",
+  "altCandles": "A random candlestick chart.",
+  "alt": "The same trades in another chart type.",
+  "note": "Computer-generated random trades. Both charts use exactly the same ones.",
+  "types": {
+    "log": {
+      "title": "The same asset on two scales",
+      "ask": "Compare the beginning and the end on both charts.",
+      "name": "Logarithmic scale",
+      "setting": "",
+      "verdict": "<strong>Price became {g} times larger.</strong> On the linear scale, the beginning looks flat. On the logarithmic one, doubling always takes up the same height."
+    },
+    "line": {
+      "title": "From candles to a line",
+      "ask": "The line joins only the closes. What disappeared?",
+      "name": "Line and area",
+      "setting": "",
+      "verdict": "<strong>The line used {a} prices, one per candle.</strong> Opens, highs and lows were left out."
+    },
+    "bars": {
+      "title": "From candles to bars",
+      "ask": "The four prices are the same. Only the drawing changes.",
+      "name": "Bars (OHLC)",
+      "setting": "",
+      "verdict": "<strong>{a} candles became {b} bars.</strong> The dash on the left is the open, and the one on the right is the close."
+    },
+    "heikin": {
+      "title": "From candles to Heikin Ashi",
+      "ask": "Compare how many times the color changes.",
+      "name": "Heikin Ashi",
+      "setting": "",
+      "verdict": "<strong>The color changed {x} times in the candles and {h} in Heikin Ashi.</strong> The real last price is {c}. Heikin Ashi shows {hc}."
+    },
+    "renko": {
+      "title": "From candles to Renko",
+      "ask": "Change the brick size and watch the noise vanish.",
+      "name": "Renko",
+      "setting": "Brick size",
+      "verdict": "<strong>{a} candles became {b} bricks of {s}.</strong> Moves smaller than that do not appear."
+    },
+    "range": {
+      "title": "From candles to range bars",
+      "ask": "Change the height and watch the number of bars change.",
+      "name": "Range bars",
+      "setting": "Height of each bar",
+      "verdict": "<strong>{a} candles became {b} bars with a height of {s}.</strong> Where price stood still, there are hardly any bars."
+    },
+    "tick": {
+      "title": "From candles to a tick chart",
+      "ask": "Each bar gathers the same number of trades.",
+      "name": "Tick chart",
+      "setting": "Trades per bar",
+      "verdict": "<strong>{a} candles became {b} bars of {s} trades.</strong> Busy phases get more bars."
+    },
+    "volume": {
+      "title": "From candles to volume bars",
+      "ask": "Each bar gathers the same quantity traded.",
+      "name": "Volume bars",
+      "setting": "Volume per bar",
+      "verdict": "<strong>{a} candles became {b} bars of {s} units.</strong> One large order counts for more than several small ones."
+    },
+    "pnf": {
+      "title": "From candles to point and figure",
+      "ask": "X is rising, O is falling. Change the box size.",
+      "name": "Point and figure",
+      "setting": "Box size",
+      "verdict": "<strong>{a} candles became {b} columns.</strong> A new column takes 3 boxes of {s} in the opposite direction."
+    },
+    "kagi": {
+      "title": "From candles to Kagi",
+      "ask": "The line thickens when it goes past the last high.",
+      "name": "Kagi",
+      "setting": "Minimum reversal",
+      "verdict": "<strong>{a} candles became {b} lines.</strong> Direction only changes after {s} against the last extreme."
+    },
+    "break": {
+      "title": "From candles to Three Line Break",
+      "ask": "Change how many lines price must break to turn.",
+      "name": "Line break",
+      "setting": "Lines to reverse",
+      "verdict": "<strong>{a} closes became {b} lines.</strong> A turn takes breaking the last {s}."
+    },
+    "equivolume": {
+      "title": "From candles to Equivolume",
+      "ask": "The width of each box shows the volume.",
+      "name": "Equivolume",
+      "setting": "",
+      "verdict": "<strong>The same {a} bars, with different widths.</strong> Wide boxes had a lot of volume. Short, wide ones show much trading and little progress."
+    }
+  }
+}

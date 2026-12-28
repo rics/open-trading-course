@@ -1,0 +1,60 @@
+---
+import { toLocale, ui } from '../i18n/ui';
+const t = ui(toLocale(Astro.locals.starlightRoute.locale));
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<search-results class="not-content" data-bundle={`${base}/pagefind/pagefind.js`} data-none={t.results(0, '%q')} data-one={t.results(1, '%q')} data-many={t.results(2, '%q')} data-busy={t.searching} data-error={t.searchError}>
+	<form role="search">
+		<input type="search" name="q" aria-label={t.filter} placeholder={t.filter} />
+		<button>{t.searchPage}</button>
+	</form>
+	<p class="status" role="status"></p>
+	<ol></ol>
+</search-results>
+<script>
+	interface Result { url: string; excerpt: string; meta: { title: string; module?: string } }
+	class SearchResults extends HTMLElement {
+		async connectedCallback() {
+			const query = new URLSearchParams(location.search).get('q')?.trim() ?? '';
+			const input = this.querySelector('input')!;
+			input.value = query;
+			if (!query) return input.focus();
+			const status = this.querySelector('.status')!;
+			const d = this.dataset;
+			status.textContent = d.busy!;
+			try {
+				const pagefind = await import(/* @vite-ignore */ new URL(d.bundle!, location.href).href);
+				const { results } = await pagefind.search(query);
+				const found: Result[] = await Promise.all(results.map((r: { data(): Promise<Result> }) => r.data()));
+				const text = found.length === 0 ? d.none! : found.length === 1 ? d.one! : d.many!.replace('2', String(found.length));
+				status.textContent = text.replace('%q', () => query);
+				this.querySelector('ol')!.append(
+					...found.map((r) => {
+						const li = document.createElement('li');
+						const a = Object.assign(document.createElement('a'), { href: r.url, textContent: r.meta.title });
+						const mod = Object.assign(document.createElement('small'), { textContent: r.meta.module ?? '' });
+						// Pagefind escapes the page text and adds only <mark> around the matches.
+						const p = Object.assign(document.createElement('p'), { innerHTML: r.excerpt });
+						li.append(...(r.meta.module ? [mod] : []), a, p);
+						return li;
+					}),
+				);
+			} catch {
+				status.textContent = d.error!;
+			}
+		}
+	}
+	customElements.define('search-results', SearchResults);
+</script>
+<style is:global>
+	search-results form { display: flex; gap: 0.5rem; }
+	search-results input { flex: 1; min-width: 0; padding: 0.7rem 0.9rem; border: 1.5px solid var(--otc-rule); border-radius: 8px; background: var(--otc-panel); color: var(--otc-ink); font: inherit; }
+	search-results button { padding: 0.7rem 1.2rem; border: 0; border-radius: 8px; background: var(--otc-accent); color: var(--otc-on-accent); font: inherit; font-weight: 600; cursor: pointer; }
+	search-results .status { margin: 1rem 0; color: var(--otc-muted); }
+	search-results ol { margin: 0; padding: 0; list-style: none; }
+	search-results li { padding-block: 1.1rem; border-top: 1px solid var(--otc-rule); }
+	search-results small { display: block; color: var(--otc-muted); }
+	search-results a { color: var(--otc-accent); font-size: 1.15rem; font-weight: 650; }
+	search-results li p { margin: 0.3rem 0 0; }
+	search-results mark { background: var(--otc-level-fill); color: var(--otc-ink); }
+</style>

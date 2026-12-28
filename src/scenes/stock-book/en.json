@@ -1,0 +1,12 @@
+{
+  "bidHead": "want to buy",
+  "askHead": "want to sell",
+  "title": "Your order in the queue",
+  "alt.main": "An order book with buyers at 32.10 and sellers at 32.12. A buy order joins the queue at 32.10 and is filled when sellers arrive.",
+  "mine": "500 ahead and 200 of yours",
+  "done": "your 200 filled",
+  "s1": "<strong>The best prices:</strong> someone buys at 32.10, and someone sells at 32.12.",
+  "s2": "<strong>You send a limit order to buy 200 at 32.10.</strong> It joins the back of the queue at that price.",
+  "s3": "<strong>A seller in a hurry arrives.</strong> They sell 500 to those ahead of you.",
+  "s4": "<strong>Another sells 200, and now it is your turn.</strong> The exchange matched the two sides. You will never know who sold."
+}

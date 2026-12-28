@@ -1,0 +1,43 @@
+---
+title: "Engolfo de alta e de baixa: um corpo cobre o outro"
+lesson: "02.19"
+question: "O que acontece quando um candle cobre o anterior?"
+description: "No engolfo, um corpo cobre por inteiro o corpo do candle anterior, na direção contrária. Veja a regra e os limites."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["engolfo", "engulfing", "candle engolfante", "outside bar"]
+prerequisites: ["02.06", "02.08"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Engolfo é quando o corpo de um candle cobre por inteiro o corpo do anterior, na direção contrária.** Em um único período, um lado desfez o que o outro tinha feito e foi além.
+
+## Os dois lados
+
+<LessonChart scene="engulfing" />
+
+## A regra
+
+1. Há um movimento antes: queda, para o engolfo de alta, ou alta, para o de baixa.
+2. Os dois candles têm **cores contrárias**.
+3. O segundo **corpo** cobre todo o primeiro corpo. Os pavios não entram na regra.
+
+Em mercados que quase não param, a abertura costuma ser igual ao fechamento anterior. Nesse caso, basta que o segundo corpo comece ali e passe do outro lado.
+
+## O que ele não garante
+
+O engolfo mostra uma mudança de força **naquele período**. O movimento maior pode continuar. Quanto maior o candle, mais longe fica o stop e pior fica a relação entre ganho e risco.
+
+<Mistake>
+Aceitar qualquer engolfo no meio de uma lateral. Ali, candles que se cobrem são rotina e não mudam nada.
+</Mistake>
+
+<Exercise>
+Candle 1: abertura 91,0, fechamento 90,2. Candle 2: abertura 90,3, fechamento 91,4. É um engolfo de alta pela regra?
+
+<Fragment slot="answer">
+Não. O segundo corpo começa em 90,3, acima do fechamento do primeiro, em 90,2. Falta cobrir uma parte. É parecido, mas uma regra só pode ser testada se não aceitar o "quase".
+</Fragment>
+</Exercise>

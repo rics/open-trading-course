@@ -1,0 +1,52 @@
+---
+title: "Heikin Ashi"
+lesson: "03.05"
+question: "What does Heikin Ashi do to price?"
+description: "It averages the candles and makes the trend smoother. The cost: the prices shown are not the real ones."
+level: essential
+minutes: 4
+tags: ["charts", "trend"]
+synonyms: ["Heiken Ashi", "average bar", "smoothed candles"]
+prerequisites: ["02.05"]
+sourceHash: "b23e3b669096"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**Heikin Ashi shows averages, not traded prices.** The name means "average bar" in Japanese. The color changes less often, and the trend is easier to see.
+
+## Compare the colors
+
+<ChartTypeLab type="heikin" />
+
+## The calculation
+
+- **Close** = the average of the real candle's open, high, low and close.
+- **Open** = the middle of the previous Heikin Ashi candle's body.
+- **High and low** = the extremes among the real candle and those two values.
+
+Because the open depends on the previous candle, each one carries a little of the past. Hence the smoothness, and hence the delay.
+
+## How it is usually read
+
+- Large bodies **with no lower wick**: a firm rise.
+- Large bodies **with no upper wick**: a firm fall.
+- Small bodies with wicks on both sides: a pause or a possible turn.
+
+## Where it fails
+
+- In a sideways market, the colors keep switching.
+- A turn shows up a few candles later.
+- **Gaps vanish** from the drawing.
+
+<Mistake>
+Placing orders at Heikin Ashi prices. Its "close" may never have been traded. Always take the entry, stop and target from the candlestick chart.
+</Mistake>
+
+<Exercise>
+A real candle opened at 20, made a high of 24 and a low of 19, and closed at 23. What is the Heikin Ashi close?
+
+<Fragment slot="answer">
+(20 + 24 + 19 + 23) ÷ 4 = 21.5. The real price is 23.
+</Fragment>
+</Exercise>

@@ -1,0 +1,3397 @@
+[
+  {
+    "id": "support",
+    "lessons": [
+      "04.08"
+    ],
+    "pt-br": {
+      "term": "Suporte",
+      "definition": "Região de preço onde a queda já parou antes porque a compra venceu a venda."
+    },
+    "en": {
+      "term": "Support",
+      "definition": "Price region where a fall has stopped before because buying beat selling."
+    }
+  },
+  {
+    "id": "resistance",
+    "lessons": [
+      "04.09"
+    ],
+    "pt-br": {
+      "term": "Resistência",
+      "definition": "Região de preço onde a alta já parou antes porque a venda venceu a compra."
+    },
+    "en": {
+      "term": "Resistance",
+      "definition": "Price region where a rise has stopped before because selling beat buying."
+    }
+  },
+  {
+    "id": "swing-low",
+    "lessons": [
+      "04.01"
+    ],
+    "pt-br": {
+      "term": "Fundo",
+      "definition": "Ponto em que o preço parou de cair e virou para cima."
+    },
+    "en": {
+      "term": "Low (swing low)",
+      "definition": "Point where price stopped falling and turned up."
+    }
+  },
+  {
+    "id": "swing-high",
+    "lessons": [
+      "04.01"
+    ],
+    "pt-br": {
+      "term": "Topo",
+      "definition": "Ponto em que o preço parou de subir e virou para baixo."
+    },
+    "en": {
+      "term": "High (swing high)",
+      "definition": "Point where price stopped rising and turned down."
+    }
+  },
+  {
+    "id": "uptrend",
+    "lessons": [
+      "04.02"
+    ],
+    "pt-br": {
+      "term": "Tendência de alta",
+      "definition": "Sequência de topos e fundos cada vez mais altos."
+    },
+    "en": {
+      "term": "Uptrend",
+      "definition": "Sequence of higher highs and higher lows."
+    }
+  },
+  {
+    "id": "downtrend",
+    "lessons": [
+      "04.03"
+    ],
+    "pt-br": {
+      "term": "Tendência de baixa",
+      "definition": "Sequência de topos e fundos cada vez mais baixos."
+    },
+    "en": {
+      "term": "Downtrend",
+      "definition": "Sequence of lower highs and lower lows."
+    }
+  },
+  {
+    "id": "pullback",
+    "lessons": [
+      "04.06",
+      "14.04"
+    ],
+    "pt-br": {
+      "term": "Pullback",
+      "definition": "Recuo temporário do preço contra a tendência. Também chamado de correção ou retração."
+    },
+    "en": {
+      "term": "Pullback",
+      "definition": "Temporary move of price against the trend. Also called a correction or retracement."
+    }
+  },
+  {
+    "id": "breakout",
+    "lessons": [
+      "04.12"
+    ],
+    "pt-br": {
+      "term": "Rompimento",
+      "definition": "Passagem do preço para fora de um nível ou de uma faixa."
+    },
+    "en": {
+      "term": "Breakout",
+      "definition": "Price moving out of a level or an area."
+    }
+  },
+  {
+    "id": "candle",
+    "lessons": [
+      "02.05"
+    ],
+    "pt-br": {
+      "term": "Candle",
+      "definition": "Desenho que resume abertura, máxima, mínima e fechamento de um período. Também chamado de vela."
+    },
+    "en": {
+      "term": "Candle",
+      "definition": "Drawing that summarizes the open, high, low and close of a period."
+    }
+  },
+  {
+    "id": "wick",
+    "lessons": [
+      "02.07"
+    ],
+    "pt-br": {
+      "term": "Pavio",
+      "definition": "Linha fina do candle, que mostra até onde o preço foi antes de voltar. Também chamado de sombra."
+    },
+    "en": {
+      "term": "Wick",
+      "definition": "Thin line of the candle, showing how far price went before coming back. Also called a shadow."
+    }
+  },
+  {
+    "id": "rejection",
+    "lessons": [
+      "02.14",
+      "06.05",
+      "14.04"
+    ],
+    "pt-br": {
+      "term": "Candle de rejeição",
+      "definition": "Candle que testa uma região e fecha longe dela, deixando um pavio longo."
+    },
+    "en": {
+      "term": "Rejection candle",
+      "definition": "Candle that tests a region and closes away from it, leaving a long wick."
+    }
+  },
+  {
+    "id": "trigger",
+    "lessons": [
+      "06.04",
+      "14.01",
+      "14.04"
+    ],
+    "pt-br": {
+      "term": "Gatilho",
+      "definition": "Evento exato que autoriza a entrada."
+    },
+    "en": {
+      "term": "Trigger",
+      "definition": "Exact event that authorizes the entry."
+    }
+  },
+  {
+    "id": "setup",
+    "lessons": [
+      "14.01"
+    ],
+    "pt-br": {
+      "term": "Setup",
+      "definition": "Conjunto completo de regras de uma operação: contexto, gatilho, stop, alvo e invalidação."
+    },
+    "en": {
+      "term": "Setup",
+      "definition": "Complete set of rules for a trade: context, trigger, stop, target and invalidation."
+    }
+  },
+  {
+    "id": "stop",
+    "lessons": [
+      "01.11",
+      "05.02",
+      "14.04"
+    ],
+    "pt-br": {
+      "term": "Stop",
+      "definition": "Ordem que encerra a operação no preço em que a ideia deixa de fazer sentido."
+    },
+    "en": {
+      "term": "Stop",
+      "definition": "Order that closes the trade at the price where the idea no longer makes sense."
+    }
+  },
+  {
+    "id": "target",
+    "lessons": [
+      "01.13",
+      "06.15"
+    ],
+    "pt-br": {
+      "term": "Alvo",
+      "definition": "Preço em que a operação é encerrada com ganho."
+    },
+    "en": {
+      "term": "Target",
+      "definition": "Price at which the trade is closed with a gain."
+    }
+  },
+  {
+    "id": "r",
+    "lessons": [
+      "05.03"
+    ],
+    "pt-br": {
+      "term": "R",
+      "definition": "Valor arriscado em uma operação. Um ganho de 2R é o dobro do que foi arriscado."
+    },
+    "en": {
+      "term": "R",
+      "definition": "Amount risked in a trade. A 2R gain is twice what was risked."
+    }
+  },
+  {
+    "id": "rr",
+    "lessons": [
+      "05.06"
+    ],
+    "pt-br": {
+      "term": "Relação risco/retorno",
+      "definition": "Comparação entre quanto se arrisca e quanto se pode ganhar na mesma operação."
+    },
+    "en": {
+      "term": "Risk/reward ratio",
+      "definition": "Comparison between how much is risked and how much can be gained in the same trade."
+    }
+  },
+  {
+    "id": "size",
+    "lessons": [
+      "05.05"
+    ],
+    "pt-br": {
+      "term": "Tamanho de posição",
+      "definition": "Quantidade negociada, calculada a partir do risco e da distância até o stop."
+    },
+    "en": {
+      "term": "Position size",
+      "definition": "Quantity traded, calculated from the risk and the distance to the stop."
+    }
+  },
+  {
+    "id": "slippage",
+    "lessons": [
+      "01.15"
+    ],
+    "pt-br": {
+      "term": "Slippage",
+      "definition": "Diferença entre o preço esperado e o preço em que a ordem é executada."
+    },
+    "en": {
+      "term": "Slippage",
+      "definition": "Difference between the expected price and the price at which the order is filled."
+    }
+  },
+  {
+    "id": "tick",
+    "lessons": [
+      "18.07",
+      "18.08"
+    ],
+    "pt-br": {
+      "term": "Tick",
+      "definition": "Menor variação de preço permitida em um ativo."
+    },
+    "en": {
+      "term": "Tick",
+      "definition": "Smallest price change allowed in an asset."
+    }
+  },
+  {
+    "id": "timeframe",
+    "lessons": [
+      "02.03"
+    ],
+    "pt-br": {
+      "term": "Timeframe",
+      "definition": "Período que cada candle representa, como 5 minutos ou 1 dia. Também chamado de tempo gráfico."
+    },
+    "en": {
+      "term": "Timeframe",
+      "definition": "Period each candle represents, such as 5 minutes or 1 day."
+    }
+  },
+  {
+    "id": "regular",
+    "lessons": [
+      "19.04"
+    ],
+    "pt-br": {
+      "term": "Operação comum",
+      "definition": "Na tributação brasileira, operação em bolsa que não é day trade."
+    },
+    "en": {
+      "term": "Regular trade",
+      "definition": "In Brazilian taxation, an exchange trade that is not a day trade. In Portuguese: operação comum."
+    }
+  },
+  {
+    "id": "daytrade",
+    "lessons": [
+      "10.02",
+      "19.05"
+    ],
+    "pt-br": {
+      "term": "Day trade",
+      "definition": "Compra e venda do mesmo ativo no mesmo dia."
+    },
+    "en": {
+      "term": "Day trade",
+      "definition": "Buying and selling the same asset on the same day."
+    }
+  },
+  {
+    "id": "darf",
+    "lessons": [
+      "19.03",
+      "19.04"
+    ],
+    "pt-br": {
+      "term": "DARF",
+      "definition": "Documento usado para pagar tributos federais no Brasil."
+    },
+    "en": {
+      "term": "DARF",
+      "definition": "Document used to pay federal taxes in Brazil."
+    }
+  },
+  {
+    "id": "expectancy",
+    "lessons": [
+      "00.06",
+      "11.01"
+    ],
+    "pt-br": {
+      "term": "Expectativa matemática",
+      "definition": "Resultado médio por operação, contando ganhos e perdas."
+    },
+    "en": {
+      "term": "Expectancy",
+      "definition": "Average result per trade, counting wins and losses."
+    }
+  },
+  {
+    "id": "win-rate",
+    "lessons": [
+      "00.07"
+    ],
+    "pt-br": {
+      "term": "Taxa de acerto",
+      "definition": "Porcentagem de operações que terminam com ganho."
+    },
+    "en": {
+      "term": "Win rate",
+      "definition": "Percentage of trades that end in a gain."
+    }
+  },
+  {
+    "id": "payoff",
+    "lessons": [
+      "00.07",
+      "11.01"
+    ],
+    "pt-br": {
+      "term": "Payoff",
+      "definition": "Ganho médio dividido pela perda média."
+    },
+    "en": {
+      "term": "Payoff",
+      "definition": "Average gain divided by average loss."
+    }
+  },
+  {
+    "id": "demo",
+    "lessons": [
+      "00.11",
+      "00.12"
+    ],
+    "pt-br": {
+      "term": "Conta demo",
+      "definition": "Simulador que segue os preços do mercado com dinheiro fictício."
+    },
+    "en": {
+      "term": "Demo account",
+      "definition": "Simulator that follows market prices with money that is not real."
+    }
+  },
+  {
+    "id": "margin",
+    "lessons": [
+      "01.18",
+      "00.10"
+    ],
+    "pt-br": {
+      "term": "Margem",
+      "definition": "Garantia exigida para abrir e manter uma posição alavancada."
+    },
+    "en": {
+      "term": "Margin",
+      "definition": "Guarantee required to open and keep a leveraged position."
+    }
+  },
+  {
+    "id": "martingale",
+    "lessons": [
+      "00.03",
+      "11.06"
+    ],
+    "pt-br": {
+      "term": "Martingale",
+      "definition": "Dobrar o tamanho depois de cada perda para tentar recuperar tudo de uma vez."
+    },
+    "en": {
+      "term": "Martingale",
+      "definition": "Doubling the size after each loss to try to win everything back at once."
+    }
+  },
+  {
+    "id": "pyramid",
+    "lessons": [
+      "00.16"
+    ],
+    "pt-br": {
+      "term": "Pirâmide financeira",
+      "definition": "Esquema que paga quem já está dentro com o dinheiro de quem entra."
+    },
+    "en": {
+      "term": "Pyramid scheme",
+      "definition": "Scheme that pays existing members with money from newcomers."
+    }
+  },
+  {
+    "id": "bid",
+    "lessons": [
+      "01.03"
+    ],
+    "pt-br": {
+      "term": "Bid",
+      "definition": "O maior preço que alguém oferece para comprar neste momento."
+    },
+    "en": {
+      "term": "Bid",
+      "definition": "The highest price someone is offering to buy at right now."
+    }
+  },
+  {
+    "id": "ask",
+    "lessons": [
+      "01.03"
+    ],
+    "pt-br": {
+      "term": "Ask",
+      "definition": "O menor preço que alguém aceita para vender neste momento."
+    },
+    "en": {
+      "term": "Ask",
+      "definition": "The lowest price someone accepts to sell at right now."
+    }
+  },
+  {
+    "id": "spread",
+    "lessons": [
+      "01.03"
+    ],
+    "pt-br": {
+      "term": "Spread",
+      "definition": "A distância entre o bid e o ask. É um custo para quem negocia com pressa."
+    },
+    "en": {
+      "term": "Spread",
+      "definition": "The distance between the bid and the ask. It is a cost for those who trade in a hurry."
+    }
+  },
+  {
+    "id": "liquidity",
+    "lessons": [
+      "01.04"
+    ],
+    "pt-br": {
+      "term": "Liquidez",
+      "definition": "A facilidade de comprar ou vender uma quantidade sem mudar o preço."
+    },
+    "en": {
+      "term": "Liquidity",
+      "definition": "How easily you can buy or sell a quantity without changing the price."
+    }
+  },
+  {
+    "id": "volatility",
+    "lessons": [
+      "01.05"
+    ],
+    "pt-br": {
+      "term": "Volatilidade",
+      "definition": "O tamanho da oscilação do preço em um período, sem importar a direção."
+    },
+    "en": {
+      "term": "Volatility",
+      "definition": "The size of price swings in a period, whatever the direction."
+    }
+  },
+  {
+    "id": "long",
+    "lessons": [
+      "01.06"
+    ],
+    "pt-br": {
+      "term": "Comprado (long)",
+      "definition": "Quem comprou e ganha se o preço subir."
+    },
+    "en": {
+      "term": "Long",
+      "definition": "Having bought, with a gain if price rises."
+    }
+  },
+  {
+    "id": "short",
+    "lessons": [
+      "01.07"
+    ],
+    "pt-br": {
+      "term": "Vendido (short)",
+      "definition": "Quem vendeu primeiro e ganha se recomprar mais barato."
+    },
+    "en": {
+      "term": "Short",
+      "definition": "Having sold first, with a gain if you buy back cheaper."
+    }
+  },
+  {
+    "id": "market-order",
+    "lessons": [
+      "01.09"
+    ],
+    "pt-br": {
+      "term": "Ordem a mercado",
+      "definition": "Ordem que executa na hora, ao preço disponível."
+    },
+    "en": {
+      "term": "Market order",
+      "definition": "An order filled right away, at the available price."
+    }
+  },
+  {
+    "id": "limit-order",
+    "lessons": [
+      "01.10"
+    ],
+    "pt-br": {
+      "term": "Ordem limitada",
+      "definition": "Ordem que só executa no preço definido ou em um melhor."
+    },
+    "en": {
+      "term": "Limit order",
+      "definition": "An order filled only at the set price or better."
+    }
+  },
+  {
+    "id": "stop-order",
+    "lessons": [
+      "01.11"
+    ],
+    "pt-br": {
+      "term": "Ordem stop",
+      "definition": "Ordem guardada que só é enviada quando o preço chega a um gatilho."
+    },
+    "en": {
+      "term": "Stop order",
+      "definition": "An order held until price reaches a trigger."
+    }
+  },
+  {
+    "id": "gap",
+    "lessons": [
+      "01.16"
+    ],
+    "pt-br": {
+      "term": "Gap",
+      "definition": "Salto no preço, sem negócios nos valores do meio."
+    },
+    "en": {
+      "term": "Gap",
+      "definition": "A jump in price, with no trades at the values in between."
+    }
+  },
+  {
+    "id": "leverage",
+    "lessons": [
+      "01.17"
+    ],
+    "pt-br": {
+      "term": "Alavancagem",
+      "definition": "Relação entre o tamanho da posição e o dinheiro da conta."
+    },
+    "en": {
+      "term": "Leverage",
+      "definition": "The ratio between the position size and the money in the account."
+    }
+  },
+  {
+    "id": "margin-call",
+    "lessons": [
+      "01.18"
+    ],
+    "pt-br": {
+      "term": "Chamada de margem",
+      "definition": "Pedido para depositar mais garantia quando o saldo fica abaixo do mínimo."
+    },
+    "en": {
+      "term": "Margin call",
+      "definition": "A request to deposit more collateral when the balance falls below the minimum."
+    }
+  },
+  {
+    "id": "engulfing",
+    "lessons": [
+      "02.19"
+    ],
+    "pt-br": {
+      "term": "Engolfo",
+      "definition": "Candle cujo corpo cobre por inteiro o corpo do anterior, na direção contrária."
+    },
+    "en": {
+      "term": "Engulfing",
+      "definition": "A candle whose body fully covers the previous body, in the opposite direction."
+    }
+  },
+  {
+    "id": "pin-bar",
+    "lessons": [
+      "02.14"
+    ],
+    "pt-br": {
+      "term": "Pin bar",
+      "definition": "Candle com um pavio longo de um lado só e o corpo pequeno na outra ponta."
+    },
+    "en": {
+      "term": "Pin bar",
+      "definition": "A candle with a long wick on one side only and a small body at the other end."
+    }
+  },
+  {
+    "id": "doji",
+    "lessons": [
+      "02.10"
+    ],
+    "pt-br": {
+      "term": "Doji",
+      "definition": "Candle que fecha praticamente no mesmo preço em que abriu."
+    },
+    "en": {
+      "term": "Doji",
+      "definition": "A candle that closes at practically the same price at which it opened."
+    }
+  },
+  {
+    "id": "body",
+    "lessons": [
+      "02.06"
+    ],
+    "pt-br": {
+      "term": "Corpo",
+      "definition": "Parte do candle entre a abertura e o fechamento."
+    },
+    "en": {
+      "term": "Body",
+      "definition": "The part of a candle between the open and the close."
+    }
+  },
+  {
+    "id": "context",
+    "lessons": [
+      "02.29"
+    ],
+    "pt-br": {
+      "term": "Contexto",
+      "definition": "O que está em volta do candle: direção, região e espaço até o próximo obstáculo."
+    },
+    "en": {
+      "term": "Context",
+      "definition": "What surrounds a candle: direction, area and room to the next obstacle."
+    }
+  },
+  {
+    "id": "impulse",
+    "lessons": [
+      "04.05"
+    ],
+    "pt-br": {
+      "term": "Impulso",
+      "definition": "Trecho forte do movimento, a favor da tendência."
+    },
+    "en": {
+      "term": "Impulse",
+      "definition": "The strong stretch of a move, in the direction of the trend."
+    }
+  },
+  {
+    "id": "range",
+    "lessons": [
+      "04.04",
+      "04.15"
+    ],
+    "pt-br": {
+      "term": "Range",
+      "definition": "Mercado lateral com topo e fundo reconhecíveis."
+    },
+    "en": {
+      "term": "Range",
+      "definition": "A sideways market with a recognizable top and bottom."
+    }
+  },
+  {
+    "id": "false-breakout",
+    "lessons": [
+      "04.13"
+    ],
+    "pt-br": {
+      "term": "Rompimento falso",
+      "definition": "Fechamento fora de uma região, seguido de volta para dentro dela."
+    },
+    "en": {
+      "term": "False breakout",
+      "definition": "A close outside an area, followed by a return inside it."
+    }
+  },
+  {
+    "id": "retest",
+    "lessons": [
+      "04.14"
+    ],
+    "pt-br": {
+      "term": "Reteste",
+      "definition": "Volta do preço a uma região que ele acabou de romper."
+    },
+    "en": {
+      "term": "Retest",
+      "definition": "The return of price to an area it has just broken."
+    }
+  },
+  {
+    "id": "polarity",
+    "lessons": [
+      "04.11"
+    ],
+    "pt-br": {
+      "term": "Troca de polaridade",
+      "definition": "Quando um suporte perdido passa a funcionar como resistência, ou o contrário."
+    },
+    "en": {
+      "term": "Polarity change",
+      "definition": "When a lost support starts working as resistance, or the reverse."
+    }
+  },
+  {
+    "id": "risk-per-trade",
+    "lessons": [
+      "05.01"
+    ],
+    "pt-br": {
+      "term": "Risco por operação",
+      "definition": "Quanto você perde se o stop for atingido, em porcentagem da conta."
+    },
+    "en": {
+      "term": "Risk per trade",
+      "definition": "How much you lose if the stop is hit, as a percentage of the account."
+    }
+  },
+  {
+    "id": "technical-stop",
+    "lessons": [
+      "05.02"
+    ],
+    "pt-br": {
+      "term": "Stop técnico",
+      "definition": "Stop colocado no preço em que o gráfico mostra que a ideia falhou."
+    },
+    "en": {
+      "term": "Technical stop",
+      "definition": "A stop placed at the price where the chart shows the idea has failed."
+    }
+  },
+  {
+    "id": "drawdown",
+    "lessons": [
+      "05.09"
+    ],
+    "pt-br": {
+      "term": "Drawdown",
+      "definition": "Queda da conta desde o último topo até o fundo seguinte, em porcentagem."
+    },
+    "en": {
+      "term": "Drawdown",
+      "definition": "The fall of the account from its last peak to the next bottom, as a percentage."
+    }
+  },
+  {
+    "id": "daily-stop",
+    "lessons": [
+      "05.10"
+    ],
+    "pt-br": {
+      "term": "Stop diário",
+      "definition": "Perda máxima aceita em um dia. Ao atingi-la, as operações do dia acabam."
+    },
+    "en": {
+      "term": "Daily stop",
+      "definition": "The largest loss accepted in one day. Once reached, trading for the day is over."
+    }
+  },
+  {
+    "id": "averaging-down",
+    "lessons": [
+      "05.12"
+    ],
+    "pt-br": {
+      "term": "Preço médio",
+      "definition": "Comprar mais de uma posição que está perdendo, para baixar o preço médio de compra."
+    },
+    "en": {
+      "term": "Averaging down",
+      "definition": "Buying more of a losing position to lower the average purchase price."
+    }
+  },
+  {
+    "id": "price-action",
+    "lessons": [
+      "06.01"
+    ],
+    "pt-br": {
+      "term": "Price action",
+      "definition": "Leitura do próprio movimento do preço (direção, lugar e reação) para tomar decisões."
+    },
+    "en": {
+      "term": "Price action",
+      "definition": "Reading the movement of price itself (direction, place and reaction) to make decisions."
+    }
+  },
+  {
+    "id": "zone-of-interest",
+    "lessons": [
+      "06.11"
+    ],
+    "pt-br": {
+      "term": "Zona de interesse",
+      "definition": "Faixa de preço marcada com antecedência em que se aceita procurar uma entrada."
+    },
+    "en": {
+      "term": "Zone of interest",
+      "definition": "A price band marked in advance where you accept looking for an entry."
+    }
+  },
+  {
+    "id": "confluence",
+    "lessons": [
+      "06.16"
+    ],
+    "pt-br": {
+      "term": "Confluência",
+      "definition": "Fatores independentes que apontam para a mesma decisão no mesmo lugar."
+    },
+    "en": {
+      "term": "Confluence",
+      "definition": "Independent factors that point to the same decision in the same place."
+    }
+  },
+  {
+    "id": "indicator",
+    "lessons": [
+      "07.02"
+    ],
+    "pt-br": {
+      "term": "Indicador",
+      "definition": "Conta feita com preços ou volumes passados, mostrada no gráfico."
+    },
+    "en": {
+      "term": "Indicator",
+      "definition": "A calculation made from past prices or volumes, shown on the chart."
+    }
+  },
+  {
+    "id": "moving-average",
+    "lessons": [
+      "07.06"
+    ],
+    "pt-br": {
+      "term": "Média móvel",
+      "definition": "Média dos últimos fechamentos, recalculada a cada candle."
+    },
+    "en": {
+      "term": "Moving average",
+      "definition": "The average of the last closes, recalculated on every candle."
+    }
+  },
+  {
+    "id": "volume",
+    "lessons": [
+      "07.10"
+    ],
+    "pt-br": {
+      "term": "Volume",
+      "definition": "Quantidade negociada em cada candle."
+    },
+    "en": {
+      "term": "Volume",
+      "definition": "The quantity traded in each candle."
+    }
+  },
+  {
+    "id": "atr",
+    "lessons": [
+      "07.11"
+    ],
+    "pt-br": {
+      "term": "ATR",
+      "definition": "Average True Range: tamanho médio dos últimos candles, em pontos, incluindo gaps."
+    },
+    "en": {
+      "term": "ATR",
+      "definition": "Average True Range: the average size of the last candles, in points, including gaps."
+    }
+  },
+  {
+    "id": "chart-pattern",
+    "lessons": [
+      "08.01"
+    ],
+    "pt-br": {
+      "term": "Padrão gráfico",
+      "definition": "Desenho que o preço forma com frequência e que sugere pontos de confirmação e de falha."
+    },
+    "en": {
+      "term": "Chart pattern",
+      "definition": "A drawing that price often makes and that suggests points of confirmation and failure."
+    }
+  },
+  {
+    "id": "scalping",
+    "lessons": [
+      "10.01"
+    ],
+    "pt-br": {
+      "term": "Scalp",
+      "definition": "Estilo que busca movimentos muito pequenos, em segundos ou poucos minutos."
+    },
+    "en": {
+      "term": "Scalping",
+      "definition": "A style that goes after very small moves, in seconds or a few minutes."
+    }
+  },
+  {
+    "id": "swing-trade",
+    "lessons": [
+      "10.03"
+    ],
+    "pt-br": {
+      "term": "Swing trade",
+      "definition": "Operação mantida de alguns dias a algumas semanas."
+    },
+    "en": {
+      "term": "Swing trading",
+      "definition": "A trade held for a few days to a few weeks."
+    }
+  },
+  {
+    "id": "position-trade",
+    "lessons": [
+      "10.04"
+    ],
+    "pt-br": {
+      "term": "Position trade",
+      "definition": "Operação mantida por semanas ou meses, enquanto a tendência grande durar."
+    },
+    "en": {
+      "term": "Position trading",
+      "definition": "A trade held for weeks or months, for as long as the large trend lasts."
+    }
+  },
+  {
+    "id": "fomo",
+    "lessons": [
+      "12.03"
+    ],
+    "pt-br": {
+      "term": "FOMO",
+      "definition": "Medo de ficar de fora de um movimento, que leva a entradas atrasadas."
+    },
+    "en": {
+      "term": "FOMO",
+      "definition": "Fear of missing out on a move, which leads to late entries."
+    }
+  },
+  {
+    "id": "revenge-trading",
+    "lessons": [
+      "12.05"
+    ],
+    "pt-br": {
+      "term": "Vingança contra o mercado",
+      "definition": "Operar para recuperar uma perda, sem que haja um setup."
+    },
+    "en": {
+      "term": "Revenge trading",
+      "definition": "Trading to win back a loss, without a setup."
+    }
+  },
+  {
+    "id": "overtrading",
+    "lessons": [
+      "12.06"
+    ],
+    "pt-br": {
+      "term": "Overtrading",
+      "definition": "Fazer mais operações do que a sua regra pede."
+    },
+    "en": {
+      "term": "Overtrading",
+      "definition": "Making more trades than your rule asks for."
+    }
+  },
+  {
+    "id": "loss-aversion",
+    "lessons": [
+      "12.09"
+    ],
+    "pt-br": {
+      "term": "Aversão à perda",
+      "definition": "Sentir uma perda com mais força do que um ganho do mesmo tamanho."
+    },
+    "en": {
+      "term": "Loss aversion",
+      "definition": "Feeling a loss more strongly than a gain of the same size."
+    }
+  },
+  {
+    "id": "trading-plan",
+    "lessons": [
+      "13.01"
+    ],
+    "pt-br": {
+      "term": "Plano de trade",
+      "definition": "Página que diz o que operar, quando entrar, quando sair e quanto arriscar."
+    },
+    "en": {
+      "term": "Trading plan",
+      "definition": "A page that says what to trade, when to enter, when to leave and how much to risk."
+    }
+  },
+  {
+    "id": "trading-journal",
+    "lessons": [
+      "13.03"
+    ],
+    "pt-br": {
+      "term": "Diário de operações",
+      "definition": "Registro do que foi planejado, do que foi feito e do resultado de cada operação."
+    },
+    "en": {
+      "term": "Trading journal",
+      "definition": "A record of what was planned, what was done and the result of each trade."
+    }
+  },
+  {
+    "id": "backtest",
+    "lessons": [
+      "13.05"
+    ],
+    "pt-br": {
+      "term": "Backtest",
+      "definition": "Aplicação de uma regra a dados passados, para medir como ela teria se saído."
+    },
+    "en": {
+      "term": "Backtest",
+      "definition": "Applying a rule to past data to measure how it would have done."
+    }
+  },
+  {
+    "id": "profit-factor",
+    "lessons": [
+      "13.14"
+    ],
+    "pt-br": {
+      "term": "Fator de lucro",
+      "definition": "Soma dos ganhos dividida pela soma das perdas."
+    },
+    "en": {
+      "term": "Profit factor",
+      "definition": "The sum of gains divided by the sum of losses."
+    }
+  },
+  {
+    "id": "forward-test",
+    "lessons": [
+      "13.15"
+    ],
+    "pt-br": {
+      "term": "Forward test",
+      "definition": "Teste de uma regra em tempo real, em conta demo, sem mudar nada."
+    },
+    "en": {
+      "term": "Forward test",
+      "definition": "Testing a rule in real time, on a demo account, without changing anything."
+    }
+  },
+  {
+    "id": "invalidation",
+    "lessons": [
+      "14.01"
+    ],
+    "pt-br": {
+      "term": "Invalidação",
+      "definition": "Fato que tira o sentido de uma ideia de operação, antes da entrada ou sem chegar ao stop."
+    },
+    "en": {
+      "term": "Invalidation",
+      "definition": "A fact that takes the meaning out of a trade idea, before the entry or without reaching the stop."
+    }
+  },
+  {
+    "id": "broker",
+    "lessons": [
+      "00.13"
+    ],
+    "pt-br": {
+      "term": "Corretora",
+      "definition": "Empresa autorizada que leva as ordens do cliente ao mercado e guarda o registro da conta."
+    },
+    "en": {
+      "term": "Broker",
+      "definition": "An authorized company that takes a client's orders to the market and keeps the account record."
+    }
+  },
+  {
+    "id": "risk-of-ruin",
+    "lessons": [
+      "00.08"
+    ],
+    "pt-br": {
+      "term": "Risco de ruína",
+      "definition": "Chance de perder tanto que não dá mais para continuar operando."
+    },
+    "en": {
+      "term": "Risk of ruin",
+      "definition": "The chance of losing so much that you can no longer keep trading."
+    }
+  },
+  {
+    "id": "survivorship-bias",
+    "lessons": [
+      "00.17"
+    ],
+    "pt-br": {
+      "term": "Viés de sobrevivência",
+      "definition": "Erro de julgar só por quem restou, sem ver quem desapareceu."
+    },
+    "en": {
+      "term": "Survivorship bias",
+      "definition": "The error of judging only by those who remain, without seeing those who disappeared."
+    }
+  },
+  {
+    "id": "stop-limit",
+    "lessons": [
+      "01.12"
+    ],
+    "pt-br": {
+      "term": "Ordem stop-limit",
+      "definition": "Ordem com um preço de gatilho e um limite, que pode não executar se o preço passar direto."
+    },
+    "en": {
+      "term": "Stop-limit order",
+      "definition": "An order with a trigger price and a limit, which may not fill if price goes straight through."
+    }
+  },
+  {
+    "id": "oco",
+    "lessons": [
+      "01.14"
+    ],
+    "pt-br": {
+      "term": "Ordem OCO",
+      "definition": "Par de ordens, em geral stop e alvo, em que uma cancela a outra ao executar."
+    },
+    "en": {
+      "term": "OCO order",
+      "definition": "A pair of orders, usually stop and target, in which one cancels the other when filled."
+    }
+  },
+  {
+    "id": "auction",
+    "lessons": [
+      "01.21"
+    ],
+    "pt-br": {
+      "term": "Leilão",
+      "definition": "Período em que as ordens se acumulam e executam todas juntas, a um só preço."
+    },
+    "en": {
+      "term": "Auction",
+      "definition": "A period in which orders gather and all fill together, at a single price."
+    }
+  },
+  {
+    "id": "circuit-breaker",
+    "lessons": [
+      "01.22"
+    ],
+    "pt-br": {
+      "term": "Circuit breaker",
+      "definition": "Pausa obrigatória da bolsa quando o índice cai muito em um dia."
+    },
+    "en": {
+      "term": "Circuit breaker",
+      "definition": "A mandatory halt of the exchange when the index falls a lot in one day."
+    }
+  },
+  {
+    "id": "derivative",
+    "lessons": [
+      "01.23"
+    ],
+    "pt-br": {
+      "term": "Derivativo",
+      "definition": "Contrato cujo preço depende de outro ativo."
+    },
+    "en": {
+      "term": "Derivative",
+      "definition": "A contract whose price depends on another asset."
+    }
+  },
+  {
+    "id": "option",
+    "lessons": [
+      "01.24"
+    ],
+    "pt-br": {
+      "term": "Opção",
+      "definition": "Direito, e não obrigação, de comprar ou vender um ativo a um preço até uma data."
+    },
+    "en": {
+      "term": "Option",
+      "definition": "The right, not the obligation, to buy or sell an asset at a price until a date."
+    }
+  },
+  {
+    "id": "economic-calendar",
+    "lessons": [
+      "01.25"
+    ],
+    "pt-br": {
+      "term": "Calendário econômico",
+      "definition": "Lista de anúncios econômicos com data e hora marcadas."
+    },
+    "en": {
+      "term": "Economic calendar",
+      "definition": "A list of economic announcements with a set date and time."
+    }
+  },
+  {
+    "id": "inside-bar",
+    "lessons": [
+      "02.17"
+    ],
+    "pt-br": {
+      "term": "Inside bar",
+      "definition": "Candle cuja máxima e mínima ficam dentro das do candle anterior."
+    },
+    "en": {
+      "term": "Inside bar",
+      "definition": "A candle whose high and low stay within those of the previous one."
+    }
+  },
+  {
+    "id": "outside-bar",
+    "lessons": [
+      "02.18"
+    ],
+    "pt-br": {
+      "term": "Outside bar",
+      "definition": "Candle com máxima maior e mínima menor do que o anterior."
+    },
+    "en": {
+      "term": "Outside bar",
+      "definition": "A candle with a higher high and a lower low than the previous one."
+    }
+  },
+  {
+    "id": "hammer",
+    "lessons": [
+      "02.15"
+    ],
+    "pt-br": {
+      "term": "Martelo",
+      "definition": "Candle de corpo pequeno em cima e pavio longo embaixo, depois de uma queda."
+    },
+    "en": {
+      "term": "Hammer",
+      "definition": "A candle with a small body on top and a long lower wick, after a fall."
+    }
+  },
+  {
+    "id": "shooting-star",
+    "lessons": [
+      "02.16"
+    ],
+    "pt-br": {
+      "term": "Shooting star (estrela cadente)",
+      "definition": "Candle de corpo pequeno embaixo e pavio longo em cima, depois de uma alta."
+    },
+    "en": {
+      "term": "Shooting star",
+      "definition": "A candle with a small body at the bottom and a long upper wick, after a rise."
+    }
+  },
+  {
+    "id": "marubozu",
+    "lessons": [
+      "02.12"
+    ],
+    "pt-br": {
+      "term": "Marubozu",
+      "definition": "Candle quase sem pavios, que abre em uma ponta e fecha na outra."
+    },
+    "en": {
+      "term": "Marubozu",
+      "definition": "A candle with almost no wicks, opening at one end and closing at the other."
+    }
+  },
+  {
+    "id": "ignition-candle",
+    "lessons": [
+      "02.25"
+    ],
+    "pt-br": {
+      "term": "Candle de ignição",
+      "definition": "Candle bem maior do que os anteriores, que sai de uma área parada."
+    },
+    "en": {
+      "term": "Ignition candle",
+      "definition": "A candle much larger than the previous ones, leaving a quiet area."
+    }
+  },
+  {
+    "id": "exhaustion-candle",
+    "lessons": [
+      "02.26"
+    ],
+    "pt-br": {
+      "term": "Candle de exaustão",
+      "definition": "Candle muito grande no fim de um movimento longo, sem continuação."
+    },
+    "en": {
+      "term": "Exhaustion candle",
+      "definition": "A very large candle at the end of a long move, without continuation."
+    }
+  },
+  {
+    "id": "log-scale",
+    "lessons": [
+      "03.01"
+    ],
+    "pt-br": {
+      "term": "Escala logarítmica",
+      "definition": "Escala em que distâncias iguais representam porcentagens iguais."
+    },
+    "en": {
+      "term": "Logarithmic scale",
+      "definition": "A scale on which equal distances represent equal percentages."
+    }
+  },
+  {
+    "id": "ohlc",
+    "lessons": [
+      "03.03"
+    ],
+    "pt-br": {
+      "term": "OHLC",
+      "definition": "Abertura, máxima, mínima e fechamento: os quatro preços de cada período."
+    },
+    "en": {
+      "term": "OHLC",
+      "definition": "Open, high, low and close: the four prices of each period."
+    }
+  },
+  {
+    "id": "heikin-ashi",
+    "lessons": [
+      "03.05"
+    ],
+    "pt-br": {
+      "term": "Heikin Ashi",
+      "definition": "Gráfico de candles calculados com médias, que suaviza a tendência e não mostra preços reais."
+    },
+    "en": {
+      "term": "Heikin Ashi",
+      "definition": "A chart of candles calculated from averages, which smooths the trend and does not show real prices."
+    }
+  },
+  {
+    "id": "renko",
+    "lessons": [
+      "03.06"
+    ],
+    "pt-br": {
+      "term": "Renko",
+      "definition": "Gráfico de blocos de tamanho fixo, que só avança quando o preço anda essa distância."
+    },
+    "en": {
+      "term": "Renko",
+      "definition": "A chart of fixed-size bricks that only moves forward when price travels that distance."
+    }
+  },
+  {
+    "id": "range-bar",
+    "lessons": [
+      "03.07"
+    ],
+    "pt-br": {
+      "term": "Range bar",
+      "definition": "Barra que fecha quando a distância entre a mínima e a máxima chega a um valor fixo."
+    },
+    "en": {
+      "term": "Range bar",
+      "definition": "A bar that closes when the distance from low to high reaches a fixed value."
+    }
+  },
+  {
+    "id": "tick-chart",
+    "lessons": [
+      "03.08"
+    ],
+    "pt-br": {
+      "term": "Tick chart",
+      "definition": "Gráfico em que cada barra junta um número fixo de negócios."
+    },
+    "en": {
+      "term": "Tick chart",
+      "definition": "A chart in which each bar gathers a fixed number of trades."
+    }
+  },
+  {
+    "id": "volume-bars",
+    "lessons": [
+      "03.09"
+    ],
+    "pt-br": {
+      "term": "Volume bars",
+      "definition": "Gráfico em que cada barra fecha depois de uma quantidade fixa negociada."
+    },
+    "en": {
+      "term": "Volume bars",
+      "definition": "A chart in which each bar closes after a fixed quantity has traded."
+    }
+  },
+  {
+    "id": "point-and-figure",
+    "lessons": [
+      "03.10"
+    ],
+    "pt-br": {
+      "term": "Ponto e figura",
+      "definition": "Gráfico de colunas de X (alta) e O (queda), sem eixo de tempo."
+    },
+    "en": {
+      "term": "Point and figure",
+      "definition": "A chart of columns of X (rises) and O (falls), with no time axis."
+    }
+  },
+  {
+    "id": "kagi",
+    "lessons": [
+      "03.11"
+    ],
+    "pt-br": {
+      "term": "Kagi",
+      "definition": "Gráfico de uma linha que vira depois de um recuo mínimo e muda de grossura ao passar de um topo ou fundo."
+    },
+    "en": {
+      "term": "Kagi",
+      "definition": "A chart of one line that turns after a minimum pullback and changes thickness when it passes a high or low."
+    }
+  },
+  {
+    "id": "three-line-break",
+    "lessons": [
+      "03.12"
+    ],
+    "pt-br": {
+      "term": "Three Line Break",
+      "definition": "Gráfico que só muda de lado quando o fechamento rompe as três últimas linhas."
+    },
+    "en": {
+      "term": "Three Line Break",
+      "definition": "A chart that only changes sides when the close breaks the last three lines."
+    }
+  },
+  {
+    "id": "equivolume",
+    "lessons": [
+      "03.13"
+    ],
+    "pt-br": {
+      "term": "Equivolume",
+      "definition": "Gráfico de caixas em que a altura é a amplitude e a largura é o volume."
+    },
+    "en": {
+      "term": "Equivolume",
+      "definition": "A chart of boxes in which height is the range and width is the volume."
+    }
+  },
+  {
+    "id": "leg",
+    "lessons": [
+      "04.07"
+    ],
+    "pt-br": {
+      "term": "Perna",
+      "definition": "Trecho entre um fundo e um topo confirmados, ou o contrário."
+    },
+    "en": {
+      "term": "Leg",
+      "definition": "The stretch between a confirmed low and a high, or the reverse."
+    }
+  },
+  {
+    "id": "channel",
+    "lessons": [
+      "04.16"
+    ],
+    "pt-br": {
+      "term": "Canal",
+      "definition": "Duas linhas paralelas que contêm os topos e os fundos do preço."
+    },
+    "en": {
+      "term": "Channel",
+      "definition": "Two parallel lines that contain price's highs and lows."
+    }
+  },
+  {
+    "id": "trend-line",
+    "lessons": [
+      "04.17"
+    ],
+    "pt-br": {
+      "term": "Linha de tendência",
+      "definition": "Linha que liga fundos ascendentes em uma alta ou topos descendentes em uma queda."
+    },
+    "en": {
+      "term": "Trend line",
+      "definition": "A line joining higher lows in a rise or lower highs in a fall."
+    }
+  },
+  {
+    "id": "price-acceptance",
+    "lessons": [
+      "04.22"
+    ],
+    "pt-br": {
+      "term": "Aceitação de preço",
+      "definition": "Quando o mercado permanece negociando em uma faixa de preço, em vez de voltar rápido."
+    },
+    "en": {
+      "term": "Price acceptance",
+      "definition": "When the market keeps trading in a price band instead of quickly returning."
+    }
+  },
+  {
+    "id": "previous-day-high-low",
+    "lessons": [
+      "04.24"
+    ],
+    "pt-br": {
+      "term": "Máxima e mínima do dia anterior",
+      "definition": "Extremos do dia que terminou, usados como referência no dia seguinte."
+    },
+    "en": {
+      "term": "Previous day's high and low",
+      "definition": "The extremes of the day that ended, used as references on the next one."
+    }
+  },
+  {
+    "id": "mother-bar",
+    "lessons": [
+      "06.06"
+    ],
+    "pt-br": {
+      "term": "Candle-mãe",
+      "definition": "Candle maior que contém o inside bar seguinte."
+    },
+    "en": {
+      "term": "Mother bar",
+      "definition": "The larger candle that contains the inside bar that follows."
+    }
+  },
+  {
+    "id": "liquidity-sweep",
+    "lessons": [
+      "06.19"
+    ],
+    "pt-br": {
+      "term": "Varredura de liquidez",
+      "definition": "Passagem rápida por um topo ou fundo conhecido, que aciona ordens e fecha de volta."
+    },
+    "en": {
+      "term": "Liquidity sweep",
+      "definition": "A quick pass beyond a well-known high or low that triggers orders and closes back."
+    }
+  },
+  {
+    "id": "bos",
+    "lessons": [
+      "06.20"
+    ],
+    "pt-br": {
+      "term": "BOS (quebra de estrutura)",
+      "definition": "Passagem do último topo ou fundo a favor da tendência."
+    },
+    "en": {
+      "term": "BOS (break of structure)",
+      "definition": "Price passing the last high or low in line with the trend."
+    }
+  },
+  {
+    "id": "choch",
+    "lessons": [
+      "06.21"
+    ],
+    "pt-br": {
+      "term": "CHoCH (mudança de caráter)",
+      "definition": "Primeira quebra de estrutura contra a tendência."
+    },
+    "en": {
+      "term": "CHoCH (change of character)",
+      "definition": "The first break of structure against the trend."
+    }
+  },
+  {
+    "id": "fair-value-gap",
+    "lessons": [
+      "06.22"
+    ],
+    "pt-br": {
+      "term": "Fair value gap (FVG)",
+      "definition": "Espaço entre a máxima do primeiro e a mínima do terceiro de três candles, deixado por um movimento rápido."
+    },
+    "en": {
+      "term": "Fair value gap (FVG)",
+      "definition": "The space between the high of the first and the low of the third of three candles, left by a fast move."
+    }
+  },
+  {
+    "id": "order-block",
+    "lessons": [
+      "06.23"
+    ],
+    "pt-br": {
+      "term": "Order block",
+      "definition": "Último candle contrário antes de um movimento forte, usado para marcar a origem dele."
+    },
+    "en": {
+      "term": "Order block",
+      "definition": "The last opposite candle before a strong move, used to mark its origin."
+    }
+  },
+  {
+    "id": "smart-money-concepts",
+    "lessons": [
+      "06.24"
+    ],
+    "pt-br": {
+      "term": "Smart money concepts (SMC)",
+      "definition": "Vocabulário de estrutura e zonas que atribui os movimentos a grandes instituições."
+    },
+    "en": {
+      "term": "Smart money concepts (SMC)",
+      "definition": "A vocabulary of structure and zones that attributes moves to large institutions."
+    }
+  },
+  {
+    "id": "trailing-stop",
+    "lessons": [
+      "06.29"
+    ],
+    "pt-br": {
+      "term": "Trailing stop",
+      "definition": "Stop que acompanha o preço a favor e nunca recua."
+    },
+    "en": {
+      "term": "Trailing stop",
+      "definition": "A stop that follows price in your favor and never moves back."
+    }
+  },
+  {
+    "id": "partial-exit",
+    "lessons": [
+      "06.30"
+    ],
+    "pt-br": {
+      "term": "Saída parcial",
+      "definition": "Fechar uma parte da posição antes do alvo final."
+    },
+    "en": {
+      "term": "Partial exit",
+      "definition": "Closing part of the position before the final target."
+    }
+  },
+  {
+    "id": "ema",
+    "lessons": [
+      "07.07"
+    ],
+    "pt-br": {
+      "term": "Média móvel exponencial (EMA)",
+      "definition": "Média que dá mais peso aos preços recentes."
+    },
+    "en": {
+      "term": "Exponential moving average (EMA)",
+      "definition": "An average that gives more weight to recent prices."
+    }
+  },
+  {
+    "id": "vwap",
+    "lessons": [
+      "07.12"
+    ],
+    "pt-br": {
+      "term": "VWAP",
+      "definition": "Preço médio da sessão, ponderado pelo volume."
+    },
+    "en": {
+      "term": "VWAP",
+      "definition": "The session's average price, weighted by volume."
+    }
+  },
+  {
+    "id": "bollinger-bands",
+    "lessons": [
+      "07.14"
+    ],
+    "pt-br": {
+      "term": "Bandas de Bollinger",
+      "definition": "Linhas a dois desvios-padrão de uma média de 20 candles."
+    },
+    "en": {
+      "term": "Bollinger Bands",
+      "definition": "Lines two standard deviations away from a 20-candle average."
+    }
+  },
+  {
+    "id": "keltner",
+    "lessons": [
+      "07.15"
+    ],
+    "pt-br": {
+      "term": "Canais de Keltner",
+      "definition": "Linhas a alguns ATRs de uma média exponencial."
+    },
+    "en": {
+      "term": "Keltner Channels",
+      "definition": "Lines a few ATRs away from an exponential average."
+    }
+  },
+  {
+    "id": "donchian",
+    "lessons": [
+      "07.16"
+    ],
+    "pt-br": {
+      "term": "Canal de Donchian",
+      "definition": "Maior máxima e menor mínima dos últimos candles."
+    },
+    "en": {
+      "term": "Donchian Channel",
+      "definition": "The highest high and lowest low of the last candles."
+    }
+  },
+  {
+    "id": "macd",
+    "lessons": [
+      "07.18"
+    ],
+    "pt-br": {
+      "term": "MACD",
+      "definition": "Distância entre uma média rápida e uma lenta, com uma linha de sinal."
+    },
+    "en": {
+      "term": "MACD",
+      "definition": "The distance between a fast and a slow average, with a signal line."
+    }
+  },
+  {
+    "id": "rsi",
+    "lessons": [
+      "07.19"
+    ],
+    "pt-br": {
+      "term": "RSI (IFR)",
+      "definition": "Oscilador de 0 a 100 que compara altas e quedas recentes."
+    },
+    "en": {
+      "term": "RSI",
+      "definition": "An oscillator from 0 to 100 that compares recent rises and falls."
+    }
+  },
+  {
+    "id": "divergence",
+    "lessons": [
+      "07.20"
+    ],
+    "pt-br": {
+      "term": "Divergência",
+      "definition": "Preço e indicador fazem topos ou fundos em direções contrárias."
+    },
+    "en": {
+      "term": "Divergence",
+      "definition": "Price and indicator make highs or lows in opposite directions."
+    }
+  },
+  {
+    "id": "stochastic",
+    "lessons": [
+      "07.21"
+    ],
+    "pt-br": {
+      "term": "Estocástico",
+      "definition": "Posição do fechamento dentro da faixa dos últimos candles, de 0 a 100."
+    },
+    "en": {
+      "term": "Stochastic",
+      "definition": "The position of the close within the band of the last candles, from 0 to 100."
+    }
+  },
+  {
+    "id": "adx",
+    "lessons": [
+      "07.23"
+    ],
+    "pt-br": {
+      "term": "ADX",
+      "definition": "Mede a força da tendência, sem indicar a direção."
+    },
+    "en": {
+      "term": "ADX",
+      "definition": "Measures the strength of the trend, without giving its direction."
+    }
+  },
+  {
+    "id": "obv",
+    "lessons": [
+      "07.24"
+    ],
+    "pt-br": {
+      "term": "OBV",
+      "definition": "Soma do volume dos dias de alta menos o dos dias de queda."
+    },
+    "en": {
+      "term": "OBV",
+      "definition": "The volume of rising days minus that of falling days, accumulated."
+    }
+  },
+  {
+    "id": "ichimoku",
+    "lessons": [
+      "07.26"
+    ],
+    "pt-br": {
+      "term": "Ichimoku",
+      "definition": "Conjunto de cinco linhas japonesas, com uma nuvem projetada à frente."
+    },
+    "en": {
+      "term": "Ichimoku",
+      "definition": "A set of five Japanese lines, with a cloud projected ahead."
+    }
+  },
+  {
+    "id": "pivot-points",
+    "lessons": [
+      "07.28"
+    ],
+    "pt-br": {
+      "term": "Pivot points",
+      "definition": "Níveis calculados com a máxima, a mínima e o fechamento do dia anterior."
+    },
+    "en": {
+      "term": "Pivot points",
+      "definition": "Levels calculated from the previous day's high, low and close."
+    }
+  },
+  {
+    "id": "fibonacci",
+    "lessons": [
+      "07.29"
+    ],
+    "pt-br": {
+      "term": "Retração de Fibonacci",
+      "definition": "Porcentagens usadas para medir quanto um recuo devolveu de uma perna."
+    },
+    "en": {
+      "term": "Fibonacci retracement",
+      "definition": "Percentages used to measure how much of a leg a pullback gave back."
+    }
+  },
+  {
+    "id": "elliott-wave",
+    "lessons": [
+      "07.32"
+    ],
+    "pt-br": {
+      "term": "Ondas de Elliott",
+      "definition": "Teoria de que tendências andam em cinco ondas e corrigem em três."
+    },
+    "en": {
+      "term": "Elliott waves",
+      "definition": "A theory that trends move in five waves and correct in three."
+    }
+  },
+  {
+    "id": "accumulation",
+    "lessons": [
+      "07.34"
+    ],
+    "pt-br": {
+      "term": "Acumulação",
+      "definition": "No método Wyckoff, faixa lateral em que grandes compradores montariam posição."
+    },
+    "en": {
+      "term": "Accumulation",
+      "definition": "In the Wyckoff method, a sideways range in which large buyers would build a position."
+    }
+  },
+  {
+    "id": "distribution",
+    "lessons": [
+      "07.34"
+    ],
+    "pt-br": {
+      "term": "Distribuição",
+      "definition": "No método Wyckoff, faixa lateral em que grandes vendedores desmontariam posição."
+    },
+    "en": {
+      "term": "Distribution",
+      "definition": "In the Wyckoff method, a sideways range in which large sellers would unwind a position."
+    }
+  },
+  {
+    "id": "neckline",
+    "lessons": [
+      "08.06"
+    ],
+    "pt-br": {
+      "term": "Linha de pescoço",
+      "definition": "Linha que une os fundos (ou topos) de um padrão e serve de confirmação."
+    },
+    "en": {
+      "term": "Neckline",
+      "definition": "The line that joins the lows (or highs) of a pattern and serves as confirmation."
+    }
+  },
+  {
+    "id": "double-top",
+    "lessons": [
+      "08.03"
+    ],
+    "pt-br": {
+      "term": "Topo duplo",
+      "definition": "Dois topos na mesma região, confirmados pela perda do fundo entre eles."
+    },
+    "en": {
+      "term": "Double top",
+      "definition": "Two highs in the same area, confirmed by the loss of the low between them."
+    }
+  },
+  {
+    "id": "head-and-shoulders",
+    "lessons": [
+      "08.06"
+    ],
+    "pt-br": {
+      "term": "Ombro-cabeça-ombro",
+      "definition": "Três topos, com o do meio mais alto, confirmados pela perda da linha de pescoço."
+    },
+    "en": {
+      "term": "Head and shoulders",
+      "definition": "Three highs, with the middle one highest, confirmed by the loss of the neckline."
+    }
+  },
+  {
+    "id": "triangle",
+    "lessons": [
+      "08.10"
+    ],
+    "pt-br": {
+      "term": "Triângulo",
+      "definition": "Faixa de preço que encolhe entre duas linhas que se aproximam."
+    },
+    "en": {
+      "term": "Triangle",
+      "definition": "A price band that shrinks between two converging lines."
+    }
+  },
+  {
+    "id": "flag",
+    "lessons": [
+      "08.11"
+    ],
+    "pt-br": {
+      "term": "Bandeira",
+      "definition": "Pausa curta, em canal, depois de um movimento forte."
+    },
+    "en": {
+      "term": "Flag",
+      "definition": "A short, channel-shaped pause after a strong move."
+    }
+  },
+  {
+    "id": "wedge",
+    "lessons": [
+      "08.13"
+    ],
+    "pt-br": {
+      "term": "Cunha",
+      "definition": "Duas linhas inclinadas para o mesmo lado que se aproximam."
+    },
+    "en": {
+      "term": "Wedge",
+      "definition": "Two lines sloping the same way that converge."
+    }
+  },
+  {
+    "id": "cup-and-handle",
+    "lessons": [
+      "08.16"
+    ],
+    "pt-br": {
+      "term": "Xícara com alça",
+      "definition": "Curva larga seguida de um recuo pequeno perto da borda."
+    },
+    "en": {
+      "term": "Cup and handle",
+      "definition": "A wide curve followed by a small pullback near the rim."
+    }
+  },
+  {
+    "id": "measured-move",
+    "lessons": [
+      "08.21"
+    ],
+    "pt-br": {
+      "term": "Projeção do padrão",
+      "definition": "Altura do padrão somada a partir do rompimento, usada como alvo de referência."
+    },
+    "en": {
+      "term": "Measured move",
+      "definition": "The height of the pattern added from the breakout, used as a reference target."
+    }
+  },
+  {
+    "id": "tape-reading",
+    "lessons": [
+      "09.01"
+    ],
+    "pt-br": {
+      "term": "Tape reading",
+      "definition": "Leitura das ordens e dos negócios no momento em que acontecem."
+    },
+    "en": {
+      "term": "Tape reading",
+      "definition": "Reading orders and trades as they happen."
+    }
+  },
+  {
+    "id": "time-and-sales",
+    "lessons": [
+      "09.04"
+    ],
+    "pt-br": {
+      "term": "Times & trades",
+      "definition": "Lista dos negócios já fechados, com preço, quantidade e agressor."
+    },
+    "en": {
+      "term": "Time & sales",
+      "definition": "The list of completed trades, with price, size and aggressor."
+    }
+  },
+  {
+    "id": "passive-order",
+    "lessons": [
+      "09.05"
+    ],
+    "pt-br": {
+      "term": "Ordem passiva",
+      "definition": "Ordem que espera no book."
+    },
+    "en": {
+      "term": "Passive order",
+      "definition": "An order that waits in the book."
+    }
+  },
+  {
+    "id": "aggressive-order",
+    "lessons": [
+      "09.05"
+    ],
+    "pt-br": {
+      "term": "Ordem agressiva",
+      "definition": "Ordem que executa na hora contra quem espera no book."
+    },
+    "en": {
+      "term": "Aggressive order",
+      "definition": "An order that executes at once against those waiting in the book."
+    }
+  },
+  {
+    "id": "absorption",
+    "lessons": [
+      "09.07"
+    ],
+    "pt-br": {
+      "term": "Absorção",
+      "definition": "Muita agressão em um preço sem que ele avance."
+    },
+    "en": {
+      "term": "Absorption",
+      "definition": "A lot of aggression at a price without it advancing."
+    }
+  },
+  {
+    "id": "iceberg",
+    "lessons": [
+      "09.09"
+    ],
+    "pt-br": {
+      "term": "Iceberg",
+      "definition": "Ordem grande que mostra só um pedaço por vez."
+    },
+    "en": {
+      "term": "Iceberg",
+      "definition": "A large order that shows only one piece at a time."
+    }
+  },
+  {
+    "id": "spoofing",
+    "lessons": [
+      "09.10"
+    ],
+    "pt-br": {
+      "term": "Spoofing",
+      "definition": "Colocar ordens com intenção de cancelá-las, para enganar. É ilegal."
+    },
+    "en": {
+      "term": "Spoofing",
+      "definition": "Placing orders with the intent to cancel them, to deceive. It is illegal."
+    }
+  },
+  {
+    "id": "dom",
+    "lessons": [
+      "09.12"
+    ],
+    "pt-br": {
+      "term": "DOM",
+      "definition": "Book em forma de escada de preços, usado para enviar ordens."
+    },
+    "en": {
+      "term": "DOM",
+      "definition": "The book as a price ladder, used to send orders."
+    }
+  },
+  {
+    "id": "footprint",
+    "lessons": [
+      "09.13"
+    ],
+    "pt-br": {
+      "term": "Footprint",
+      "definition": "Gráfico com as compras e vendas a mercado em cada preço do candle."
+    },
+    "en": {
+      "term": "Footprint",
+      "definition": "A chart with the buying and selling at market at each price of the candle."
+    }
+  },
+  {
+    "id": "delta",
+    "lessons": [
+      "09.14"
+    ],
+    "pt-br": {
+      "term": "Delta",
+      "definition": "Compras a mercado menos vendas a mercado em um período."
+    },
+    "en": {
+      "term": "Delta",
+      "definition": "Buying at market minus selling at market in a period."
+    }
+  },
+  {
+    "id": "cvd",
+    "lessons": [
+      "09.15"
+    ],
+    "pt-br": {
+      "term": "Delta acumulado (CVD)",
+      "definition": "Soma do delta de todos os candles."
+    },
+    "en": {
+      "term": "Cumulative delta (CVD)",
+      "definition": "The sum of the delta of every candle."
+    }
+  },
+  {
+    "id": "volume-profile",
+    "lessons": [
+      "09.17"
+    ],
+    "pt-br": {
+      "term": "Perfil de volume",
+      "definition": "Volume negociado em cada preço, em barras horizontais."
+    },
+    "en": {
+      "term": "Volume profile",
+      "definition": "Volume traded at each price, in horizontal bars."
+    }
+  },
+  {
+    "id": "poc",
+    "lessons": [
+      "09.17"
+    ],
+    "pt-br": {
+      "term": "POC",
+      "definition": "Preço com mais volume em um período."
+    },
+    "en": {
+      "term": "POC",
+      "definition": "The price with the most volume in a period."
+    }
+  },
+  {
+    "id": "value-area",
+    "lessons": [
+      "09.17"
+    ],
+    "pt-br": {
+      "term": "Área de valor",
+      "definition": "Faixa em torno do POC com cerca de 70% do volume."
+    },
+    "en": {
+      "term": "Value area",
+      "definition": "A band around the POC with about 70% of the volume."
+    }
+  },
+  {
+    "id": "tpo",
+    "lessons": [
+      "09.19"
+    ],
+    "pt-br": {
+      "term": "TPO",
+      "definition": "Letra que marca meia hora em cada preço visitado, no Market Profile."
+    },
+    "en": {
+      "term": "TPO",
+      "definition": "A letter that marks half an hour at each price visited, in Market Profile."
+    }
+  },
+  {
+    "id": "theoretical-price",
+    "lessons": [
+      "09.20"
+    ],
+    "pt-br": {
+      "term": "Preço teórico",
+      "definition": "Preço em que o leilão fecharia com as ordens do momento."
+    },
+    "en": {
+      "term": "Theoretical price",
+      "definition": "The price at which the auction would close with the orders of the moment."
+    }
+  },
+  {
+    "id": "buy-and-hold",
+    "lessons": [
+      "10.05"
+    ],
+    "pt-br": {
+      "term": "Buy and hold",
+      "definition": "Comprar e manter por anos, com foco no negócio, e não no preço de curto prazo."
+    },
+    "en": {
+      "term": "Buy and hold",
+      "definition": "Buying and keeping for years, focused on the business rather than on short-term price."
+    }
+  },
+  {
+    "id": "trend-following",
+    "lessons": [
+      "10.14"
+    ],
+    "pt-br": {
+      "term": "Seguir tendência",
+      "definition": "Estilo que entra a favor do movimento e sai só quando ele falha."
+    },
+    "en": {
+      "term": "Trend following",
+      "definition": "A style that enters with the move and leaves only when it fails."
+    }
+  },
+  {
+    "id": "countertrend",
+    "lessons": [
+      "10.15"
+    ],
+    "pt-br": {
+      "term": "Contratendência",
+      "definition": "Operar contra o movimento atual, esperando uma devolução."
+    },
+    "en": {
+      "term": "Countertrend",
+      "definition": "Trading against the current move, expecting part of it to be given back."
+    }
+  },
+  {
+    "id": "mean-reversion",
+    "lessons": [
+      "10.16"
+    ],
+    "pt-br": {
+      "term": "Reversão à média",
+      "definition": "Estilo que aposta na volta do preço ao centro de uma faixa."
+    },
+    "en": {
+      "term": "Mean reversion",
+      "definition": "A style that bets on price returning to the center of a band."
+    }
+  },
+  {
+    "id": "grid",
+    "lessons": [
+      "11.07"
+    ],
+    "pt-br": {
+      "term": "Grade (grid)",
+      "definition": "Ordens espalhadas em degraus, que compram na queda e vendem um degrau acima."
+    },
+    "en": {
+      "term": "Grid",
+      "definition": "Orders spread over steps, buying on the way down and selling one step higher."
+    }
+  },
+  {
+    "id": "pyramiding",
+    "lessons": [
+      "11.09"
+    ],
+    "pt-br": {
+      "term": "Piramidar",
+      "definition": "Aumentar uma posição que está ganhando, com o stop de tudo subindo junto."
+    },
+    "en": {
+      "term": "Pyramiding",
+      "definition": "Adding to a winning position, with the stop for everything rising along."
+    }
+  },
+  {
+    "id": "correlation",
+    "lessons": [
+      "11.10"
+    ],
+    "pt-br": {
+      "term": "Correlação",
+      "definition": "Medida de −1 a +1 de quanto dois ativos andam juntos."
+    },
+    "en": {
+      "term": "Correlation",
+      "definition": "A measure from −1 to +1 of how much two assets move together."
+    }
+  },
+  {
+    "id": "exposure",
+    "lessons": [
+      "11.11"
+    ],
+    "pt-br": {
+      "term": "Exposição",
+      "definition": "Valor da posição dividido pela conta."
+    },
+    "en": {
+      "term": "Exposure",
+      "definition": "The value of the position divided by the account."
+    }
+  },
+  {
+    "id": "kelly",
+    "lessons": [
+      "11.14"
+    ],
+    "pt-br": {
+      "term": "Critério de Kelly",
+      "definition": "Fração da conta que daria o crescimento mais rápido se o acerto fosse conhecido."
+    },
+    "en": {
+      "term": "Kelly criterion",
+      "definition": "The fraction of the account that would give the fastest growth if the win rate were known."
+    }
+  },
+  {
+    "id": "confirmation-bias",
+    "lessons": [
+      "12.07"
+    ],
+    "pt-br": {
+      "term": "Viés de confirmação",
+      "definition": "Procurar o que concorda com a própria ideia e ignorar o resto."
+    },
+    "en": {
+      "term": "Confirmation bias",
+      "definition": "Looking for what agrees with your own idea and ignoring the rest."
+    }
+  },
+  {
+    "id": "anchoring",
+    "lessons": [
+      "12.08"
+    ],
+    "pt-br": {
+      "term": "Ancoragem",
+      "definition": "Decidir em torno de um número que não importa, como o preço de entrada."
+    },
+    "en": {
+      "term": "Anchoring",
+      "definition": "Deciding around a number that does not matter, such as the entry price."
+    }
+  },
+  {
+    "id": "gamblers-fallacy",
+    "lessons": [
+      "12.10"
+    ],
+    "pt-br": {
+      "term": "Falácia do jogador",
+      "definition": "Achar que uma sequência de perdas aumenta a chance do próximo ganho."
+    },
+    "en": {
+      "term": "Gambler's fallacy",
+      "definition": "Believing that a losing streak raises the chance of the next win."
+    }
+  },
+  {
+    "id": "overconfidence",
+    "lessons": [
+      "12.11"
+    ],
+    "pt-br": {
+      "term": "Excesso de confiança",
+      "definition": "Ter mais certeza do que os próprios acertos justificam."
+    },
+    "en": {
+      "term": "Overconfidence",
+      "definition": "Being more certain than your own hits justify."
+    }
+  },
+  {
+    "id": "tilt",
+    "lessons": [
+      "12.12"
+    ],
+    "pt-br": {
+      "term": "Tilt",
+      "definition": "Estado em que a emoção assume e as decisões pioram em série."
+    },
+    "en": {
+      "term": "Tilt",
+      "definition": "A state in which emotion takes over and decisions get worse in series."
+    }
+  },
+  {
+    "id": "house-money",
+    "lessons": [
+      "12.24"
+    ],
+    "pt-br": {
+      "term": "Dinheiro da casa",
+      "definition": "Tratar o lucro recente como se não fosse dinheiro de verdade."
+    },
+    "en": {
+      "term": "House money effect",
+      "definition": "Treating recent profit as if it were not real money."
+    }
+  },
+  {
+    "id": "overfitting",
+    "lessons": [
+      "13.07"
+    ],
+    "pt-br": {
+      "term": "Overfitting",
+      "definition": "Ajustar uma regra até ela descrever a sorte do passado."
+    },
+    "en": {
+      "term": "Overfitting",
+      "definition": "Adjusting a rule until it describes the luck of the past."
+    }
+  },
+  {
+    "id": "look-ahead-bias",
+    "lessons": [
+      "13.09"
+    ],
+    "pt-br": {
+      "term": "Viés de antecipação",
+      "definition": "Usar em um teste um dado que ainda não existia na hora da decisão."
+    },
+    "en": {
+      "term": "Look-ahead bias",
+      "definition": "Using in a test data that did not exist yet at the time of the decision."
+    }
+  },
+  {
+    "id": "out-of-sample",
+    "lessons": [
+      "13.11"
+    ],
+    "pt-br": {
+      "term": "Fora da amostra",
+      "definition": "Período guardado, usado só uma vez para confirmar a regra pronta."
+    },
+    "en": {
+      "term": "Out-of-sample",
+      "definition": "A reserved period, used only once to confirm the finished rule."
+    }
+  },
+  {
+    "id": "walk-forward",
+    "lessons": [
+      "13.12"
+    ],
+    "pt-br": {
+      "term": "Walk-forward",
+      "definition": "Ajustar em uma janela, usar na seguinte e avançar, somando só os trechos novos."
+    },
+    "en": {
+      "term": "Walk-forward",
+      "definition": "Adjusting on one window, using on the next and moving on, adding up only the new stretches."
+    }
+  },
+  {
+    "id": "trading-robot",
+    "lessons": [
+      "13.19"
+    ],
+    "pt-br": {
+      "term": "Robô de trading",
+      "definition": "Programa que envia ordens seguindo uma regra escrita."
+    },
+    "en": {
+      "term": "Trading robot",
+      "definition": "A program that sends orders following a written rule."
+    }
+  },
+  {
+    "id": "copytrade",
+    "lessons": [
+      "13.20"
+    ],
+    "pt-br": {
+      "term": "Copytrade",
+      "definition": "Serviço em que a sua conta copia as ordens de outra pessoa."
+    },
+    "en": {
+      "term": "Copy trading",
+      "definition": "A service in which your account copies another person's orders."
+    }
+  },
+  {
+    "id": "fakey",
+    "lessons": [
+      "14.08"
+    ],
+    "pt-br": {
+      "term": "Rompimento falso do inside bar (fakey)",
+      "definition": "Inside bar que rompe para um lado, volta e segue para o outro."
+    },
+    "en": {
+      "term": "False breakout of the inside bar (fakey)",
+      "definition": "An inside bar that breaks one way, returns and goes the other way."
+    }
+  },
+  {
+    "id": "opening-range-breakout",
+    "lessons": [
+      "14.21"
+    ],
+    "pt-br": {
+      "term": "Rompimento do range de abertura (ORB)",
+      "definition": "Setup que entra no lado em que o preço sai da faixa dos primeiros minutos."
+    },
+    "en": {
+      "term": "Opening range breakout (ORB)",
+      "definition": "A setup that enters on the side where price leaves the range of the first minutes."
+    }
+  },
+  {
+    "id": "gap-fill",
+    "lessons": [
+      "14.22"
+    ],
+    "pt-br": {
+      "term": "Fechamento de gap",
+      "definition": "Volta do preço até o fechamento anterior ao gap."
+    },
+    "en": {
+      "term": "Gap fill",
+      "definition": "Price returning to the close before the gap."
+    }
+  },
+  {
+    "id": "gap-and-go",
+    "lessons": [
+      "14.23"
+    ],
+    "pt-br": {
+      "term": "Gap and go",
+      "definition": "Setup que compra a continuação de um gap com notícia."
+    },
+    "en": {
+      "term": "Gap and go",
+      "definition": "A setup that buys the continuation of a gap with news."
+    }
+  },
+  {
+    "id": "squeeze",
+    "lessons": [
+      "14.17"
+    ],
+    "pt-br": {
+      "term": "Aperto das bandas (squeeze)",
+      "definition": "Período em que as bandas ficam muito estreitas porque o preço quase não oscila."
+    },
+    "en": {
+      "term": "Squeeze",
+      "definition": "A period when the bands become very narrow because price barely swings."
+    }
+  },
+  {
+    "id": "odd-lot",
+    "lessons": [
+      "15.04"
+    ],
+    "pt-br": {
+      "term": "Mercado fracionário",
+      "definition": "Livro da B3 para ordens de 1 a 99 ações. O código da ação ganha um F no final."
+    },
+    "en": {
+      "term": "Odd lot",
+      "definition": "An order smaller than the standard lot, usually fewer than 100 shares."
+    }
+  },
+  {
+    "id": "settlement",
+    "lessons": [
+      "15.05"
+    ],
+    "pt-br": {
+      "term": "Liquidação",
+      "definition": "Momento em que o dinheiro e o ativo trocam de mão. Nas ações da B3, dois dias úteis depois do negócio (D+2)."
+    },
+    "en": {
+      "term": "Settlement",
+      "definition": "The moment when money and asset change hands. One business day after the trade in US stocks (T+1), two in Brazil."
+    }
+  },
+  {
+    "id": "dividend",
+    "lessons": [
+      "15.06"
+    ],
+    "pt-br": {
+      "term": "Dividendo",
+      "definition": "Parte do lucro que a empresa distribui aos sócios. O valor sai do preço da ação na data ex."
+    },
+    "en": {
+      "term": "Dividend",
+      "definition": "Part of the profit that a company distributes to its owners. The amount leaves the stock price on the ex-date."
+    }
+  },
+  {
+    "id": "stock-split",
+    "lessons": [
+      "15.07"
+    ],
+    "pt-br": {
+      "term": "Desdobramento",
+      "definition": "Aumento do número de ações com redução proporcional do preço. O total não muda. O contrário é o grupamento."
+    },
+    "en": {
+      "term": "Stock split",
+      "definition": "An increase in the number of shares with a proportional cut in price. The total does not change. The opposite is a reverse split."
+    }
+  },
+  {
+    "id": "ipo",
+    "lessons": [
+      "15.08"
+    ],
+    "pt-br": {
+      "term": "IPO",
+      "definition": "Oferta pública inicial: a primeira venda de ações de uma empresa ao público."
+    },
+    "en": {
+      "term": "IPO",
+      "definition": "Initial public offering: the first sale of a company’s shares to the public."
+    }
+  },
+  {
+    "id": "etf",
+    "lessons": [
+      "15.10"
+    ],
+    "pt-br": {
+      "term": "ETF",
+      "definition": "Fundo com cotas negociadas na bolsa que, em geral, segue um índice."
+    },
+    "en": {
+      "term": "ETF",
+      "definition": "Exchange-traded fund: a fund whose shares trade on an exchange and usually follow an index."
+    }
+  },
+  {
+    "id": "bdr",
+    "lessons": [
+      "15.11"
+    ],
+    "pt-br": {
+      "term": "BDR",
+      "definition": "Certificado negociado em reais na B3 que representa ações de uma empresa estrangeira."
+    },
+    "en": {
+      "term": "BDR",
+      "definition": "A certificate traded in reais on B3 that represents shares of a foreign company."
+    }
+  },
+  {
+    "id": "price-earnings",
+    "lessons": [
+      "15.16"
+    ],
+    "pt-br": {
+      "term": "P/L",
+      "definition": "Preço da ação dividido pelo lucro por ação. Mostra quantos anos do lucro atual o preço representa."
+    },
+    "en": {
+      "term": "P/E ratio",
+      "definition": "Stock price divided by profit per share. It shows how many years of current profit the price represents."
+    }
+  },
+  {
+    "id": "stock-lending",
+    "lessons": [
+      "15.17"
+    ],
+    "pt-br": {
+      "term": "Aluguel de ações",
+      "definition": "Empréstimo de ações, com taxa e garantia. Quem vende a descoberto precisa dele para ficar vendido de um dia para o outro."
+    },
+    "en": {
+      "term": "Stock lending",
+      "definition": "Borrowing shares for a fee, with collateral. Short sellers need it to stay short overnight."
+    }
+  },
+  {
+    "id": "short-squeeze",
+    "lessons": [
+      "15.17"
+    ],
+    "pt-br": {
+      "term": "Short squeeze",
+      "definition": "Alta forte alimentada por vendidos que são obrigados a recomprar."
+    },
+    "en": {
+      "term": "Short squeeze",
+      "definition": "A sharp rise fed by short sellers who are forced to buy back."
+    }
+  },
+  {
+    "id": "forex",
+    "lessons": [
+      "16.02"
+    ],
+    "pt-br": {
+      "term": "Forex",
+      "definition": "Mercado em que uma moeda é trocada por outra, fora de bolsa, durante quase 24 horas nos dias úteis."
+    },
+    "en": {
+      "term": "Forex",
+      "definition": "The market where one currency is exchanged for another, outside exchanges, for almost 24 hours on business days."
+    }
+  },
+  {
+    "id": "cfd",
+    "lessons": [
+      "16.03"
+    ],
+    "pt-br": {
+      "term": "CFD",
+      "definition": "Contrato por diferença: acordo com a corretora para receber ou pagar a variação do preço, sem ter o ativo."
+    },
+    "en": {
+      "term": "CFD",
+      "definition": "Contract for difference: an agreement with the broker to receive or pay the change in price, without owning the asset."
+    }
+  },
+  {
+    "id": "currency-pair",
+    "lessons": [
+      "16.05"
+    ],
+    "pt-br": {
+      "term": "Par de moedas",
+      "definition": "Preço de uma moeda em outra. A primeira é a base, e a segunda, a cotada."
+    },
+    "en": {
+      "term": "Currency pair",
+      "definition": "The price of one currency in another. The first is the base, and the second the quote."
+    }
+  },
+  {
+    "id": "pip",
+    "lessons": [
+      "16.07"
+    ],
+    "pt-br": {
+      "term": "Pip",
+      "definition": "Unidade de movimento no Forex: 0,0001 na maioria dos pares e 0,01 nos pares com iene."
+    },
+    "en": {
+      "term": "Pip",
+      "definition": "The unit of movement in Forex: 0.0001 in most pairs and 0.01 in pairs with the yen."
+    }
+  },
+  {
+    "id": "lot",
+    "lessons": [
+      "16.08"
+    ],
+    "pt-br": {
+      "term": "Lote",
+      "definition": "No Forex, 100.000 unidades da moeda base. O mini lote tem 10.000, e o micro, 1.000."
+    },
+    "en": {
+      "term": "Lot",
+      "definition": "In Forex, 100,000 units of the base currency. A mini lot has 10,000, and a micro lot 1,000."
+    }
+  },
+  {
+    "id": "stop-out",
+    "lessons": [
+      "16.10"
+    ],
+    "pt-br": {
+      "term": "Stop out",
+      "definition": "Fechamento automático de posições pela corretora quando a garantia não cobre mais a perda."
+    },
+    "en": {
+      "term": "Stop out",
+      "definition": "Automatic closing of positions by the broker when the collateral no longer covers the loss."
+    }
+  },
+  {
+    "id": "swap",
+    "lessons": [
+      "16.11"
+    ],
+    "pt-br": {
+      "term": "Swap (rollover)",
+      "definition": "Valor pago ou recebido por noite em uma posição de câmbio, ligado à diferença de juros entre as moedas."
+    },
+    "en": {
+      "term": "Swap (rollover)",
+      "definition": "The amount paid or received per night on a currency position, linked to the gap in interest rates."
+    }
+  },
+  {
+    "id": "carry-trade",
+    "lessons": [
+      "16.12"
+    ],
+    "pt-br": {
+      "term": "Carry trade",
+      "definition": "Tomar emprestado em uma moeda de juros baixos e aplicar em outra de juros altos."
+    },
+    "en": {
+      "term": "Carry trade",
+      "definition": "Borrowing in a currency with low interest and investing in one with high interest."
+    }
+  },
+  {
+    "id": "trading-session",
+    "lessons": [
+      "16.13"
+    ],
+    "pt-br": {
+      "term": "Sessão",
+      "definition": "Parte do dia em que um centro financeiro está no expediente: Ásia, Londres ou Nova York."
+    },
+    "en": {
+      "term": "Trading session",
+      "definition": "The part of the day when a financial center is at work: Asia, London or New York."
+    }
+  },
+  {
+    "id": "dxy",
+    "lessons": [
+      "16.16"
+    ],
+    "pt-br": {
+      "term": "DXY",
+      "definition": "Índice do dólar contra seis moedas. O euro tem peso de 57,6%."
+    },
+    "en": {
+      "term": "DXY",
+      "definition": "An index of the dollar against six currencies. The euro has a weight of 57.6%."
+    }
+  },
+  {
+    "id": "payrolls",
+    "lessons": [
+      "16.18"
+    ],
+    "pt-br": {
+      "term": "Payroll (NFP)",
+      "definition": "Relatório mensal de empregos dos Estados Unidos, uma das notícias que mais mexem com o câmbio."
+    },
+    "en": {
+      "term": "Payrolls (NFP)",
+      "definition": "The monthly jobs report of the United States, one of the releases that moves currencies the most."
+    }
+  },
+  {
+    "id": "blockchain",
+    "lessons": [
+      "17.01"
+    ],
+    "pt-br": {
+      "term": "Blockchain",
+      "definition": "Registro público de transações, copiado e conferido por muitos computadores."
+    },
+    "en": {
+      "term": "Blockchain",
+      "definition": "A public record of transactions, copied and checked by many computers."
+    }
+  },
+  {
+    "id": "altcoin",
+    "lessons": [
+      "17.02"
+    ],
+    "pt-br": {
+      "term": "Altcoin",
+      "definition": "Qualquer criptomoeda que não seja o bitcoin."
+    },
+    "en": {
+      "term": "Altcoin",
+      "definition": "Any cryptocurrency other than bitcoin."
+    }
+  },
+  {
+    "id": "exchange",
+    "lessons": [
+      "17.04"
+    ],
+    "pt-br": {
+      "term": "Exchange (cripto)",
+      "definition": "Empresa em que se compra, vende e guarda criptomoedas. Faz o papel de corretora, bolsa e cofre."
+    },
+    "en": {
+      "term": "Exchange (crypto)",
+      "definition": "A company where cryptocurrencies are bought, sold and held. It acts as broker, marketplace and vault."
+    }
+  },
+  {
+    "id": "self-custody",
+    "lessons": [
+      "17.06"
+    ],
+    "pt-br": {
+      "term": "Autocustódia",
+      "definition": "Guardar as próprias criptos, com a chave privada só com você."
+    },
+    "en": {
+      "term": "Self-custody",
+      "definition": "Holding your own crypto, with the private key only in your hands."
+    }
+  },
+  {
+    "id": "seed-phrase",
+    "lessons": [
+      "17.06"
+    ],
+    "pt-br": {
+      "term": "Frase de recuperação (seed)",
+      "definition": "As 12 ou 24 palavras que dão acesso total a uma carteira de cripto."
+    },
+    "en": {
+      "term": "Seed phrase",
+      "definition": "The 12 or 24 words that give full access to a crypto wallet."
+    }
+  },
+  {
+    "id": "perpetual",
+    "lessons": [
+      "17.08"
+    ],
+    "pt-br": {
+      "term": "Futuro perpétuo",
+      "definition": "Contrato sobre uma cripto que não vence e permite alavancagem."
+    },
+    "en": {
+      "term": "Perpetual future",
+      "definition": "A contract on a crypto that never expires and allows leverage."
+    }
+  },
+  {
+    "id": "funding-rate",
+    "lessons": [
+      "17.09"
+    ],
+    "pt-br": {
+      "term": "Funding rate",
+      "definition": "Valor que comprados e vendidos pagam uns aos outros para manter o perpétuo perto do preço à vista."
+    },
+    "en": {
+      "term": "Funding rate",
+      "definition": "The amount longs and shorts pay each other to keep a perpetual close to the spot price."
+    }
+  },
+  {
+    "id": "liquidation",
+    "lessons": [
+      "17.10"
+    ],
+    "pt-br": {
+      "term": "Liquidação forçada",
+      "definition": "Fechamento da posição pela exchange quando a garantia não cobre mais a perda."
+    },
+    "en": {
+      "term": "Liquidation",
+      "definition": "Closing of the position by the exchange when the margin no longer covers the loss."
+    }
+  },
+  {
+    "id": "stablecoin",
+    "lessons": [
+      "17.11"
+    ],
+    "pt-br": {
+      "term": "Stablecoin",
+      "definition": "Criptomoeda feita para acompanhar o valor de outra moeda, em geral o dólar."
+    },
+    "en": {
+      "term": "Stablecoin",
+      "definition": "A cryptocurrency made to follow the value of another currency, usually the dollar."
+    }
+  },
+  {
+    "id": "wash-trading",
+    "lessons": [
+      "17.14"
+    ],
+    "pt-br": {
+      "term": "Wash trading",
+      "definition": "Negócios falsos, com a mesma pessoa dos dois lados, para inflar o volume."
+    },
+    "en": {
+      "term": "Wash trading",
+      "definition": "Fake trades, with the same person on both sides, made to inflate volume."
+    }
+  },
+  {
+    "id": "halving",
+    "lessons": [
+      "17.15"
+    ],
+    "pt-br": {
+      "term": "Halving",
+      "definition": "Corte pela metade da recompensa em bitcoins novos, a cada 210 mil blocos."
+    },
+    "en": {
+      "term": "Halving",
+      "definition": "The cut by half in the reward of new bitcoins, every 210,000 blocks."
+    }
+  },
+  {
+    "id": "rug-pull",
+    "lessons": [
+      "17.17"
+    ],
+    "pt-br": {
+      "term": "Rug pull",
+      "definition": "Golpe em que o criador de uma moeda vende tudo ou retira a liquidez e some."
+    },
+    "en": {
+      "term": "Rug pull",
+      "definition": "A scam in which the creator of a coin sells everything or removes the liquidity and disappears."
+    }
+  },
+  {
+    "id": "future",
+    "lessons": [
+      "18.01"
+    ],
+    "pt-br": {
+      "term": "Contrato futuro",
+      "definition": "Acordo negociado em bolsa que fixa hoje o preço de algo em uma data."
+    },
+    "en": {
+      "term": "Futures contract",
+      "definition": "An agreement traded on an exchange that sets today the price of something on a later date."
+    }
+  },
+  {
+    "id": "win",
+    "lessons": [
+      "18.02"
+    ],
+    "pt-br": {
+      "term": "WIN (mini-índice)",
+      "definition": "Contrato futuro sobre o Ibovespa, com R$ 0,20 por ponto."
+    },
+    "en": {
+      "term": "WIN (mini index)",
+      "definition": "A futures contract on the Ibovespa, worth R$0.20 per point."
+    }
+  },
+  {
+    "id": "wdo",
+    "lessons": [
+      "18.03"
+    ],
+    "pt-br": {
+      "term": "WDO (mini-dólar)",
+      "definition": "Contrato futuro sobre 10 mil dólares, com R$ 10 por ponto."
+    },
+    "en": {
+      "term": "WDO (mini dollar)",
+      "definition": "A futures contract on 10,000 dollars, worth R$10 per point."
+    }
+  },
+  {
+    "id": "rollover",
+    "lessons": [
+      "18.06"
+    ],
+    "pt-br": {
+      "term": "Rolagem",
+      "definition": "Sair do contrato que vence e abrir a mesma posição no seguinte."
+    },
+    "en": {
+      "term": "Rollover",
+      "definition": "Leaving the contract that expires and opening the same position in the next one."
+    }
+  },
+  {
+    "id": "settlement-price",
+    "lessons": [
+      "18.10"
+    ],
+    "pt-br": {
+      "term": "Ajuste diário",
+      "definition": "Preço oficial calculado no fim do dia, usado para pagar ou cobrar a diferença em dinheiro."
+    },
+    "en": {
+      "term": "Daily settlement",
+      "definition": "The official price calculated at the end of the day, used to pay or charge the difference in cash."
+    }
+  },
+  {
+    "id": "forced-close",
+    "lessons": [
+      "18.09"
+    ],
+    "pt-br": {
+      "term": "Zeragem compulsória",
+      "definition": "Fechamento da posição pela corretora, a mercado, quando a perda ou o horário passa do limite."
+    },
+    "en": {
+      "term": "Forced closing",
+      "definition": "Closing of the position by the broker, at market, when the loss or the time goes past the limit."
+    }
+  },
+  {
+    "id": "basis",
+    "lessons": [
+      "18.16"
+    ],
+    "pt-br": {
+      "term": "Base",
+      "definition": "Diferença entre o preço do futuro e o do ativo à vista."
+    },
+    "en": {
+      "term": "Basis",
+      "definition": "The difference between the price of the future and that of the spot asset."
+    }
+  },
+  {
+    "id": "ptax",
+    "lessons": [
+      "18.17"
+    ],
+    "pt-br": {
+      "term": "PTAX",
+      "definition": "Taxa média do dólar calculada pelo Banco Central, usada para liquidar contratos."
+    },
+    "en": {
+      "term": "PTAX",
+      "definition": "The average dollar rate calculated by Brazil’s Central Bank, used to settle contracts."
+    }
+  },
+  {
+    "id": "di",
+    "lessons": [
+      "18.18"
+    ],
+    "pt-br": {
+      "term": "DI futuro",
+      "definition": "Contrato sobre a taxa de juros esperada até uma data."
+    },
+    "en": {
+      "term": "DI futures",
+      "definition": "A contract on the interest rate expected until a date in Brazil."
+    }
+  },
+  {
+    "id": "rlp",
+    "lessons": [
+      "18.21"
+    ],
+    "pt-br": {
+      "term": "RLP",
+      "definition": "Serviço em que a corretora ou um parceiro fica do outro lado da ordem do cliente, pelo preço do livro ou melhor."
+    },
+    "en": {
+      "term": "RLP",
+      "definition": "A service in which the broker or a partner takes the other side of the client’s order, at the book price or better."
+    }
+  },
+  {
+    "id": "irrf",
+    "lessons": [
+      "19.05",
+      "19.06"
+    ],
+    "pt-br": {
+      "term": "IRRF",
+      "definition": "Imposto de renda retido na fonte. No day trade, 1% do ganho do dia. É um adiantamento, e não o imposto inteiro."
+    },
+    "en": {
+      "term": "Withholding tax (IRRF)",
+      "definition": "Income tax withheld at source in Brazil. For day trades, 1% of the day's gain. It is an advance, not the whole tax."
+    }
+  },
+  {
+    "id": "average-cost",
+    "lessons": [
+      "19.06"
+    ],
+    "pt-br": {
+      "term": "Preço médio",
+      "definition": "Média ponderada do que você pagou por um ativo. É o custo usado para calcular o ganho na venda."
+    },
+    "en": {
+      "term": "Average cost",
+      "definition": "Weighted average of what you paid for an asset. It is the cost used to work out the gain when you sell."
+    }
+  },
+  {
+    "id": "jcp",
+    "lessons": [
+      "19.07",
+      "15.06"
+    ],
+    "pt-br": {
+      "term": "Juros sobre capital próprio (JCP)",
+      "definition": "Forma de distribuir lucro que chega com 17,5% de imposto já descontado."
+    },
+    "en": {
+      "term": "Interest on equity (JCP)",
+      "definition": "A Brazilian way of distributing profit that arrives with 17.5% tax already deducted."
+    }
+  },
+  {
+    "id": "decripto",
+    "lessons": [
+      "19.09"
+    ],
+    "pt-br": {
+      "term": "DeCripto",
+      "definition": "Informe mensal à Receita de operações com cripto feitas sem corretora brasileira, acima de R$ 35 mil no mês."
+    },
+    "en": {
+      "term": "DeCripto",
+      "definition": "Monthly report to Brazil's tax authority on crypto transactions made without a Brazilian exchange, above R$35,000 a month."
+    }
+  },
+  {
+    "id": "tax-regime",
+    "lessons": [
+      "19.01",
+      "19.02"
+    ],
+    "pt-br": {
+      "term": "Regime de tributação",
+      "definition": "Conjunto de regras que define alíquota, prazo e isenção. Depende de onde você operou e se fechou no mesmo dia."
+    },
+    "en": {
+      "term": "Tax regime",
+      "definition": "The set of rules that defines rate, deadline and exemption. In Brazil it depends on where you traded and whether you closed the same day."
+    }
+  },
+  {
+    "id": "carne-leao",
+    "lessons": [
+      "19.11"
+    ],
+    "pt-br": {
+      "term": "Carnê-leão",
+      "definition": "Imposto mensal sobre rendimentos recebidos de pessoa física ou do exterior, pela tabela progressiva."
+    },
+    "en": {
+      "term": "Carnê-leão",
+      "definition": "Brazil's monthly tax on income received from individuals or from abroad, using the progressive table."
+    }
+  },
+  {
+    "id": "iof",
+    "lessons": [
+      "19.10"
+    ],
+    "pt-br": {
+      "term": "IOF",
+      "definition": "Imposto sobre operações financeiras. No trading, aparece na compra de moeda estrangeira."
+    },
+    "en": {
+      "term": "IOF",
+      "definition": "Brazil's tax on financial transactions. In trading, it shows up when you buy foreign currency."
+    }
+  },
+  {
+    "id": "review-partner",
+    "lessons": [
+      "20.11"
+    ],
+    "pt-br": {
+      "term": "Dupla de revisão",
+      "definition": "Pessoa com quem você troca operações toda semana, para que uma aponte os erros que a outra não vê."
+    },
+    "en": {
+      "term": "Review partner",
+      "definition": "Someone you go over trades with every week, so that each points out the mistakes the other cannot see."
+    }
+  },
+  {
+    "id": "trading-window",
+    "lessons": [
+      "20.06",
+      "20.02"
+    ],
+    "pt-br": {
+      "term": "Janela de operação",
+      "definition": "Horário fixo em que você aceita operar. Fora dele, a plataforma fica fechada."
+    },
+    "en": {
+      "term": "Trading window",
+      "definition": "The fixed hours in which you accept trading. Outside them, the platform stays closed."
+    }
+  }
+]

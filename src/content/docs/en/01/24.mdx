@@ -1,0 +1,57 @@
+---
+title: "Spot, forwards, futures and options: an overview of the differences"
+lesson: "01.24"
+question: "What is the difference between spot, forwards, futures and options?"
+description: "Four ways of trading the same asset, with different time frames and risks. See the gain and loss of each."
+level: essential
+minutes: 5
+tags: ["market"]
+synonyms: ["spot market", "forward contract", "futures", "options", "derivatives"]
+prerequisites: ["01.23"]
+sourceHash: "6188a2c2bfbc"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**On the spot market you swap now. With forwards and futures you agree now and swap later. With an option you pay to be able to choose.**
+
+## The four, side by side
+
+| | What it is | Obligation |
+| --- | --- | --- |
+| **Spot** | Buy and receive the asset within days | Pay the full value |
+| **Forward** | An agreement for a date, between two parties | Fulfill it on the date |
+| **Future** | A standardized agreement, traded on an exchange | Daily settlement of gains and losses |
+| **Option** | A right to buy or sell at a price | Only the **seller** of the option has one |
+
+## The shape of the risk
+
+<LessonChart scene="payoffs" />
+
+## Futures, in more detail
+
+The difference from a forward is the **daily settlement**: every day, the gain or loss goes into or out of your account in cash. That way a loss does not build up in silence until expiry. It is also why margin can run out before price comes back.
+
+## Options, in more detail
+
+- **Call**: the right to buy. **Put**: the right to sell.
+- The price paid is called the **premium**, and it loses value as time passes.
+- You can be right about the direction and still lose, if the move is small or slow.
+
+This course does not teach options trading. Lesson 15.18 gives an overview and the risks.
+
+## If you are starting out
+
+Spot is the simplest: no expiry and no debt. Futures come later, once you have practiced the risk management of Module 5.
+
+<Mistake>
+Buying very cheap options because "the loss is small". Almost all of them expire worthless. Small losses, repeated, also empty the account.
+</Mistake>
+
+<Exercise>
+You paid 4 for the right to buy at 100, and the asset closed at 103 at expiry. Did you gain or lose?
+
+<Fragment slot="answer">
+You lost 1. The right is worth 3, but it cost 4. You were right about the direction and still lost.
+</Fragment>
+</Exercise>

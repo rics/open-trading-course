@@ -1,0 +1,12 @@
+{
+  "title": "From top to bottom, the same asset",
+  "tab.long": "Daily",
+  "tab.mid": "4 hours",
+  "tab.short": "1 hour",
+  "alt.long": "Twelve rising candles, from 40 to 66.",
+  "alt.mid": "Thirty-six candles with higher highs and higher lows.",
+  "alt.short": "Thirty-six rising candles, from 54.5 to 66.",
+  "long": "<strong>Daily: rising.</strong> The pullbacks are only one or two candles.",
+  "mid": "<strong>4 hours: rising.</strong> Here you see the structure: highs at 50, 60 and 66, lows at 45.5 and 54.5.",
+  "short": "<strong>1 hour: rising.</strong> All three agree. But notice: price has already traveled 11 points without a pullback. Agreement does not mean a good price."
+}

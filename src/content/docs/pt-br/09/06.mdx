@@ -1,0 +1,45 @@
+---
+title: "Agressão compradora e agressão vendedora"
+lesson: "09.06"
+question: "O que é agressão compradora e vendedora?"
+description: "É a quantidade executada a mercado por cada lado. Mude a proporção e veja o preço responder."
+level: essential
+minutes: 4
+tags: ["fluxo", "agressão"]
+synonyms: ["buying pressure", "selling pressure", "agressão no fluxo"]
+prerequisites: ["09.05"]
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**Agressão compradora é a quantidade comprada a mercado. Agressão vendedora é a vendida a mercado.** A diferença entre as duas mostra qual lado tem mais pressa.
+
+## Dê pressa a um dos lados
+
+<FlowLab scene="aggression" />
+
+Teste 50%, 65% e 80%. Com 65%, o preço quase sempre sobe, mas às vezes cai. **A agressão inclina a chance, e não decide.**
+
+## Como as plataformas mostram
+
+- Cores no times & trades.
+- Um **saldo de agressão** na tela, zerado todo dia.
+- O **delta** de cada candle (aula 09.14).
+
+## Três cuidados
+
+1. **Para cada compra agressiva há uma venda passiva.** Os dois lados negociaram a mesma quantidade.
+2. **Fechar também é agredir.** Quem está vendido e sai a mercado compra. Não é otimismo, é saída.
+3. **O tamanho da fila importa.** Agressão de 1.000 contra uma fila de 5.000 não move nada.
+
+<Mistake>
+Comprar porque "o saldo está muito comprador". O movimento que criou esse saldo já aconteceu. A pergunta é se ainda há quem continue.
+</Mistake>
+
+<Exercise>
+Na simulação com 80%, o preço terminou muito acima. Se você entrasse no fim, o que saberia sobre os próximos negócios?
+
+<Fragment slot="answer">
+Nada garantido. O passado mostra a pressa que houve. Ela pode acabar no próximo segundo.
+</Fragment>
+</Exercise>

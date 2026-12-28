@@ -1,0 +1,69 @@
+---
+title: "Bollinger: rompimento de volatilidade (squeeze)"
+lesson: "14.17"
+question: "Como operar a saída de um período de volatilidade muito baixa?"
+description: "Regra completa do squeeze de Bollinger: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "bollinger", "volatilidade"]
+synonyms: ["squeeze", "aperto das bandas", "Bollinger squeeze", "contração de volatilidade"]
+prerequisites: ["07.14", "14.02", "14.16"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **espera as bandas ficarem muito estreitas e entra quando o preço sai do aperto**. A ideia, de John Bollinger, é que períodos calmos e agitados se alternam. Ela diz que um movimento maior pode vir. O lado, ela não diz.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-squeeze" />
+
+## Contexto em que vale
+
+1. **Largura das bandas no menor valor dos últimos 100 candles**, ou perto dele. No exemplo, ela cai de 10% para menos de 2%.
+2. **Aperto de pelo menos dez candles.**
+3. **A favor da tendência do gráfico maior**, quando ela existe.
+
+## Gatilho de entrada
+
+1. Um candle fecha fora de uma das bandas.
+2. Ordem stop um tick além do extremo dele. Na compra, 52,5.
+3. A largura precisa aumentar nesse candle. Se continuar caindo, não vale.
+
+## Stop
+
+Do outro lado do aperto: 50,8, com risco de 1,7. Como o preço ficou parado, essa distância costuma ser pequena em relação ao movimento esperado.
+
+## Alvo
+
+2R, em 55,9. A altura do aperto é pequena demais para servir de projeção. Uma saída parcial em 2R com trailing no resto também combina com este setup (aula 06.30).
+
+## Quando não operar
+
+- As bandas já estão largas quando o preço rompe.
+- Falta pouco para uma notícia. O aperto costuma ser a espera por ela, e a saída vem com salto.
+- O ativo quase não tem negócios. Bandas estreitas por falta de liquidez não são um aperto.
+- A primeira saída já falhou, e as bandas se abriram.
+
+## Cuidado com a primeira saída falsa
+
+Bollinger avisa que muitos apertos começam com um movimento para o lado errado, que ele chama de *head fake*. Esperar o fechamento e a ordem no candle seguinte evita alguns, não todos.
+
+## Como testar
+
+1. Defina o aperto por um número, como a largura entre as 5% menores dos últimos 100 candles.
+2. Anote as duas direções e a do gráfico maior.
+3. Registre quantas vezes a primeira saída foi falsa.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Escolher o lado durante o aperto, porque o preço "parece" que vai subir. Entrar antes da saída é pagar para esperar, sem saber a direção.
+</Mistake>
+
+<Exercise>
+A largura das bandas é a menor em 100 candles, e faltam dez minutos para uma decisão de juros. O preço sai para cima agora. Você entra?
+
+<Fragment slot="answer">
+Não. O item da notícia reprova. O salto pode ir para qualquer lado e atravessar o stop.
+</Fragment>
+</Exercise>

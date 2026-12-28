@@ -1,0 +1,12 @@
+{
+  "title": "A mesma forma, dois nomes",
+  "tab.fall": "Depois de uma queda",
+  "tab.rise": "Depois de uma alta",
+  "alt.fall": "Depois de uma queda de 46 a 36, um candle com pavio inferior longo. O preço sobe em seguida.",
+  "alt.rise": "Depois de uma alta de 34 a 44, um candle igual. O preço cai em seguida.",
+  "shape": "mesmo candle",
+  "d1": "<strong>Depois de uma queda, ele se chama martelo.</strong> Vendedores empurraram, e compradores trouxeram o preço de volta.",
+  "d2": "<strong>Aqui, a alta veio.</strong> O candle seguinte passou da máxima dele, e isso foi a confirmação.",
+  "u1": "<strong>Depois de uma alta, ele se chama enforcado.</strong> Apareceu, pela primeira vez no movimento, uma venda forte.",
+  "u2": "<strong>Aqui, a queda veio.</strong> O candle seguinte fechou abaixo do corpo dele. Sem isso, seria só mais um candle da alta."
+}

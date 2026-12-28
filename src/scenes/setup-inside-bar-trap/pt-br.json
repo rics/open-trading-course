@@ -1,0 +1,23 @@
+{
+  "title": "A armadilha do inside bar",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "No suporte, um inside bar é rompido para baixo. O mesmo candle volta e fecha em 51,8. Compra a 52,1, stop em 49,9 e alvo em 55,8, atingido.",
+  "alt.bad": "No suporte, um inside bar é rompido para baixo. O mesmo candle volta e fecha em 51,8. Compra a 52,1. O preço volta e aciona o stop em 49,9.",
+  "alt.skip": "O inside bar é rompido para baixo, e o candle fecha lá embaixo, em 50,6. O preço continua caindo.",
+  "entry": "compra 52,1",
+  "stop": "stop 49,9",
+  "target": "alvo 55,8",
+  "zone": "suporte",
+  "mb": "mínima da mãe",
+  "s1": "<strong>Contexto.</strong> Correção de uma alta até perto do suporte, com uma barra-mãe e um inside bar.",
+  "s2": "<strong>Sinal.</strong> O preço perde a mínima da barra-mãe, chega ao suporte e, no mesmo candle, fecha de volta lá dentro.",
+  "s3": "<strong>Gatilho.</strong> O preço passa da máxima desse candle. Quem vendeu o rompimento está preso.",
+  "s4": "<strong>Stop abaixo do pavio, alvo antes do último topo.</strong> Risco de 2,2 e ganho de 3,7, ou 1,7R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,7R, menos os custos.",
+  "b5": "<strong>A segunda queda passa do pavio e aciona o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>A mesma montagem:</strong> suporte, barra-mãe e inside bar.",
+  "k2": "<strong>O preço sai por baixo e fecha lá fora.</strong> O rompimento não foi desfeito. Não há sinal de compra.",
+  "k3": "<strong>A queda continua.</strong> Comprar aqui seria adivinhar que a armadilha viria."
+}

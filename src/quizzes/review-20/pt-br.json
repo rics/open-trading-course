@@ -1,0 +1,106 @@
+{
+  "title": "Dez perguntas sobre o Módulo 20",
+  "ask": "Cada resposta aponta a aula para rever.",
+  "items": [
+    {
+      "q": "Qual destes é um bom motivo para escolher um mercado?",
+      "options": [
+        "Nele se ganha mais com pouco",
+        "A menor posição cabe no meu risco",
+        "Um amigo opera nele"
+      ],
+      "answer": 1,
+      "why": "Horário e tamanho mínimo vêm antes de tudo. (Aula 20.01)"
+    },
+    {
+      "q": "Conta de 5.000, risco de 0,5%. A menor posição arrisca 35. Cabe?",
+      "options": [
+        "Sim",
+        "Não",
+        "Só com o stop mais perto"
+      ],
+      "answer": 1,
+      "why": "O limite é 25. Apertar o stop não resolve. (Aula 20.01)"
+    },
+    {
+      "q": "Qual é o melhor primeiro setup?",
+      "options": [
+        "O que mais rendeu no teste de alguém",
+        "Um simples, que apareça de 10 a 30 vezes por mês",
+        "Cinco setups, para diversificar"
+      ],
+      "answer": 1,
+      "why": "Você precisa de prática e de medida. (Aula 20.03)"
+    },
+    {
+      "q": "O que permite subir de degrau na conta real?",
+      "options": [
+        "Lucro nas últimas 30 operações",
+        "Seguir a regra em 90% de 30 operações",
+        "Uma semana perfeita"
+      ],
+      "answer": 1,
+      "why": "O lucro em 30 operações depende muito da sorte. (Aula 20.07)"
+    },
+    {
+      "q": "Falta um item no checklist final. O que fazer?",
+      "options": [
+        "Começar com pouco",
+        "Esperar e resolver",
+        "Marcar e corrigir depois"
+      ],
+      "answer": 1,
+      "why": "O mercado estará aberto na semana que vem. (Aula 20.13)"
+    },
+    {
+      "q": "Você consegue fazer 2 operações por semana. Quanto falta para 100?",
+      "options": [
+        "Uns dois meses",
+        "Cerca de um ano",
+        "Dez anos"
+      ],
+      "answer": 1,
+      "why": "Por isso o teste no histórico importa mais nos estilos lentos. (Aula 20.02)"
+    },
+    {
+      "q": "Como saber se o seu plano está claro?",
+      "options": [
+        "Ele tem muitas páginas",
+        "Outra pessoa marca as mesmas entradas",
+        "Ele já deu lucro"
+      ],
+      "answer": 1,
+      "why": "Pelo menos oito de dez. (Aula 20.04)"
+    },
+    {
+      "q": "Uma regra boa pode ter sete perdas seguidas em 100 operações?",
+      "options": [
+        "Não, isso prova que quebrou",
+        "Sim, é o normal",
+        "Só em cripto"
+      ],
+      "answer": 1,
+      "why": "Metade das simulações chegou a sete ou mais. (Aula 20.08)"
+    },
+    {
+      "q": "Em 90 dias você lucrou, com 58% das operações na regra. O que ajustar?",
+      "options": [
+        "O alvo",
+        "A execução",
+        "Nada, deu lucro"
+      ],
+      "answer": 1,
+      "why": "O lucro veio, em parte, de fora do plano. (Aula 20.09)"
+    },
+    {
+      "q": "Quando uma mentoria pode valer o preço?",
+      "options": [
+        "No primeiro mês",
+        "Com diário e um problema específico",
+        "Quando a promoção está acabando"
+      ],
+      "answer": 1,
+      "why": "Antes disso, ela repete o básico. (Aula 20.10)"
+    }
+  ]
+}

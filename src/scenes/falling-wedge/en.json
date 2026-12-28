@@ -1,0 +1,15 @@
+{
+  "title": "Falling wedge",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "Two falling lines getting closer, an upward break and a rise to 57.1.",
+  "alt.fail": "The same drawing, followed by a fall to 45.",
+  "s1": "<strong>Both lines fall, the upper one faster.</strong> Each low advances less.",
+  "s2": "<strong>It closed above the line and the last high.</strong> Stop below the last low.",
+  "line": "last high",
+  "stop": "stop",
+  "target": "start of the wedge",
+  "wedge": "wedge",
+  "e.ok": "<strong>It returned to the area where the wedge began.</strong>",
+  "e.fail": "<strong>The breakout had no follow-through, and the fall went on.</strong>"
+}

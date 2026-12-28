@@ -1,0 +1,14 @@
+{
+  "title": "O mesmo desdobramento, dois gráficos",
+  "tab.raw": "Sem ajuste",
+  "tab.adjusted": "Ajustado",
+  "alt.raw": "O preço cai de 120 para 30 de um dia para o outro.",
+  "alt.adjusted": "O passado foi dividido por quatro, e o gráfico segue sem buraco.",
+  "day": "desdobramento de 1 para 4",
+  "a1": "<strong>A ação sobe até R$ 120.</strong>",
+  "a2": "<strong>No dia seguinte, ela aparece a R$ 30.</strong> Parece uma queda de 75%. Ninguém perdeu nada: cada ação virou quatro.",
+  "a3": "<strong>Médias, topos e suportes antigos ficaram inúteis</strong> neste gráfico.",
+  "b1": "<strong>Os preços antigos foram divididos por quatro.</strong> O desenho é o mesmo.",
+  "b2": "<strong>O dia do desdobramento passa sem buraco.</strong>",
+  "b3": "<strong>Agora os níveis antigos podem ser comparados com os de hoje.</strong>"
+}

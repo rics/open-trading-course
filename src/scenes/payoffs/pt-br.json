@@ -1,0 +1,11 @@
+{
+  "title": "Quanto cada um ganha ou perde no vencimento",
+  "alt.main": "Com o ativo entre 80 e 120: quem comprou o ativo ou o futuro a 100 vai de −20 a +20. Quem comprou uma opção por 4 perde no máximo 4. Quem vendeu essa opção ganha no máximo 4 e perde 16 se o preço for a 120.",
+  "fut": "ativo ou futuro",
+  "call": "comprou opção",
+  "sold": "vendeu opção",
+  "x": "preço no vencimento, de 80 a 120",
+  "s1": "<strong>Comprar o ativo ou o futuro a 100.</strong> Cada ponto para cima ganha 1, e cada ponto para baixo perde 1.",
+  "s2": "<strong>Comprar por 4 o direito de comprar a 100.</strong> A perda para em 4. Para ganhar, o preço precisa passar de 104.",
+  "s3": "<strong>Vender esse direito.</strong> O ganho para em 4, e a perda cresce com a alta. Parece renda fácil até o dia em que não é."
+}

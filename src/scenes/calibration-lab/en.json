@@ -1,0 +1,18 @@
+{
+  "title": "How well do you know what you do not know?",
+  "ask": "Without looking it up, give a range you are 90% sure contains the answer. It can be very wide.",
+  "q1": "Height of Mount Everest, in meters",
+  "q2": "Number of bones in an adult",
+  "q3": "Year Mozart was born",
+  "q4": "Elements in the periodic table",
+  "q5": "Year Newton published the Principia",
+  "q6": "Year of the agreement that gave rise to the New York Stock Exchange",
+  "from": "from",
+  "to": "to",
+  "check": "Check",
+  "hint": "Being 90% sure of each range, you should get five or six right.",
+  "inside": "Inside. The answer is {a}.",
+  "outside": "Outside. The answer is {a}.",
+  "good": "<strong>{n} of 6 inside the range.</strong> Your certainty matches what you know. That is rare.",
+  "narrow": "<strong>{n} of 6 inside the range.</strong> Your ranges were too narrow. It is the most common result, and shows that \"I am 90% sure\" is usually worth much less."
+}

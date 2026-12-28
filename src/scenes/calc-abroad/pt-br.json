@@ -1,0 +1,14 @@
+{
+  "title": "O câmbio também paga imposto",
+  "ask": "Escolha o valor aplicado, o resultado em dólar e a cotação em cada ponta.",
+  "put": "Valor aplicado",
+  "change": "Resultado em dólar",
+  "buy": "Dólar na compra",
+  "sell": "Dólar na venda",
+  "paidBar": "Custo, em reais",
+  "gotBar": "Valor recebido, em reais",
+  "verdict": "<strong>Em reais, o ganho é de {gain}. Os 15% são {tax}.</strong> Em dólar, você ganhou {usd}.",
+  "currency": "<strong>Em dólar, você não ganhou. Em reais, o ganho é de {gain}, e os 15% são {tax}.</strong> A alta do dólar entra na conta.",
+  "loss": "<strong>Em reais, a perda é de {gain}. Não há imposto nesta operação.</strong> Ela pode abater outros ganhos no exterior.",
+  "note": "Simplificação para estudo. Não use para calcular o seu imposto. Resultado de uma operação encerrada."
+}

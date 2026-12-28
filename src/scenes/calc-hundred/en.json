@@ -1,0 +1,13 @@
+{
+  "title": "How long until 100 trades?",
+  "ask": "Count only those that follow the rule. The others teach nothing about it.",
+  "week": "Trades per week",
+  "kept": "Within the rule",
+  "off": "Weeks off per year",
+  "allBar": "Per month, all",
+  "goodBar": "Per month, within the rule",
+  "verdict": "<strong>About {months} months to collect 100 valid trades.</strong> That is {good} a month.",
+  "slow": "<strong>About {months} months. That is a long wait for an answer.</strong> Make up for it with a good historical test.",
+  "fast": "<strong>About {months} months. The answer comes quickly, and so do the costs.</strong> Check what each trade costs in R.",
+  "note": "A simple calculation. A hundred trades reduce luck, but do not remove it."
+}

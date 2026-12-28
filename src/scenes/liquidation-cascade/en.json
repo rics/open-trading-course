@@ -1,0 +1,11 @@
+{
+  "title": "One liquidation pushes the next",
+  "alt.main": "Price falls a little, reaches a band of liquidations, speeds up, reaches another and plunges before partly recovering.",
+  "z25": "25x positions are liquidated",
+  "z15": "12x positions are liquidated",
+  "end": "everyone is out",
+  "s1": "<strong>Price falls 2%, as on any day.</strong> Just below is the area where the most leveraged positions are closed.",
+  "s2": "<strong>When it is touched, the exchange sells by force.</strong> Those sales bring price down to the next area.",
+  "s3": "<strong>In three candles, the fall reaches 14%.</strong> There was no new information. They were automatic orders.",
+  "s4": "<strong>Price recovers half of the way.</strong> Those who were liquidated are no longer in the trade."
+}

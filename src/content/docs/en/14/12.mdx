@@ -1,0 +1,69 @@
+---
+title: "Double top/bottom: entering on confirmation"
+lesson: "14.12"
+question: "Where do you enter, place the stop and aim on a double bottom or top?"
+description: "Complete rule for the double top and bottom with entry on confirmation: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "patterns", "reversal"]
+synonyms: ["double bottom", "double top", "double bottom entry"]
+prerequisites: ["08.02", "08.03", "08.04", "14.01"]
+sourceHash: "93f94286e7c0"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **enters when price passes the high between the two lows**. Entering earlier, at the second low, is a different setup: buying at support (lesson 14.04).
+
+The example is a double bottom. For a double top, flip it.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-double-bottom" />
+
+## Context where it applies
+
+1. **A fall beforehand.** Without one, there is nothing to reverse.
+2. **Two lows in the same zone**, at least five candles apart.
+3. **A clear high between them**: the confirmation line.
+
+## Entry trigger
+
+1. A candle **closes** above the line.
+2. Buy stop order one tick above its high, at 56.3, valid for the next candle.
+
+## Stop
+
+Below the confirmation candle: 54.0, with a risk of 2.3.
+
+The textbook stop usually goes below both lows. Do the math here: at 50.0, the risk would be 6.3 to gain 3.8. The trade would pay 0.6R. If only the distant stop makes sense to you, skip the tall patterns.
+
+## Target
+
+The **height of the pattern**, from 50.3 to 55.2, projected above the line. That is 4.9 points, which gives 60.1. The gain is 3.8, or 1.7R.
+
+## When not to trade
+
+- Price touched the line without closing above it.
+- The two lows are right next to each other, with one or two candles between them.
+- The larger chart is in a strong fall, with resistance right above.
+- The confirmation candle has already gone beyond the line by more than a third of the pattern height.
+
+## How to test it
+
+1. Define the maximum difference between the lows, for example half an ATR.
+2. Record every double bottom **in formation**, including those that never confirmed.
+3. Compare both stops, the short one and the one below the lows, in R.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Saying the double bottom "wins a lot" by counting only the ones that confirmed and rose. Those that did not confirm were also on your chart, looking the same.
+</Mistake>
+
+<Exercise>
+The second low was well above the first. The confirmation line was broken. Is it still a double bottom?
+
+<Fragment slot="answer">
+It depends on your definition, which is why it needs a number. If the difference goes beyond the limit you wrote, do not count it as a double bottom. The rise may happen all the same.
+</Fragment>
+</Exercise>

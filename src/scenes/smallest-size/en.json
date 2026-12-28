@@ -1,0 +1,13 @@
+{
+  "title": "Does the smallest possible trade fit your risk?",
+  "alt.main": "Risk of the smallest quantity in three fictional markets: 3, 18 and 60. The account limit is 20.",
+  "a": "market A",
+  "b": "market B",
+  "c": "market C",
+  "na": "fits 6 times",
+  "nb": "fits once",
+  "nc": "does not fit",
+  "s1": "<strong>A 2,000 account at 1% risk: up to 20 per trade.</strong> In market A, the smallest quantity with a normal stop risks 3. There is room to adjust.",
+  "s2": "<strong>In market B, it risks 18.</strong> It fits, but only one unit. If the stop needs to be slightly wider, it no longer fits.",
+  "s3": "<strong>In market C, it risks 60, or 3% of the account.</strong> The market may be excellent, but not for this account right now."
+}

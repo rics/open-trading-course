@@ -1,0 +1,13 @@
+{
+  "title": "How often a scalp must be right",
+  "ask": "Choose the target, the stop and the cost. The bars show the win rate that only breaks even.",
+  "target": "Target, in points",
+  "stop": "Stop, in points",
+  "fee": "Fees, round trip",
+  "slip": "Slippage, in points",
+  "freeBar": "Win rate without costs",
+  "realBar": "Win rate with costs",
+  "verdict": "<strong>The cost is worth {cost} points. You need to be right {real} of the time just to break even.</strong> That is {extra} more than on paper.",
+  "hard": "<strong>The cost is worth {cost} points. You need to be right {real} of the time just to break even.</strong> Few methods stay above that for long.",
+  "note": "A simplified calculation, per WIN contract."
+}

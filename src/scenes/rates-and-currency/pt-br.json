@@ -1,0 +1,10 @@
+{
+  "title": "A moeda anda antes dos juros",
+  "alt.main": "A moeda começa a subir três meses antes da primeira alta de juros e cai depois da última.",
+  "x": "meses",
+  "r": "juros, em %",
+  "c": "moeda (escala própria)",
+  "s1": "<strong>O banco central fica parado, começa a subir os juros e para em 4%.</strong>",
+  "s2": "<strong>A moeda sobe meses antes da primeira alta.</strong> O mercado já esperava por ela.",
+  "s3": "<strong>Na última alta, a moeda cai.</strong> Não havia mais nada para esperar."
+}

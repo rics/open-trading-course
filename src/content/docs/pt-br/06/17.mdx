@@ -1,0 +1,49 @@
+---
+title: "Confluência de verdade x empilhar indicador igual"
+lesson: "06.17"
+question: "Como saber se a confluência é de verdade?"
+description: "Três indicadores calculados com o mesmo preço contam como um. Pergunte de onde vem cada informação."
+level: essential
+minutes: 4
+tags: ["price action", "confluência"]
+synonyms: ["fake confluence", "indicadores redundantes", "colinearidade"]
+prerequisites: ["06.16"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Confluência de verdade junta informações de origens diferentes.** Três indicadores calculados com os mesmos preços sempre vão concordar, e isso não acrescenta nada.
+
+## Três vozes ou uma?
+
+<LessonChart scene="three-averages-one-voice" />
+
+## O teste da origem
+
+Para cada fator, pergunte: **de onde vem?**
+
+| Origem | Exemplos |
+| --- | --- |
+| **Estrutura** | Tendência, suporte, resistência |
+| **Timeframe maior** | Direção e região do gráfico acima |
+| **Preço recente** | Candle de rejeição, média, RSI, MACD |
+| **Volume** | Volume do rompimento, perfil |
+| **Tempo** | Abertura, notícia, fim do dia |
+
+Conte **linhas**, não itens. RSI, MACD e estocástico estão na mesma linha: valem um.
+
+## Quanto basta
+
+Dois ou três fatores de linhas diferentes já formam um bom motivo. Exigir seis reduz as operações a quase nada e dá a impressão de certeza que o mercado não oferece.
+
+<Mistake>
+Adicionar um indicador a mais quando os outros não concordam com o que você quer. Isso não é confluência, é procurar um voto favorável.
+</Mistake>
+
+<Exercise>
+Uma compra tem: suporte no diário, RSI baixo, estocástico baixo e pin bar. Quantos fatores independentes há?
+
+<Fragment slot="answer">
+Dois, com boa vontade três: estrutura do maior e preço recente. RSI, estocástico e pin bar vêm dos mesmos últimos candles.
+</Fragment>
+</Exercise>

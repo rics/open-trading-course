@@ -1,0 +1,54 @@
+---
+title: "Walk-forward: testing in successive windows"
+lesson: "13.12"
+question: "What is walk-forward?"
+description: "Repeating many times: adjust on one stretch, use on the next and move on. The result joins only the stretches the rule had not seen."
+level: essential
+minutes: 4
+tags: ["testing", "validation"]
+synonyms: ["walk-forward analysis"]
+prerequisites: ["13.11"]
+sourceHash: "53b0a4849ccf"
+---
+
+import { OverfitLab, Mistake, Exercise } from '@lesson';
+
+**In walk-forward, you adjust the rule on a window of the past, use it on the next stretch, move on and repeat.** In the end, you add up only the new stretches. It is a rehearsal of how you would live that rule.
+
+## Walk through five windows
+
+<OverfitLab kind="walk" />
+
+On this random price, the blue line normally stays around zero. With a real edge, it would rise, much less than the gray line.
+
+## The parts
+
+| Window | Adjust | Use |
+| --- | --- | --- |
+| 1 | Jan to Dec 2023 | Jan to Mar 2024 |
+| 2 | Apr 2023 to Mar 2024 | Apr to Jun 2024 |
+| 3 | Jul 2023 to Jun 2024 | Jul to Sep 2024 |
+
+The use stretch is usually a fifth to a quarter of the adjusting stretch.
+
+## What to watch
+
+- Is **the sum of the new stretches** positive?
+- Are **the chosen parameters** similar between windows? If they jump from 10 to 80 and back to 15, the rule found nothing stable.
+- **How many stretches** won? Four out of five says more than one excellent and four bad ones.
+
+## Do you need it?
+
+If your rule has one or two fixed parameters and you do not intend to adjust them, the reserved period of lesson 13.11 is enough. Walk-forward is for those who **will readjust** from time to time.
+
+<Mistake>
+Repeating the walk-forward with different window sizes until it looks good. It is overfitting again, one floor up.
+</Mistake>
+
+<Exercise>
+Across five windows, the chosen fast average was 8, 10, 9, 10 and 8. In another rule, it was 5, 40, 12, 90 and 7. Which looks more reliable?
+
+<Fragment slot="answer">
+The first. A stable choice suggests there is something there, not just noise.
+</Fragment>
+</Exercise>

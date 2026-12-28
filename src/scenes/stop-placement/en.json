@@ -1,0 +1,19 @@
+{
+  "title": "The same trade, two stops",
+  "tab.money": "By the money",
+  "tab.chart": "By the chart",
+  "alt.money": "A stop at 55.8, inside normal movement, is hit before the rise.",
+  "alt.chart": "A stop at 54.2, below support, is not hit and price rises.",
+  "zone": "support",
+  "entry": "buy 56.4",
+  "tight": "stop 55.8",
+  "tech": "stop 54.2",
+  "a1": "<strong>Buy at 56.4, after a reaction at support.</strong> Where do you get out if it goes wrong?",
+  "a2": "<strong>\"I only want to lose 0.6.\"</strong> The stop goes to 55.8, a price that means nothing on the chart.",
+  "a3": "<strong>An ordinary swing reaches 55.05 and takes you out.</strong> Support is still standing.",
+  "a4": "<strong>The idea was right, and the trade lost.</strong> The stop measured your pocket, not the idea.",
+  "b1": "<strong>The same buy at 56.4.</strong> The idea is: support will hold.",
+  "b2": "<strong>Which price would prove otherwise?</strong> Something below the band. The stop goes to 54.2.",
+  "b3": "<strong>Price swings, and nothing has changed.</strong> Support holds.",
+  "b4": "<strong>In this example, it worked.</strong> If price had lost 54.2, leaving would be the right decision. The position has to be smaller, so the risk in money stays the same."
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Up, down or sideways?",
+  "ask": "Look at the sequence of highs and lows, not only at the last candle.",
+  "q": " ",
+  "opt.0": "Uptrend",
+  "opt.1": "Downtrend",
+  "opt.2": "No trend",
+  "alt.a": "Higher and higher highs and lows.",
+  "alt.b": "Highs near 48 and lows near 44.",
+  "alt.c": "Lower and lower highs and lows.",
+  "alt.d": "A higher high followed by a lower low.",
+  "why.a": "Highs at 44, 47 and 49.5, with lows at 42 and 45. Everything is rising.",
+  "why.b": "Highs stop near 48 and lows near 44.3. Price is moving sideways.",
+  "why.c": "Highs and lows are falling, even with reactions along the way.",
+  "why.d": "The second high was higher, but the next low went below the previous one. The structure does not point either way."
+}

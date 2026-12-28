@@ -1,0 +1,12 @@
+{
+  "title": "Pregões para sair sem mexer no preço",
+  "alt.main": "De 0,1 pregão a 50 pregões, conforme o tamanho da posição.",
+  "a": "1% do volume",
+  "b": "10%",
+  "c": "100%",
+  "d": "500%",
+  "s1": "<strong>Posição de 1% do volume de um dia: menos de uma hora,</strong> negociando um décimo do que passa.",
+  "s2": "<strong>10% do volume diário: um pregão inteiro.</strong>",
+  "s3": "<strong>Posição igual ao volume de um dia: dez pregões,</strong> com o preço fazendo o que quiser enquanto isso.",
+  "s4": "<strong>Cinco vezes o volume: cinquenta pregões.</strong> Acontece em ações pequenas e em criptos pouco negociadas."
+}

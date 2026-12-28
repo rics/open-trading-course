@@ -1,0 +1,47 @@
+---
+title: "Volatilidade: o que é e como se mede de forma simples"
+lesson: "01.05"
+question: "Como saber se um ativo oscila muito ou pouco?"
+description: "Volatilidade é o tamanho da oscilação do preço. Veja como medir com uma conta simples e por que ela muda o stop e o tamanho da posição."
+level: essential
+minutes: 4
+tags: ["mercado", "risco"]
+synonyms: ["volatility", "oscilação", "amplitude", "range", "ATR"]
+prerequisites: ["01.02"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Volatilidade é o quanto o preço oscila em um período, sem importar a direção.** Dois ativos podem subir a mesma coisa, um em linha quase reta e o outro aos solavancos.
+
+## O mesmo destino, dois caminhos
+
+<LessonChart scene="volatility" />
+
+## Uma medida simples
+
+1. Pegue os últimos 10 candles.
+2. Em cada um, calcule **máxima − mínima**. É a amplitude.
+3. Tire a média.
+
+O resultado diz quanto o preço costuma andar em um candle daquele timeframe. O ATR, da aula 07.11, é uma versão mais completa da mesma ideia.
+
+## Para que serve
+
+- **Stop.** Uma distância menor do que a oscilação normal é acionada por acaso.
+- **Tamanho da posição.** Mais volatilidade pede stop mais longe e posição menor, para arriscar o mesmo dinheiro.
+- **Comparação.** Compare em porcentagem do preço: 1 ponto é muito em um ativo de 20 e pouco em um de 500.
+
+A volatilidade muda. Um ativo calmo pode ficar agitado depois de uma notícia, e a medida precisa ser refeita.
+
+<Mistake>
+Usar o mesmo stop, em pontos, para tudo. O que protege em um ativo calmo é ruído em um ativo agitado.
+</Mistake>
+
+<Exercise>
+As amplitudes dos últimos cinco candles foram 1,2, 0,8, 1,5, 1,0 e 1,0. Qual é a média? Um stop a 0,4 da entrada parece razoável?
+
+<Fragment slot="answer">
+A média é 1,1. Um stop a 0,4 fica dentro do movimento normal de um único candle, e seria acionado com frequência mesmo quando a ideia estivesse certa.
+</Fragment>
+</Exercise>

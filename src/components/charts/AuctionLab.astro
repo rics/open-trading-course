@@ -1,0 +1,78 @@
+---
+/** Opening auction: the theoretical price moves as the reader adds market orders. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('auction-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<auction-lab class="figure tool not-content" data-verdict={t.verdict}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<table>
+		<thead><tr><th>{t.buys}</th><th>{t.price}</th><th>{t.sells}</th><th>{t.traded}</th></tr></thead>
+		<tbody>{Array.from({ length: 9 }, () => <tr><td /><th scope="row" /><td /><td class="bar"><i /><b /></td></tr>)}</tbody>
+	</table>
+	<label class="field">{t.buyMarket}<output /><input type="range" min="0" max="1500" step="100" value="300" /></label>
+	<label class="field">{t.sellMarket}<output /><input type="range" min="0" max="1500" step="100" value="300" /></label>
+	<p class="verdict" role="status" />
+	<button type="button" class="action">{t.fresh}</button>
+	<p class="fictional">{t.note}</p>
+</auction-lab>
+<script>
+	const PRICES = Array.from({ length: 9 }, (_, i) => 10.08 - i * 0.02);
+	const LAST = 4;
+	const some = (chance: number) => (Math.random() < chance ? 100 * (1 + Math.floor(Math.random() * 5)) : 0);
+	class AuctionLab extends HTMLElement {
+		#buys: number[] = [];
+		#sells: number[] = [];
+		connectedCallback() {
+			this.querySelector('button')!.addEventListener('click', () => this.#fresh());
+			this.querySelectorAll('input').forEach((i) => i.addEventListener('input', () => this.#show()));
+			this.#fresh();
+		}
+		/** Limit orders: buyers mostly low, sellers mostly high, with some overlap. */
+		#fresh() {
+			this.#buys = PRICES.map((_, i) => some(0.2 + i * 0.1));
+			this.#sells = PRICES.map((_, i) => some(1 - i * 0.1));
+			this.#show();
+		}
+		#show() {
+			const lang = document.documentElement.lang;
+			const num = (v: number, d = 0) => v.toLocaleString(lang, { minimumFractionDigits: d, maximumFractionDigits: d });
+			const [buy, sell] = [...this.querySelectorAll('input')].map((i) => i.valueAsNumber);
+			this.querySelectorAll('output').forEach((o, i) => (o.textContent = num([buy, sell][i])));
+			const sum = (list: number[]) => list.reduce((a, b) => a + b, 0);
+			const levels = PRICES.map((p, i) => {
+				const [b, s] = [buy + sum(this.#buys.slice(0, i + 1)), sell + sum(this.#sells.slice(i))];
+				return { p, i, b, s, q: Math.min(b, s), left: Math.abs(b - s) };
+			});
+			const best = [...levels].sort((a, b) => b.q - a.q || a.left - b.left || Math.abs(a.i - LAST) - Math.abs(b.i - LAST))[0];
+			this.querySelectorAll('tbody tr').forEach((row, i) => {
+				const cells = row.children;
+				cells[0].textContent = this.#buys[i] ? num(this.#buys[i]) : '';
+				cells[1].textContent = num(PRICES[i], 2);
+				cells[2].textContent = this.#sells[i] ? num(this.#sells[i]) : '';
+				cells[3].querySelector('b')!.textContent = num(levels[i].q);
+				cells[3].querySelector('i')!.style.width = `${(levels[i].q / Math.max(1, best.q)) * 100}%`;
+				row.className = i === best.i ? 'best' : '';
+			});
+			const values: Record<string, string> = { p: num(best.p, 2), q: num(best.q), l: num(best.left) };
+			this.querySelector('.verdict')!.innerHTML = this.dataset.verdict!.replace(/\{(\w)\}/g, (_, k) => values[k]);
+		}
+	}
+	customElements.define('auction-lab', AuctionLab);
+</script>
+<style>
+	table { width: 100%; margin-top: 1rem; border-collapse: collapse; font-size: 0.95rem; font-variant-numeric: tabular-nums; table-layout: fixed; }
+	th, td { padding: 0.3rem 0.4rem; text-align: end; font-weight: 400; color: var(--otc-ink); }
+	thead th { color: var(--otc-muted); font-size: 0.85rem; }
+	thead th:nth-child(2), tbody th { text-align: center; }
+	td:nth-child(3), thead th:nth-child(3) { text-align: start; }
+	td:first-child { color: var(--otc-up); }
+	td:nth-child(3) { color: var(--otc-down); }
+	.bar { position: relative; }
+	.bar i { position: absolute; inset-block: 3px; inset-inline-end: 0; border-radius: 2px; background: var(--otc-muted); opacity: 0.25; }
+	.bar b { position: relative; font-weight: 500; }
+	.best { background: var(--otc-accent-soft); }
+	.best th { font-weight: 700; }
+	.best .bar i { background: var(--otc-accent); opacity: 0.45; }
+</style>

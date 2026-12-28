@@ -1,0 +1,46 @@
+---
+title: "Bollinger Bands"
+lesson: "07.14"
+question: "What does it mean when price leaves the Bollinger band?"
+description: "The bands show what is common and what is rare in recent volatility. Leaving them is not a sign of return."
+level: essential
+minutes: 4
+tags: ["indicators", "volatility"]
+synonyms: ["Bollinger Bands", "squeeze", "standard deviation"]
+prerequisites: ["07.06", "07.11"]
+sourceHash: "7e4498506948"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**Bollinger Bands sit two standard deviations from the 20 average and open or close with volatility.** Touching a band says price is far from the recent norm. It does not say it will come back.
+
+They were created by **John Bollinger** in the 1980s.
+
+## Change the width
+
+<IndicatorLab kind="bollinger" />
+
+## Three readings
+
+1. **Squeeze:** narrow bands show calm. Calm phases tend to end in movement, either way.
+2. **Walking the band:** in a strong trend, price closes near the band for many candles in a row.
+3. **Return to the average:** in a sideways market, the opposite band or the middle average is often visited.
+
+The second and third call for opposite actions. What decides between them is the **structure**, not the band.
+
+## About the "95%"
+
+You will read that 95% of prices stay inside the bands. That would hold if price followed a normal curve. It does not: extreme moves are more frequent. The real number is usually lower and varies with the asset.
+
+<Mistake>
+Selling because price touched the upper band. In a strong rise, that is selling against the trend at its strongest moment.
+</Mistake>
+
+<Exercise>
+The bands are at their narrowest in months. Which way will the move go?
+
+<Fragment slot="answer">
+There is no way to know. A squeeze speaks of size, not direction. Wait for price to choose and confirm with the structure.
+</Fragment>
+</Exercise>

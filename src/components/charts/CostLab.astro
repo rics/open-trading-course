@@ -1,0 +1,57 @@
+---
+/** Interactive exercise: what costs do to a small average gain. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const locale = toLocale(Astro.locals.starlightRoute.locale);
+const t = stringsFor('cost-lab', locale);
+---
+<cost-lab class="figure tool not-content" data-text={JSON.stringify(t)} data-currency={locale === 'en' ? 'USD' : 'BRL'}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="pair" aria-hidden="true">
+		<span>{t.gross}</span><div><i class="gross" /></div><b></b>
+		<span>{t.net}</span><div><i class="net" /></div><b></b>
+	</div>
+	<label class="field">{t.edge}<output /><input type="range" min="2" max="40" step="2" value="16" /></label>
+	<label class="field">{t.cost}<output /><input type="range" min="0" max="30" step="1" value="6" /></label>
+	<label class="field">{t.n}<output /><input type="range" min="5" max="200" step="5" value="60" /></label>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</cost-lab>
+<script>
+	class CostLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const inputs = [...this.querySelectorAll('input')];
+			const lang = document.documentElement.lang;
+			const money = (v: number) => v.toLocaleString(lang, { style: 'currency', currency: this.dataset.currency, maximumFractionDigits: 0 }).replace('-', '\u2212');
+			const update = () => {
+				const [edge, cost, n] = inputs.map((i) => Number(i.value));
+				const [gross, net] = [edge * n, (edge - cost) * n];
+				const size = Math.max(gross, Math.abs(net), 1);
+				const outputs = this.querySelectorAll('output');
+				[money(edge), money(cost), String(n)].forEach((v, i) => (outputs[i].textContent = v));
+				const [a, b] = this.querySelectorAll<HTMLElement>('.pair i');
+				a.style.width = `${(gross / size) * 100}%`;
+				b.style.width = `${(Math.abs(net) / size) * 100}%`;
+				b.classList.toggle('down', net < 0);
+				const labels = this.querySelectorAll('.pair b');
+				labels[0].textContent = money(gross);
+				labels[1].textContent = money(net);
+				const text = net > 0 ? t.win : net === 0 ? t.zero : t.lose;
+				this.querySelector('.verdict')!.innerHTML = text.replace('{t}', money(Math.abs(net))).replace('{s}', `${Math.round((cost / edge) * 100)}%`);
+			};
+			inputs.forEach((i) => i.addEventListener('input', update));
+			update();
+		}
+	}
+	customElements.define('cost-lab', CostLab);
+</script>
+<style>
+	.pair { display: grid; grid-template-columns: auto 1fr auto; gap: 0.5rem 0.8rem; align-items: center; margin-top: 1rem; font-variant-numeric: tabular-nums; }
+	.pair b { min-width: 4.5rem; text-align: end; color: var(--otc-ink); }
+	.pair i { display: block; height: 1.7rem; border-radius: 3px; transition: width 0.25s ease-out; }
+	.gross { background: var(--otc-accent); }
+	.net { border: 2.5px solid var(--otc-up); }
+	.net.down { border: 0; background: var(--otc-down); }
+</style>

@@ -1,0 +1,12 @@
+{
+  "title": "Quanto falta para a liquidação",
+  "ask": "Comprado em bitcoin a 50.000. Escolha a alavancagem e o quanto o preço anda em um dia comum.",
+  "lever": "Alavancagem",
+  "day": "Movimento de um dia comum",
+  "roomBar": "Queda que liquida você",
+  "dayBar": "Movimento de um dia comum",
+  "inside": "<strong>Uma queda de {room} liquida a posição, em {price}. Um dia comum já passa disso.</strong> Você pode acertar a direção da semana e perder tudo na primeira hora.",
+  "near": "<strong>Uma queda de {room} liquida a posição, em {price}.</strong> São {days} dias comuns seguidos contra você.",
+  "far": "<strong>Uma queda de {room} liquida a posição, em {price}.</strong> O stop deve sair muito antes disso.",
+  "note": "Conta simplificada, com margem de manutenção de 0,5% e sem taxas. Cada exchange tem a sua tabela."
+}

@@ -1,0 +1,8 @@
+{
+  "title": "How much does the account need?",
+  "ask": "Enter how much you lose when the stop is hit, and how much you accept risking per trade.",
+  "stop": "Loss at the stop, with the smallest possible position",
+  "risk": "Maximum risk per trade",
+  "result": "<strong>Minimum account: {c}.</strong> With it, ten losses of {s} in a row would take away about {d} of the capital.",
+  "note": "Simplified example: it does not include costs, the margin required by the broker or losses larger than the stop."
+}

@@ -1,0 +1,56 @@
+{
+  "title": "A quem isso pertence?",
+  "ask": "Escolha o órgão mais ligado a cada situação.",
+  "items": [
+    {
+      "q": "Quero conferir se uma corretora de ações é autorizada.",
+      "options": [
+        "CVM",
+        "B3",
+        "Receita Federal"
+      ],
+      "answer": 0,
+      "why": "O cadastro público de participantes do mercado fica na CVM."
+    },
+    {
+      "q": "A taxa Selic mudou.",
+      "options": [
+        "CVM",
+        "Banco Central",
+        "B3"
+      ],
+      "answer": 1,
+      "why": "O comitê de política monetária do Banco Central, o Copom, decide a taxa."
+    },
+    {
+      "q": "O horário do pregão vai mudar.",
+      "options": [
+        "CVM",
+        "Banco Central",
+        "B3"
+      ],
+      "answer": 2,
+      "why": "A bolsa define e publica os horários dos seus mercados."
+    },
+    {
+      "q": "Minha corretora executou uma ordem que eu não dei.",
+      "options": [
+        "Atendimento da corretora e, depois, a BSM",
+        "Banco Central",
+        "Receita Federal"
+      ],
+      "answer": 0,
+      "why": "Comece pela corretora e guarde o protocolo. O MRP, administrado pela BSM, pode ressarcir falhas de intermediação."
+    },
+    {
+      "q": "Comprei uma ação e ela caiu 30%.",
+      "options": [
+        "CVM",
+        "BSM",
+        "Ninguém: é risco de mercado"
+      ],
+      "answer": 2,
+      "why": "Nenhum órgão cobre perda causada pelo preço."
+    }
+  ]
+}

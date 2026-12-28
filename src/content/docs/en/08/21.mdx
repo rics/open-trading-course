@@ -1,0 +1,51 @@
+---
+title: "Projecting a target from the size of the pattern"
+lesson: "08.21"
+question: "How far can a pattern take price?"
+description: "The common rule projects the height of the pattern. See how often each target is reached on random prices."
+level: essential
+minutes: 4
+tags: ["patterns", "target"]
+synonyms: ["measured move", "price target pattern"]
+prerequisites: ["08.03", "06.15"]
+sourceHash: "cc12f2634cee"
+---
+
+import { MeasureLab, Mistake, Exercise } from '@lesson';
+
+**The rule is simple: measure the height of the pattern and add it from the breakout.** It helps you know whether the trade has room. It does not say price will get there.
+
+## Measure, project and count
+
+<MeasureLab />
+
+Compare a 50% target with a 200% one. Hits fall, the gain per hit grows, and the **average barely changes**. On random prices, no target is better. For a pattern to be worthwhile in the real market, it must show numbers above these.
+
+## How to measure each one
+
+| Pattern | Height |
+| --- | --- |
+| Double top or bottom | From the extreme to the line |
+| Head and shoulders | From the head to the line |
+| Triangle | The widest part |
+| Flag and pennant | The pole |
+| Rectangle | Ceiling minus floor |
+
+## The right order
+
+1. Look for the **next level** on the chart.
+2. Calculate the projection.
+3. Use **whichever is closer**.
+4. Check how many R that gives. If it is too few, there is no trade.
+
+<Mistake>
+Increasing the target because price "is doing well". If you want to let it run, use an exit rule defined beforehand (lesson 06.29).
+</Mistake>
+
+<Exercise>
+A rectangle from 50 to 54, broken at 54.2. There is a weekly resistance at 56. Which target should you use?
+
+<Fragment slot="answer">
+The projection is 58, but the resistance comes first. A target slightly below 56. With a stop at 52, that is about 0.8R: probably not worth it.
+</Fragment>
+</Exercise>

@@ -1,0 +1,117 @@
+---
+/** One hundred versions of a rule on a price with no pattern: the best one of the past, and its future. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+import { FAST, SLOW } from '../../lib/overfit';
+interface Props { kind: 'map' | 'split' | 'walk' }
+const { kind } = Astro.props;
+const t = stringsFor('overfit-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<overfit-lab class="figure tool not-content" data-kind={kind} data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t[`title.${kind}`]}</p>
+	<p class="ask">{t[`ask.${kind}`]}</p>
+	{kind === 'map' && <div class="map"><p>{t.slow}</p><div class="cells">{FAST.flatMap((f) => SLOW.map((s) => <button type="button" data-fast={f} data-slow={s} />))}</div><p>{t.fast}</p></div>}
+	<svg viewBox="0 0 700 270" role="img" aria-label={t.alt} />
+	<div class="buttons"><button type="button" class="action reveal">{t[`reveal.${kind}`]}</button><button type="button" class="action again">{t.again}</button></div>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</overfit-lab>
+<script>
+	import { SLOW, VERSIONS, changes, crossing, running, score } from '../../lib/overfit';
+	const [PAST, FUTURE, WINDOWS] = [400, 200, 5];
+	const WARM = SLOW.at(-1)!;
+	class OverfitLab extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const kind = this.dataset.kind!;
+			const lang = document.documentElement.lang;
+			const num = (v: number) => `${v > 0 ? '+' : v < 0 ? '\u2212' : ''}${Math.abs(Math.round(v)).toLocaleString(lang)}%`;
+			const sum = (list: number[]) => list.reduce((a, b) => a + b, 0);
+			const say = (text: string) => (this.querySelector('.verdict')!.innerHTML = text);
+			const svg = this.querySelector('svg')!;
+			let results: number[][] = [];
+			let chosen = 0;
+			let seen = false;
+			const bestOf = (from: number, to: number) => {
+				const scores = results.map((r) => score(r.slice(from, to)));
+				return scores.indexOf(Math.max(...scores));
+			};
+			/** Draws a result over time. Everything after `cut` is the period the choice did not see. */
+			const curve = (list: number[], cut: number, open: boolean, cuts: number[] = [], other?: number[]) => {
+				const lines = [running(list), ...(other ? [running(other)] : [])];
+				const visible = lines.map((l) => (open ? l : l.slice(0, cut + 1)));
+				const all = visible.flat();
+				const [low, high] = [Math.min(...all, -10), Math.max(...all, 10)];
+				const x = (i: number) => (i / list.length) * 690 + 5;
+				const y = (v: number) => 250 - ((v - low) / (high - low)) * 215;
+				const path = (l: number[], from: number, name: string) => `<path class="${name}" d="M${l.map((v, i) => `${x(i + from).toFixed(1)} ${y(v).toFixed(1)}`).join('L')}"/>`;
+				svg.innerHTML = `<rect x="${x(cut)}" width="${695 - x(cut)}" y="20" height="235"/><path class="base" d="M5 ${y(0)}H695"/>${cuts.map((c) => `<path class="base" d="M${x(c)} 20V255"/>`).join('')}`
+					+ (visible[1] ? path(visible[1], 0, 'other') : '')
+					+ path(visible[0].slice(0, cut + 1), 0, 'past') + (open ? path(visible[0].slice(cut), cut, 'future') : '')
+					+ `<text x="${x(cut) - 8}" y="16" text-anchor="end">${t[kind === 'walk' ? 'warm' : 'past']}</text><text x="${x(cut) + 8}" y="16" text-anchor="start">${t[kind === 'walk' ? 'walked' : 'future']}</text>`;
+			};
+			const draw = () => {
+				const list = results[chosen].slice(WARM);
+				const [before, after] = [sum(list.slice(0, PAST)), sum(list.slice(PAST))];
+				const { fast, slow } = VERSIONS[chosen];
+				const fill = (text: string) => text.replace('{a}', num(before)).replace('{b}', num(after)).replace('{f}', String(fast)).replace('{s}', String(slow));
+				if (kind === 'walk') {
+					const size = (PAST + FUTURE - 200) / WINDOWS;
+					const parts: number[] = results[0].slice(WARM, WARM + 200).map(() => 0);
+					for (let w = 0; w < WINDOWS; w++) {
+						const at = WARM + 200 + w * size;
+						parts.push(...results[bestOf(at - 200, at)].slice(at, at + size));
+					}
+					const best = results[bestOf(WARM, WARM + PAST + FUTURE)].slice(WARM);
+					curve(parts, 200, seen, Array.from({ length: WINDOWS - 1 }, (_, w) => 200 + (w + 1) * size), best);
+					if (seen) say(t['after.walk'].replace('{a}', num(sum(best))).replace('{b}', num(sum(parts))));
+					else say(t['before.walk']);
+					return;
+				}
+				curve(list, PAST, seen);
+				this.querySelectorAll('.cells button').forEach((b, i) => b.setAttribute('aria-pressed', String(i === chosen)));
+				say(fill(t[`${seen ? 'after' : 'before'}.${kind}`]));
+			};
+			const start = () => {
+				const moves = changes(WARM + PAST + FUTURE);
+				results = VERSIONS.map(({ fast, slow }) => crossing(moves, fast, slow));
+				seen = false;
+				chosen = bestOf(WARM, WARM + PAST);
+				if (kind === 'map') {
+					const totals = results.map((r) => sum(r.slice(WARM, WARM + PAST)));
+					const most = Math.max(...totals.map(Math.abs));
+					this.querySelectorAll<HTMLElement>('.cells button').forEach((b, i) => {
+						b.style.setProperty('--strength', `${Math.round((Math.abs(totals[i]) / most) * 100)}%`);
+						b.className = totals[i] < 0 ? 'down' : 'up';
+						b.setAttribute('aria-label', `${b.dataset.fast} / ${b.dataset.slow}: ${num(totals[i])}`);
+					});
+				}
+				draw();
+			};
+			this.querySelectorAll('.cells button').forEach((b, i) => b.addEventListener('click', () => { chosen = i; draw(); }));
+			this.querySelector('.reveal')!.addEventListener('click', () => { seen = true; draw(); });
+			this.querySelector('.again')!.addEventListener('click', start);
+			start();
+		}
+	}
+	customElements.define('overfit-lab', OverfitLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; }
+	svg :global(rect) { fill: var(--otc-panel-2); }
+	svg :global(path) { fill: none; stroke-width: 2.5; stroke-linejoin: round; }
+	svg :global(.base) { stroke: var(--otc-muted); stroke-width: 1; stroke-dasharray: 3 5; }
+	svg :global(.past) { stroke: var(--otc-entry); }
+	svg :global(.future) { stroke: var(--otc-down); }
+	svg :global(.other) { stroke: var(--otc-muted); stroke-width: 1.8; }
+	svg :global(text) { fill: var(--otc-muted); font-size: 14px; }
+	.map { margin-top: 1rem; color: var(--otc-muted); font-size: 0.9rem; }
+	.map p { margin: 0.2rem 0; }
+	.cells { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; }
+	.cells button { height: 1.6rem; padding: 0; border: 0; border-radius: 3px; cursor: pointer; }
+	.cells .up { background: color-mix(in srgb, var(--otc-up) var(--strength), var(--otc-panel-2)); }
+	.cells .down { background: color-mix(in srgb, var(--otc-down) var(--strength), var(--otc-panel-2)); }
+	.cells button[aria-pressed='true'] { outline: 3px solid var(--otc-ink); }
+	.buttons { display: flex; flex-wrap: wrap; gap: 0 0.6rem; }
+	@media (max-width: 40rem) { svg :global(text) { font-size: 20px; } }
+</style>

@@ -1,0 +1,9 @@
+{
+  "title": "Seis pin bars iguais, sem olhar o lugar",
+  "alt.main": "Trinta candles com seis pin bars de mesma forma. Depois de três delas o preço subiu, e depois de outras três caiu.",
+  "up": "subiu",
+  "down": "caiu",
+  "s1": "<strong>As seis têm a mesma forma.</strong> Pavio inferior longo e corpo pequeno no alto.",
+  "s2": "<strong>Três candles depois, metade tinha subido e metade tinha caído.</strong> Este exemplo foi montado assim, mas a pergunta vale para qualquer gráfico.",
+  "s3": "<strong>A forma era igual, e o resultado não.</strong> O que faltava saber era onde cada uma apareceu."
+}

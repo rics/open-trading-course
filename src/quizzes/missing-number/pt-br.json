@@ -1,0 +1,32 @@
+{
+  "title": "O que falta nesta frase?",
+  "ask": "Escolha a pergunta que mais muda a comparação.",
+  "options": [
+    "Quanto arriscou?",
+    "Qual é o tamanho da conta?",
+    "Quantas operações no total?",
+    "De onde vem a renda?"
+  ],
+  "items": [
+    {
+      "q": "\"Ele fez 40% em um mês.\"",
+      "answer": 0,
+      "why": "40% com metade da conta em cada operação é outra história que 40% com 1%."
+    },
+    {
+      "q": "\"Ela ganhou R$ 9.000 hoje.\"",
+      "answer": 1,
+      "why": "Sobre R$ 3 milhões, são 0,3%. Sobre R$ 10 mil, é um risco enorme."
+    },
+    {
+      "q": "\"Acertei as últimas sete.\"",
+      "answer": 2,
+      "why": "Sete é pouco para separar sorte de método."
+    },
+    {
+      "q": "\"Eles vivem de trading há um ano.\"",
+      "answer": 3,
+      "why": "Curso, mentoria e indicação de corretora também pagam contas."
+    }
+  ]
+}

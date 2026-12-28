@@ -1,0 +1,11 @@
+{
+  "title": "What comes after a losing streak?",
+  "ask": "These are coins: half win, half lose. Choose the length of the streak and see what follows it.",
+  "alt": "The last hundred results, with those that followed a streak highlighted.",
+  "draw": "Toss 40,000 more",
+  "streak": "Losses in a row",
+  "win": "won",
+  "loss": "lost",
+  "verdict": "<strong>It happened {c} times. In {w} of them, the next result was a win.</strong> The coin does not know how many times it lost.",
+  "note": "Results drawn in your browser. The boxes mark what came right after the streak, in the last hundred tosses."
+}

@@ -1,0 +1,126 @@
+{
+  "title": "Doze perguntas sobre o Módulo 6",
+  "ask": "Cada resposta aponta a aula para rever.",
+  "items": [
+    {
+      "q": "Em que ordem ler o gráfico?",
+      "options": [
+        "Candle, lugar, direção",
+        "Direção, lugar, reação",
+        "Lugar, volume, notícia"
+      ],
+      "answer": 1,
+      "why": "O candle é a última pergunta. (Aula 06.01)"
+    },
+    {
+      "q": "Aparece uma pin bar perfeita no meio de um range. O que ela vale?",
+      "options": [
+        "Muito, porque é perfeita",
+        "Pouco, porque falta um lugar",
+        "Depende da cor"
+      ],
+      "answer": 1,
+      "why": "Sem contexto, é só uma forma. (Aula 06.03)"
+    },
+    {
+      "q": "Qual destes é um gatilho?",
+      "options": [
+        "O preço chegou ao suporte",
+        "O preço passou um tick da máxima do candle de sinal",
+        "A tendência é de alta"
+      ],
+      "answer": 1,
+      "why": "É o evento exato que executa a ordem. Os outros são contexto. (Aula 06.04)"
+    },
+    {
+      "q": "Você esperava a retração, e o preço subiu sem voltar. O que fazer?",
+      "options": [
+        "Comprar mesmo assim",
+        "Aceitar e anotar",
+        "Vender, porque está caro"
+      ],
+      "answer": 1,
+      "why": "Perder alguns movimentos faz parte da regra. (Aula 06.12)"
+    },
+    {
+      "q": "Onde fica um bom stop em uma rejeição no suporte?",
+      "options": [
+        "Exatamente na mínima do candle",
+        "Além da região e do pavio, com folga",
+        "Onde a perda for de R$ 50"
+      ],
+      "answer": 1,
+      "why": "Estrutura mais folga. Depois se calcula a quantidade. (Aula 06.14)"
+    },
+    {
+      "q": "Compra a 50, stop a 48, resistência de 52,5 a 53. O mínimo é 1,5R. Entra?",
+      "options": [
+        "Sim",
+        "Não",
+        "Só com metade do tamanho"
+      ],
+      "answer": 1,
+      "why": "O alvo ficaria perto de 52,4: 2,4 de ganho para 2 de risco, ou 1,2R. (Aula 06.15)"
+    },
+    {
+      "q": "Qual destas é uma confluência de verdade?",
+      "options": [
+        "Três osciladores sobrevendidos",
+        "Tendência de alta, suporte e rejeição",
+        "Duas linhas no mesmo suporte"
+      ],
+      "answer": 1,
+      "why": "São três perguntas diferentes, com respostas independentes. (Aula 06.16)"
+    },
+    {
+      "q": "Quando se decide entre alvo curto e alvo longo?",
+      "options": [
+        "Antes de entrar",
+        "Quando o preço chega ao alvo curto",
+        "Depois de ver o volume"
+      ],
+      "answer": 0,
+      "why": "Com a operação aberta, quem decide é o medo ou a esperança. (Aula 06.31)"
+    },
+    {
+      "q": "O preço passou da máxima de ontem, foi 0,5 acima e fechou de volta abaixo dela. O nome disso é",
+      "options": [
+        "BOS",
+        "Varredura",
+        "CHoCH"
+      ],
+      "answer": 1,
+      "why": "Passou, acionou ordens e voltou. (Aula 06.19)"
+    },
+    {
+      "q": "Fair value gaps aparecem em candles sorteados. O que isso ensina?",
+      "options": [
+        "Que o padrão sozinho não prova nada",
+        "Que são inúteis",
+        "Que o sorteio é viciado"
+      ],
+      "answer": 0,
+      "why": "Falta mostrar que o preço reage ali mais do que em outro lugar. (Aula 06.22)"
+    },
+    {
+      "q": "Em um range, aparece um bom sinal no meio. O que fazer?",
+      "options": [
+        "Entrar com metade",
+        "Entrar com stop curto",
+        "Esperar uma borda"
+      ],
+      "answer": 2,
+      "why": "No meio, espaço e risco são parecidos. (Aula 06.26)"
+    },
+    {
+      "q": "Metade sai em +1R, e o resto sai na entrada. Qual foi o resultado?",
+      "options": [
+        "1R",
+        "0,5R",
+        "0R"
+      ],
+      "answer": 1,
+      "why": "0,5 × 1R + 0,5 × 0. (Aula 06.30)"
+    }
+  ]
+}

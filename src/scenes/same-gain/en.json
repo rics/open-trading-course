@@ -1,0 +1,13 @@
+{
+  "title": "The same R$1,000 gain, four taxes",
+  "alt.main": "Four bars with the tax on a gain of one thousand reais. Stocks within the monthly limit: zero. Mini index in a regular trade: 150 reais. Day trade: 200 reais. Investment abroad: 150 reais.",
+  "a": "Stocks",
+  "b": "WIN swing",
+  "c": "Day trade",
+  "d": "Abroad",
+  "s1": "<strong>Stocks, with sales up to R$20,000 in the month: zero.</strong> It is the only one of the four with an exemption.",
+  "s2": "<strong>Mini index carried to the next day: 15%, or R$150.</strong> The exemption is for stocks only.",
+  "s3": "<strong>Day trade: 20%, or R$200.</strong> It applies to stocks, minis, options or ETFs.",
+  "s4": "<strong>Investment at a broker abroad: 15%, or R$150.</strong> But the calculation is done once a year.",
+  "source": "Tax in reais, individual, with no earlier losses or costs. Rules of December 2026."
+}

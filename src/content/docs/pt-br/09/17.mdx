@@ -1,0 +1,55 @@
+---
+title: "Perfil de volume (Volume Profile): POC, área de valor, HVN e LVN"
+lesson: "09.17"
+question: "Como ler um perfil de volume?"
+description: "Ele mostra quanto se negociou em cada preço. POC, área de valor, nós altos e baixos, em um desenho só."
+level: essential
+minutes: 5
+tags: ["fluxo", "volume"]
+synonyms: ["Volume Profile", "POC", "value area", "HVN", "LVN", "área de valor"]
+prerequisites: ["03.15", "06.02"]
+---
+
+import { FlowMap, Mistake, Exercise } from '@lesson';
+
+**O perfil de volume põe o volume no eixo do preço. Mostra onde o mercado negociou muito e onde passou correndo.** Barra longa: interesse. Barra curta: pouca disputa.
+
+## Sorteie e leia
+
+<FlowMap kind="profile" />
+
+## O vocabulário
+
+| Sigla | O que é |
+| --- | --- |
+| **POC** | O preço com mais volume (*point of control*) |
+| **Área de valor** | Faixa em torno do POC com cerca de 70% do volume |
+| **VAH e VAL** | Topo e base da área de valor |
+| **HVN** | Nó de volume alto: uma barriga no perfil |
+| **LVN** | Nó de volume baixo: um vale entre barrigas |
+
+## Escolha o período antes
+
+O perfil muda com o trecho usado. Os mais comuns:
+
+- **Sessão:** um dia.
+- **Período fixo:** a semana, o mês, uma lateral inteira.
+- **Faixa visível:** o que está na tela. Cuidado: ele muda quando você arrasta o gráfico.
+
+## O formato
+
+- **Uma barriga no meio:** equilíbrio.
+- **Barriga em cima ou embaixo:** o preço foi aceito em uma ponta.
+- **Duas barrigas:** dois equilíbrios, com um vale entre eles.
+
+<Mistake>
+Usar o perfil da faixa visível e tratar o POC como nível fixo. Dê um zoom, e ele muda de lugar.
+</Mistake>
+
+<Exercise>
+A área de valor de ontem foi de 1.020 a 1.060. Hoje abriu em 1.085. O que isso diz?
+
+<Fragment slot="answer">
+Abriu fora do que ontem foi aceito. Ou o mercado aceita os preços novos, ou volta para dentro. É o que se observa na primeira hora.
+</Fragment>
+</Exercise>

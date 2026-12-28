@@ -1,0 +1,86 @@
+{
+  "title": "Oito perguntas sobre Forex",
+  "ask": "Cada resposta aponta a aula para rever.",
+  "items": [
+    {
+      "q": "Uma corretora com licença em Chipre oferece Forex a brasileiros pela internet. Para a CVM, a oferta é…",
+      "options": [
+        "regular",
+        "irregular",
+        "regular, se aceitar Pix"
+      ],
+      "answer": 1,
+      "why": "Oferecer a residentes no Brasil exige autorização daqui. (Aulas 16.01 e 16.04)"
+    },
+    {
+      "q": "Em um CFD, se você ganha, quem paga?",
+      "options": [
+        "A bolsa",
+        "A câmara de garantia",
+        "A corretora"
+      ],
+      "answer": 2,
+      "why": "É um contrato com ela, com o risco dela. (Aula 16.03)"
+    },
+    {
+      "q": "O USD/JPY subiu. O que aconteceu?",
+      "options": [
+        "O dólar ganhou valor contra o iene",
+        "O iene ganhou valor",
+        "Os dois subiram"
+      ],
+      "answer": 0,
+      "why": "O par sobe quando a primeira moeda ganha. (Aula 16.05)"
+    },
+    {
+      "q": "0,1 lote de EUR/USD anda 30 pips contra você. Quanto perde?",
+      "options": [
+        "US$ 3",
+        "US$ 30",
+        "US$ 300"
+      ],
+      "answer": 1,
+      "why": "Um mini lote vale US$ 1 por pip. (Aulas 16.07 e 16.08)"
+    },
+    {
+      "q": "Custo de 1,5 pip. Em qual alvo ele pesa mais?",
+      "options": [
+        "100 pips",
+        "30 pips",
+        "5 pips"
+      ],
+      "answer": 2,
+      "why": "Nele, o custo leva 30% do alvo. (Aula 16.09)"
+    },
+    {
+      "q": "Mesma posição, com alavancagem oferecida de 30 ou de 500 vezes. A perda por pip é…",
+      "options": [
+        "igual",
+        "maior com 500",
+        "maior com 30"
+      ],
+      "answer": 0,
+      "why": "Só a margem exigida muda. (Aula 16.10)"
+    },
+    {
+      "q": "Você compra EUR/USD, GBP/USD e AUD/USD, com 1% em cada. O seu risco é…",
+      "options": [
+        "1%",
+        "perto de 3% na mesma ideia",
+        "zero, porque diversificou"
+      ],
+      "answer": 1,
+      "why": "As três são uma aposta contra o dólar. (Aulas 16.16 e 16.20)"
+    },
+    {
+      "q": "Os juros subiram o que todos esperavam, e a moeda caiu. Isso é…",
+      "options": [
+        "um erro do gráfico",
+        "impossível",
+        "comum: a alta já estava no preço"
+      ],
+      "answer": 2,
+      "why": "O que move é a surpresa. (Aula 16.17)"
+    }
+  ]
+}

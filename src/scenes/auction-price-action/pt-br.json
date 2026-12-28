@@ -1,0 +1,9 @@
+{
+  "title": "Procurar, achar, negociar, procurar de novo",
+  "alt.main": "O preço oscila perto de 50, sobe rápido a 55 e volta a oscilar.",
+  "fair": "acordo",
+  "fair2": "novo acordo",
+  "s1": "<strong>Equilíbrio.</strong> Os dois lados aceitam negociar perto de 50, e o preço gira.",
+  "s2": "<strong>Desequilíbrio.</strong> Faltaram vendedores a este preço. Ele sobe até encontrar quem venda.",
+  "s3": "<strong>Novo equilíbrio, mais acima.</strong> Os vendedores voltaram, e o leilão recomeça em outro valor."
+}

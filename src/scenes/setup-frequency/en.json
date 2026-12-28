@@ -1,0 +1,13 @@
+{
+  "title": "How many times a month each setup shows up",
+  "alt.main": "An example with three setups: 3, 18 and 110 times a month.",
+  "a": "rare",
+  "b": "moderate",
+  "c": "constant",
+  "na": "test: 33 months",
+  "nb": "test: 6 months",
+  "nc": "test: 1 month",
+  "s1": "<strong>Three times a month.</strong> It may be good, but gathering 100 live cases would take almost three years.",
+  "s2": "<strong>Eighteen a month.</strong> You practice almost every day and reach 100 cases in about six months.",
+  "s3": "<strong>A hundred and ten a month.</strong> The sample comes quickly, but costs repeat 110 times, and so does the chance of a tired mistake."
+}

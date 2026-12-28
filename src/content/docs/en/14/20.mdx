@@ -1,0 +1,78 @@
+---
+title: "VWAP: reversal at the deviations"
+lesson: "14.20"
+question: "When do you bet that price returns to the VWAP?"
+description: "Complete rule for reversion at the VWAP deviations: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "vwap", "mean reversion", "day trading"]
+synonyms: ["VWAP reversion", "VWAP standard deviation bands", "VWAP bands"]
+prerequisites: ["07.12", "14.16", "14.19"]
+sourceHash: "6a6a7e52a394"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **buys a price far below the VWAP, on a day without direction, and leaves before reaching it**. It is the same idea as Bollinger Bands (lesson 14.16), measured from the average price of the day.
+
+The 2-deviation line is the VWAP minus twice the typical distance of the day's prices. At the upper deviation, flip it.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-vwap-deviation" />
+
+## Context where it applies
+
+1. **A flat VWAP** for at least an hour.
+2. **Price has already crossed the VWAP** a few times today. It is a sign that it comes back.
+3. **No news** behind the move away.
+
+## Entry trigger
+
+1. Price goes beyond the −2 deviation line.
+2. A candle closes back above it.
+3. Buy stop order one tick above its high, at 49.1, valid for the next candle.
+
+## Stop
+
+Below the low of the signal: 48.0, with a risk of 1.1.
+
+## Target
+
+Before the VWAP: 50.0. That is 0.9 of gain, or 0.8R. With less than 1R per win, you would need to be right about 55% of the time just to break even, before costs. Many people trade this setup without doing that math.
+
+## When not to trade
+
+- The VWAP is sloping.
+- Price has been outside the line for three candles or more.
+- The day opened with a gap and carried on in the same direction.
+- The round-trip cost is more than a tenth of the risk. The target is too short for that.
+
+## The two VWAP setups are opposites
+
+| | Pullback (14.19) | Deviations (this lesson) |
+| --- | --- | --- |
+| Type of day | With direction | Sideways |
+| Buys | At the VWAP | Far from it |
+| Target | High of the day | The VWAP |
+
+So the first decision is the type of day. If you cannot tell which one it is, neither applies.
+
+## How to test it
+
+1. Classify the day **at the time of the signal**, using only what was visible then. Using the end of the day is look-ahead bias (lesson 13.09).
+2. Add the costs before any conclusion.
+3. Compare −2 with −2.5 deviations: fewer signals, a slightly larger target.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Adding to the position at each new deviation, because now it is "even more stretched". On a trending day, that combines the largest position with the largest loss.
+</Mistake>
+
+<Exercise>
+On a sideways day, the risk is 1.1 and the gain is 0.9. Out of every 100 trades, you win 52. What is the result, without costs?
+
+<Fragment slot="answer">
+That is 52 wins of 0.9, or 46.8, and 48 losses of 1.1, or 52.8. The total is −6.0 points. Being right more than half of the time was not enough.
+</Fragment>
+</Exercise>

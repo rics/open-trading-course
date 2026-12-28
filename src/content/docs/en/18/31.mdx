@@ -1,0 +1,60 @@
+---
+title: "How many contracts: position size in the minis"
+lesson: "18.31"
+question: "How many mini contracts can you trade?"
+description: "Money at risk divided by the loss per contract at the stop. Round down. Margin does not enter this calculation."
+level: essential
+minutes: 5
+tags: ["futures", "position size", "risk"]
+synonyms: ["number of contracts", "position size", "sizing"]
+prerequisites: ["05.05", "18.29", "18.30"]
+reviewed: 2026-12-28
+sourceHash: "d68751ea6749"
+---
+
+import { LessonChart, CalcLab, Mistake, Exercise } from '@lesson';
+
+**Risk in money ÷ (stop in points × value of the point).** Always round down. It is the formula of lesson 05.05, with the numbers of the minis.
+
+<LessonChart scene="contracts-three-days" />
+
+## The two versions
+
+- **WIN:** risk ÷ (points × 0.20)
+- **WDO:** risk ÷ (points × 10)
+
+<CalcLab kind="winsize" />
+
+## Quick table: an R$5,000 account at 1% (R$50)
+
+| Stop | WIN | | Stop | WDO |
+| --- | --- | --- | --- | --- |
+| 100 points | 2 | | 2 points | 2 |
+| 200 points | 1 | | 4 points | 1 |
+| 300 points | 0 | | 6 points | 0 |
+
+The table shows why a small account suffers. With R$5,000, the most common WDO stops no longer fit.
+
+## Leave room for costs
+
+Fees, spread and slippage are part of the loss. Add 5 to 10 points to the WIN stop and 1 point to the WDO stop before dividing.
+
+## WIN and WDO at the same time
+
+Long WIN and short WDO is often **the same bet**: that fear will fall. Split the risk between the two. Do not use 1% in each.
+
+## When to increase
+
+When the account grows, not your confidence. With a fixed 1%, going from 1 to 2 contracts requires the account to almost double.
+
+<Mistake>
+Raising the contracts after three wins in a row. The next stop erases all three.
+</Mistake>
+
+<Exercise>
+An R$15,000 account, 1% risk, a 280-point stop in WIN plus 10 of cost. How many contracts? And if the broker allows 40?
+
+<Fragment slot="answer">
+R$150 ÷ (290 × 0.20 = 58) = 2 contracts. The broker's limit does not change the math.
+</Fragment>
+</Exercise>

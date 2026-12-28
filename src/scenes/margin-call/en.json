@@ -1,0 +1,11 @@
+{
+  "title": "The balance crosses the minimum margin",
+  "alt.main": "The balance falls from 1,000 to 470, below the minimum of 500, and the position is closed. Price then recovers without it.",
+  "min": "required minimum: 500",
+  "real": "closed",
+  "later": "without you",
+  "x": "time",
+  "s1": "<strong>The position loses, and the account balance falls with it.</strong> The minimum required to keep it is 500.",
+  "s2": "<strong>The balance crosses the minimum.</strong> The broker asks for more money or closes the position, sometimes without notice.",
+  "s3": "<strong>Price came back later.</strong> It made no difference: the position no longer existed. Being right later does not return the loss."
+}

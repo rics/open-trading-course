@@ -1,0 +1,61 @@
+---
+title: "Juros futuros (DI) e o efeito no índice e no dólar"
+lesson: "18.18"
+question: "Por que o mini-índice cai quando o DI sobe?"
+description: "Porque juros maiores tornam a renda fixa mais atraente e encarecem as dívidas das empresas. Entenda o DI sem precisar operá-lo."
+level: essential
+minutes: 5
+tags: ["futuros", "juros", "Brasil"]
+synonyms: ["DI", "juros futuros", "curva de juros", "DI1"]
+prerequisites: ["18.02", "18.03"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Porque o DI mostra os juros que o mercado espera, e juros altos tiram valor das ações.** Se a renda fixa promete 14% ao ano, por que correr risco por menos?
+
+<LessonChart scene="di-day" />
+
+## O que é o DI
+
+É um contrato futuro sobre a taxa de juros até uma data. Na tela aparece a **taxa**, em porcentagem ao ano. DI1F29 é o contrato para janeiro de 2029. Em 23 de dezembro de 2026, ele estava em **13,38%**, com a Selic em 13,75%. O mercado esperava juros um pouco menores à frente.
+
+- **Vencimentos curtos** seguem as decisões do Banco Central.
+- **Vencimentos longos** seguem o medo com inflação e contas públicas.
+
+## O efeito nos dois minis
+
+| O que aconteceu | DI | WIN | WDO |
+| --- | --- | --- | --- |
+| Medo com as contas do governo | Sobe | Cai | Sobe |
+| Banco Central mais firme | Curto sobe, longo pode cair | Incerto | Pode cair |
+| Inflação menor que o esperado | Cai | Sobe | Costuma cair |
+| Juros sobem nos Estados Unidos | Sobe | Cai | Sobe |
+
+A tabela mostra tendências, e não regras. O motivo importa mais do que a direção.
+
+## Como usar
+
+Deixe o DI de dois ou três anos em um canto da tela. Se ele se mexe junto com o seu ativo, o movimento tem a mesma causa. Se o WIN sobe e o DI também, desconfie: um dos dois está errado, ou o motivo é outro.
+
+Não opere DI agora. O contrato é grande, os pontos valem dinheiro de um jeito diferente e os participantes são quase todos bancos e fundos.
+
+<Mistake>
+Ler "DI subiu" como "venda WIN" sem olhar o porquê. Em alguns dias os dois sobem juntos, porque a economia está mais forte.
+</Mistake>
+
+<Exercise>
+O IPCA sai bem abaixo do esperado. O que você espera do DI curto, do WIN e do WDO nos primeiros minutos? O que não dá para saber?
+
+<Fragment slot="answer">
+DI cai, WIN sobe e WDO tende a cair. Não dá para saber se o movimento continua depois da primeira reação.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Futuro de DI de um dia](https://b3.com.br/pt_br/produtos-e-servicos/negociacao/juros/futuro-de-taxa-media-de-depositos-interfinanceiros-de-um-dia.htm) (B3).
+- [Fechamento de 23 de dezembro de 2026](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/) (InfoMoney).
+</Sources>

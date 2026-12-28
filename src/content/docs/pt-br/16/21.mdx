@@ -1,0 +1,62 @@
+---
+title: "Exposição ao câmbio pela B3: a alternativa dos futuros de dólar"
+lesson: "16.21"
+question: "Como operar o dólar dentro da lei no Brasil?"
+description: "Pela B3, com o mini contrato futuro de dólar. Há uma câmara de garantia e um preço só para todos. O risco continua grande."
+level: essential
+minutes: 5
+tags: ["forex", "Brasil", "futuros", "B3"]
+synonyms: ["WDO", "mini dólar", "dólar futuro", "hedge cambial"]
+prerequisites: ["16.01", "16.03"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Pela B3, com o futuro de dólar.** O mini contrato, de código **WDO**, vale 10 mil dólares. É negociado em bolsa, com preço igual para todos, câmara de garantia e corretoras autorizadas pela CVM.
+
+<CalcLab kind="minidollar" />
+
+## O que muda em relação ao Forex de corretora
+
+| | Mini dólar na B3 | CFD de USD/BRL |
+| --- | --- | --- |
+| Outra parte | Câmara da B3 | A corretora |
+| Oferta no Brasil | Autorizada | Irregular |
+| Tamanho mínimo | US$ 10.000 | US$ 1.000, em geral |
+| Swap | Não tem. Os juros estão no preço | Por noite |
+| Ajuste | Todo dia útil, em dinheiro | Só ao fechar |
+| Horário | O do pregão | Quase 24 horas |
+
+A cotação aparece em reais por mil dólares: 5.400 quer dizer R$ 5,40. A menor variação é meio ponto, ou R$ 5 por contrato. O contrato vence no primeiro dia útil do mês.
+
+## Outros caminhos, sem alavancagem
+
+- **ETFs e BDRs** de ativos no exterior sobem junto com o dólar (aulas 15.10 e 15.11).
+- **Conta internacional** em banco autorizado, para quem quer ter a moeda.
+- **Fundos cambiais.**
+
+Para se proteger de uma despesa em dólar, muita gente não precisa de contrato futuro nenhum.
+
+## O outro lado
+
+Um mercado regulado não é um mercado fácil. O estudo da FGV que encontrou 97% de perdas entre os que insistiram foi feito com minicontratos da B3 (aula 00.05). A regra protege contra golpe, e não contra perda. O Módulo 18 ensina o WDO do começo.
+
+<Mistake>
+Deixar só a margem mínima na conta. Ela garante que você entra, e não que aguenta. Um dia ruim leva a mais do que isso.
+</Mistake>
+
+<Exercise>
+Você compra 2 mini contratos a 5.400 e vende a 5.388. Qual foi o resultado, sem custos?
+
+<Fragment slot="answer">
+12 pontos × R$ 10 × 2 contratos = perda de R$ 240.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Futuro míni de dólar comercial](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3): tamanho, variação mínima e vencimento.
+- [CFD e Forex, Série Alertas, 2024](https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/alertas/alerta_cvm_forex_2024.pdf/@@download/file) (CVM).
+</Sources>

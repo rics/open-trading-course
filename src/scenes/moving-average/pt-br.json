@@ -1,0 +1,11 @@
+{
+  "title": "Como a média anda",
+  "alt.main": "Médias de 5 e de 15 candles sobre o mesmo preço. A de 5 fica colada, a de 15 é mais suave.",
+  "fast": "média de 5",
+  "slow": "média de 15",
+  "five": "5 fechamentos",
+  "s1": "<strong>Some os 5 últimos fechamentos e divida por 5.</strong> Esse é o primeiro ponto da média.",
+  "s2": "<strong>Fechou mais um candle?</strong> O mais antigo sai da conta e o novo entra. Por isso ela é \"móvel\".",
+  "s3": "<strong>Com 15 candles, a linha fica mais suave.</strong> Cada candle novo pesa só 1/15.",
+  "s4": "<strong>A rápida acompanha cada balanço, e a lenta mostra o caminho geral.</strong> Uma não é melhor do que a outra."
+}

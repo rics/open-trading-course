@@ -1,0 +1,14 @@
+{
+  "title": "O contexto ajuda uma compra?",
+  "ask": "O candle circulado é quase o mesmo nos três. Olhe em volta antes de responder.",
+  "q": " ",
+  "opt.0": "Ajuda",
+  "opt.1": "Está no meio do nada",
+  "opt.2": "Está contra",
+  "alt.a": "Rejeição em um suporte, dentro de uma tendência de alta.",
+  "alt.b": "Rejeição no meio de um range.",
+  "alt.c": "Rejeição em uma tendência de baixa, logo abaixo de uma resistência.",
+  "why.a": "Tendência de alta e recuo até o topo anterior. Há um motivo para esperar compradores ali.",
+  "why.b": "O candle está longe das duas bordas. O espaço até o topo é curto, e o stop não tem onde se apoiar.",
+  "why.c": "Os topos e fundos descem, e há uma resistência logo acima. A compra teria pouco espaço, e contra o movimento."
+}

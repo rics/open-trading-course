@@ -1,0 +1,17 @@
+{
+  "title": "O mesmo gap, dois tipos de stop",
+  "tab.stop": "Stop a mercado",
+  "tab.limit": "Stop-limit",
+  "alt.stop": "Stop em 50,8. O preço abre a 48,9, e a ordem executa ali.",
+  "alt.limit": "Gatilho em 50,8 e limite em 50,2. O preço abre a 48,9, a ordem fica parada e a queda segue até 46,1.",
+  "trig": "gatilho 50,8",
+  "limit": "limite 50,2",
+  "fill": "saiu a 48,9",
+  "open": "ainda comprado",
+  "a1": "<strong>Comprado, com stop em 50,8.</strong> Ao disparar, ele vira uma ordem a mercado.",
+  "a2": "<strong>O mercado abre em 48,9, abaixo do stop.</strong>",
+  "a3": "<strong>A ordem executa perto de 48,9.</strong> Foi pior do que o planejado, mas a posição acabou.",
+  "b1": "<strong>Comprado, com gatilho em 50,8 e limite em 50,2.</strong> Ao disparar, ele vira uma ordem limitada: vende a 50,2 ou melhor.",
+  "b2": "<strong>O mercado abre em 48,9.</strong> O gatilho dispara, mas ninguém compra a 50,2.",
+  "b3": "<strong>A ordem espera, e o preço continua caindo.</strong> A 46,1, a posição segue aberta e sem proteção."
+}

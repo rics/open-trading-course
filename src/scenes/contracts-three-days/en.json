@@ -1,0 +1,10 @@
+{
+  "title": "WIN contracts for the same R$100 risk",
+  "alt.main": "Four contracts with a 120-point stop, two with 250 and one with 480.",
+  "a": "120-pt stop",
+  "b": "250-pt stop",
+  "c": "480-pt stop",
+  "s1": "<strong>A calm day, a 120-point stop: R$24 per contract.</strong> 4 fit.",
+  "s2": "<strong>An ordinary day, 250 points: R$50.</strong> 2 fit.",
+  "s3": "<strong>A rough day, 480 points: R$96.</strong> 1 fits. The risk in money never went above R$100."
+}

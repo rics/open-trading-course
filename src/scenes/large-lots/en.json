@@ -1,0 +1,10 @@
+{
+  "title": "The same quantity, two appearances",
+  "alt.main": "One trade of 400, and then 80 trades of 5 that add up to 400.",
+  "c1": "trades",
+  "o1": "quantity",
+  "c2": "trades",
+  "o2": "quantity",
+  "s1": "<strong>One trade of 400.</strong> It jumps out of the list.",
+  "s2": "<strong>Eighty trades of 5: also 400.</strong> A robot split the order, and the large-lot filter showed nothing."
+}

@@ -1,0 +1,9 @@
+{
+  "title": "A different question: at what price was there most trading?",
+  "alt.main": "Price rises from 50 to 53, spends a long time between 51.6 and 53.6 and rises to 57.",
+  "area": "where most trading happened",
+  "poc": "most traded price",
+  "s1": "<strong>The candle says when and how far price went.</strong> It does not say how much traded at each price.",
+  "s2": "<strong>Profiles answer that.</strong> Here, most of the trading happened in this band.",
+  "s3": "<strong>The most traded price has a name: POC.</strong> Module 9 shows how it is calculated and where the reading fails."
+}

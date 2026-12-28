@@ -1,0 +1,61 @@
+---
+title: "Volatilidade em ações e eventos da empresa"
+lesson: "15.13"
+question: "Por que uma ação calma salta 8% em um dia?"
+description: "Porque algo mudou na empresa. Conheça os eventos que têm data, os que não têm e como tratar cada tipo."
+level: essential
+minutes: 4
+tags: ["ações", "volatilidade", "eventos"]
+synonyms: ["eventos corporativos", "fato relevante", "volatilidade", "corporate events"]
+prerequisites: ["01.16", "07.11"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Porque algo mudou na empresa, e o preço se ajusta de uma vez.** Uma ação tem dois tipos de movimento: o dia a dia e os saltos de eventos.
+
+<LessonChart scene="stock-events" />
+
+## Eventos com data marcada
+
+- Resultado trimestral (aula 15.14).
+- Data ex de dividendos, desdobramentos e grupamentos.
+- Assembleias e votações.
+- Vencimento de opções e revisão de índices.
+- Decisões de juros, para o mercado todo.
+
+A agenda está no site de relações com investidores da empresa e no calendário da sua corretora.
+
+## Eventos sem data
+
+- Fato relevante: fusão, venda, troca de comando.
+- Acidente, processo, mudança de lei.
+- Venda de um grande acionista.
+
+No Brasil, a empresa precisa divulgar um **fato relevante** quando algo pode mexer no preço. Ele aparece no site da CVM e no da empresa.
+
+## Como tratar cada tipo
+
+| | Com data | Sem data |
+| --- | --- | --- |
+| Antes | Decida: sair, reduzir ou manter | Não há como saber |
+| Defesa | Calendário | Tamanho da posição |
+| Stop | Pode ser pulado | Pode ser pulado |
+
+A última linha é a mesma nas duas colunas. Só o **tamanho** protege contra um salto.
+
+## A volatilidade própria
+
+Compare o ATR em porcentagem: 1,5% ao dia em um banco grande, 5% em uma empresa pequena de tecnologia. O mesmo stop de 3% é folgado na primeira e fica dentro do barulho na segunda (aula 07.11).
+
+<Mistake>
+Usar o ATR das últimas semanas calmas para definir o stop na véspera de um evento. Ele mede o passado, e não o salto que vem.
+</Mistake>
+
+<Exercise>
+Você tem R$ 10.000 em uma ação e R$ 20.000 de conta. Uma notícia abre a ação 15% abaixo. Quanto da conta você perde? E se a posição fosse de R$ 4.000?
+
+<Fragment slot="answer">
+R$ 1.500, ou 7,5% da conta. Com R$ 4.000, seriam R$ 600, ou 3%.
+</Fragment>
+</Exercise>

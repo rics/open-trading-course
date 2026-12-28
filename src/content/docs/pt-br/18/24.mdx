@@ -1,0 +1,48 @@
+---
+title: "VWAP do dia no WIN e no WDO"
+lesson: "18.24"
+question: "Como usar a VWAP do dia no WIN e no WDO?"
+description: "Como referência do lado do dia: acima dela, compradores estão ganhando. Ela funciona melhor quando está inclinada."
+level: essential
+minutes: 4
+tags: ["futuros", "VWAP"]
+synonyms: ["VWAP", "VWAP WIN", "VWAP WDO"]
+prerequisites: ["07.12", "18.11"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Ela mostra o preço médio de tudo o que foi negociado desde a abertura.** Se o preço está acima e a linha sobe, os compradores do dia estão no lucro. Se ele cruza a linha toda hora, o dia não tem dono.
+
+<LessonChart scene="win-vwap-day" />
+
+## Por que ela é tão olhada aqui
+
+Fundos e bancos medem a própria execução por ela. Quem precisa comprar muito em um dia tenta comprar perto ou abaixo da VWAP. Isso cria interesse de verdade ali, em alguns dias.
+
+## Detalhes do WIN e do WDO
+
+- Ela **recomeça às 9h**. Nos primeiros 30 minutos, muda muito a cada candle. Espere.
+- O **leilão** entra na conta, se a sua plataforma incluir. Duas plataformas podem mostrar valores um pouco diferentes.
+- No WIN, compare com a abertura das ações, às 10h. Alguns traders usam uma segunda VWAP começando ali.
+- No WDO, as ordens grandes chegam em rajadas e puxam a linha de uma vez.
+
+## Duas regras para testar
+
+1. **Pullback** até a VWAP inclinada, com candle a favor (aula 14.19).
+2. **Não operar tendência** se o preço cruzou a linha três vezes na última hora.
+
+A segunda não gera entradas. Ela tira operações ruins, e muitas vezes ajuda mais do que a primeira.
+
+<Mistake>
+Comprar todo toque na VWAP. Em dia sem direção, o preço toca nela dez vezes, e cada uma custa um stop.
+</Mistake>
+
+<Exercise>
+São 11h. O preço cruzou a VWAP cinco vezes, e a linha está reta. Aparece um candle de alta em cima dela. O que fazer?
+
+<Fragment slot="answer">
+Nada, pela segunda regra. O dia não tem direção.
+</Fragment>
+</Exercise>

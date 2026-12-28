@@ -1,0 +1,49 @@
+---
+title: "Volume: o indicador esquecido"
+lesson: "07.10"
+question: "O que o volume conta que o preço não conta?"
+description: "Volume é a quantidade negociada em cada candle. Ele mostra participação, e não direção. Aprenda a comparar."
+level: essential
+minutes: 4
+tags: ["indicadores", "volume"]
+synonyms: ["volume financeiro", "tick volume", "participação", "contratos negociados"]
+prerequisites: ["04.12", "07.04"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Volume é quanto foi negociado em cada candle.** É a única informação comum no gráfico que não vem do preço. Por isso ele acrescenta algo, enquanto a maioria dos indicadores repete.
+
+## Dois rompimentos
+
+<LessonChart scene="volume-breakout" />
+
+## Compare, sempre
+
+Um número de volume sozinho não diz nada. Compare com:
+
+- os **candles vizinhos**;
+- a **média de 20** do próprio volume;
+- o **mesmo horário** de outros dias, em gráficos de minutos. A abertura e o fechamento costumam ter mais.
+
+## O que ele não diz
+
+"Volume de compra" e "volume de venda" confundem. Em todo negócio há um comprador e um vendedor, na mesma quantidade. O que se pode medir é **quem teve pressa**, assunto do Módulo 9.
+
+## Cuidado com a origem
+
+- **Ações e futuros de bolsa:** o volume é o negociado naquela bolsa.
+- **Forex à vista e CFD:** não há uma bolsa central. A plataforma costuma mostrar o *tick volume*, que conta mudanças de preço naquela corretora.
+- **Cripto:** cada corretora tem o seu, e os números nem sempre são auditados.
+
+<Mistake>
+Tratar volume alto como sinal de compra. Ele também aparece em quedas fortes e no fim de um movimento, quando muitos saem ao mesmo tempo.
+</Mistake>
+
+<Exercise>
+Um rompimento tem volume de 1.200. Os últimos 20 candles tiveram média de 1.150. O volume confirma alguma coisa?
+
+<Fragment slot="answer">
+Não muito. É só 4% acima da média, um candle comum. Defina antes o que conta como volume alto, por exemplo 1,5 vez a média.
+</Fragment>
+</Exercise>

@@ -1,0 +1,54 @@
+---
+title: "Harmonic patterns: overview and limits"
+lesson: "07.33"
+question: "What are harmonic patterns?"
+description: "Four-leg drawings with Fibonacci proportions. They have clear rules and no proof that the proportions matter."
+level: essential
+minutes: 4
+tags: ["technical analysis", "critical thinking"]
+synonyms: ["harmonic patterns", "Gartley", "butterfly", "bat", "crab", "XABCD"]
+prerequisites: ["07.31"]
+sourceHash: "1476814b3886"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Harmonic patterns are sequences of four legs with exact Fibonacci proportions.** When the last leg ends at the right proportion, point D is the entry. A clear rule, weak evidence.
+
+## The best known: Gartley
+
+<LessonChart scene="harmonic-gartley" />
+
+Its origin is a 1935 book by **H. M. Gartley**, which described the shape without exact proportions. The measurements came later, with authors such as **Scott Carney**, who named the Bat and the Crab.
+
+## The measurements change, the idea stays
+
+| Pattern | B, relative to XA | D, relative to XA |
+| --- | --- | --- |
+| **Gartley** | 61.8% | 78.6% |
+| **Bat** | 38.2% to 50% | 88.6% |
+| **Butterfly** | 78.6% | 127% |
+| **Crab** | 38.2% to 61.8% | 161.8% |
+
+## What is good about them
+
+- Entry, stop and target are defined beforehand.
+- They force you to wait.
+
+## What is missing
+
+- If 61.8% is not special (lesson 07.31), a combination of several is not either.
+- With a tolerance of a few points on each leg, patterns appear on any chart.
+- Gartley and Bat are, at heart, **deep pullbacks**. You already know how to trade those from the structure.
+
+<Mistake>
+Buying at D in a Crab or Butterfly without noticing that price has already gone past the low X. The rising structure was broken, and the buy is against the trend.
+</Mistake>
+
+<Exercise>
+X at 100 and A at 120. Where is D in a Gartley? And in a Bat?
+
+<Fragment slot="answer">
+Gartley: 120 − 0.786 × 20 = 104.3. Bat: 120 − 0.886 × 20 = 102.3.
+</Fragment>
+</Exercise>

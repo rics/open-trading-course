@@ -1,0 +1,15 @@
+{
+  "title": "O mapa da manhã contra o que aconteceu",
+  "alt.main": "Faixas marcadas de manhã, compra no recuo, saída no alvo e continuação até 54.",
+  "top": "faixa da manhã",
+  "low": "faixa da manhã",
+  "entry1": "recuo",
+  "in": "compra 51,30",
+  "stop": "stop",
+  "out": "alvo 53",
+  "after": "foi a 54",
+  "s1": "<strong>As faixas foram marcadas antes da abertura.</strong> O preço respeitou as duas. O mapa estava bom.",
+  "s2": "<strong>A compra não estava no mapa.</strong> O plano era comprar na faixa de baixo. Anote: entrada fora do plano.",
+  "s3": "<strong>Saída no alvo, com 2,4R.</strong> Ganhou. A nota da execução continua baixa.",
+  "s4": "<strong>O preço seguiu até 54.</strong> Anote também, sem lamento: é um dado sobre o tamanho do alvo."
+}

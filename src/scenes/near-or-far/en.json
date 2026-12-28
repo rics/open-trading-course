@@ -1,0 +1,15 @@
+{
+  "title": "Two targets, two possible endings",
+  "tab.turns": "Price turns",
+  "tab.runs": "Price runs",
+  "alt.turns": "Price passes the near target and returns to the stop.",
+  "alt.runs": "Price passes the near target and goes on to the far one.",
+  "entry": "buy 40.0",
+  "stop": "stop 38.5",
+  "near": "near target 41.5",
+  "far": "far target 44.5",
+  "s1": "<strong>One buy and two possible targets: 1R and 3R.</strong> The choice has to be made now.",
+  "s2": "<strong>Price reaches 41.5.</strong> Those who chose the near target leave with +1R.",
+  "t3": "<strong>Price turns and goes to the stop.</strong> Those who chose the far one saw +1R become −1R.",
+  "r3": "<strong>Price goes on to 44.5.</strong> Those who chose the far one leave with +3R. The near one got a third of that."
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Que mercado combina com cada pessoa?",
+  "ask": "Pense em horário, capital e risco. Mais de um mercado pode servir, e um deles costuma ser melhor para começar.",
+  "items": [
+    {
+      "q": "Trabalha das 9h às 18h, tem pouco capital e 30 minutos à noite.",
+      "options": [
+        "Ações ou ETFs, no gráfico diário",
+        "Mini-contratos, no gráfico de 1 minuto",
+        "Perpétuos com 20x, de madrugada"
+      ],
+      "answer": 0,
+      "why": "Swing no gráfico diário cabe na noite, e as quantidades são pequenas. Os outros exigem tela ou alavancagem."
+    },
+    {
+      "q": "Livre das 9h às 11h, já fez 100 operações em demo com uma regra e tem capital separado.",
+      "options": [
+        "Mini-contratos, se um contrato couber no risco",
+        "Dez mercados, para ter mais sinais",
+        "Um CFD anunciado em rede social"
+      ],
+      "answer": 0,
+      "why": "O horário permite, e a pergunta decisiva é se a menor posição cabe no risco."
+    },
+    {
+      "q": "Quer cripto porque \"funciona 24 horas e dá para operar a qualquer momento\".",
+      "options": [
+        "Perpétuos, no intervalo do trabalho",
+        "Mercado à vista, com horário fixo e stop",
+        "Qualquer moeda pequena que esteja subindo"
+      ],
+      "answer": 1,
+      "why": "O mercado aberto sempre pede um horário seu ainda mais claro. O à vista não tem liquidação forçada."
+    }
+  ]
+}

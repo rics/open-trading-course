@@ -1,0 +1,35 @@
+{
+  "title": "Você precisa enviar a DeCripto neste mês?",
+  "ask": "Regra em vigor desde julho de 2026, para pessoa física.",
+  "options": [
+    "Sim",
+    "Não"
+  ],
+  "items": [
+    {
+      "q": "Comprou R$ 60 mil em bitcoin em uma corretora brasileira.",
+      "answer": 1,
+      "why": "A corretora brasileira já informa a Receita."
+    },
+    {
+      "q": "Operou R$ 50 mil em uma corretora estrangeira.",
+      "answer": 0,
+      "why": "Sem corretora brasileira, e acima de R$ 35 mil no mês."
+    },
+    {
+      "q": "Trocou R$ 10 mil em uma plataforma descentralizada, e mais nada.",
+      "answer": 1,
+      "why": "Ficou abaixo de R$ 35 mil no mês."
+    },
+    {
+      "q": "Fez três trocas de R$ 15 mil em DeFi.",
+      "answer": 0,
+      "why": "O limite olha a soma: R$ 45 mil."
+    },
+    {
+      "q": "Guarda R$ 200 mil na própria carteira e não mexeu.",
+      "answer": 1,
+      "why": "Sem operação, não há envio mensal. O saldo entra na declaração anual."
+    }
+  ]
+}

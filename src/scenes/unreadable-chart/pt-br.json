@@ -1,0 +1,12 @@
+{
+  "title": "Um gráfico sem leitura",
+  "alt.main": "Vinte candles com corpos pequenos e pavios longos, todos sobrepostos entre 48 e 52.",
+  "top": "pavios param aqui",
+  "bottom": "e aqui",
+  "risk": "risco 2,1",
+  "room": "espaço 1,1",
+  "s1": "<strong>Corpos pequenos, pavios para os dois lados.</strong> Cada candle desfaz o anterior.",
+  "s2": "<strong>Dá para desenhar duas faixas, com esforço.</strong> O preço passa o tempo todo entre elas.",
+  "s3": "<strong>Uma compra no meio arriscaria 2,1 para ganhar 1,1.</strong> A conta já responde.",
+  "s4": "<strong>Qual é a direção? Onde está o lugar?</strong> Se as respostas não vêm em alguns segundos, a decisão é ficar de fora."
+}

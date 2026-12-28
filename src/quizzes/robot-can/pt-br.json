@@ -1,0 +1,35 @@
+{
+  "title": "O robô resolve isto?",
+  "ask": "Pense no que ele faz: seguir instruções, sem sentir nada.",
+  "options": [
+    "Resolve",
+    "Não resolve"
+  ],
+  "items": [
+    {
+      "q": "Colocar o stop no mesmo instante da entrada.",
+      "answer": 0,
+      "why": "É repetitivo e exato. Robôs são ótimos nisso."
+    },
+    {
+      "q": "Descobrir uma vantagem que a sua regra não tem.",
+      "answer": 1,
+      "why": "Ele executa a regra que recebe. Se ela perde, perde mais rápido."
+    },
+    {
+      "q": "Operar enquanto você dorme.",
+      "answer": 0,
+      "why": "Resolve, desde que haja um limite de perda e alguém que confira."
+    },
+    {
+      "q": "Perceber que a corretora mudou o contrato e os preços não fazem sentido.",
+      "answer": 1,
+      "why": "Sem uma instrução para isso, ele segue operando dados errados."
+    },
+    {
+      "q": "Impedir você de mexer no stop por ansiedade.",
+      "answer": 0,
+      "why": "Resolve em parte. Você ainda pode desligá-lo, e é aí que o medo aparece."
+    }
+  ]
+}

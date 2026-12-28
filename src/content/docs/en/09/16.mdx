@@ -1,0 +1,52 @@
+---
+title: "Divergence between price and delta"
+lesson: "09.16"
+question: "What does divergence between price and delta mean?"
+description: "Price makes a new high with less aggressive buying, or with a lot of buying and little progress. Different stories."
+level: essential
+minutes: 4
+tags: ["order flow", "delta"]
+synonyms: ["delta divergence", "CVD divergence"]
+prerequisites: ["09.08", "09.15"]
+sourceHash: "75f07d743896"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**There is a divergence when price and aggression tell different stories.** It helps you ask a better question, not give an answer.
+
+## The same divergence, two endings
+
+<LessonChart scene="delta-divergence" />
+
+## Two types, two stories
+
+| At the high | What happened | Name |
+| --- | --- | --- |
+| Higher price, **lower** delta | It rose with fewer buyers | Exhaustion |
+| Same or slightly higher price, **much larger** delta | A lot of buying, little progress | Absorption |
+
+Many materials merge both into "divergence". The second is the more informative, because it shows someone on the other side.
+
+## How to use it
+
+1. Only at a **level** marked beforehand.
+2. Compare **highs with highs**, not any two stretches.
+3. Wait for the opposite aggression to begin.
+4. Stop beyond the extreme.
+
+## A reminder
+
+In the previous lesson, the market was random and divergences appeared anyway. Count how many work **in your asset** before using money.
+
+<Mistake>
+Looking for the divergence after deciding to sell. With so many highs and periods, there is always one to show.
+</Mistake>
+
+<Exercise>
+Price returns to the day's high. The candle's delta is the largest of the morning, and the high is not broken. Which of the two stories is it?
+
+<Fragment slot="answer">
+Absorption: a lot of buying and no progress. The aggressive selling to confirm it is missing.
+</Fragment>
+</Exercise>

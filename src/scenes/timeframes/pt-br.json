@@ -1,0 +1,12 @@
+{
+  "title": "As mesmas quatro horas em três timeframes",
+  "tab.m5": "5 minutos",
+  "tab.m15": "15 minutos",
+  "tab.h1": "1 hora",
+  "alt.m5": "48 candles de 5 minutos, com muitas idas e vindas entre 100 e 106,5.",
+  "alt.m15": "Os mesmos preços em 16 candles de 15 minutos.",
+  "alt.h1": "Os mesmos preços em 4 candles de 1 hora.",
+  "a": "<strong>48 candles.</strong> Muito detalhe, e muita oscilação pequena que não leva a lugar nenhum.",
+  "b": "<strong>16 candles.</strong> Os movimentos continuam ali, com menos ruído.",
+  "c": "<strong>4 candles.</strong> Só o resumo: o preço saiu de 100 e terminou em 106,5."
+}

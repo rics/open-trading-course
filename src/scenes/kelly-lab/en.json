@@ -1,0 +1,14 @@
+{
+  "title": "The Kelly curve",
+  "ask": "Move the risk and see the typical account after 100 trades.",
+  "win": "Win rate",
+  "pay": "Average gain, in R",
+  "risk": "Risk per trade",
+  "kelly": "full Kelly",
+  "quarter": "a quarter",
+  "alt": "A curve of the typical growth of the account for each risk per trade.",
+  "verdict": "<strong>The typical account ends at {g}, with a fall of {d} along the way.</strong> Full Kelly for this rule is {k}.",
+  "over": "<strong>You passed full Kelly, which is {k}. The typical account ends at {g}, with a fall of {d} along the way.</strong> More risk now brings less result.",
+  "none": "<strong>This rule has no edge. Kelly is zero.</strong> No size turns a negative average into a gain.",
+  "note": "A theoretical calculation, with no costs, assuming the win rate and gain are known and do not change. In the red area, the typical account shrinks."
+}

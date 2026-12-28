@@ -1,0 +1,46 @@
+---
+title: "Fluxo em rompimento"
+lesson: "09.21"
+question: "O que o fluxo deveria mostrar em um rompimento?"
+description: "Agressão com avanço, pouca volta e nível que passa a segurar. Muita agressão sem avanço é aviso de armadilha."
+level: essential
+minutes: 4
+tags: ["fluxo", "rompimento"]
+synonyms: ["breakout order flow", "rompimento com fluxo"]
+prerequisites: ["04.12", "09.07", "09.14"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Em um bom rompimento, a agressão aparece e o preço anda com ela. Em uma armadilha, a agressão aparece e o preço fica.** O delta alto é igual nos dois casos. O que muda é o **resultado**.
+
+## Dois rompimentos com a mesma pressa
+
+<LessonChart scene="flow-breakout" />
+
+## O que observar, na ordem
+
+1. **Antes:** as filas do lado de cima estão sendo consumidas ou repostas?
+2. **Na passagem:** a agressão aumentou? O preço andou mais de alguns ticks?
+3. **Depois:** o recuo vem com pouca venda agressiva?
+4. **No reteste:** compradores passivos aparecem na linha?
+
+## Atenção aos stops
+
+Parte da compra no rompimento é de quem estava vendido e foi stopado. Essa compra acaba logo. Se não chega gente nova, o preço volta.
+
+## O fluxo adiciona o quê?
+
+Uma chance de sair cedo. Muita agressão sem avanço é um motivo objetivo para **reduzir ou não entrar**, antes de o stop ser atingido.
+
+<Mistake>
+Ver o delta explodir na resistência e comprar por isso. É justamente nesse momento que a armadilha e o rompimento real são iguais.
+</Mistake>
+
+<Exercise>
+No rompimento, o delta foi +900 em dois candles, e o preço está só 1 tick acima da linha. O que fazer?
+
+<Fragment slot="answer">
+Esperar. Muito esforço, quase nenhum resultado. Se já estiver comprado, o plano de saída antecipada deveria estar pronto.
+</Fragment>
+</Exercise>

@@ -1,0 +1,49 @@
+---
+title: "Times & trades: o que já foi negociado"
+lesson: "09.04"
+question: "Como ler o times & trades?"
+description: "É a lista dos negócios fechados: hora, preço, quantidade e quem agrediu. O que está ali aconteceu."
+level: essential
+minutes: 3
+tags: ["fluxo", "tape reading"]
+synonyms: ["time and sales", "T&T", "fita", "negócios"]
+prerequisites: ["09.03"]
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**O times & trades lista cada negócio fechado, do mais novo ao mais antigo.** Ao contrário do book, nada ali pode ser cancelado por quem mudou de ideia. É fato.
+
+## Assista à lista
+
+<FlowLab show="tape" />
+
+## O que cada linha traz
+
+- **Preço e quantidade.**
+- **Agressor:** quem executou a mercado. Verde para compra, vermelho para venda.
+- **Hora**, muitas vezes com milissegundos.
+
+## O que observar
+
+1. **Ritmo.** Acelerou ao chegar no nível?
+2. **Tamanho.** Os negócios estão maiores que o comum?
+3. **Resultado.** O preço andou com isso? É a pergunta mais importante, e leva à aula 09.07.
+
+## Limites
+
+- Uma ordem grande aparece como **vários negócios**, um para cada ordem que ela encontrou.
+- Algumas plataformas juntam negócios do mesmo instante, outras não. Compare sempre na mesma.
+- Em mercados rápidos, é impossível ler linha a linha. Olha-se o ritmo.
+
+<Mistake>
+Tentar ler todas as linhas. O olho cansa em minutos. Configure um filtro de quantidade e olhe a lista só quando o preço estiver em um nível.
+</Mistake>
+
+<Exercise>
+Dez linhas seguidas de compra de 5, no mesmo preço e no mesmo instante. São dez pessoas?
+
+<Fragment slot="answer">
+Provavelmente é uma ordem de compra de 50 que encontrou dez vendas de 5 na fila.
+</Fragment>
+</Exercise>

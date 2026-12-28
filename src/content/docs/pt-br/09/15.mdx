@@ -1,0 +1,47 @@
+---
+title: "Delta acumulado (CVD)"
+lesson: "09.15"
+question: "Para que serve o delta acumulado?"
+description: "A linha soma o delta de cada candle e mostra se a pressa acompanha a tendência ou ficou para trás."
+level: essential
+minutes: 3
+tags: ["fluxo", "delta"]
+synonyms: ["CVD", "cumulative volume delta", "cumulative delta"]
+prerequisites: ["09.14"]
+---
+
+import { FlowMap, Mistake, Exercise } from '@lesson';
+
+**O delta acumulado, ou CVD, soma o delta candle após candle.** Transforma a pressa de cada momento em uma linha que dá para comparar com o preço.
+
+## Os dois juntos
+
+<FlowMap kind="cvd" />
+
+## Como ler
+
+- **Mesma direção:** a agressão acompanha. É o normal.
+- **Preço sobe, CVD de lado:** sobe com pouca pressa dos compradores.
+- **Preço de lado, CVD sobe:** muita compra sem resultado. Alguém pode estar absorvendo.
+
+## O número não importa
+
+O valor depende de onde a conta começou. Algumas plataformas zeram a cada dia, outras não. Compare só **inclinação, topos e fundos**.
+
+## CVD ou OBV?
+
+O OBV (aula 07.24) dá todo o volume do candle a um lado. O CVD separa negócio por negócio. É mais preciso, desde que o dado de agressor seja bom.
+
+Em cripto, cada corretora tem o seu CVD, e eles podem discordar. Um preço, vários fluxos.
+
+<Mistake>
+Operar contra a tendência porque o CVD "não confirma". O preço pode andar muito tempo assim, movido por ordens passivas que se deslocam.
+</Mistake>
+
+<Exercise>
+O preço caiu 1% e o CVD ficou quase parado. O que pode ter feito o preço cair?
+
+<Fragment slot="answer">
+Compradores retiraram ou baixaram as ordens passivas. Poucas vendas agressivas bastaram para o preço andar.
+</Fragment>
+</Exercise>

@@ -1,0 +1,47 @@
+---
+title: "Canal de Donchian"
+lesson: "07.16"
+question: "Como funciona o canal de Donchian?"
+description: "Ele marca a maior máxima e a menor mínima dos últimos candles. É a regra de rompimento mais simples que existe."
+level: essential
+minutes: 4
+tags: ["indicadores", "rompimento"]
+synonyms: ["Donchian Channel", "Turtle Traders", "tartarugas", "máxima de 20 dias"]
+prerequisites: ["04.12", "07.03"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**O canal de Donchian é a máxima e a mínima dos últimos N candles.** Quando o preço passa da borda, fez o maior ou o menor preço do período. Não há fórmula mais simples.
+
+Leva o nome de **Richard Donchian**, um dos primeiros gestores a seguir tendências com regras.
+
+## Mude o período
+
+<IndicatorLab kind="donchian" />
+
+## A regra famosa
+
+Nos anos 1980, **Richard Dennis** e **William Eckhardt** treinaram um grupo de novatos, os **Turtle Traders** (tartarugas), com regras baseadas nesse canal:
+
+- entrar no rompimento de 20 ou 55 dias;
+- sair no rompimento contrário de 10 ou 20 dias;
+- arriscar pouco por operação e diversificar entre muitos mercados.
+
+A regra ficou pública e muito copiada. O desempenho dela desde então é discutido. Trate a história como exemplo de **método completo**, e não como receita.
+
+## O que esperar
+
+Muitos rompimentos falham. O sistema vive de poucos movimentos longos, com perdas pequenas entre eles. Exige paciência para sequências ruins (aula 05.08).
+
+<Mistake>
+Copiar só a entrada. O que fazia o método funcionar era o conjunto: tamanho, saída e muitos mercados ao mesmo tempo.
+</Mistake>
+
+<Exercise>
+Mude o período de 5 para 55 no exercício. O que acontece com o número de rompimentos?
+
+<Fragment slot="answer">
+Cai muito. Períodos longos dão menos sinais, mais atrasados e com stop mais distante.
+</Fragment>
+</Exercise>

@@ -1,0 +1,94 @@
+{
+  "candles": "Em candles",
+  "linear": "Escala linear",
+  "fresh": "Sortear outro gráfico",
+  "altCandles": "Gráfico de candles sorteado.",
+  "alt": "Os mesmos negócios em outro tipo de gráfico.",
+  "note": "Negócios sorteados por computador. Os dois gráficos usam exatamente os mesmos.",
+  "types": {
+    "log": {
+      "title": "O mesmo ativo em duas escalas",
+      "ask": "Compare o começo e o fim nos dois gráficos.",
+      "name": "Escala logarítmica",
+      "setting": "",
+      "verdict": "<strong>O preço ficou {g} vezes maior.</strong> Na escala linear, o começo parece parado. Na logarítmica, dobrar ocupa sempre a mesma altura."
+    },
+    "line": {
+      "title": "De candles para linha",
+      "ask": "A linha liga só os fechamentos. O que sumiu?",
+      "name": "Linha e área",
+      "setting": "",
+      "verdict": "<strong>A linha usou {a} preços, um por candle.</strong> Aberturas, máximas e mínimas ficaram de fora."
+    },
+    "bars": {
+      "title": "De candles para barras",
+      "ask": "Os quatro preços são os mesmos. Muda só o desenho.",
+      "name": "Barras (OHLC)",
+      "setting": "",
+      "verdict": "<strong>{a} candles viraram {b} barras.</strong> O traço da esquerda é a abertura, e o da direita, o fechamento."
+    },
+    "heikin": {
+      "title": "De candles para Heikin Ashi",
+      "ask": "Compare quantas vezes a cor muda.",
+      "name": "Heikin Ashi",
+      "setting": "",
+      "verdict": "<strong>A cor mudou {x} vezes nos candles e {h} no Heikin Ashi.</strong> O último preço de verdade é {c}. O Heikin Ashi mostra {hc}."
+    },
+    "renko": {
+      "title": "De candles para Renko",
+      "ask": "Mude o tamanho do bloco e veja o ruído sumir.",
+      "name": "Renko",
+      "setting": "Tamanho do bloco",
+      "verdict": "<strong>{a} candles viraram {b} blocos de {s}.</strong> Movimentos menores do que isso não aparecem."
+    },
+    "range": {
+      "title": "De candles para range bars",
+      "ask": "Mude a altura e veja a quantidade de barras mudar.",
+      "name": "Range bars",
+      "setting": "Altura de cada barra",
+      "verdict": "<strong>{a} candles viraram {b} barras com altura de {s}.</strong> Onde o preço ficou parado, quase não há barras."
+    },
+    "tick": {
+      "title": "De candles para tick chart",
+      "ask": "Cada barra junta o mesmo número de negócios.",
+      "name": "Tick chart",
+      "setting": "Negócios por barra",
+      "verdict": "<strong>{a} candles viraram {b} barras de {s} negócios.</strong> As fases agitadas ganham mais barras."
+    },
+    "volume": {
+      "title": "De candles para volume bars",
+      "ask": "Cada barra junta a mesma quantidade negociada.",
+      "name": "Volume bars",
+      "setting": "Volume por barra",
+      "verdict": "<strong>{a} candles viraram {b} barras de {s} unidades.</strong> Uma ordem grande conta mais do que várias pequenas."
+    },
+    "pnf": {
+      "title": "De candles para ponto e figura",
+      "ask": "X é alta, O é queda. Mude o tamanho da caixa.",
+      "name": "Ponto e figura",
+      "setting": "Tamanho da caixa",
+      "verdict": "<strong>{a} candles viraram {b} colunas.</strong> Uma coluna nova exige 3 caixas de {s} na direção contrária."
+    },
+    "kagi": {
+      "title": "De candles para Kagi",
+      "ask": "A linha engrossa quando passa do último topo.",
+      "name": "Kagi",
+      "setting": "Reversão mínima",
+      "verdict": "<strong>{a} candles viraram {b} linhas.</strong> A direção só muda depois de {s} contra o último extremo."
+    },
+    "break": {
+      "title": "De candles para Three Line Break",
+      "ask": "Mude quantas linhas o preço precisa romper para virar.",
+      "name": "Line break",
+      "setting": "Linhas para reverter",
+      "verdict": "<strong>{a} fechamentos viraram {b} linhas.</strong> A virada exige romper as últimas {s}."
+    },
+    "equivolume": {
+      "title": "De candles para Equivolume",
+      "ask": "A largura de cada caixa mostra o volume.",
+      "name": "Equivolume",
+      "setting": "",
+      "verdict": "<strong>As mesmas {a} barras, com larguras diferentes.</strong> Caixas largas tiveram muito volume. Baixas e largas mostram muito negócio e pouco avanço."
+    }
+  }
+}

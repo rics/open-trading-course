@@ -1,0 +1,11 @@
+{
+  "title": "Quantos stops seguidos zeram R$ 1.000 no WIN",
+  "alt.main": "10 stops com 2 contratos e 250 pontos; 33 com 1 contrato e 150 pontos; 67 com 1 contrato e 75 pontos.",
+  "a": "2 contratos, 250 pts",
+  "b": "1 contrato, 150 pts",
+  "c": "1 contrato, 75 pts",
+  "source": "Conta: R$ 1.000 ÷ perda por stop, sem custos.",
+  "s1": "<strong>Dois contratos e stop de 250 pontos: R$ 100 por stop.</strong> Dez perdas e acabou.",
+  "s2": "<strong>Um contrato e 150 pontos: 33 perdas.</strong> Parece bastante, mas um mês ruim chega perto.",
+  "s3": "<strong>Um contrato e 75 pontos: 67.</strong> Só que um stop tão curto perde muito mais vezes. O problema é a conta, e não o stop."
+}

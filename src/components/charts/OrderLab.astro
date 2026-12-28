@@ -1,0 +1,79 @@
+---
+/** Interactive exercise: send a market or limit buy order against a small order book. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { type?: 'market' | 'limit' }
+const { type = 'market' } = Astro.props;
+const t = stringsFor('order-lab', toLocale(Astro.locals.starlightRoute.locale));
+const asks = [[10.05, 400], [10.04, 300], [10.03, 200], [10.02, 200], [10.01, 100]];
+---
+<order-lab class="figure tool not-content" data-text={JSON.stringify(t)} data-type={type}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="tabs">
+		{(['market', 'limit'] as const).map((k) => <button type="button" data-kind={k} aria-pressed={String(k === type)}>{t[k]}</button>)}
+	</div>
+	<div class="levels" aria-hidden="true">
+		{asks.map(([p, q]) => <div data-price={p} data-qty={q}><b></b><span><i style={`width:${q / 4}%`}><em></em></i></span><small>{q}</small></div>)}
+	</div>
+	<label class="field">{t.qty}<output /><input name="qty" type="range" min="100" max="1200" step="100" value="300" /></label>
+	<label class="field limit">{t.price}<output /><input name="price" type="range" min="9.99" max="10.05" step="0.01" value="10.02" /></label>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</order-lab>
+<script>
+	class OrderLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const [qty, price] = [...this.querySelectorAll('input')];
+			const buttons = [...this.querySelectorAll<HTMLButtonElement>('[data-kind]')];
+			const levels = [...this.querySelectorAll<HTMLElement>('[data-price]')].reverse();
+			const lang = document.documentElement.lang;
+			const num = (v: number, d = 2) => v.toLocaleString(lang, { minimumFractionDigits: d, maximumFractionDigits: d });
+			levels.forEach((l) => (l.querySelector('b')!.textContent = num(Number(l.dataset.price))));
+			const update = () => {
+				const limit = this.dataset.type === 'limit';
+				const cap = limit ? Number(price.value) + 1e-9 : Infinity;
+				const wanted = Number(qty.value);
+				let left = wanted;
+				let paid = 0;
+				for (const l of levels) {
+					const [p, q] = [Number(l.dataset.price), Number(l.dataset.qty)];
+					const take = p <= cap ? Math.min(left, q) : 0;
+					left -= take;
+					paid += take * p;
+					l.querySelector('em')!.style.width = `${(take / q) * 100}%`;
+					l.classList.toggle('blocked', p > cap);
+				}
+				const filled = wanted - left;
+				const best = Number(levels[0].dataset.price);
+				const outputs = this.querySelectorAll('output');
+				outputs[0].textContent = String(wanted);
+				outputs[1].textContent = num(Number(price.value));
+				this.querySelector<HTMLElement>('.limit')!.hidden = !limit;
+				const avg = paid / filled;
+				const fill = (s: string) => s.replaceAll('{f}', String(filled)).replaceAll('{q}', String(wanted)).replaceAll('{r}', String(left)).replaceAll('{b}', num(best)).replaceAll('{s}', num(avg - best, 3)).replaceAll('{p}', num(filled && s === t.filled ? avg : Number(price.value), s === t.filled ? 3 : 2));
+				const parts = filled === 0 ? [t.none] : [t.filled, avg - best > 1e-6 ? t.slip : t.exact, ...(left ? [t.rest] : [])];
+				this.querySelector('.verdict')!.innerHTML = parts.map(fill).join(' ');
+			};
+			buttons.forEach((b) => b.addEventListener('click', () => {
+				this.dataset.type = b.dataset.kind;
+				buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+				update();
+			}));
+			[qty, price].forEach((i) => i.addEventListener('input', update));
+			update();
+		}
+	}
+	customElements.define('order-lab', OrderLab);
+</script>
+<style>
+	.levels { margin-top: 1rem; font-variant-numeric: tabular-nums; }
+	.levels > div { display: grid; grid-template-columns: 3.6rem 1fr 2.6rem; align-items: center; gap: 0.7rem; height: 2.2rem; transition: opacity 0.2s; }
+	.levels b { color: var(--otc-ink); }
+	.levels small { text-align: end; font-size: 0.9rem; color: var(--otc-muted); }
+	.levels i { display: block; height: 1.3rem; border-radius: 2px; background: var(--otc-rule); overflow: hidden; }
+	.levels em { display: block; height: 100%; background: var(--otc-accent); transition: width 0.3s ease-out; }
+	.levels .blocked { opacity: 0.4; }
+	.limit[hidden] { display: none; }
+</style>

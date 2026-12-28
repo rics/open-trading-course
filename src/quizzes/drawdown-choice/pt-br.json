@@ -1,0 +1,36 @@
+{
+  "title": "Reduzir, pausar ou seguir?",
+  "ask": "Cada caso traz a queda e a causa provável.",
+  "options": [
+    "Reduzir",
+    "Pausar",
+    "Seguir"
+  ],
+  "items": [
+    {
+      "q": "Queda de 6%. Todas as operações seguiram o plano. A maior queda do teste foi de 9%.",
+      "answer": 2,
+      "why": "Está dentro do esperado, e a execução está boa. Mudar agora seria mexer no que funciona."
+    },
+    {
+      "q": "Queda de 8%. Metade das perdas veio de operações fora do plano.",
+      "answer": 1,
+      "why": "O problema é a execução. Pare, entenda e volte no demo."
+    },
+    {
+      "q": "Queda de 11%. Plano seguido, mas passou da maior queda do teste.",
+      "answer": 0,
+      "why": "Corte o risco pela metade enquanto investiga se o mercado mudou."
+    },
+    {
+      "q": "Queda de 3% em dois dias, e você dormiu mal por causa disso.",
+      "answer": 1,
+      "why": "A cabeça já não decide bem. Alguns dias fora custam pouco."
+    },
+    {
+      "q": "Queda de 15%, o limite que você escreveu no plano.",
+      "answer": 1,
+      "why": "O limite foi escrito para este dia. Pare e reveja tudo."
+    }
+  ]
+}

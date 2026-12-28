@@ -1,0 +1,64 @@
+---
+title: "Crypto: how it is classified in Brazil, abroad and in self-custody"
+lesson: "19.08"
+question: "How does Brazil tax crypto at home, abroad and in your own wallet?"
+description: "What decides is where the crypto is held or traded. In Brazil there is a monthly exemption. Abroad there is not."
+level: specialization
+minutes: 5
+tags: ["taxes", "crypto", "Brazil"]
+synonyms: ["bitcoin tax Brazil", "R$35k exemption", "self-custody tax", "Law 14,754 crypto"]
+prerequisites: ["19.02", "17.11"]
+reviewed: 2026-12-28
+sourceHash: "c4771f1690e4"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+For a tax resident of Brazil, **what decides is who holds or trades the crypto, not where it was created.** The same bitcoin changes rules when it changes platforms.
+
+<LessonChart scene="crypto-place" />
+
+## The three places
+
+| Where it is | Rule | Monthly exemption |
+| --- | --- | --- |
+| Exchange in Brazil | Capital gain, from 15% | Yes, with sales up to R$35,000 |
+| Exchange abroad | Investment abroad, 15% in the annual calculation | No |
+| Your own wallet | Not considered abroad, if you live in Brazil | Read below |
+
+## In Brazil
+
+- The limit is the **sum of everything you sold in the month**, across all crypto. Above R$35,000, the whole gain is taxed.
+- Rates go from 15% to 22.5%. The higher ones only appear on gains above R$5 million.
+- Payment is by DARF, code 4600, by the last business day of the following month.
+
+## Abroad
+
+The calculation is in reais, once a year, **with no exemption**. Losses offset other gains abroad. Details are in lesson 19.10.
+
+## In your wallet
+
+The tax authority says that crypto held by yourself, with no intermediary, is not abroad. The classification changes the moment you **send it to a foreign exchange and sell it there**. DeFi, staking and bridges still have open questions: that is a matter for an accountant.
+
+## Swapping counts too
+
+Swapping bitcoin for ether, or for a stablecoin, **is a sale** for tax purposes, even if it never becomes reais. People who swap often pass R$35,000 without noticing: turning over R$5,000 eight times in a month already adds up to R$40,000.
+
+<Mistake>
+Thinking there is only tax when the money goes back to the bank. A swap between cryptos already counts as a sale, at that day's value in reais.
+</Mistake>
+
+<Exercise>
+In one month, at the same Brazilian exchange, you swapped R$20,000 of bitcoin for USDT and then sold R$18,000 of ether. Are you within the limit?
+
+<Fragment slot="answer">
+No. Both count as sales and add up to R$38,000. The gain on both is taxed.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026. All sources are in Portuguese:
+
+- [Income tax Q&A 2026, questions 473 and 653](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Questions and answers on Law 14,754/2023, questions 16 to 23 and 45](https://www.gov.br/fazenda/pt-br/acesso-a-informacao/perguntas-frequentes/tributacao-offshore/perguntas-e-respostas-offshores-in-rfb-2-180-22-05-24.pdf) (Ministério da Fazenda).
+</Sources>

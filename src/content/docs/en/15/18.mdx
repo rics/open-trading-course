@@ -1,0 +1,63 @@
+---
+title: "Structured trades and options: overview and risk"
+lesson: "15.18"
+question: "What is an option, and why do so many people lose with them?"
+description: "It is the right to buy or sell at a fixed price until a date. You can be right about the direction and still lose everything."
+level: intermediate
+minutes: 6
+tags: ["stocks", "options", "derivatives"]
+synonyms: ["options", "call", "put", "covered call", "option strategies"]
+prerequisites: ["15.01"]
+reviewed: 2026-12-28
+sourceHash: "9449c46cab33"
+---
+
+import { OptionLab, Mistake, Exercise, Sources } from '@lesson';
+
+**An option is a right with an expiry date.** Whoever buys a *call* pays a premium and can buy the stock at a fixed price. Whoever buys a *put* can sell at a fixed price. At expiry, either the right is worth something, or it is worth nothing.
+
+<OptionLab />
+
+## Why it is hard
+
+To profit from buying an option, you need to get **three things** right: the direction, the size of the move and the timing. A stock that rises one day after expiry is of no use.
+
+Besides, the price of an option changes with **volatility**. Before earnings, premiums rise. After them, they fall. You can be right about the direction and watch the option lose value.
+
+## Those who sell
+
+They receive the premium and take on the obligation. The gain is small and frequent, and the loss is rare and huge. **Selling a call without owning the stock has an unlimited loss.** A run of profitable months does not prove that the risk was small.
+
+## Structured trades
+
+They combine options with each other or with the stock. Examples:
+
+- **Spread:** buying one option and selling another, limiting gain and loss.
+- **Covered call:** owning the stock and selling a call.
+- **Collar:** owning the stock, buying a put and selling a call.
+
+Some come ready-made from the broker, with nice names. Always ask for a table of the result at each final price, for the costs and for who is on the other side.
+
+## Expiry
+
+Contracts differ by country. In the United States and Brazil there are monthly expiries, on the third Friday, and weekly ones. Options that end with value are generally exercised automatically, so close the position before if you do not want the shares.
+
+This course **does not teach options trading**. A beginner can spend years without them.
+
+<Mistake>
+Buying very cheap options, worth cents, because "the risk is small". The risk is losing 100% of what you paid, almost every time.
+</Mistake>
+
+<Exercise>
+The stock is at 50. You buy a call with a strike of 50 for 2. At expiry, the stock is at 51. How much did you make?
+
+<Fragment slot="answer">
+Nothing: the option is worth 1 and cost 2. You were right about the direction and lost half the money.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Circular 006/2026-VPC](https://www.b3.com.br/data/files/D7/A3/54/6B/45E2C91076A8EEB9AC094EA8/OC%20006-2026-VPC%20ALTERACOES%20CONTRATOS%20OPCAO%20DE%20COMPRA%20E%20VENDA%20VENCIMENTOS%20SEMANAIS%20ACAO%20UNIT%20ETF%20BDR_PT.pdf) (B3, in Portuguese): monthly and weekly expiries and automatic exercise.
+</Sources>

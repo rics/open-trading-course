@@ -1,0 +1,12 @@
+{
+  "title": "Eight months in a trend",
+  "alt.main": "A buy at 47.8 on the weekly chart. The stop rises from 42.9 to 49.9 and 58.9, where the position is closed.",
+  "entry": "buy 47.8",
+  "st1": "stop 42.9",
+  "st2": "stop 49.9",
+  "st3": "stop 58.9",
+  "s1": "<strong>Each candle is one week.</strong> The buy fills at 47.8, above the previous high, with a stop at 42.9.",
+  "s2": "<strong>A higher low and a new high?</strong> The stop rises to 49.9, below the low. The risk is gone, barring a gap.",
+  "s3": "<strong>Another step: the stop goes to 58.9.</strong> Price reaches 70.",
+  "s4": "<strong>The trend loses its low, and the position leaves at 58.9: 2.3R.</strong> From the top to there, 11 points were given back. That is the cost of letting it run."
+}

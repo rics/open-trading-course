@@ -1,0 +1,76 @@
+---
+title: "Order flow scalp: exhaustion and a short reversal"
+lesson: "14.26"
+question: "How do you trade the moment when buyers run out?"
+description: "Complete rule for the exhaustion scalp: context, trigger, stop, target, costs, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "scalping", "order flow", "reversal"]
+synonyms: ["exhaustion scalp", "buyer exhaustion", "climax"]
+prerequisites: ["09.08", "14.25"]
+sourceHash: "fe5991133731"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **sells when price is still rising but almost nobody is buying anymore**. It is a trade against the move, so it has to end quickly, one way or the other.
+
+For seller exhaustion, flip it.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-exhaustion" />
+
+## Context where it applies
+
+1. **A stretched move**, several waves in a row, without a pause.
+2. **Resistance on the larger chart** nearby.
+3. **Price gets there with less and less aggressive buying.**
+
+## Entry trigger
+
+1. At least two candles make new highs with less buying than the ones before.
+2. A candle closes below the low of the last two, with aggressive selling.
+3. Sell one tick below its low, at 50.7.
+
+## Stop
+
+Above the high of the move: 52.1, with a risk of 1.4 ticks.
+
+## Target
+
+The middle of the last rise: 48.6. That is 2.1 ticks, or 1.5R, before costs. The target is short on purpose. Against the move, do not expect a new trend.
+
+## When not to trade
+
+- Buying is still growing.
+- The rise has news behind it.
+- The larger chart has just broken a resistance.
+- You already tried to sell this same high once.
+
+## Absorption and exhaustion are different
+
+| | Absorption (14.25) | Exhaustion (this lesson) |
+| --- | --- | --- |
+| Aggression | Very strong | Vanishes |
+| Price | Does not move | Moves less and less |
+| What is happening | Someone is holding it | Nobody is pushing anymore |
+
+## How to test it
+
+1. Define the drop in buying with a number, such as half the average of the previous five candles.
+2. Limit yourself to one attempt per high. Count how many times the second and third would have been costly.
+3. Compare with a fixed 1R exit.
+4. Collect at least 100 cases on a simulator, with one tick of cost per trade.
+
+<Mistake>
+Selling only because price rose a lot. On a strong day, every high looks like the last one, and the sales pile up against the trend.
+</Mistake>
+
+<Exercise>
+You sold the exhaustion, were stopped out, and price made a new high with weak buying again. The signal is back. What does the rule say?
+
+<Fragment slot="answer">
+One attempt per high. The second signal is tempting because it looks like a chance to recover. That is why the limit is written down beforehand.
+</Fragment>
+</Exercise>

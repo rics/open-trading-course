@@ -1,0 +1,11 @@
+{
+  "title": "Compra na segunda, liquidação na quarta",
+  "alt.main": "Quatro dias de pregão. A compra acontece no primeiro, e a liquidação, no terceiro.",
+  "d0": "compra (D+0)",
+  "d1": "D+1",
+  "d2": "liquidação (D+2)",
+  "s1": "<strong>Segunda-feira, D+0.</strong> A ordem é executada. O preço está fechado, e a ação já sobe ou cai por sua conta.",
+  "s2": "<strong>Terça, D+1.</strong> A câmara confere quem deve entregar e quem deve pagar.",
+  "s3": "<strong>Quarta, D+2.</strong> O dinheiro sai da sua conta, e as ações entram no seu nome.",
+  "s4": "<strong>Quinta.</strong> Se você vender hoje, o dinheiro chega na segunda-feira. Só contam dias úteis."
+}

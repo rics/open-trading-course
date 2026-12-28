@@ -1,0 +1,35 @@
+{
+  "title": "Passiva ou agressiva?",
+  "ask": "O mercado está em 50,00 na compra e 50,01 na venda.",
+  "options": [
+    "Passiva",
+    "Agressiva"
+  ],
+  "items": [
+    {
+      "q": "Comprar a mercado",
+      "answer": 1,
+      "why": "Executa na hora contra a fila de venda."
+    },
+    {
+      "q": "Comprar com limite em 49,98",
+      "answer": 0,
+      "why": "Entra na fila e espera."
+    },
+    {
+      "q": "Comprar com limite em 50,01",
+      "answer": 1,
+      "why": "É limitada, mas alcança a melhor venda. Executa na hora."
+    },
+    {
+      "q": "Vender com limite em 50,05",
+      "answer": 0,
+      "why": "Espera acima do mercado."
+    },
+    {
+      "q": "Um stop de venda que disparou",
+      "answer": 1,
+      "why": "Vira uma ordem a mercado e consome a fila de compra."
+    }
+  ]
+}

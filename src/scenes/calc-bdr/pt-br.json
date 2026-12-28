@@ -1,0 +1,13 @@
+{
+  "title": "Duas forças em um preço",
+  "ask": "Uma ação de US$ 200, com dólar a R$ 5. Cada BDR vale um vigésimo dela: R$ 50.",
+  "share": "Ação lá fora",
+  "fx": "Dólar contra o real",
+  "shareBar": "Efeito da ação",
+  "fxBar": "Efeito do dólar",
+  "bdrBar": "BDR, em reais",
+  "verdict": "<strong>O BDR varia {change} e vai a {price}.</strong>",
+  "eaten": "<strong>A ação subiu, e o BDR variou {change}, para {price}.</strong> A queda do dólar comeu o ganho.",
+  "saved": "<strong>A ação caiu, e o BDR variou {change}, para {price}.</strong> A alta do dólar cobriu a perda.",
+  "note": "Exemplo fictício, sem custos. A paridade muda de um BDR para outro."
+}

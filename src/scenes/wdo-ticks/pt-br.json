@@ -1,0 +1,11 @@
+{
+  "title": "De meio em meio ponto",
+  "alt.main": "Livro do mini-dólar, com preços de meio em meio ponto. Uma venda executa a 5.649,5, e o preço cai um tick.",
+  "bidHead": "querem comprar",
+  "askHead": "querem vender",
+  "mine": "você vendeu 1 contrato",
+  "one": "−1 tick: R$ 5,00",
+  "s1": "<strong>O preço anda de 0,5 em 0,5 ponto.</strong> Cada passo vale R$ 5 por contrato.",
+  "s2": "<strong>Você vende a mercado, a 5.649,5.</strong> Recomprar custaria 5.650. O spread vale R$ 5.",
+  "s3": "<strong>O preço cai um tick, e você empata no papel.</strong> No WIN, o mesmo passo valeria R$ 1."
+}

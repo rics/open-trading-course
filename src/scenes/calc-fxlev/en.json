@@ -1,0 +1,15 @@
+{
+  "title": "Small account, large position",
+  "ask": "EUR/USD at 1.10. Choose the balance, the lots and the move against you.",
+  "balance": "Balance",
+  "lots": "Lots",
+  "max": "Leverage offered (1:n)",
+  "move": "Move against you, in pips",
+  "balanceBar": "Your money",
+  "exposureBar": "What you control",
+  "lossBar": "Loss",
+  "verdict": "<strong>You control {times} times your balance, and you lose {loss}, or {pct} of it.</strong> With {wipe} pips against you, the balance is gone.",
+  "wiped": "<strong>The move takes {pct} of the balance. The account is at zero.</strong> It took only {wipe} pips.",
+  "refused": "<strong>The broker asks for {margin} of margin, and you do not have it.</strong> Raise the leverage offered and the order goes through. The risk is the same.",
+  "note": "A made-up example. In practice, the broker closes the position before the balance reaches zero, and a jump can go beyond it."
+}

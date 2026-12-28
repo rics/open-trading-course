@@ -1,0 +1,14 @@
+{
+  "title": "Expectancy simulator",
+  "ask": "Choose the win rate and the average gain. The lines show five random sequences of 100 trades with those same numbers.",
+  "alt": "Chart with five curves of cumulative result in R over 100 trades, and a straight line with the expected result.",
+  "win": "Win rate",
+  "pay": "Average gain, for each 1R lost",
+  "again": "Draw again",
+  "expected": "expected",
+  "pos": "<strong>Expectancy of {e} per trade.</strong> Over 100 trades, the expected average is {t}, before costs. Even so, the sequences end up very different from each other.",
+  "zero": "<strong>Zero expectancy.</strong> Before costs, the account breaks even on average. After costs, it loses.",
+  "neg": "<strong>Expectancy of {e} per trade.</strong> Over 100 trades, the expected average is {t}. Some sequences may even win by luck, but time works against you.",
+  "even": "With that average gain, you need to win {b} of the time to break even.",
+  "note": "Drawn at random in your browser. Wins are independent, which is a simplification: in the market they can come in clusters."
+}

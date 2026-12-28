@@ -1,0 +1,46 @@
+---
+title: "Renko"
+lesson: "03.06"
+question: "How does a Renko chart work?"
+description: "Bricks of fixed size, with no clock. The noise vanishes, but so do time and wicks."
+level: essential
+minutes: 4
+tags: ["charts", "trend"]
+synonyms: ["renko bricks", "brick chart"]
+prerequisites: ["03.05"]
+sourceHash: "ad3d4cf933f0"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**Renko only draws a new brick when price travels a fixed distance.** If it does not, the chart stands still, even if hours go by.
+
+## Change the brick size
+
+<ChartTypeLab type="renko" />
+
+## The rule
+
+1. Choose the brick size.
+2. In the direction of the move, each new brick takes **one size** of distance.
+3. To turn, price must travel **two sizes** against the end of the last brick: one to come back through it and another to form the new one.
+
+How do you choose the size? A value close to a fraction of the ATR (Module 7) is a common start. Too small a brick brings the noise back. Too large a one arrives late.
+
+## What disappears
+
+- **Time.** Ten bricks may be ten minutes or ten days.
+- **Wicks.** Many platforms do not show how far price went against you.
+- **Gaps.** They become several bricks at prices that never traded.
+
+<Mistake>
+Believing tests run on Renko. The test assumes fills at the exact brick price, which often was no longer available. Redo the calculation with real prices.
+</Mistake>
+
+<Exercise>
+Bricks of 2. The last rising brick ended at 60. At what price is a falling brick born?
+
+<Fragment slot="answer">
+At 56: two sizes below 60. The new brick runs from 58 to 56.
+</Fragment>
+</Exercise>

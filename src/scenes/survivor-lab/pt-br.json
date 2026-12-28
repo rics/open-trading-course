@@ -1,0 +1,11 @@
+{
+  "title": "Quarenta empresas, dez anos",
+  "ask": "Compare a média das que existem hoje com a média de todas.",
+  "today": "As que existem hoje",
+  "all": "Todas, com as que fecharam",
+  "alt": "Preço de cada empresa e a média delas.",
+  "again": "Outras quarenta",
+  "biased": "<strong>Média de {m} em dez anos, com {n} empresas.</strong> Bonito. Falta perguntar quantas eram no começo.",
+  "full": "<strong>Média de {m} com as 40.</strong> Das empresas do começo, {d} fecharam. Quem comprou no início não sabia quais.",
+  "note": "Empresas simuladas, em escala logarítmica. Uma empresa que cai 75% sai da bolsa, e o dinheiro nela vira zero."
+}

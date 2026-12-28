@@ -1,0 +1,49 @@
+---
+title: "Tamanho de posição: a fórmula"
+lesson: "05.05"
+question: "Quantas unidades posso comprar?"
+description: "A fórmula do tamanho da posição junta conta, risco e stop em um único número. Pratique no simulador."
+level: essential
+minutes: 4
+tags: ["risco", "tamanho de posição"]
+synonyms: ["position sizing", "lote", "quantos contratos", "calculadora de posição"]
+prerequisites: ["05.04"]
+---
+
+import { SizeLab, Mistake, Exercise } from '@lesson';
+
+**O tamanho da posição é o que faz toda perda no stop custar o mesmo.** Ele é um resultado, e não uma escolha.
+
+> Quantidade = (conta × risco) ÷ (distância do stop × valor do ponto)
+
+## Faça a conta
+
+<SizeLab />
+
+## Passo a passo
+
+1. **Dinheiro em risco**: conta de 10.000 × 1% = 100.
+2. **Perda por unidade**: entrada a 25,00 e stop a 23,00 são 2,00 por ação.
+3. **Divisão**: 100 ÷ 2 = 50 ações.
+4. **Arredonde para baixo**. Sempre.
+5. **Confira o valor total**: 50 × 25,00 = 1.250. Cabe na conta?
+
+## Inclua o que vai custar
+
+Some os custos e um slippage médio à perda por unidade. Se o stop custa 2,00 e você costuma perder mais 0,10 entre taxas e slippage, use 2,10.
+
+## Quando a conta dá menos de 1
+
+A operação não cabe. Você pode procurar um contrato menor, outro ativo ou outro setup com stop mais curto **pelo gráfico**. O que não vale é aumentar o risco para caber.
+
+<Mistake>
+Usar sempre a mesma quantidade. Com 1 contrato em tudo, um stop longo pode arriscar cinco vezes mais que um curto, sem que você perceba.
+</Mistake>
+
+<Exercise>
+Conta de 8.000, risco de 0,5%, entrada em 64,00 e stop em 62,40, com ponto valendo 1. Quantas unidades? Confira no simulador, com valores próximos.
+
+<Fragment slot="answer">
+8.000 × 0,5% = 40 em risco. A perda por unidade é 1,60. 40 ÷ 1,60 = 25 unidades.
+</Fragment>
+</Exercise>

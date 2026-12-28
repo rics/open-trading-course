@@ -1,0 +1,35 @@
+{
+  "title": "Este grupo ajuda ou atrapalha?",
+  "ask": "Pense no efeito que cada hábito tem sobre as suas decisões.",
+  "options": [
+    "Ajuda",
+    "Atrapalha"
+  ],
+  "items": [
+    {
+      "q": "Cada um posta o gráfico antes, com entrada, stop e motivo.",
+      "answer": 0,
+      "why": "O raciocínio aparece antes do resultado."
+    },
+    {
+      "q": "Só aparecem prints de ganho.",
+      "answer": 1,
+      "why": "Você vê uma seleção e acha que só você perde."
+    },
+    {
+      "q": "Alguém avisa quando você quebra o seu limite.",
+      "answer": 0,
+      "why": "É o melhor uso de um grupo."
+    },
+    {
+      "q": "Todos entram na mesma operação que o administrador.",
+      "answer": 1,
+      "why": "Isso é sinal, e não troca. E pode servir para alguém vender para vocês."
+    },
+    {
+      "q": "A conversa corre solta durante o pregão.",
+      "answer": 1,
+      "why": "Distrai e contagia. Deixe para depois do fechamento."
+    }
+  ]
+}

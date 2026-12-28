@@ -1,0 +1,51 @@
+---
+title: "Grid trading: how it works and where it breaks"
+lesson: "11.07"
+question: "What is grid trading?"
+description: "Buying at each step down and selling each lot one step higher. It earns in sideways markets and piles up losses in a trend."
+level: essential
+minutes: 4
+tags: ["risk", "grid"]
+synonyms: ["grid trading", "grid bot"]
+prerequisites: ["10.16", "11.06"]
+sourceHash: "87e2883cf5fa"
+---
+
+import { AddLab, Mistake, Exercise } from '@lesson';
+
+**A grid spreads orders over steps: it buys every so many points down and sells each lot one step higher.** It does not need to predict the direction. It needs price to stay within the band.
+
+## Press play on both endings
+
+<AddLab mode="grid" />
+
+## The trick in the curve
+
+The grid realizes each gain and **does not realize** the losses. The statement shows dozens of wins, and the damage lives in the "open" column. Add both before believing any report.
+
+## Where it breaks
+
+- **A trend.** The number of lots grows while price falls.
+- **Margin.** With leverage, the broker closes everything at the worst point.
+- **Costs.** Many trades with a small target (lesson 10.07).
+
+## If someone wants to use it anyway
+
+1. Define the **price that closes everything** before switching it on.
+2. Calculate the loss with **all** lots open at that price. It must fit the risk of one trade.
+3. No leverage.
+4. Switch it off before big news.
+
+Once item 2 is calculated, most grids become too small to be interesting. That is a good clue about their real risk.
+
+<Mistake>
+Believing the grid robot that "wins every day". Ask for the result with the open positions included.
+</Mistake>
+
+<Exercise>
+A grid buys 1 lot every 2 points, from 98 down to 80. If price reaches 80, how many lots did it buy and what is the open loss?
+
+<Fragment slot="answer">
+Ten lots (98, 96, …, 80). The average is 89, and the loss is 10 × 9 = 90 points.
+</Fragment>
+</Exercise>

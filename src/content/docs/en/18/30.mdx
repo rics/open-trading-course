@@ -1,0 +1,57 @@
+---
+title: "Stop in points in WDO: sizing it with ATR"
+lesson: "18.30"
+question: "How many points of stop should you use in WDO?"
+description: "The same ATR logic, with small and expensive numbers: each point is worth R$10. Careful on days when the dollar wakes up."
+level: essential
+minutes: 4
+tags: ["futures", "stop loss", "ATR"]
+synonyms: ["WDO stop", "ATR", "stop in points"]
+prerequisites: ["18.08", "18.29"]
+reviewed: 2026-12-28
+sourceHash: "27d9c3b650f4"
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**Between 1 and 2 ATRs of your chart, behind a level.** On an ordinary day, that may be 5 to 12 points on 5 minutes, or R$50 to R$120 per contract.
+
+<CalcLab kind="wdosize" />
+
+## What changes compared with WIN
+
+- **The number misleads.** Eight points look small, and they are R$80, like 400 points in WIN.
+- **The tick is coarse.** The half-point spread is already part of the stop. In a 3-point stop, it is a sixth of it.
+- **The ATR is calm until it is not.** After a quiet hour, it gets too low and suggests a stop that the first burst goes through.
+
+## A floor against the calm
+
+Use the **larger** of these two:
+
+1. 1.5 times the current ATR.
+2. 1 time the average ATR of that hour over the last five days.
+
+That way, a quiet lunch does not make you enter with twice the contracts at 13:30.
+
+## Comparing the risk of the two
+
+| | WIN | WDO |
+| --- | --- | --- |
+| 5-minute ATR, example | 250 points | 6 points |
+| Stop of 1.5 ATR | 375 points | 9 points |
+| Per contract | R$75 | R$90 |
+| Account for 1 contract at 1% | R$7,500 | R$9,000 |
+
+The values are an example. Measure your own.
+
+<Mistake>
+Taking the stop of a calm day into the day of a rate decision. Last month's ATR does not know today's calendar.
+</Mistake>
+
+<Exercise>
+A current ATR of 3 points, at lunch. The average for that hour is 5.5. An R$12,000 account and 1% risk. What is the stop, and how many contracts?
+
+<Fragment slot="answer">
+The larger of 4.5 and 5.5 is 5.5 points, or R$55. R$120 ÷ 55 = 2 contracts.
+</Fragment>
+</Exercise>

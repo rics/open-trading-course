@@ -1,0 +1,52 @@
+---
+title: "Session overlap and liquidity"
+lesson: "16.14"
+question: "What is the best window of the day in Forex?"
+description: "The overlap of London and New York, four to five hours long, tends to combine more movement with a smaller spread."
+level: essential
+minutes: 4
+tags: ["forex", "hours", "liquidity"]
+synonyms: ["session overlap", "forex liquidity", "best time to trade forex"]
+prerequisites: ["16.13"]
+reviewed: 2026-12-28
+sourceHash: "89e4d94b2abb"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**The hours in which London and New York work together.** The two largest centers open at the same time bring more orders, a smaller spread and larger moves.
+
+<LessonChart scene="overlap-range" />
+
+In New York, the window goes from 8:00 to 12:00 for most of the year (lesson 16.15).
+
+## More movement is not more profit
+
+American news comes out in the same window, usually at 8:30 in New York. Price moves more, in **both** directions. What really improves is the relation between cost and movement:
+
+| Block | Spread | Movement | Cost |
+| --- | --- | --- | --- |
+| Asia | 1.2 pips | 14 pips | 9% |
+| Overlap | 0.7 pips | 46 pips | 1.5% |
+
+## Other overlaps
+
+- **Tokyo and London:** short, one to two hours. It matters for pairs with the yen.
+- **Sydney and Tokyo:** calm, for the Australian dollar.
+
+## Two moments for care
+
+1. **The change of day**, at 17:00 in New York. The spread widens for a few minutes.
+2. **The London close**, near noon in New York. Funds adjust positions at the 16:00 London rate, and the day's moves may unwind.
+
+<Mistake>
+Using the same stop and the same target all day. A 12-pip stop is roomy in Asia and sits inside the noise during the overlap.
+</Mistake>
+
+<Exercise>
+Your rule has a 30-pip target and lasts two hours at most. In which blocks of the chart does it make sense?
+
+<Fragment slot="answer">
+Only in the London morning and the overlap. In the others, the pair does not usually move 30 pips in four hours.
+</Fragment>
+</Exercise>

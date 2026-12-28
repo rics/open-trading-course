@@ -1,0 +1,62 @@
+---
+title: "Dividendos e juros sobre capital próprio"
+lesson: "15.06"
+question: "O dividendo é dinheiro de graça?"
+description: "Não: no dia seguinte à data limite, a ação abre descontada do valor pago. Entenda as datas, a diferença entre dividendo e JCP e o efeito no gráfico."
+level: essential
+minutes: 5
+tags: ["ações", "proventos"]
+synonyms: ["dividendos", "JCP", "juros sobre capital próprio", "data ex", "data com"]
+prerequisites: ["15.01"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Não. O valor sai do caixa da empresa, e o preço da ação abre descontado dele.** Quem compra só para receber o dividendo recebe com uma mão e perde com a outra.
+
+<CalcLab kind="dividend" />
+
+## As datas
+
+| Data | O que quer dizer |
+| --- | --- |
+| Data com | Último dia para comprar e ter direito |
+| Data ex | A partir dela, quem compra não recebe |
+| Pagamento | O dinheiro cai na conta, dias ou meses depois |
+
+## Dividendo e JCP
+
+Os dois distribuem lucro. A diferença está no imposto:
+
+- **Dividendo:** isento para a maioria das pessoas. Desde 2026, há retenção de 10% quando a **mesma empresa** paga mais de R$ 50 mil no mesmo mês à mesma pessoa.
+- **Juros sobre capital próprio (JCP):** 17,5% na fonte desde 2026. Você já recebe descontado.
+
+Quem tem renda anual acima de R$ 600 mil pode pagar um imposto mínimo na declaração. O Módulo 19 dá a visão geral (aula 19.07).
+
+## No gráfico
+
+Um dividendo grande abre um buraco no gráfico que não é queda de verdade. Plataformas mostram o preço **ajustado**, que corrige o passado. Confira qual você está vendo antes de marcar níveis: um suporte em preço sem ajuste pode não existir.
+
+## E quem está vendido?
+
+Paga. Quem alugou a ação devolve o valor do dividendo ao dono (aula 15.17).
+
+<Mistake>
+Comprar na véspera "para pegar o dividendo" e vender no dia seguinte. O preço já abre descontado, e sobram os custos e, no caso do JCP, o imposto.
+</Mistake>
+
+<Exercise>
+Uma ação fecha a R$ 25,00 no último dia com direito e paga R$ 0,75 de dividendo. Se nada mais acontecer, a quanto ela abre? O seu stop estava em R$ 24,40. O que acontece com ele?
+
+<Fragment slot="answer">
+Abre perto de R$ 24,25, abaixo do stop. Ele seria acionado sem o mercado ter caído. Antes da data ex, ajuste a ordem ou confirme como a sua corretora trata isso.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Lei 15.270/2025](https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm) (Planalto): retenção de 10% acima de R$ 50 mil por mês e imposto mínimo.
+- [Ofício Circular 026/2025-VPE](https://www.b3.com.br/data/files/0F/23/BA/E4/1117B9105B12E5A9AC094EA8/OC%20026-2025-VPE%20ATUALIZACAO%20NA%20TRIBUTACAO%20DE%20JCP%20DE%20CONTRATOS%20FUTUROS%20E%20OPCOES%20A%20PARTIR%20DE%202026_PT.pdf) (B3): JCP a 17,5%, pela Lei Complementar 224/2025.
+</Sources>

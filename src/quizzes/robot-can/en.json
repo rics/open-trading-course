@@ -1,0 +1,35 @@
+{
+  "title": "Does the robot solve this?",
+  "ask": "Think about what it does: follow instructions, without feeling anything.",
+  "options": [
+    "It does",
+    "It does not"
+  ],
+  "items": [
+    {
+      "q": "Placing the stop at the same instant as the entry.",
+      "answer": 0,
+      "why": "It is repetitive and exact. Robots are great at it."
+    },
+    {
+      "q": "Discovering an edge your rule does not have.",
+      "answer": 1,
+      "why": "It executes the rule it is given. If the rule loses, it loses faster."
+    },
+    {
+      "q": "Trading while you sleep.",
+      "answer": 0,
+      "why": "It does, as long as there is a loss limit and someone who checks."
+    },
+    {
+      "q": "Noticing that the broker changed the contract and prices make no sense.",
+      "answer": 1,
+      "why": "Without an instruction for that, it keeps trading wrong data."
+    },
+    {
+      "q": "Keeping you from moving the stop out of anxiety.",
+      "answer": 0,
+      "why": "Partly. You can still switch it off, and that is where fear shows up."
+    }
+  ]
+}

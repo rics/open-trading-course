@@ -1,0 +1,13 @@
+{
+  "risk": "risk",
+  "reward": "target",
+  "title": "One session, one setup",
+  "alt.main": "Price goes sideways for most of the day, breaks out, retests and rises.",
+  "edge": "top of the band",
+  "floor": "bottom",
+  "middle": "many signals, none good",
+  "s1": "<strong>Two sideways hours.</strong> The plan asks for a breakout with a retest. Nothing to do.",
+  "s2": "<strong>Another hour and a half.</strong> Ten tempting signals appear here, in the middle of the band.",
+  "s3": "<strong>It breaks, returns and holds.</strong> That is the drawing in the plan, after 50 candles.",
+  "s4": "<strong>One trade in the whole day.</strong> Whoever used up the limit earlier could not make this one."
+}

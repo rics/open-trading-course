@@ -1,0 +1,13 @@
+{
+  "title": "A trading day, in minutes",
+  "alt.main": "Bars with the minutes of a day: 20 of preparation, 100 of waiting, 10 of action and 15 of closing.",
+  "b1": "Prepare",
+  "b2": "Wait",
+  "b3": "Act",
+  "b4": "Close",
+  "s1": "<strong>Prepare: 20 minutes.</strong> Levels, news, risk and the daily limit.",
+  "s2": "<strong>Wait: 100 minutes.</strong> It is most of the job, and the part most people spoil.",
+  "s3": "<strong>Act: 10 minutes.</strong> Enter, place the stop and exit. The plan already decided almost everything.",
+  "s4": "<strong>Close: 15 minutes.</strong> Journal, screenshots and the platform switched off.",
+  "source": "An example of day trading with a window of about two hours."
+}

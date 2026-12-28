@@ -1,0 +1,11 @@
+{
+  "title": "A mesma venda, três contas",
+  "alt.main": "Três barras com o imposto. Venda de 30 mil reais em corretora brasileira, com ganho de 5 mil: zero. A mesma venda em corretora estrangeira: 750 reais. Venda de 40 mil em corretora brasileira, com ganho de 4 mil: 600 reais.",
+  "a": "Brasil, vendeu 30 mil",
+  "b": "Exterior, vendeu 30 mil",
+  "c": "Brasil, vendeu 40 mil",
+  "s1": "<strong>Corretora brasileira, R$ 30 mil vendidos, ganho de R$ 5 mil: isento.</strong> O total do mês ficou até R$ 35 mil.",
+  "s2": "<strong>Corretora estrangeira, a mesma venda: 15%, ou R$ 750.</strong> No exterior não há isenção.",
+  "s3": "<strong>Corretora brasileira, R$ 40 mil vendidos, ganho de R$ 4 mil: R$ 600.</strong> Passou do limite, e todo o ganho paga.",
+  "source": "Exemplo fictício, em reais, pessoa física. Supõe que não houve outras vendas no mês nem perdas."
+}

@@ -1,0 +1,53 @@
+---
+title: "Viés de antecipação (look-ahead): usar informação do futuro sem perceber"
+lesson: "13.09"
+question: "Como um teste vê o futuro sem querer?"
+description: "Usando um dado que ainda não existia na hora da decisão. Basta uma linha errada para qualquer regra parecer genial."
+level: essential
+minutes: 4
+tags: ["teste", "viés"]
+synonyms: ["look-ahead bias", "viés de antecipação"]
+prerequisites: ["13.06"]
+---
+
+import { LookAheadLab, Mistake, Exercise } from '@lesson';
+
+**Viés de antecipação é decidir com uma informação que, naquele momento, ainda não existia.** Quase ninguém faz de propósito. Quase todo mundo faz uma vez.
+
+## Uma linha de diferença
+
+<LookAheadLab />
+
+## Os casos mais comuns
+
+- **Comprar na abertura** usando o fechamento, a máxima ou o volume do mesmo dia.
+- **Pivôs e topos:** um topo só é topo alguns candles depois. O indicador desenha no passado.
+- **Indicadores que redesenham** (*repaint*): o sinal aparece perfeito no histórico e não estava lá ao vivo.
+- **Balanços** usados na data do trimestre, e não na da divulgação, semanas depois.
+- **O gráfico inteiro na tela** no teste manual.
+
+## O teste rápido
+
+Para cada dado da regra, pergunte: **em que horário eu saberia isso?** A ordem precisa vir depois.
+
+## Como desconfiar
+
+| Sinal | O que costuma ser |
+| --- | --- |
+| Acerto acima de 80% com ganho igual à perda | Futuro vazando |
+| Curva quase sem quedas | Futuro vazando |
+| Resultado some ao atrasar a entrada em um candle | Futuro vazando |
+
+Atrasar tudo em um candle é a prova mais barata que existe. Uma regra honesta piora um pouco. A que vê o futuro desmorona.
+
+<Mistake>
+Comemorar uma curva reta. Antes de contar para alguém, atrase a entrada em um candle e rode de novo.
+</Mistake>
+
+<Exercise>
+"Comprar na mínima do dia quando o dia fecha em alta." Onde está o futuro nesta frase?
+
+<Fragment slot="answer">
+Em dois lugares: a mínima só é conhecida no fim do dia, e o fechamento também.
+</Fragment>
+</Exercise>

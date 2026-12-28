@@ -1,0 +1,62 @@
+---
+title: "Day trade no WDO: leitura de fluxo do dólar"
+lesson: "18.28"
+question: "O que há de diferente no day trade de WDO?"
+description: "Ele anda em rajadas, puxado por ordens de quem precisa trocar dólar, e não por opinião. Entenda quem está do outro lado."
+level: essential
+minutes: 5
+tags: ["futuros", "day trade", "mini-dólar"]
+synonyms: ["day trade WDO", "fluxo do dólar", "PTAX"]
+prerequisites: ["18.17", "18.23"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**O dólar passa horas parado e anda em rajadas.** Muita gente nesse mercado não está apostando: precisa comprar ou vender dólares naquele dia.
+
+<LessonChart scene="wdo-burst" />
+
+## Quem está do outro lado
+
+| Quem | O que faz | Quando aparece |
+| --- | --- | --- |
+| Exportador | Vende dólares | Quando o preço sobe |
+| Importador e quem paga dívida fora | Compra | Quando o preço cai, ou no prazo |
+| Fundos | Entram e saem em bloco | Em notícia e mudança de juros |
+| Bancos | Ficam no meio e se protegem no DOL | O dia todo |
+| Banco Central | Leilões anunciados | Em dias de tensão |
+
+## As horas dele
+
+- **9h às 10h30:** abertura e reação ao exterior.
+- **10h às 13h:** janelas da PTAX, com mais disputa no fim do mês.
+- **15h50 às 16h:** média do ajuste.
+- **Depois das 16h30:** poucas ordens, spread maior.
+
+## Lendo o fluxo
+
+A pergunta é: **a rajada continua ou era uma ordem só?** Veja o que acontece no descanso. Se o preço segura na metade de cima da rajada e o volume de venda seca, ainda há comprador. Se devolve tudo em poucos minutos, a ordem acabou.
+
+## Risco
+
+Como cada ponto vale R$ 10, uma rajada de 15 pontos contra você são R$ 150 por contrato. Use o stop na plataforma, sempre. E não opere os minutos antes de decisões de juros.
+
+<Mistake>
+Comprar no meio da rajada com stop de 3 pontos. O recuo normal é maior do que isso.
+</Mistake>
+
+<Exercise>
+O WDO sobe de 5.650 a 5.664 em dois minutos. Onde está a metade da rajada? O que você faz se ele voltar a 5.651?
+
+<Fragment slot="answer">
+A metade é 5.657. Se voltar a 5.651, a rajada foi desfeita: não há mais motivo para comprar.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Futuro míni de dólar comercial](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3).
+- [Manual de Apreçamento: Futuros](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3).
+</Sources>

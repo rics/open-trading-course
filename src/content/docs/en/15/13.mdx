@@ -1,0 +1,62 @@
+---
+title: "Volatility in stocks and company events"
+lesson: "15.13"
+question: "Why does a calm stock jump 8% in one day?"
+description: "Because something changed in the company. Learn which events have a date, which do not and how to treat each type."
+level: essential
+minutes: 4
+tags: ["stocks", "volatility", "events"]
+synonyms: ["corporate events", "material news", "volatility"]
+prerequisites: ["01.16", "07.11"]
+sourceHash: "b83c34556a46"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Because something changed in the company, and price adjusts all at once.** A stock has two kinds of movement: the day to day, and the jumps from events.
+
+<LessonChart scene="stock-events" />
+
+## Events with a date
+
+- Quarterly earnings (lesson 15.14).
+- Ex-dates of dividends, splits and reverse splits.
+- Shareholder meetings and votes.
+- Options expiry and index reviews.
+- Interest rate decisions, for the whole market.
+
+The schedule is on the company's investor relations page and in your broker's calendar.
+
+## Events without a date
+
+- Material news: a merger, a sale, a change of management.
+- An accident, a lawsuit, a change in the law.
+- A sale by a large shareholder.
+
+Listed companies must publish news that can move price. In Brazil it is called a *fato relevante*, and in the United States it comes in a form called 8-K.
+
+## How to treat each type
+
+| | With a date | Without a date |
+| --- | --- | --- |
+| Before | Decide: exit, reduce or hold | There is no way to know |
+| Defense | Calendar | Position size |
+| Stop | Can be jumped over | Can be jumped over |
+
+The last row is the same in both columns. Only **size** protects against a jump.
+
+## Each stock has its own volatility
+
+Compare the ATR as a percentage: 1.5% a day in a large bank, 5% in a small technology company. The same 3% stop is roomy in the first and sits inside the noise in the second (lesson 07.11).
+
+<Mistake>
+Using the ATR of the last calm weeks to set a stop on the eve of an event. It measures the past, not the jump that is coming.
+</Mistake>
+
+<Exercise>
+You have $10,000 in a stock and a $20,000 account. News opens the stock 15% lower. How much of the account do you lose? And with a $4,000 position?
+
+<Fragment slot="answer">
+$1,500, or 7.5% of the account. With $4,000, it would be $600, or 3%.
+</Fragment>
+</Exercise>

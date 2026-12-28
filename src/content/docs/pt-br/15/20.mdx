@@ -1,0 +1,58 @@
+---
+title: "Gestão de risco específica de ações"
+lesson: "15.20"
+question: "Quais riscos só existem em ações?"
+description: "Os saltos da empresa, a concentração e a falta de saída. Junte três limites aos que você já usa."
+level: essential
+minutes: 5
+tags: ["ações", "risco"]
+synonyms: ["risco específico", "concentração", "gestão de risco em ações"]
+prerequisites: ["15.12", "15.13", "05.05"]
+---
+
+import { LessonChart, Checklist, Mistake, Exercise } from '@lesson';
+
+**O risco de uma empresa só.** Um índice raramente cai 20% de um dia para o outro. Uma ação, sim, e isso acontece com empresas conhecidas.
+
+<LessonChart scene="stock-concentration" />
+
+## Três limites a mais
+
+O risco por operação continua valendo (aula 05.05). Em ações, some estes:
+
+1. **Limite por ação.** Um teto para o valor investido em uma só empresa. Escolha um número em que um salto de 20% não estrague o seu mês.
+2. **Limite por setor.** Três bancos são quase uma posição só. Some-os antes de medir.
+3. **Limite de saída.** A posição precisa caber em 1% do volume do dia (aula 15.12).
+
+## O tamanho é o menor dos três
+
+Conta de R$ 30.000, risco de 1%, entrada a R$ 20 e stop a R$ 19,50.
+
+| Limite | Ações |
+| --- | --- |
+| Risco de R$ 300 com R$ 0,50 de stop | 600 (R$ 12.000) |
+| Até 15% da conta por ação | 225 (R$ 4.500) |
+| Até 1% de um volume de R$ 2 milhões | 1.000 (R$ 20.000) |
+
+O tamanho é **225**. O stop curto pedia 40% da conta em uma única empresa. É assim que um risco de 1% no papel vira 8% em uma manhã ruim.
+
+## Antes de cada operação
+
+<Checklist
+	title="Só para ações"
+	items={["A data do próximo resultado está anotada", "Não há data ex nem desdobramento nos próximos dias", "A posição respeita o limite por ação", "O setor inteiro respeita o limite", "A ordem cabe no volume do dia", "Um salto de 20% contra eu aguento"]}
+	pending="Faltam itens. Resolva antes de enviar a ordem."
+	done="Tudo conferido. O salto ainda pode acontecer, e agora ele cabe na conta."
+/>
+
+<Mistake>
+Usar um stop bem curto para comprar uma quantidade enorme. No papel, o risco é de 1%. No salto, é o valor da posição que conta.
+</Mistake>
+
+<Exercise>
+Conta de R$ 50.000, com limite de 10% por ação e risco de 1%. Entrada a R$ 40, stop a R$ 38. Quantas ações?
+
+<Fragment slot="answer">
+Pelo risco: 500 ÷ 2 = 250 ações, ou R$ 10.000. Pelo limite por ação: R$ 5.000, ou 125 ações. Vale o menor: 125.
+</Fragment>
+</Exercise>

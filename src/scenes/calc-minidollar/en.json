@@ -1,0 +1,12 @@
+{
+  "title": "One mini dollar contract",
+  "ask": "Choose the contracts, the move in points and the money set aside for the trade.",
+  "contracts": "Contracts",
+  "points": "Move, in points",
+  "money": "Money set aside",
+  "moneyBar": "Money set aside",
+  "resultBar": "Result",
+  "verdict": "<strong>You control {size} and the result is {result}, or {pct} of the money set aside.</strong> Each point is worth R$10 per contract.",
+  "wiped": "<strong>The result is {result}: more than you set aside.</strong> In futures, the loss can exceed the collateral, and you owe the difference.",
+  "note": "A made-up move, without costs. Contract size according to B3, in December 2026."
+}

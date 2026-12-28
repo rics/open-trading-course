@@ -1,0 +1,51 @@
+---
+title: "Iceberg: a large order hidden in pieces"
+lesson: "09.09"
+question: "What is an iceberg order?"
+description: "A large order that shows only one piece at a time. Compare what the screen shows with what has already traded."
+level: essential
+minutes: 3
+tags: ["order flow", "orders"]
+synonyms: ["iceberg order", "display quantity", "hidden order"]
+prerequisites: ["09.07"]
+sourceHash: "e438eaab1c4b"
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**An iceberg is a large order that appears in pieces. When one runs out, the next joins the queue.** It is allowed, and serves to avoid scaring the market with the full size.
+
+## Compare the screen with the Total
+
+<FlowLab scene="iceberg" />
+
+## How to notice it
+
+- The quantity at a price is consumed and **returns** to the same number.
+- The total traded there goes far beyond what the screen showed.
+- Price does not move, despite the aggression. It is a form of absorption.
+
+Platforms usually call the field **display quantity**. You set the total and how much you want to show.
+
+## What it says
+
+That someone wants a large size **at that price**. It does not say why. It may be a fund buying for weeks, a hedge or the exit of a position.
+
+## What it does not say
+
+- How much is left.
+- Whether whoever placed it will defend the price or give up.
+
+Some also split orders with robots, without using the exchange's feature. The effect on screen is similar.
+
+<Mistake>
+Buying right next to a buy iceberg, certain that it holds. When the last piece is filled, there is no warning.
+</Mistake>
+
+<Exercise>
+The screen always shows 50 for sale at 30.10, and 900 have already traded there. How much is left?
+
+<Fragment slot="answer">
+There is no way to know. It may be zero. What you know is that someone sold at least 900 without price rising.
+</Fragment>
+</Exercise>

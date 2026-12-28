@@ -1,0 +1,64 @@
+---
+title: "Self-custody wallet: your keys, your responsibility"
+lesson: "17.06"
+question: "Is it worth holding your own crypto?"
+description: "It is, if you take good care of a password nobody can recover. See what self-custody is, the types of wallet and the mistakes that cost everything."
+level: essential
+minutes: 5
+tags: ["crypto", "custody", "security"]
+synonyms: ["self-custody", "cold wallet", "hardware wallet", "seed phrase"]
+prerequisites: ["17.04"]
+reviewed: 2026-12-28
+sourceHash: "c7080f5c2f8b"
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+**It is, if you take good care of a password that nobody can recover.** In self-custody, only you have the key. It removes the risk of the exchange and puts in its place the risk of your own mistakes.
+
+<Quiz set="seed-phrase" />
+
+## What a wallet really is
+
+A wallet does not hold coins. It holds the **key** that moves coins on the network. The 12 or 24 words are that key in the form of text. Whoever reads the words takes everything, from anywhere in the world, with no way back.
+
+## The types
+
+| Type | Example | For what |
+| --- | --- | --- |
+| Hot (connected to the internet) | An app on your phone | Small amounts, frequent use |
+| Cold (disconnected) | A dedicated device | Larger amounts, long term |
+| On the exchange | A balance in your account | Only what is in a trade |
+
+Even a device can fail. In 2026, an old flaw in a well-known model was exploited and caused losses of more than 100 million dollars. Buy from the manufacturer, and keep it updated.
+
+## Safe step by step
+
+1. Create the wallet and write down the words **by hand**.
+2. Erase everything and **recover** it with the words, before adding money.
+3. Send a small amount. Check the **network**, not just the address.
+4. Only then send the rest.
+5. Leave instructions for your family, without the words in the same place.
+
+## Rules on transfers
+
+Many countries now ask exchanges to identify the owner of the wallet you send to. In Brazil, since 2026, these transfers follow foreign exchange rules. That is normal. What is not normal is someone asking for your words.
+
+<Mistake>
+Skipping the recovery test. Many people find out they wrote down a wrong word only on the day the phone breaks.
+</Mistake>
+
+<Exercise>
+You trade every week with $1,000 and keep $100 in bitcoin for the future. Do you need a dedicated device?
+
+<Fragment slot="answer">
+Probably not yet. The device may cost as much as the $100. A wallet on your phone, with the words well kept, already teaches the process.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Hackers stole record $10 billion in 2026](https://forklog.com/en/hackers-stole-record-10-billion-in-cryptocurrency-in-2026/) (ForkLog): the flaw in Coldcard wallets.
+- [The 2026 rules for own wallets in Brazil](https://vaultcapital.com.br/blog/o-brasil-vai-proibir-stablecoins-regras-de-2026-e-pl-4308) (Vault Capital, December 2026, in Portuguese).
+</Sources>

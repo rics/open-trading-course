@@ -1,0 +1,11 @@
+{
+  "title": "The same 60 trades, three costs",
+  "alt.main": "Without costs, +9R. With a cost of 0.15R per trade, 0R. With 0.3R, −9R.",
+  "zero": "no costs",
+  "mid": "0.15R each",
+  "high": "0.3R each",
+  "x": "trades",
+  "s1": "<strong>On paper, the rule makes +9R in 60 trades.</strong> It is the number many people show.",
+  "s2": "<strong>With 0.15R of cost on each, nothing is left: 0R.</strong> Fees, spread and slippage took 9R.",
+  "s3": "<strong>With 0.3R, the result is −9R.</strong> The same rule now loses. This happens when the stop is tight relative to the costs."
+}

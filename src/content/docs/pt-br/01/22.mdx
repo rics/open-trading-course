@@ -1,0 +1,62 @@
+---
+title: "Circuit breaker: quando o mercado para"
+lesson: "01.22"
+question: "Por que a bolsa às vezes para no meio do dia?"
+description: "O circuit breaker interrompe os negócios em quedas fortes. Veja os gatilhos no Brasil e nos EUA e o que acontece com o seu stop."
+level: essential
+minutes: 4
+tags: ["mercado", "risco"]
+synonyms: ["circuit breaker", "interrupção da bolsa", "trading halt", "limite de oscilação"]
+prerequisites: ["01.16"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Circuit breaker é uma pausa obrigatória quando o índice cai muito em um dia.** Ela dá tempo para as pessoas pensarem e para as ordens se reorganizarem. Não impede a queda.
+
+## Como funciona, na prática
+
+<LessonChart scene="circuit-breaker" />
+
+## As regras
+
+| | Brasil (Ibovespa) | Estados Unidos (S&P 500) |
+| --- | --- | --- |
+| 1º nível | −10%: 30 minutos | −7%: 15 minutos |
+| 2º nível | −15%: 1 hora | −13%: 15 minutos |
+| 3º nível | −20%: a B3 define o prazo | −20%: encerra o dia |
+
+As quedas são medidas em relação ao fechamento anterior. No Brasil, não há acionamento na última meia hora do pregão. Nos EUA, os dois primeiros níveis não param mais o mercado depois das 15h25 de Nova York.
+
+É raro, mas acontece. Segundo a B3, o mecanismo existe desde 1997 e já foi usado mais de vinte vezes. A mais recente que encontramos foi em **26 de outubro de 2026**.
+
+## Pausas em um só ativo
+
+São bem mais comuns. Quando uma ação se move demais em pouco tempo, a bolsa a leva a leilão, e o resto do mercado segue normal.
+
+## O que isso muda para você
+
+- Durante a parada, **não dá para sair**. A ordem stop fica esperando.
+- Na volta, há um leilão, e o preço pode ser bem pior do que o seu stop.
+- Alavancagem alta em um dia assim pode deixar **saldo negativo** (aula 01.18).
+
+<Mistake>
+Comprar na parada "porque caiu demais e vai voltar". A pausa não é um fundo. Em alguns dias o mercado se recupera, e em outros aciona o nível seguinte.
+</Mistake>
+
+<Exercise>
+O Ibovespa fechou ontem em 140.000 pontos. Em que valores param o primeiro e o segundo nível?
+
+<Fragment slot="answer">
+O primeiro, em 126.000 (−10%). O segundo, em 119.000 (−15%). Os dois usam o fechamento de ontem como base, e não o preço da reabertura.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Circuit breaker: regras](https://www.b3.com.br/pt_br/noticias/circuit-breaker-8AA8D0CC70EC15A20170EE77591A4B81.htm) (B3).
+- [B3 aciona circuit breaker, outubro de 2026](https://borainvestir.b3.com.br/noticias/mercado/b3-aciona-circuit-breaker/) (B3).
+- [Stock market circuit breakers](https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-market-circuit-breakers) (Investor.gov, SEC).
+</Sources>

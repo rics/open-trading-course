@@ -1,0 +1,17 @@
+{
+  "title": "Yesterday’s high, tested today",
+  "tab.break": "Breaks",
+  "tab.fail": "Fails",
+  "alt.break": "Price goes above yesterday’s high, returns to it and keeps rising.",
+  "alt.fail": "Price goes slightly above yesterday’s high, comes back below and falls.",
+  "pdh": "yesterday’s high",
+  "pdl": "yesterday’s low",
+  "trap": "went and came back",
+  "a1": "<strong>Yesterday is over. Mark the high and the low.</strong>",
+  "a2": "<strong>Today, price goes to the high.</strong> There are stops of short sellers there, and orders from those waiting for a breakout.",
+  "a3": "<strong>It goes through, returns and holds above the level.</strong>",
+  "a4": "<strong>It continues.</strong> Now see the same arrival with another ending.",
+  "b1": "<strong>The same yesterday.</strong>",
+  "b2": "<strong>Price goes a few points above and comes back.</strong> The stops were filled, and nobody continued.",
+  "b3": "<strong>Those who bought the breakout are trapped, and their exit helps the fall.</strong>"
+}

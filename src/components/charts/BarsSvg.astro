@@ -1,0 +1,51 @@
+---
+import { LAYOUTS, formatNumber, type BarScene, type Strings } from '../../lib/chart';
+interface Props { scene: BarScene; t: Strings; layout: 'wide' | 'narrow'; lang: string }
+const { scene, t, layout, lang } = Astro.props;
+const text = (key: string) => {
+	if (!t[key]) throw new Error(`Missing chart text "${key}" for ${lang}`);
+	return t[key];
+};
+const labelled = scene.bars.some((b) => b.label);
+const L = { ...LAYOUTS[layout], h: layout === 'wide' ? 370 : 360, bottom: labelled ? 48 : 18 };
+const min = scene.min ?? 0;
+const right = L.w - L.right;
+const y = (v: number) => L.top + ((scene.max - v) / (scene.max - min)) * (L.h - L.top - L.bottom);
+const slot = (right - L.left) / scene.bars.length;
+const bw = Math.min(110, slot * (scene.bars.length > 6 ? 0.7 : 0.6));
+const num = (v: number) => formatNumber(v, lang, scene.format);
+---
+<svg class={`chart ${layout}`} viewBox={`0 0 ${L.w} ${L.h}`} aria-hidden="true">
+	<g class="grid">
+		{scene.ticks.map((v) => (
+			<Fragment>
+				<line x1={L.left} x2={right} y1={y(v)} y2={y(v)} />
+				<text x={L.w - 2} y={y(v) + 4} text-anchor="end">{num(v)}</text>
+			</Fragment>
+		))}
+	</g>
+	{scene.bars.map((b, i) => {
+		const cx = L.left + (i + 0.5) * slot;
+		const top = y(Math.max(b.value, 0));
+		const height = Math.max(2, Math.abs(y(b.value) - y(0)));
+		const neg = b.value < 0;
+		// The value goes inside the bar when it fits, and just outside when it does not.
+		const inside = height > 34 && bw > 40;
+		const ty = inside ? (neg ? top + height - 10 : top + 22) : neg ? top + height + 17 : top - 7;
+		return (
+			<g>
+				{b.label && <text class="bar-name" x={cx} y={L.h - 26} text-anchor="middle">{text(b.label)}</text>}
+				<rect class:list={['mark bar', b.tone, { neg }]} data-step={b.step} x={cx - bw / 2} y={top} width={bw} height={height} />
+				{(bw > 24 || scene.bars.length <= 6) && <text class={`mark bar-value ${b.tone} ${inside ? 'in' : 'out'}`} data-step={b.step} x={cx} y={ty} text-anchor="middle">{num(b.value)}</text>}
+				{b.note && <text class={`mark bar-note ${b.tone}`} data-step={b.step} x={cx} y={L.h - 7} text-anchor="middle">{text(b.note)}</text>}
+			</g>
+		);
+	})}
+	{min < 0 && <line class="zero" x1={L.left} x2={right} y1={y(0)} y2={y(0)} />}
+	{scene.limit && (
+		<g class="mark line level" data-step="1">
+			<line x1={L.left} x2={right} y1={y(scene.limit.value)} y2={y(scene.limit.value)} />
+			<text x={L.left + 2} y={y(scene.limit.value) - 7}>{text(scene.limit.label)}</text>
+		</g>
+	)}
+</svg>

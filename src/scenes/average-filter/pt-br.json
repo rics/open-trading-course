@@ -1,0 +1,17 @@
+{
+  "title": "O mesmo filtro em dois mercados",
+  "tab.trend": "Em tendência",
+  "tab.range": "De lado",
+  "alt.trend": "O preço fica acima da média de 12 durante toda a alta.",
+  "alt.range": "O preço cruza a média quatro vezes em vinte candles.",
+  "avg": "média de 12",
+  "pull": "recuo",
+  "pull2": "recuo",
+  "a1": "<strong>O preço está acima da média, e ela sobe.</strong> O filtro diz: procure só compras.",
+  "a2": "<strong>Os recuos se aproximam da média e param.</strong> Quem segue o filtro não tentou vender nenhum topo.",
+  "a3": "<strong>Em tendência, o filtro faz pouco e ajuda muito:</strong> evita brigar com o movimento.",
+  "b1": "<strong>Agora a média está quase reta.</strong> Esse é o primeiro aviso.",
+  "b2": "<strong>O preço cruza para cima e, cinco candles depois, para baixo.</strong> Comprar a 51 e sair a 48,6 custa 2,4.",
+  "b3": "<strong>E cruza de novo, para cima e para baixo.</strong> Cada cruzamento é uma pequena perda.",
+  "b4": "<strong>De lado, o filtro muda de ideia o tempo todo.</strong> A média reta é o sinal para não usá-lo."
+}

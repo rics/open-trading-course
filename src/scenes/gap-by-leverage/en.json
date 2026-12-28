@@ -1,0 +1,12 @@
+{
+  "title": "Account loss in a 3% jump, in %",
+  "alt.main": "3% without leverage, 9% at 3 times, 30% at 10 times and 60% at 20 times.",
+  "a": "1x",
+  "b": "3x",
+  "c": "10x",
+  "d": "20x",
+  "s1": "<strong>A position the size of the account: a 3% loss.</strong>",
+  "s2": "<strong>Three times the account: 9%.</strong> A really bad day.",
+  "s3": "<strong>Ten times: 30%.</strong> The stop was there, and price jumped over it.",
+  "s4": "<strong>Twenty times: 60%.</strong> A single night, with the same short stop as always."
+}

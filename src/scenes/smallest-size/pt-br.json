@@ -1,0 +1,13 @@
+{
+  "title": "A menor operação possível cabe no seu risco?",
+  "alt.main": "Risco da menor quantidade em três mercados fictícios: 3, 18 e 60. O limite da conta é 20.",
+  "a": "mercado A",
+  "b": "mercado B",
+  "c": "mercado C",
+  "na": "cabe 6 vezes",
+  "nb": "cabe 1 vez",
+  "nc": "não cabe",
+  "s1": "<strong>Conta de 2.000, risco de 1%: até 20 por operação.</strong> No mercado A, a menor quantidade com um stop normal arrisca 3. Sobra espaço para ajustar.",
+  "s2": "<strong>No mercado B, ela arrisca 18.</strong> Cabe, mas só uma unidade. Se o stop precisar ser um pouco maior, já não cabe.",
+  "s3": "<strong>No mercado C, ela arrisca 60, ou 3% da conta.</strong> O mercado pode ser ótimo, mas não para esta conta agora."
+}

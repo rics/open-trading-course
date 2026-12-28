@@ -1,0 +1,20 @@
+{
+  "title": "A mesma entrada com três alvos",
+  "tab.one": "1 para 1",
+  "tab.two": "2 para 1",
+  "tab.half": "0,5 para 1",
+  "alt.one": "Risco de 1,4 e ganho possível de 1,4.",
+  "alt.two": "Risco de 1,4 e ganho possível de 2,8.",
+  "alt.half": "Risco de 1,4 e ganho possível de 0,7.",
+  "entry": "entrada 31,6",
+  "risk": "risco 1,4",
+  "gone": "ganho 1,4",
+  "gtwo": "ganho 2,8",
+  "ghalf": "ganho 0,7",
+  "a1": "<strong>Arrisca 1,4 para ganhar 1,4.</strong> É preciso acertar mais de 50% só para não perder, antes dos custos.",
+  "a2": "<strong>O alvo foi atingido em poucos candles.</strong> Alvos próximos acertam mais.",
+  "b1": "<strong>Arrisca 1,4 para ganhar 2,8.</strong> Basta acertar mais de 33% das vezes.",
+  "b2": "<strong>O alvo demorou mais.</strong> Alvos distantes acertam menos vezes, e você assiste a mais recuos.",
+  "c1": "<strong>Arrisca 1,4 para ganhar 0,7.</strong> Agora é preciso acertar mais de 67%.",
+  "c2": "<strong>Alvo atingido quase na hora.</strong> Parece fácil, mas uma perda apaga dois ganhos."
+}

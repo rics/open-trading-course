@@ -1,0 +1,12 @@
+{
+  "title": "Points in money in WIN",
+  "ask": "Choose the index level, the move and the contracts.",
+  "level": "Index",
+  "points": "Move, in points",
+  "contracts": "Contracts",
+  "marginBar": "Minimum margin required",
+  "resultBar": "Result",
+  "verdict": "<strong>You control {size}. A move of {pct} gives {result}.</strong> Each point is worth R$0.20 per contract.",
+  "past": "<strong>You control {size}. A move of {pct} gives {result}, more than the minimum margin.</strong> Margin is the way in, not the limit of the loss.",
+  "note": "A simplified calculation, before tax. B3 minimum day trade margin in December 2026: R$155 per contract."
+}

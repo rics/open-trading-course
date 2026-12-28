@@ -1,0 +1,59 @@
+---
+title: "Meta e stop diário em reais por contrato"
+lesson: "18.32"
+question: "Qual deve ser a meta e o stop do dia no mini?"
+description: "O stop do dia, sim, em reais e bloqueado na plataforma. A meta diária fixa costuma atrapalhar. Veja o que pôr no lugar."
+level: essential
+minutes: 4
+tags: ["futuros", "risco", "rotina"]
+synonyms: ["stop diário", "meta diária", "limite de perda"]
+prerequisites: ["05.10", "18.31"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**Tenha um stop do dia em reais, de duas ou três perdas cheias. Meta fixa, melhor não.** O mercado não sabe que você precisa de R$ 200 hoje.
+
+<CalcLab kind="dayloss" />
+
+## O stop do dia
+
+1. Calcule a perda de um stop cheio, com custo.
+2. Multiplique por 2 ou 3.
+3. Confira: até 3% da conta.
+4. **Programe na plataforma ou peça à corretora.** Um limite que só existe na cabeça some no segundo stop.
+
+Bateu, acabou. Feche, registre, saia de perto.
+
+## Por que a meta atrapalha
+
+- Em um dia ruim, você força operações para chegar nela.
+- Em um dia bom, você para cedo e perde o movimento que pagaria a semana.
+- "R$ 200 por dia" com uma conta de R$ 2.000 são 10% ao dia. Ninguém consegue isso por muito tempo.
+
+## O que pôr no lugar
+
+| Em vez de | Use |
+| --- | --- |
+| "Ganhar R$ 200" | "Fazer só entradas do plano, no máximo 3" |
+| "Recuperar ontem" | "Mesmo tamanho de ontem" |
+| "Parar ao bater a meta" | "Se devolver metade do lucro do dia, parar" |
+
+A última regra protege um dia bom sem cortar o ganho no meio.
+
+## Veja o mês
+
+Some os resultados de 20 dias. Alguns dias pagam os outros, e isso é normal. Se dois dias explicam todo o lucro, cortar ganhos em R$ 200 teria estragado o mês.
+
+<Mistake>
+Aumentar os contratos para atingir a meta antes do almoço. A meta vira a causa da maior perda do mês.
+</Mistake>
+
+<Exercise>
+Você opera 2 WIN, stop de 300 pontos, limite de 2 stops por dia, conta de R$ 10.000. Qual o limite em reais? É razoável?
+
+<Fragment slot="answer">
+300 × 0,20 × 2 = R$ 120 por stop, R$ 240 no dia, ou 2,4%. Está dentro dos 3%.
+</Fragment>
+</Exercise>

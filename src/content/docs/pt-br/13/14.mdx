@@ -1,0 +1,51 @@
+---
+title: "Estatísticas que importam: expectativa, drawdown, fator de lucro"
+lesson: "13.14"
+question: "Que números do diário realmente importam?"
+description: "Expectativa, fator de lucro, maior queda e pior sequência. Cole os seus resultados e veja os quatro."
+level: essential
+minutes: 5
+tags: ["estatística", "diário"]
+synonyms: ["expectancy", "profit factor", "max drawdown", "métricas de trading"]
+prerequisites: ["05.09", "13.13"]
+---
+
+import { StatsLab, Mistake, Exercise } from '@lesson';
+
+**Quatro números resumem uma regra: expectativa, fator de lucro, maior queda e pior sequência.** Os dois primeiros dizem se ela ganha. Os outros dizem se você aguenta.
+
+## Calcule os seus
+
+<StatsLab />
+
+## O que cada um responde
+
+**Expectativa:** quanto a regra rende, em média, por operação.
+
+> (acerto × ganho médio) − (erro × perda média)
+
+Com +0,2R, cem operações somam cerca de +20R, em média. Precisa ser positiva **depois dos custos**.
+
+**Fator de lucro:** a soma dos ganhos dividida pela soma das perdas. Acima de 1, a regra ganha. Um valor muito alto, como 4 ou 5, em poucas operações, costuma ser sorte ou erro de teste.
+
+**Maior queda:** o quanto a conta caiu desde um topo, em R. Multiplique pelo seu risco: −8R com 1% por operação é perto de −8%. No futuro, espere uma pior.
+
+**Pior sequência:** quantas perdas seguidas aconteceram. É o teste da sua paciência.
+
+## O que não diz muito sozinho
+
+- **Taxa de acerto**, sem o tamanho dos ganhos e das perdas.
+- **Lucro em dinheiro**, sem o risco usado.
+- **O melhor dia.** Tire a sua melhor operação da lista: a regra ainda ganha?
+
+<Mistake>
+Comparar duas regras pela expectativa sem olhar quantas vezes cada uma aparece. +0,5R duas vezes por mês rende menos do que +0,2R dez vezes.
+</Mistake>
+
+<Exercise>
+Uma regra teve 60 operações: 24 ganhos de 1,8R em média e 36 perdas de 1,0R em média. Quais são a expectativa e o fator de lucro?
+
+<Fragment slot="answer">
+Os ganhos somam 43,2R, e as perdas, 36R. A diferença é 7,2R em 60 operações: +0,12R cada. O fator de lucro é 43,2 ÷ 36 = 1,2.
+</Fragment>
+</Exercise>

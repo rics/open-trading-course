@@ -1,0 +1,119 @@
+---
+/** One simple rule followed on three kinds of simulated market. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+import type { Kind, Rule } from '../../lib/rules';
+interface Props { rule: Rule }
+const { rule } = Astro.props;
+const t = stringsFor('rule-lab', toLocale(Astro.locals.starlightRoute.locale));
+const kinds: Kind[] = ['trending', 'sideways', 'random'];
+const first = rule === 'reversion' || rule === 'counter' ? 'sideways' : 'trending';
+---
+<rule-lab class="figure tool not-content" data-rule={rule} data-kind={first} data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t[`title.${rule}`]}</p>
+	<p class="ask">{t[`ask.${rule}`]}</p>
+	<div class="tabs">{kinds.map((k) => <button type="button" data-tab={k} aria-pressed={String(k === first)}>{t[k]}</button>)}</div>
+	<svg viewBox="0 0 700 320" role="img" aria-label={t.alt} />
+	<p class="verdict" role="status" />
+	<button type="button" class="action">{t.fresh}</button>
+	<label class="field">{t.cost}<output /><input type="range" min="0" max="0.3" step="0.05" value="0.05" /></label>
+	<table>
+		<thead><tr><th>{t.market}</th><th>{t.wins}</th><th>{t.average}</th></tr></thead>
+		<tbody>{kinds.map((k) => <tr data-row={k}><th scope="row">{t[k]}</th><td /><td /></tr>)}</tbody>
+	</table>
+	<p class="fictional">{t.note}</p>
+</rule-lab>
+<script>
+	import { atr, sma, type Candle } from '../../lib/chart';
+	import { market, run, type Kind, type Rule, type Trade } from '../../lib/rules';
+	const [WARM, SHOWN] = [25, 90];
+	class RuleLab extends HTMLElement {
+		#t: Record<string, string> = {};
+		#totals = new Map<Kind, Trade[]>();
+		connectedCallback() {
+			this.#t = JSON.parse(this.dataset.text!);
+			const rule = this.dataset.rule as Rule;
+			for (const kind of ['trending', 'sideways', 'random'] as const) this.#totals.set(kind, Array.from({ length: 60 }, () => run(rule, market(kind, 300))).flat());
+			this.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) => b.addEventListener('click', () => {
+				this.dataset.kind = b.dataset.tab;
+				this.querySelectorAll('[data-tab]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+				this.#draw();
+			}));
+			this.querySelector('.action')!.addEventListener('click', () => this.#draw());
+			this.querySelector('input')!.addEventListener('input', () => this.#table());
+			this.#draw();
+			this.#table();
+		}
+		#r(v: number) {
+			const n = Math.abs(v).toLocaleString(document.documentElement.lang, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+			return `${v >= 0.005 ? '+' : v <= -0.005 ? '\u2212' : ''}${n}R`;
+		}
+		#table() {
+			const cost = this.querySelector('input')!.valueAsNumber;
+			this.querySelector('output')!.textContent = `${cost.toLocaleString(document.documentElement.lang, { minimumFractionDigits: 2 })}R`;
+			for (const [kind, trades] of this.#totals) {
+				const [wins, average] = this.querySelectorAll<HTMLElement>(`[data-row="${kind}"] td`);
+				const mean = trades.reduce((sum, k) => sum + k.r, 0) / trades.length - cost;
+				wins.textContent = `${Math.round((trades.filter((k) => k.r > cost).length / trades.length) * 100)}%`;
+				average.textContent = this.#r(mean);
+				average.className = mean > 0.1 ? 'up' : mean < -0.1 ? 'down' : '';
+			}
+		}
+		#draw() {
+			const rule = this.dataset.rule as Rule;
+			let candles: Candle[];
+			let trades: Trade[];
+			do {
+				candles = market(this.dataset.kind as Kind, WARM + SHOWN);
+				trades = run(rule, candles);
+			} while (!trades.length);
+			const close = candles.map((k) => k.c);
+			const [mean, range] = [sma(close, 20), atr(candles, 14)];
+			const [low, high] = [Math.min(...candles.slice(WARM).map((k) => k.l)), Math.max(...candles.slice(WARM).map((k) => k.h))];
+			const pad = (high - low) * 0.08;
+			const y = (p: number) => 310 - ((p - low + pad) / (high - low + 2 * pad)) * 300;
+			const slot = 690 / SHOWN;
+			const x = (i: number) => (i - WARM + 0.5) * slot + 5;
+			const shapes = candles.slice(WARM).map((k, j) => {
+				const [cx, top, bottom] = [x(j + WARM), y(Math.max(k.o, k.c)), y(Math.min(k.o, k.c))];
+				return `<g class="${k.c >= k.o ? 'up' : 'down'}"><path d="M${cx} ${y(k.h)}V${top}M${cx} ${bottom}V${y(k.l)}"/><rect x="${cx - slot * 0.32}" width="${slot * 0.64}" y="${top}" height="${Math.max(1, bottom - top)}"/></g>`;
+			});
+			const line = (value: (i: number) => number, name: string) => `<path class="${name}" d="M${close.slice(WARM).map((_, j) => `${x(j + WARM)} ${y(value(j + WARM))}`).join('L')}"/>`;
+			const before = (i: number) => candles.slice(i - 20, i);
+			const far = rule === 'counter' ? 2.6 : 1.6;
+			const guides = rule === 'breakout'
+				? line((i) => Math.max(...before(i).map((k) => k.h)), 'band') + line((i) => Math.min(...before(i).map((k) => k.l)), 'band')
+				: line((i) => mean[i]!, 'mean') + (rule === 'trend' ? '' : line((i) => mean[i]! + far * range[i]!, 'band') + line((i) => mean[i]! - far * range[i]!, 'band'));
+			const marks = trades.map((k) => {
+				const [x1, y1, x2, y2] = [x(k.from), y(k.entry), x(k.to), y(k.exit)];
+				return `<path class="trade ${k.r > 0 ? 'win' : 'loss'}" d="M${x1} ${y1}L${x2} ${y2}"/><path class="entry" d="M${x1 - 7} ${y1 + k.side * 13}h14l-7 ${-k.side * 12}z"/><circle class="exit" cx="${x2}" cy="${y2}" r="4.5"/>`;
+			});
+			this.querySelector('svg')!.innerHTML = guides + shapes.join('') + marks.join('');
+			const total = trades.reduce((sum, k) => sum + k.r, 0);
+			const values: Record<string, string> = { n: String(trades.length), w: String(trades.filter((k) => k.r > 0).length), r: this.#r(total) };
+			this.querySelector('.verdict')!.innerHTML = this.#t.verdict.replace(/\{(\w)\}/g, (_, k) => values[k]);
+		}
+	}
+	customElements.define('rule-lab', RuleLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; overflow: hidden; }
+	svg :global(path) { fill: none; stroke-width: 1.3; }
+	svg :global(.up path) { stroke: var(--otc-up); }
+	svg :global(.down path) { stroke: var(--otc-down); }
+	svg :global(.up rect) { fill: var(--otc-paper); stroke: var(--otc-up); stroke-width: 1.3; }
+	svg :global(.down rect) { fill: var(--otc-down); stroke: var(--otc-down); }
+	svg :global(.mean) { stroke: var(--otc-entry); stroke-width: 2; }
+	svg :global(.band) { stroke: var(--otc-level); stroke-width: 1.5; }
+	svg :global(.trade) { stroke-width: 3; }
+	svg :global(.win) { stroke: var(--otc-up); }
+	svg :global(.loss) { stroke: var(--otc-down); stroke-dasharray: 5 4; }
+	svg :global(.entry) { fill: var(--otc-ink); }
+	svg :global(.exit) { fill: var(--otc-paper); stroke: var(--otc-ink); stroke-width: 2; }
+	table { width: 100%; margin-top: 0.6rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+	th, td { padding: 0.45rem 0.4rem; border-bottom: 1px solid var(--otc-rule); text-align: end; color: var(--otc-ink); font-weight: 500; }
+	th:first-child { text-align: start; }
+	thead th { color: var(--otc-muted); font-size: 0.9rem; font-weight: 400; }
+	td.up { color: var(--otc-up); }
+	td.down { color: var(--otc-down); }
+</style>

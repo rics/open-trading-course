@@ -1,0 +1,73 @@
+---
+title: "Pullback na média móvel"
+lesson: "14.05"
+question: "Como entrar na tendência quando o preço volta até a média?"
+description: "Regra completa do pullback na média móvel: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "médias móveis", "pullback"]
+synonyms: ["pullback na média", "retorno à média", "moving average pullback"]
+prerequisites: ["07.06", "07.09", "14.04"]
+---
+
+import { LessonChart, RuleLab, Mistake, Exercise } from '@lesson';
+
+Este setup usa a média como **uma régua de quanto a correção já voltou**. A média não segura o preço. Ela serve para todos os recuos serem medidos do mesmo jeito.
+
+Para a venda em tendência de baixa, inverta.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-average-pullback" />
+
+## Contexto em que vale
+
+1. **A média está subindo** há pelo menos dez candles.
+2. **O preço fez um topo novo** antes da correção.
+3. **A correção tem candles menores** do que os da subida.
+
+## Gatilho de entrada
+
+1. Um candle toca a média de 10 períodos e **fecha acima dela**.
+2. Ordem stop de compra um tick acima da máxima dele, em 50,5, válida para o candle seguinte.
+3. Vale só o **primeiro ou o segundo** toque depois que a tendência começou.
+
+## Stop
+
+Abaixo da mínima do candle de sinal, com folga: 49,1. O risco é de 1,4. Não use a própria média como stop: ela se move a cada candle.
+
+## Alvo
+
+2R, em 53,3. O último topo, em 51,3, fica no caminho e pagaria só 0,6R. Por isso, este setup depende de a tendência fazer um topo novo. Se você espera menos do que isso, a conta não fecha.
+
+## Quando não operar
+
+- A média está plana, ou o preço a cruzou várias vezes seguidas.
+- É o quarto ou quinto toque da mesma perna.
+- A correção veio com candles maiores do que os da alta.
+- Há uma resistência do gráfico maior antes de 1,5R.
+
+## 9, 20 ou 21?
+
+Não existe um período mágico. Médias curtas dão mais sinais e mais ruído. Médias longas pedem correções maiores. Escolha pelo tamanho das correções do seu ativo e teste os vizinhos: se só o 21 funciona, e o 20 e o 22 não, foi sorte (aula 13.07).
+
+<RuleLab rule="trend" />
+
+## Como testar
+
+1. Defina "média subindo" em número: por exemplo, maior do que há dez candles.
+2. Numere os toques desde o começo da tendência e compare o primeiro com o quarto.
+3. Repita com períodos vizinhos, como 8, 10 e 12.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Trocar o período da média até ela encostar no fundo de cada correção. No passado, sempre existe um número que se encaixa.
+</Mistake>
+
+<Exercise>
+A média está subindo, e o preço a toca pela quinta vez na mesma perna. Os topos estão cada vez mais próximos uns dos outros. Você entraria?
+
+<Fragment slot="answer">
+A regra diz que não: só valem os dois primeiros toques. Topos que avançam cada vez menos também mostram uma tendência perdendo ritmo.
+</Fragment>
+</Exercise>

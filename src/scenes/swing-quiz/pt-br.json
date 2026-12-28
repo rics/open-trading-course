@@ -1,0 +1,16 @@
+{
+  "title": "Topo, fundo ou nenhum?",
+  "ask": "Use a regra dos dois candles de cada lado para o ponto circulado.",
+  "q": " ",
+  "opt.0": "Topo",
+  "opt.1": "Fundo",
+  "opt.2": "Nenhum, por enquanto",
+  "alt.a": "Ponto circulado na máxima de um candle, com dois candles mais baixos de cada lado.",
+  "alt.b": "Ponto circulado na mínima de um candle, com dois candles de mínimas mais altas de cada lado.",
+  "alt.c": "Ponto circulado na máxima de um candle no meio de uma queda.",
+  "alt.d": "Ponto circulado no último candle do gráfico.",
+  "why.a": "Os dois candles de cada lado têm máximas menores.",
+  "why.b": "Os dois candles de cada lado têm mínimas maiores.",
+  "why.c": "O candle está no meio da queda. Os anteriores têm máximas mais altas.",
+  "why.d": "É o último candle do gráfico. Faltam os dois da direita para confirmar."
+}

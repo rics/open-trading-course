@@ -1,0 +1,55 @@
+---
+title: "Margem de garantia nos minis"
+lesson: "18.09"
+question: "Quanto preciso ter para operar um minicontrato?"
+description: "A B3 exige no mínimo R$ 155 por WIN e R$ 140 por WDO no day trade. Para aguentar um dia normal, é preciso muito mais."
+level: essential
+minutes: 5
+tags: ["futuros", "alavancagem", "risco"]
+synonyms: ["margem", "garantia", "margem day trade", "zeragem"]
+prerequisites: ["01.18", "18.02"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Para abrir, R$ 155 por WIN e R$ 140 por WDO no day trade. Para operar com risco de 1%, alguns milhares de reais.** A margem é a garantia que a bolsa pede. Ela não é o preço do contrato nem o limite da perda.
+
+<CalcLab kind="minimargin" />
+
+## Dois tipos de margem
+
+| | Day trade | Dormir com a posição |
+| --- | --- | --- |
+| Quem define | A B3 fixa o mínimo, e a corretora pode pedir mais | O sistema de risco da B3 |
+| Tamanho | Muito pequena | Muitas vezes maior |
+| Aceita outros ativos | Depende da corretora | Títulos públicos, ações e CDB, conforme a regra |
+
+A corretora costuma aumentar a exigência em dias de notícia forte. A B3 revisa os valores: em fevereiro de 2026, o mínimo do WIN passou de R$ 100 para R$ 155.
+
+## Zeragem compulsória
+
+Se a perda chega a um percentual do seu saldo, ou se você esquece a posição aberta perto do fim do pregão, a corretora fecha **a mercado**, sem perguntar. Muitas cobram por isso. Em um movimento rápido, o preço pode ser pior do que o esperado, e **você fica devendo**.
+
+## Quanto ter, então
+
+Comece pelo stop, e não pela margem. Um stop de 250 pontos no WIN são R$ 50. Se isso for 1% da conta, a conta precisa ter **R$ 5.000** para um contrato. Com R$ 500, cada stop leva 10%.
+
+<Mistake>
+Calcular quantos contratos "cabem" na margem. Com R$ 1.000 cabem 6 WIN, e uma queda de 0,5% já leva o saldo todo.
+</Mistake>
+
+<Exercise>
+A corretora pede R$ 155 por WIN, e você tem R$ 2.000. Quantos contratos a margem permite? E quantos com risco de 1% e stop de 200 pontos?
+
+<Fragment slot="answer">
+A margem permite 12. Pelo risco: R$ 20 ÷ R$ 40 por contrato = zero. Com esse stop, a conta pediria R$ 4.000.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Margem mínima requerida para minicontratos](https://b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/regras-e-parametros-de-negociacao/margem-minima-requerida-e-guia-educacional-para-minicontratos/) (B3).
+- [Alavancagem, margem e zeragem compulsória](https://investidorinvest.com.br/trader/alavancagem-e-zeragem) (InvestidorInvest).
+</Sources>

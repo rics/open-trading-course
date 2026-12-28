@@ -1,0 +1,19 @@
+{
+  "title": "Dois impulsos opostos",
+  "tab.gain": "Com ganho",
+  "tab.loss": "Com perda",
+  "alt.gain": "A pessoa sai no primeiro recuo, com +0,6R, e o preço segue até o alvo.",
+  "alt.loss": "A pessoa ignora o stop em 50,4 e só sai em 47,2, com −3R.",
+  "entry": "compra 52,0",
+  "stop": "stop 50,4",
+  "target": "alvo 57,2",
+  "cut": "saiu aqui, +0,6R",
+  "moved": "stop 50,4, ignorado",
+  "exit": "saiu aqui, −3R",
+  "a1": "<strong>Compra a 52,0, com stop em 50,4 e alvo em 57,2.</strong>",
+  "a2": "<strong>O preço recua um pouco, e o medo fala: \"garante logo\".</strong> Saída a 52,9, com +0,6R.",
+  "a3": "<strong>O alvo é atingido sem você.</strong> Seriam +3,2R.",
+  "b1": "<strong>A mesma compra, com o mesmo stop.</strong>",
+  "b2": "<strong>O preço passa do stop, e a esperança fala: \"vai voltar\".</strong> A ordem de saída é cancelada.",
+  "b3": "<strong>A dor só vence em 47,2.</strong> A perda planejada de 1R virou 3R."
+}

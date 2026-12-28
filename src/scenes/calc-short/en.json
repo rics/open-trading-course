@@ -1,0 +1,17 @@
+{
+  "title": "Short 100 shares at 50",
+  "ask": "Choose the price at which you buy back and what the borrowing cost.",
+  "exit": "Buy-back price",
+  "fee": "Borrowing fee, per year",
+  "days": "Days borrowed",
+  "paid": "Dividend paid in the period, per share",
+  "moveBar": "Price change",
+  "rentBar": "Borrowing",
+  "owedBar": "Dividend repaid",
+  "totalBar": "Result",
+  "gain": "<strong>A result of {total}, or {pct} of the amount sold.</strong> Price fell by more than the costs.",
+  "loss": "<strong>A result of {total}, or {pct} of the amount sold.</strong> When short, you lose when price rises.",
+  "costs": "<strong>Price fell, and the result is {total}.</strong> The borrowing and the dividend were more than the gain.",
+  "beyond": "<strong>A result of {total}: the loss is already more than everything you sold.</strong> That does not happen when buying. When selling, there is no limit.",
+  "note": "A made-up example, without commission or fees. The borrowing rate changes every day."
+}

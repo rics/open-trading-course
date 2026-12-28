@@ -1,0 +1,14 @@
+{
+  "title": "Em formação, até a linha ser rompida",
+  "tab.ok": "Confirmou",
+  "tab.never": "Nunca confirmou",
+  "alt.ok": "Dois fundos perto de 52 e fechamento acima da linha em 55,9.",
+  "alt.never": "Dois fundos perto de 52 e queda até 49, sem passar da linha.",
+  "s1": "<strong>Dois fundos parecidos.</strong> Já dá para suspeitar de um fundo duplo.",
+  "s2": "<strong>O preço sobe e ainda não passou da linha.</strong> O padrão está em formação. Não há operação de padrão aqui.",
+  "line": "linha de confirmação",
+  "a": "fundo 1",
+  "b": "fundo 2",
+  "e.ok": "<strong>Fechou acima da linha: agora é um fundo duplo confirmado.</strong>",
+  "e.never": "<strong>Caiu sem confirmar.</strong> Quem comprou antes operou uma suposição."
+}

@@ -1,0 +1,46 @@
+{
+  "title": "The end of the session",
+  "ask": "Four situations late in the afternoon. What do you do?",
+  "items": [
+    {
+      "q": "It is 18:15, and you are losing 180 points on a WIN day trade. \"It will come back tomorrow.\"",
+      "options": [
+        "Carry it to tomorrow",
+        "Close now",
+        "Buy one more"
+      ],
+      "answer": 1,
+      "why": "The margin for holding overnight is much larger, and the broker will close it for you, at market."
+    },
+    {
+      "q": "It is 15:50, and WDO starts moving without news.",
+      "options": [
+        "The settlement window began",
+        "Someone knows something",
+        "It is a chart error"
+      ],
+      "answer": 0,
+      "why": "The average price of these ten minutes sets the settlement of the nearest contract, and many people have orders there."
+    },
+    {
+      "q": "The last trade was 167,420, and the settlement came out at 167,300. Which one counts for the day’s cash?",
+      "options": [
+        "167,420",
+        "167,300",
+        "The average of the two"
+      ],
+      "answer": 1,
+      "why": "Settlement is the official price."
+    },
+    {
+      "q": "You closed your day at 16:00 with a profit. At 17:00 a \"perfect\" setup shows up.",
+      "options": [
+        "Enter with the day’s profit",
+        "Outside the window, just record it",
+        "Enter with half"
+      ],
+      "answer": 1,
+      "why": "If your window is over, it is over. Write it down and study it later."
+    }
+  ]
+}

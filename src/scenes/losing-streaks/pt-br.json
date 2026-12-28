@@ -1,0 +1,11 @@
+{
+  "title": "Chance de uma sequência de perdas em 100 operações",
+  "alt.main": "Com 40% de acerto, a chance de ao menos 5 perdas seguidas é 98%, de 7 é 69%, de 9 é 32% e de 11 é 13%.",
+  "k5": "5 ou mais",
+  "k7": "7 ou mais",
+  "k9": "9 ou mais",
+  "k11": "11 ou mais",
+  "s1": "<strong>Para uma regra que acerta 40%, cinco perdas seguidas são quase certas.</strong> A chance é de 98%.",
+  "s2": "<strong>Sete seguidas: 69%. Nove: 32%.</strong> Não é sinal de que algo quebrou.",
+  "s3": "<strong>Onze seguidas: 13%.</strong> Raro, mas longe de impossível. O risco precisa caber nisso."
+}

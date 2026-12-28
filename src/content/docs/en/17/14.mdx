@@ -1,0 +1,60 @@
+---
+title: "Liquidity by pair and by exchange"
+lesson: "17.14"
+question: "How do you know if a crypto pair is really liquid?"
+description: "Look at the book, not at the advertised volume. Much of the volume of unregulated exchanges may be fake."
+level: essential
+minutes: 5
+tags: ["crypto", "liquidity"]
+synonyms: ["crypto liquidity", "wash trading", "fake volume", "market depth"]
+prerequisites: ["17.04"]
+reviewed: 2026-12-28
+sourceHash: "544aa1c8f14f"
+---
+
+import { LessonChart, CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Look at the spread and at the depth of the book. Advertised volume can be made up.** A 2022 study estimated that, on the unregulated exchanges it analyzed, more than **70%** of volume was fake trades, made by the same person on both sides.
+
+<LessonChart scene="crypto-depth" />
+
+## See the cost of your order
+
+<CalcLab kind="depth" />
+
+## The two-minute test
+
+1. Open the book **of that pair**, on that exchange. BTC/USDT and BTC/EUR are different books.
+2. Measure the **spread**, as a percentage. Above 0.2%, it already weighs.
+3. Add up the orders down to **1%** below price. That is the money there is for you to get out.
+4. Your position should be a small part of that, 1% or less.
+5. Repeat at another time. At night and at weekends, the book shrinks.
+
+## Signs of fake volume
+
+- Huge volume and an almost empty book.
+- Trades of similar sizes, like clockwork.
+- Little price reaction on "record volume" days.
+
+## On decentralized exchanges
+
+There, instead of a book, there is a pool with two coins. The smaller the pool, the more price runs away from your order. Whoever created the coin may remove the pool and leave everyone with no way out.
+
+<Mistake>
+Trusting a coin's place in a volume ranking. The ranking shows what the exchange reported.
+</Mistake>
+
+<Exercise>
+A coin shows $40 million of volume a day. In the book, there is $15,000 within 1% of price. You want to put in $5,000. Do you?
+
+<Fragment slot="answer">
+No. Your exit would be a third of everything in the book. Volume and book also do not match, which suggests fake trades.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Crypto Wash Trading](https://nber.org/papers/w30783) (NBER, 2022).
+- [How institutions made Bitcoin a weekday market](https://cryptoslate.com/how-institutions-made-bitcoin-a-weekday-market-so-retail-takes-on-all-the-weekend-risk/) (CryptoSlate, with Kaiko data, April 2026).
+</Sources>

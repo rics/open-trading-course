@@ -1,0 +1,46 @@
+{
+  "title": "Read the code",
+  "ask": "Two or three letters for the product, one for the month and two digits for the year.",
+  "items": [
+    {
+      "q": "What is WING27?",
+      "options": [
+        "Mini index of February 2027",
+        "Mini index of July 2027",
+        "Mini dollar of February 2027"
+      ],
+      "answer": 0,
+      "why": "WIN is the mini index, G is February and 27 is the year."
+    },
+    {
+      "q": "What is WDOF27?",
+      "options": [
+        "Mini dollar expiring on the first business day of January 2027",
+        "Mini dollar expiring at the end of January",
+        "January index"
+      ],
+      "answer": 0,
+      "why": "F is January, and the dollar expires at the **start** of the month in the code."
+    },
+    {
+      "q": "Which of these codes does not exist?",
+      "options": [
+        "WINJ27",
+        "WINH27",
+        "WDOH27"
+      ],
+      "answer": 1,
+      "why": "H is March, and the index has only even months. The dollar has all of them."
+    },
+    {
+      "q": "You want to see a three-year chart of the mini index. What do you use?",
+      "options": [
+        "WING27",
+        "A continuous series, such as WINFUT",
+        "Any of them"
+      ],
+      "answer": 1,
+      "why": "One contract trades well for only about two months. The continuous series joins several. The name depends on the platform."
+    }
+  ]
+}

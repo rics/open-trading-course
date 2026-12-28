@@ -1,0 +1,126 @@
+{
+  "title": "Twelve questions on Module 1",
+  "ask": "If you miss more than two, reread the lessons shown before moving on.",
+  "items": [
+    {
+      "q": "The bid is 40.00 and the ask is 40.06. You buy at market and sell right away, with no price change. What is the result per unit?",
+      "options": [
+        "Zero",
+        "−0.06",
+        "+0.06"
+      ],
+      "answer": 1,
+      "why": "You buy at the ask and sell at the bid, and lose the spread. (Lesson 01.03)"
+    },
+    {
+      "q": "Which of these is the best sign of good liquidity?",
+      "options": [
+        "A small spread and large quantities at each price",
+        "Candles with long wicks",
+        "A low price per unit"
+      ],
+      "answer": 0,
+      "why": "A low price has nothing to do with liquidity. (Lesson 01.04)"
+    },
+    {
+      "q": "The average candle covers 2.0 points. What can you expect from a stop 0.5 away from the entry?",
+      "options": [
+        "That it protects better",
+        "That normal swings will hit it",
+        "That it will never be hit"
+      ],
+      "answer": 1,
+      "why": "The distance has to respect volatility. (Lesson 01.05)"
+    },
+    {
+      "q": "You sold at 80 and bought back at 74. What happened, before costs?",
+      "options": [
+        "You lost 6 per unit",
+        "You gained 6 per unit",
+        "You broke even"
+      ],
+      "answer": 1,
+      "why": "When short, you gain when you buy back cheaper. (Lesson 01.07)"
+    },
+    {
+      "q": "Price is at 15.00. You sent a buy limit at 14.50. When is it filled?",
+      "options": [
+        "Right away, at 15.00",
+        "Only if someone sells at 14.50 or less",
+        "When price goes above 15.50"
+      ],
+      "answer": 1,
+      "why": "A buy limit never pays more than the limit. (Lesson 01.10)"
+    },
+    {
+      "q": "The stop is at 20.00 and the market opens at 18.70. At what price will you probably get out?",
+      "options": [
+        "20.00",
+        "Near 18.70",
+        "The stop is cancelled"
+      ],
+      "answer": 1,
+      "why": "There were no trades at 20.00. The gap jumped over the stop. (Lesson 01.16)"
+    },
+    {
+      "q": "An account is leveraged 25 times. What adverse move takes it to zero?",
+      "options": [
+        "4%",
+        "25%",
+        "2.5%"
+      ],
+      "answer": 0,
+      "why": "100% ÷ 25 = 4%. The broker closes the position before that. (Lesson 01.17)"
+    },
+    {
+      "q": "A rule gains $5 per trade before costs, and each trade costs $6. How can the result improve?",
+      "options": [
+        "Making more trades",
+        "Reducing the cost or improving the rule",
+        "Doubling the position size"
+      ],
+      "answer": 1,
+      "why": "With a negative average, more trades and more size only increase the loss. (Lesson 01.19)"
+    },
+    {
+      "q": "What is the risk of using a stop-limit to leave a loss?",
+      "options": [
+        "Paying more commission",
+        "The order not filling in a gap",
+        "Filling too fast"
+      ],
+      "answer": 1,
+      "why": "The limit avoids a bad price but can leave you in the position. (Lesson 01.12)"
+    },
+    {
+      "q": "The target filled and the stop stayed active, without OCO. What can happen?",
+      "options": [
+        "Nothing",
+        "The stop opens an opposite position",
+        "The profit doubles"
+      ],
+      "answer": 1,
+      "why": "Loose orders do not know the trade is over. (Lesson 01.14)"
+    },
+    {
+      "q": "At what price do orders fill in an auction?",
+      "options": [
+        "Each at its own price",
+        "All at the same price",
+        "At yesterday's last price"
+      ],
+      "answer": 1,
+      "why": "The price that trades the largest quantity applies to everyone. (Lesson 01.21)"
+    },
+    {
+      "q": "Inflation came out high, exactly as expected. What usually happens?",
+      "options": [
+        "Price falls a lot",
+        "Little change after the first agitation",
+        "The exchange closes"
+      ],
+      "answer": 1,
+      "why": "What moves price is the surprise. (Lesson 01.26)"
+    }
+  ]
+}

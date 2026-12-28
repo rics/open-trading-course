@@ -1,0 +1,23 @@
+{
+  "title": "The target with three different endings",
+  "tab.hit": "Touches and returns",
+  "tab.short": "Falls just short",
+  "tab.beyond": "Touches and goes on",
+  "alt.hit": "Price touches the target at 32 and returns to 30.2.",
+  "alt.short": "Price reaches 31.85, does not touch the target and falls to the stop.",
+  "alt.beyond": "Price touches the target at 32 and continues to 32.7.",
+  "entry": "entry 30.3",
+  "target": "target 32.0",
+  "stop": "stop 29.3",
+  "gain": "+1.7",
+  "near": "high 31.85",
+  "h1": "<strong>A sell limit waits at 32.0.</strong> It is the target, decided before the entry.",
+  "h2": "<strong>Price touches 32.0, and the order is filled.</strong> The gain of 1.7 is no longer unrealized.",
+  "h3": "<strong>Then price goes all the way back.</strong> Those without a target gave the gain back.",
+  "n1": "<strong>The same trade.</strong> Target at 32.0 and stop at 29.3.",
+  "n2": "<strong>This time, the high is 31.85.</strong> It is close, but the order is not filled.",
+  "n3": "<strong>Price falls to the stop.</strong> A target placed exactly at the level everyone watches may never be filled.",
+  "b1": "<strong>Once more, the same plan.</strong> Target at 32.0 and stop at 29.3.",
+  "b2": "<strong>The target is filled at 32.0.</strong> The plan was carried out.",
+  "b3": "<strong>Price goes on to 32.7.</strong> That is the cost of a fixed target: sometimes it takes you out early."
+}

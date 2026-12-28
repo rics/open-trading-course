@@ -1,0 +1,12 @@
+{
+  "title": "O rompimento que não se sustentou",
+  "alt.main": "O preço fecha abaixo do suporte em 51,4, fica dois candles fora, volta para dentro e sobe até 55.",
+  "zone": "suporte",
+  "out": "fechou fora, em 50,8",
+  "back": "voltou para dentro",
+  "low": "ponta do movimento falso, 50,0",
+  "s1": "<strong>O suporte já segurou duas vezes.</strong> O preço volta para a terceira.",
+  "s2": "<strong>Ele fecha abaixo, em 50,8.</strong> Pela regra, é um rompimento. Quem estava comprado sai, e outros vendem.",
+  "s3": "<strong>Dois candles depois, fecha de novo dentro da faixa.</strong> Quem vendeu lá embaixo está preso.",
+  "s4": "<strong>Essas pessoas recompram para sair, e o preço sobe até 55.</strong> A ponta em 50,0 vira uma referência clara para o stop de quem compra."
+}

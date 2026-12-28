@@ -1,0 +1,14 @@
+{
+  "title": "Dois ativos, quantos riscos?",
+  "ask": "Mude a correlação e veja as duas linhas e o risco das posições juntas.",
+  "a": "Ativo A",
+  "b": "Ativo B",
+  "alt": "Dois ativos com a correlação escolhida.",
+  "correlation": "Correlação",
+  "axis": "Risco total de duas compras com 1% cada",
+  "high": "<strong>É quase a mesma operação.</strong> Você acha que arrisca 1% em duas ideias, e arrisca perto de 2% em uma.",
+  "some": "<strong>Há um alívio, e ele é pequeno.</strong> As duas ainda costumam cair nos mesmos dias.",
+  "none": "<strong>São ideias independentes.</strong> O risco junto fica perto de 1,4%, e não de 2%.",
+  "inverse": "<strong>Uma compensa a outra.</strong> O risco cai, e o ganho também: em parte, você está comprado e vendido na mesma ideia.",
+  "note": "Preços simulados. A correlação real muda com o tempo e costuma subir nas crises, quando a diversificação faria mais falta."
+}

@@ -1,0 +1,22 @@
+{
+  "title": "A direct breakout in three situations",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "A range between 48 and 52.6. A candle closes above the top, at 53.5. Buy at 53.8, stop at 51.7 and target at 57.0, which is reached.",
+  "alt.bad": "A range between 48 and 52.6. A candle closes above the top, at 53.5. Buy at 53.8. Price turns back and hits the stop at 51.7.",
+  "alt.skip": "Price goes beyond the top, but the candle closes inside the zone and leaves a long wick. Price falls.",
+  "entry": "buy 53.8",
+  "stop": "stop 51.7",
+  "target": "target 57.0",
+  "zone": "top of the range",
+  "s1": "<strong>Context.</strong> A range whose top and bottom were touched more than once.",
+  "s2": "<strong>Signal.</strong> A candle with a large body closes above the whole zone, near its own high.",
+  "s3": "<strong>Trigger.</strong> The next candle passes the high of the signal. The buy happens there, without waiting for a return.",
+  "s4": "<strong>Stop below the signal candle, target from the height of the range.</strong> Risk of 2.1 and gain of 3.2, or 1.5R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.5R, minus costs.",
+  "b5": "<strong>Price returns into the range and hits the stop.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>The same range</strong>, with price reaching the top.",
+  "k2": "<strong>Price goes beyond the top but closes inside the zone.</strong> The wick is long and the body is small. There is no signal.",
+  "k3": "<strong>Price falls again.</strong> Whoever bought the moment the line was touched got stuck at the top."
+}

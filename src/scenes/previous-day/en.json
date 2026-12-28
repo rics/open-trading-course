@@ -1,0 +1,9 @@
+{
+  "title": "Yesterday sets today's references",
+  "alt.main": "Yesterday price stayed between 50.6 and 55.4. Today it touches 55.4, falls close to 50.6 and rises.",
+  "pdh": "yesterday's high",
+  "pdl": "yesterday's low",
+  "s1": "<strong>Yesterday is over.</strong> It left two prices everyone can see: 55.4 and 50.6.",
+  "s2": "<strong>Today, the first rise stops at yesterday's high.</strong> No buyer was willing to pay more.",
+  "s3": "<strong>And the fall stops near the low.</strong> The whole day fit inside the previous one. On other days, one side breaks and speeds up."
+}

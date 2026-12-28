@@ -1,0 +1,55 @@
+---
+title: "Alavancagem no Forex"
+lesson: "16.10"
+question: "O que muda entre alavancagem de 30 e de 500 vezes?"
+description: "Só a margem que a corretora pede. O risco vem do tamanho da posição, que é você quem escolhe. Teste os dois."
+level: essential
+minutes: 5
+tags: ["forex", "alavancagem", "risco"]
+synonyms: ["alavancagem forex", "margem", "stop out", "leverage"]
+prerequisites: ["01.17", "16.08"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Só a garantia que a corretora pede. A perda depende do tamanho que você abre.** Um lote perde os mesmos US$ 10 por pip com 30 ou com 500 vezes.
+
+<CalcLab kind="fxlev" />
+
+## Então, por que o limite importa?
+
+Porque ele é um freio. Com 30 vezes, US$ 1.000 abrem no máximo 0,27 lote de EUR/USD. Com 500 vezes, abrem 4,5 lotes, e **22 pips contra** zeram a conta. Isso é um movimento de minutos.
+
+Os reguladores não limitaram por acaso. A autoridade europeia concluiu que alavancagem maior aumentava as perdas das pessoas comuns.
+
+## A alavancagem que interessa
+
+```
+alavancagem real = valor da posição ÷ saldo
+```
+
+Uma conta de US$ 2.000 com 0,1 lote de EUR/USD controla US$ 11.000: 5,5 vezes. É esse número que você controla, e não o do anúncio. Com stop de 25 pips e risco de 1%, ele costuma ficar abaixo de 5.
+
+## Margin call e stop out
+
+Quando a perda come a garantia, a corretora avisa e depois **fecha as posições sozinha**, pelo preço que houver. Em um salto, ele pode ser pior do que o saldo aguenta. Na Europa e no Reino Unido, existe proteção contra saldo negativo. Em corretoras de ilhas, leia o contrato.
+
+<Mistake>
+Pensar "vou usar 500 vezes, mas só um pouquinho". Funciona até o dia em que você está perdendo e o botão de aumentar está ali.
+</Mistake>
+
+<Exercise>
+Saldo de US$ 500 e 0,5 lote de EUR/USD. Qual é a alavancagem real? Quantos pips zeram a conta?
+
+<Fragment slot="answer">
+US$ 55.000 ÷ 500 = 110 vezes. A US$ 5 por pip, 100 pips. Muitos dias comuns andam quase isso.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Medidas sobre CFDs e opções binárias](https://www.esma.europa.eu/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options) (ESMA, 2018, em inglês): limites de alavancagem e proteção contra saldo negativo.
+- [Limites por regulador](https://theindustryspread.com/retail-fx-leverage-caps-30-1-offshore-enforcement-2026/) (The Industry Spread, 2026, em inglês).
+</Sources>

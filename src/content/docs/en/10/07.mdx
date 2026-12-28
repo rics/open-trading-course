@@ -1,0 +1,49 @@
+---
+title: "Trading costs in each style"
+lesson: "10.07"
+question: "Which style suffers most from costs?"
+description: "The smaller the target, the bigger the bite. Change the cost and see the win rate each style needs."
+level: essential
+minutes: 4
+tags: ["styles", "costs"]
+synonyms: ["trading costs by style", "scalping costs"]
+prerequisites: ["10.06", "01.19"]
+sourceHash: "7d9cc05bde55"
+---
+
+import { StyleCosts, Mistake, Exercise } from '@lesson';
+
+**The same cost weighs a lot on a small target and almost nothing on a large one.** That is why scalping starts each trade well behind, and position trading barely notices.
+
+## Change the cost
+
+<StyleCosts />
+
+Raise it to 0.10% and look at scalping: you would need to win more than 80% of the time just to break even.
+
+## What goes into it
+
+- **Commission and exchange fees.**
+- **Spread:** you buy a little above and sell a little below.
+- **Slippage:** the difference between the expected and the filled price.
+- **Tax**, which falls on the gain and varies with the country and sometimes the style.
+
+Longer horizons have other costs: borrowing fees when short, *swap* in forex, and the gap, which never shows on a statement.
+
+## How to use it
+
+1. Add up your real round-trip cost, with slippage.
+2. Divide it by your average target.
+3. More than 10%? The method needs to be very good, or the target larger.
+
+<Mistake>
+Choosing a broker only for its zero commission. The spread and poor execution can cost more than the fee that disappeared.
+</Mistake>
+
+<Exercise>
+A target of 200 points and a total cost of 15 points. What part of the target goes away? And with a target of 60?
+
+<Fragment slot="answer">
+7.5% in the first case. 25% in the second.
+</Fragment>
+</Exercise>

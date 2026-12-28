@@ -1,0 +1,115 @@
+{
+  "title": "Eleven questions on Module 10",
+  "ask": "Each answer points to the lesson to review.",
+  "items": [
+    {
+      "q": "Which style suffers most from costs?",
+      "options": [
+        "Scalping",
+        "Swing trading",
+        "Position trading"
+      ],
+      "answer": 0,
+      "why": "The target is small, and the cost takes a large part of it. (Lesson 10.01)"
+    },
+    {
+      "q": "What defines a day trade?",
+      "options": [
+        "Using the 5-minute chart",
+        "Opening and closing on the same day",
+        "Making many trades"
+      ],
+      "answer": 1,
+      "why": "Nothing stays open when the market closes. (Lesson 10.02)"
+    },
+    {
+      "q": "The day is over, and your trade is losing. The plan was a day trade. What now?",
+      "options": [
+        "Close it, as the rule says",
+        "Turn it into a swing trade",
+        "Double it to get out tomorrow"
+      ],
+      "answer": 0,
+      "why": "Changing styles to avoid a loss removes its limit. (Lesson 10.02)"
+    },
+    {
+      "q": "Which risk does swing trading have that day trading does not?",
+      "options": [
+        "Slippage",
+        "Overnight gaps",
+        "Spread"
+      ],
+      "answer": 1,
+      "why": "The stop does not protect you against an open beyond it. (Lesson 10.03)"
+    },
+    {
+      "q": "In a position trade, price tops and falls back to your stop. What happened?",
+      "options": [
+        "A mistake: you should have sold the top",
+        "The normal cost of following the trend",
+        "A break of the rule"
+      ],
+      "answer": 1,
+      "why": "Those who follow the trend give part of it back at the end. (Lesson 10.04)"
+    },
+    {
+      "q": "You have 20 minutes each night. Which styles fit?",
+      "options": [
+        "Scalping and day trading",
+        "Swing and position trading",
+        "All of them"
+      ],
+      "answer": 1,
+      "why": "Decisions are made with the market closed. (Lessons 10.06 and 10.12)"
+    },
+    {
+      "q": "How many setups should you start with?",
+      "options": [
+        "One",
+        "Three",
+        "As many as show up"
+      ],
+      "answer": 0,
+      "why": "Repetition teaches, and gives numbers that say something. (Lesson 10.18)"
+    },
+    {
+      "q": "The day trade went past its stop, and you decide to \"turn it into a swing\". What changed?",
+      "options": [
+        "The risk, which now has no limit",
+        "Nothing, it is flexibility",
+        "The timeframe, that is all"
+      ],
+      "answer": 0,
+      "why": "The size was calculated for the old stop. (Lesson 10.13)"
+    },
+    {
+      "q": "A trend rule wins 30% of the time. Can it be profitable?",
+      "options": [
+        "No",
+        "Yes, if gains are much larger than losses"
+      ],
+      "answer": 1,
+      "why": "A few large gains pay for the small losses. (Lesson 10.14)"
+    },
+    {
+      "q": "Mean reversion tends to lose a lot when",
+      "options": [
+        "The market goes sideways",
+        "A strong trend begins",
+        "Volume falls"
+      ],
+      "answer": 1,
+      "why": "The center moves along with price. (Lesson 10.16)"
+    },
+    {
+      "q": "To risk the same 1%, which stop needs the largest position?",
+      "options": [
+        "The 0.2% one",
+        "The 5% one",
+        "The 15% one"
+      ],
+      "answer": 0,
+      "why": "A short stop needs a large position, usually leveraged. (Lesson 10.11)"
+    }
+  ]
+}

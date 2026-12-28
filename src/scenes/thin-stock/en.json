@@ -1,0 +1,13 @@
+{
+  "title": "Two stocks with the same rise",
+  "tab.liquid": "Heavily traded",
+  "tab.thin": "Thinly traded",
+  "alt.liquid": "A continuous chart, with candles that have bodies and wicks.",
+  "alt.thin": "A chart of loose dashes and jumps between one trade and the next.",
+  "n1": "trades at every cent",
+  "n2": "a single trade made this low",
+  "a1": "<strong>Full candles, each touching the next.</strong> There are buyers and sellers all the time.",
+  "a2": "<strong>A pullback passes through every price on the way.</strong> The stop has someone to trade with.",
+  "b1": "<strong>Loose dashes.</strong> Each one is a single trade, sometimes minutes apart.",
+  "b2": "<strong>Price jumps from one side of the spread to the other.</strong> Supports and indicators mean nothing here."
+}

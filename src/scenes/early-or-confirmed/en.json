@@ -1,0 +1,12 @@
+{
+  "title": "The same idea, two moments to enter",
+  "tab.early": "Early",
+  "tab.late": "Confirmed",
+  "alt.early": "A buy at 52.2, in the area, with a stop at 51 and a target at 56.2.",
+  "alt.late": "A buy at 53.6, after the reaction, with a stop at 51 and a target at 56.2.",
+  "zone": "support",
+  "a0": "<strong>Entry at 52.2, as soon as price touches the area.</strong> Risk of 1.2 and target 4 away: 3.3R.",
+  "a1": "<strong>It worked this time.</strong> When the area gives way, though, this entry always loses. There was no warning.",
+  "c0": "<strong>It waits for price to react and pass the high of the reaction.</strong>",
+  "c1": "<strong>Entry at 53.6, with the same stop.</strong> Risk of 2.6 and target 2.6 away: 1R. Fewer losses, and much less gain on each winner."
+}

@@ -1,0 +1,45 @@
+---
+title: "Line chart and area chart"
+lesson: "03.02"
+question: "What does a line chart show, and what does it hide?"
+description: "The line joins the closes and erases the rest. That is good for seeing the path and bad for choosing a stop."
+level: essential
+minutes: 3
+tags: ["charts"]
+synonyms: ["line chart", "area chart", "closing price chart"]
+prerequisites: ["02.01"]
+sourceHash: "659fc9b29e22"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**A line chart joins only the closes. An area chart is the same line, filled underneath.** You gain clarity and lose highs, lows and opens.
+
+## See what disappears
+
+<ChartTypeLab type="line" />
+
+## When it helps
+
+- **Seeing the overall path** in a few seconds.
+- **Comparing several assets** on one chart. Several overlapping sets of candles become a blur.
+- **Checking highs and lows** without being distracted by wicks.
+
+## When it gets in the way
+
+- **For placing a stop.** The line does not show how far price went before closing. Your stop would be triggered by a wick it hides.
+- **For reading rejection.** A long wick at a resistance simply does not exist there.
+
+The filled area does not mean volume. It is only decoration.
+
+<Mistake>
+Testing a stop on a line chart. The result looks great because the lows that would trigger it are not drawn.
+</Mistake>
+
+<Exercise>
+Today's close was 30.0. The low was 28.5. Was a stop at 29.0 triggered? Does the line chart show it?
+
+<Fragment slot="answer">
+It was triggered, because price went through 29.0. The line only shows 30.0, so it would look as if nothing happened.
+</Fragment>
+</Exercise>

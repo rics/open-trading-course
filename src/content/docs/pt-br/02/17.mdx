@@ -1,0 +1,50 @@
+---
+title: "Inside bar: máxima e mínima dentro do candle anterior"
+lesson: "02.17"
+question: "O que é um inside bar?"
+description: "Um candle inteiro dentro da máxima e da mínima do anterior. Mostra pausa, e dá duas linhas fáceis de marcar."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["inside bar", "candle interno", "mother bar", "IB"]
+prerequisites: ["02.07"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Inside bar é um candle cuja máxima e mínima ficam dentro das do candle anterior.** O anterior é o candle-mãe. Cor e corpo não importam: a conta é só com os extremos.
+
+## Da pausa à saída
+
+<LessonChart scene="inside-bar" />
+
+## O que ele mostra
+
+O mercado se moveu e depois ficou quieto. A amplitude encolheu. Em algum momento, ela volta a crescer, e as duas linhas do candle-mãe mostram por onde.
+
+## Como reconhecer sem erro
+
+- máxima menor ou igual à do candle-mãe, **e**
+- mínima maior ou igual à dele.
+
+Se um dos lados passar, mesmo por um tick, não é inside bar. Vários seguidos usam o mesmo candle-mãe.
+
+## Onde vale mais
+
+- Depois de um impulso, **a favor da tendência**.
+- Em um nível importante.
+- No gráfico diário, em que cada candle junta muito mais informação.
+
+No meio de um range, há inside bars o tempo todo, e eles não dizem nada.
+
+<Mistake>
+Marcar as linhas no inside bar em vez de no candle-mãe. O inside bar é menor, e o preço sai dele à toa várias vezes.
+</Mistake>
+
+<Exercise>
+Candle 1: máxima 52,0 e mínima 49,0. Candle 2: máxima 51,6 e mínima 48,9. É um inside bar?
+
+<Fragment slot="answer">
+Não. A mínima do segundo, 48,9, passou da mínima do primeiro, 49,0.
+</Fragment>
+</Exercise>

@@ -1,0 +1,12 @@
+---
+import { toLocale } from '../../i18n/ui';
+const t = {
+	'pt-br': { title: 'Exercício de observação', answer: 'Ver uma resposta possível' },
+	en: { title: 'Observation exercise', answer: 'See a possible answer' },
+}[toLocale(Astro.locals.starlightRoute.locale)];
+---
+<section class="block">
+	<h2>{t.title}</h2>
+	<slot />
+	{Astro.slots.has('answer') && <details><summary>{t.answer}</summary><slot name="answer" /></details>}
+</section>

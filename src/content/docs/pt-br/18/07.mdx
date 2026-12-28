@@ -1,0 +1,58 @@
+---
+title: "Tick e valor do ponto no WIN"
+lesson: "18.07"
+question: "Quanto vale um tick no mini-índice?"
+description: "R$ 1,00 por contrato: são 5 pontos de R$ 0,20. Aprenda a passar de pontos para reais sem calculadora."
+level: essential
+minutes: 3
+tags: ["futuros", "mini-índice"]
+synonyms: ["tick WIN", "valor do ponto", "pontos para reais"]
+prerequisites: ["18.02"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Um tick são 5 pontos e vale R$ 1,00 por contrato.** Cada ponto vale R$ 0,20. O preço nunca para em 167.003: vai de 167.000 a 167.005.
+
+<LessonChart scene="win-ticks" />
+
+## Conta de cabeça
+
+**Divida os pontos por 5.** O resultado são os reais por contrato.
+
+| Pontos | 1 contrato | 5 contratos |
+| --- | --- | --- |
+| 50 | R$ 10 | R$ 50 |
+| 100 | R$ 20 | R$ 100 |
+| 250 | R$ 50 | R$ 250 |
+| 500 | R$ 100 | R$ 500 |
+| 1.000 | R$ 200 | R$ 1.000 |
+
+## Do dinheiro para os pontos
+
+Quer saber quantos pontos cabem em R$ 60 com 2 contratos? São R$ 30 por contrato, vezes 5: **150 pontos**.
+
+## O que isso muda
+
+- O **spread** de um tick custa R$ 1 em cada ida e volta a mercado.
+- Um alvo de 50 pontos são R$ 10. As taxas e o spread já levam cerca de 15% disso.
+- O stop e o alvo precisam ser múltiplos de 5, ou a plataforma recusa a ordem.
+
+<Mistake>
+Falar em pontos e esquecer os contratos. "Perdi só 200 pontos" com 10 contratos são R$ 400.
+</Mistake>
+
+<Exercise>
+Você compra 3 contratos a 167.250 e vende a 166.900. Qual o resultado, sem taxas?
+
+<Fragment slot="answer">
+350 pontos ÷ 5 = R$ 70 por contrato. Com 3, perda de R$ 210.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Futuro de Ibovespa e mini-índice](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3).
+</Sources>

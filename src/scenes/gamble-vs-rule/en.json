@@ -1,0 +1,10 @@
+{
+  "title": "The same wins and losses, two behaviors",
+  "alt.main": "Two accounts start at 100 and have the same wins and losses. The one that always risks 1 stays near 100. The one that doubles the stake after each loss goes to zero in a run of seven losses.",
+  "x": "trades",
+  "fixed": "fixed risk",
+  "double": "doubles after a loss",
+  "s1": "<strong>This account always risks 1.</strong> After seven losses in a row, it still has more than 90% of the money.",
+  "s2": "<strong>This one doubles the stake after each loss, to win it back.</strong> The wins and losses are the same, but the account goes to zero.",
+  "s3": "<strong>The difference is not in the market.</strong> It is in what decides the size of the risk: a rule, or the urge to win it back."
+}

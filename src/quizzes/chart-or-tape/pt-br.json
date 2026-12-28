@@ -1,0 +1,40 @@
+{
+  "title": "Quem responde melhor?",
+  "ask": "Escolha a ferramenta para cada pergunta.",
+  "options": [
+    "Gráfico",
+    "Fluxo"
+  ],
+  "items": [
+    {
+      "q": "Onde está o suporte mais importante da semana?",
+      "answer": 0,
+      "why": "Nível é assunto do gráfico maior."
+    },
+    {
+      "q": "Neste nível, os vendedores ainda têm pressa?",
+      "answer": 1,
+      "why": "É o que a agressão mostra."
+    },
+    {
+      "q": "A tendência do diário é de alta?",
+      "answer": 0,
+      "why": "O fluxo de alguns minutos não sabe disso."
+    },
+    {
+      "q": "Há quantidade suficiente para eu sair de uma vez?",
+      "answer": 1,
+      "why": "O book mostra a profundidade agora."
+    },
+    {
+      "q": "Onde a minha ideia está errada?",
+      "answer": 0,
+      "why": "O stop vem da estrutura."
+    },
+    {
+      "q": "O rompimento de agora está andando com a agressão?",
+      "answer": 1,
+      "why": "É a leitura da aula 09.21."
+    }
+  ]
+}

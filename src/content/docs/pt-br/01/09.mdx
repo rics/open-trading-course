@@ -1,0 +1,45 @@
+---
+title: "Ordem a mercado"
+lesson: "01.09"
+question: "Quando usar uma ordem a mercado e o que você abre mão de controlar?"
+description: "A ordem a mercado executa na hora, ao preço disponível. Você garante a execução e abre mão do preço."
+level: essential
+minutes: 3
+tags: ["ordens", "execução"]
+synonyms: ["market order", "comprar na hora", "ordem a mercado"]
+prerequisites: ["01.03", "01.04"]
+---
+
+import { OrderLab, Mistake, Exercise } from '@lesson';
+
+**A ordem a mercado manda comprar ou vender agora, ao melhor preço disponível.** Você escolhe a quantidade. O preço, quem define é a oferta que existir naquele instante.
+
+## Teste com quantidades diferentes
+
+<OrderLab type="market" />
+
+Até 100 unidades, tudo sai no melhor preço. Acima disso, a ordem avança para os preços seguintes, e a média piora.
+
+## Quando faz sentido
+
+- **Sair de uma posição que precisa acabar já**, quando ficar é pior do que perder alguns centavos.
+- **Ativos muito líquidos**, com spread pequeno e quantidade grande em cada preço.
+- **Quantidades pequenas** em relação ao que está à venda.
+
+## Quando evitar
+
+- Logo após uma notícia forte ou na abertura, quando as ofertas somem e voltam em outro preço.
+- Em ativos com pouca liquidez.
+- Quando a sua ideia depende de um preço exato de entrada.
+
+<Mistake>
+Entrar a mercado por medo de perder o movimento. A execução é garantida, mas a entrada fica longe do preço planejado, e o stop passa a custar mais.
+</Mistake>
+
+<Exercise>
+No simulador, coloque 700 unidades a mercado. Qual foi o preço médio? Agora confira a conta à mão.
+
+<Fragment slot="answer">
+100 × 10,01 + 200 × 10,02 + 200 × 10,03 + 200 × 10,04 = 7.019. Dividido por 700, dá 10,027. São 0,017 acima do melhor preço.
+</Fragment>
+</Exercise>

@@ -1,0 +1,55 @@
+---
+title: "Liquidity risk: not being able to get out"
+lesson: "11.13"
+question: "What if I cannot get out?"
+description: "In thinly traded assets, the price on the screen does not hold for your whole position. Measure the exit before entering."
+level: essential
+minutes: 4
+tags: ["risk", "liquidity"]
+synonyms: ["liquidity risk", "illiquid asset"]
+prerequisites: ["01.21", "11.12"]
+sourceHash: "e5a6642a4dfb"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Liquidity risk is not finding a buyer when you need to sell.** Getting in is easy: everyone is excited. The exit is what shows the size of the door.
+
+## How long to get out?
+
+The calculation assumes you are at most a tenth of what is traded:
+
+<LessonChart scene="days-to-exit" />
+
+## Signs of low liquidity
+
+- **A wide spread.** If it is more than 0.5% of the price, you start well behind.
+- **An empty book** in the first levels.
+- **Candles with holes**, or with no trades at all.
+- **Volume that only appears now and then.**
+
+## When it vanishes even where it existed
+
+- Panic: the book empties when everyone wants the same side.
+- Circuit breakers and auctions, which halt trading.
+- Price limits in futures: price stops and nothing trades.
+- Outside the main hours.
+
+## Rules
+
+1. Your position should be at most **1% of average daily** volume.
+2. Measure the volume of **your hours**, not the whole day's.
+3. Trade the most active contracts and stocks while you learn.
+4. Count two spreads in the cost of a thin asset.
+
+<Mistake>
+Choosing a penny stock because "it can rise 300%". It can, and you may find no buyer at the top or on the way back.
+</Mistake>
+
+<Exercise>
+A stock trades 40,000 a day in money, and your position is 12,000. Is that a problem?
+
+<Fragment slot="answer">
+It is 30% of one day's volume. By the tenth rule, three sessions to leave. At 1% of volume, the maximum would be 400.
+</Fragment>
+</Exercise>

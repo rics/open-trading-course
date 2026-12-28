@@ -1,0 +1,74 @@
+---
+title: "Moving average crossover with a trend filter"
+lesson: "14.14"
+question: "How do you use a moving average crossover without entering on every crossover?"
+description: "Complete rule for the moving average crossover with a trend filter: context, trigger, stop, exit, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "moving averages", "trend"]
+synonyms: ["moving average crossover", "golden cross", "trend filter"]
+prerequisites: ["07.08", "07.09", "14.05"]
+sourceHash: "b4029631beaf"
+---
+
+import { LessonChart, RuleLab, Mistake, Exercise } from '@lesson';
+
+This setup **uses two short averages to give the signal and a long average to say whether it counts**. It is a rule made entirely of numbers, so any spreadsheet can test it.
+
+To sell, flip it.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-crossover" />
+
+## Context where it applies
+
+1. **Price is above the 30-period average.**
+2. **The 30-period average is rising**: today's value is higher than five candles ago.
+3. **The two short averages were crossed downward** before. The signal is born from a correction.
+
+## Entry trigger
+
+1. The 5-period average closes above the 12-period average.
+2. Buy at the open of the next candle. In the example, 48.6.
+
+## Stop
+
+Below the last low: 45.4. The initial risk is 3.2. This stop protects against a fast fall. Most of the time the exit comes earlier, from the averages.
+
+## Target
+
+There is no target. The trade ends when the 5-period average closes below the 12-period one, and the exit is at the next open. In the example, 55.0: 6.4 of gain, or 2R.
+
+Notice the top, near 58. The rule gave back about 3 points before leaving. That is the price of not trying to guess the end.
+
+## When not to trade
+
+- Price is below the 30-period average, or the average is flat.
+- The averages crossed three times in the last twenty candles.
+- The next open jumps far away, and the stop becomes twice the size.
+
+## What the filter does and does not do
+
+It removes crossovers against the larger trend. In exchange, it delays the first entries of each new trend. In the second chart, it approved a trade that lost. A filter reduces the number of trades, and only a test tells you whether it removed the right ones.
+
+<RuleLab rule="trend" />
+
+## How to test it
+
+1. Test the crossover without the filter and with it over the same period.
+2. Compare the number of trades, the average in R and the worst drawdown.
+3. Do not search for the best combination among hundreds. See whether neighboring numbers give a similar result (lesson 13.07).
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Entering mid-candle, when the averages "are about to cross". Until the close, the 5-period average changes with every trade and can uncross.
+</Mistake>
+
+<Exercise>
+In the second chart, the buy was at 48.6, with the stop at 45.4, and the crossover exit was at 46.2. How much is that in R? Was it better or worse than waiting for the stop?
+
+<Fragment slot="answer">
+The loss is 2.4 on a risk of 3.2: −0.75R instead of −1R. This time the exit from the averages saved a little. Other times, it leaves right before the rise resumes.
+</Fragment>
+</Exercise>

@@ -1,0 +1,10 @@
+{
+  "title": "What the company is worth and what people pay",
+  "alt.main": "A value line rises slowly. Price swings above and below it.",
+  "x": "quarters",
+  "v": "estimated value",
+  "p": "price",
+  "s1": "<strong>Fundamental analysis estimates this line.</strong> It depends on future profits, so each person draws their own.",
+  "s2": "<strong>Technical analysis follows this other one:</strong> the price people accept paying today.",
+  "s3": "<strong>Price spent more than a year away from value, twice.</strong> Someone right about the company and wrong about the timing waited a long time."
+}

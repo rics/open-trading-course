@@ -1,0 +1,12 @@
+{
+  "title": "Um dia em que a bolsa para",
+  "alt.main": "O índice fecha em 99,9, abre em 96,2 e cai até 89,9, 10% abaixo. A negociação para por 30 minutos, reabre em 89,2 e depois se recupera.",
+  "ref": "fechamento de ontem",
+  "l1": "−10%: 30 min",
+  "l2": "−15%: 1 hora",
+  "s1": "<strong>A referência é o fechamento do dia anterior.</strong>",
+  "s2": "<strong>O índice cai 10%, e a negociação é interrompida por 30 minutos.</strong> Nenhuma ação negocia, nem o seu stop.",
+  "s3": "<strong>Na volta, o preço pode sair em outro lugar.</strong> Aqui, reabriu mais baixo, em 89,2.",
+  "s4": "<strong>Se chegasse a −15%, haveria nova parada, de 1 hora.</strong> Neste exemplo, não chegou. A pausa não diz para que lado o preço vai depois.",
+  "source": "Dados fictícios, com as regras da B3."
+}

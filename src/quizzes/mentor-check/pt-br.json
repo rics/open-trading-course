@@ -1,0 +1,35 @@
+{
+  "title": "Seguir na conversa ou sair?",
+  "ask": "Frases reais do tipo que aparece quando você procura um mentor.",
+  "options": [
+    "Seguir na conversa",
+    "Sair"
+  ],
+  "items": [
+    {
+      "q": "\"Antes de cobrar, quero ver o seu diário dos últimos dois meses.\"",
+      "answer": 0,
+      "why": "Quem ensina parte dos seus erros, e não de uma fórmula."
+    },
+    {
+      "q": "\"A turma fecha hoje à meia-noite. Depois, o preço dobra.\"",
+      "answer": 1,
+      "why": "Pressa serve para você não conferir."
+    },
+    {
+      "q": "\"Mostro o histórico completo, com perdas, e ele não garante nada.\"",
+      "answer": 0,
+      "why": "Transparência e limite. Ainda assim, confira o histórico."
+    },
+    {
+      "q": "\"Você só precisa abrir conta nesta corretora, pelo meu link.\"",
+      "answer": 1,
+      "why": "Ele pode ganhar com o que você perde ou gira. Pergunte sempre."
+    },
+    {
+      "q": "\"Me passe o acesso à conta, e eu opero para você.\"",
+      "answer": 1,
+      "why": "Gerir dinheiro de outros exige registro. Nunca entregue a senha."
+    }
+  ]
+}

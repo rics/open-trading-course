@@ -1,0 +1,14 @@
+{
+  "title": "O mesmo par, em duas fontes",
+  "tab.others": "Outras corretoras",
+  "tab.yours": "A sua corretora",
+  "alt.others": "O preço nunca chega ao stop.",
+  "alt.yours": "Um pavio isolado atinge o stop, e o preço segue subindo.",
+  "stop": "stop",
+  "spike": "só aqui",
+  "a1": "<strong>Em três outras fontes, o preço recua e fica acima do stop.</strong>",
+  "a2": "<strong>Depois ele sobe.</strong> A operação estaria com lucro.",
+  "b1": "<strong>Na sua corretora, tudo parece igual.</strong>",
+  "b2": "<strong>Um pavio aparece só nela e executa o seu stop.</strong> Pode ser uma falha de preço, um spread que abriu, ou má-fé.",
+  "b3": "<strong>O preço sobe sem você.</strong> Em um CFD, a corretora define o preço que vale para o seu contrato."
+}

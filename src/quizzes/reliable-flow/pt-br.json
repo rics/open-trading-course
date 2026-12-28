@@ -1,0 +1,36 @@
+{
+  "title": "O fluxo aqui é confiável?",
+  "ask": "Pense em quantos lugares o ativo é negociado.",
+  "options": [
+    "Quase completo",
+    "Parcial",
+    "Só da corretora"
+  ],
+  "items": [
+    {
+      "q": "Mini-índice (WIN) na B3",
+      "answer": 0,
+      "why": "Um só book, com todos os negócios."
+    },
+    {
+      "q": "EUR/USD na sua corretora de forex",
+      "answer": 2,
+      "why": "Não há bolsa central. O fluxo é só o da corretora."
+    },
+    {
+      "q": "Uma ação americana muito negociada",
+      "answer": 1,
+      "why": "Cerca de metade do volume passa fora das bolsas. Os negócios aparecem depois, sem book."
+    },
+    {
+      "q": "Bitcoin em uma corretora de cripto",
+      "answer": 1,
+      "why": "É real, mas é só o daquela corretora. Há dezenas de outras."
+    },
+    {
+      "q": "Futuro de euro em Chicago",
+      "answer": 0,
+      "why": "Contrato de bolsa, com um só book."
+    }
+  ]
+}

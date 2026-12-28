@@ -1,0 +1,17 @@
+{
+  "title": "Três canais",
+  "tab.up": "De alta",
+  "tab.down": "De baixa",
+  "tab.flat": "Lateral",
+  "alt.up": "Topos e fundos ascendentes entre duas linhas paralelas.",
+  "alt.down": "Topos e fundos descendentes entre duas linhas paralelas.",
+  "alt.flat": "O preço oscila entre 50 e 54,5.",
+  "top": "topo do canal",
+  "bottom": "fundo do canal",
+  "u1": "<strong>Uma linha pelos fundos e uma paralela pelos topos.</strong> O preço sobe entre as duas.",
+  "u2": "<strong>Perto do fundo, a compra a favor da alta tem stop curto.</strong> Perto do topo, comprar é pagar caro.",
+  "d1": "<strong>O mesmo desenho, ao contrário.</strong> Agora a linha principal passa pelos topos.",
+  "d2": "<strong>Perto do topo do canal, a venda a favor da queda tem stop curto.</strong>",
+  "f1": "<strong>Linhas horizontais: é o range da aula 04.15.</strong> Nenhum lado avança.",
+  "f2": "<strong>Aqui não há lado a favor.</strong> Vale a regra do range: bordas interessam, o meio não."
+}

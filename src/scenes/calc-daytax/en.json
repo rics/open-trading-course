@@ -1,0 +1,15 @@
+{
+  "title": "The month's tax on day trades",
+  "ask": "Choose the month's net gain, the day trade losses carried over and what the broker already withheld.",
+  "gain": "Net gain of the month",
+  "past": "Losses from earlier months",
+  "held": "Tax already withheld",
+  "gainBar": "Gain of the month",
+  "baseBar": "Taxable base",
+  "dueBar": "DARF to pay",
+  "verdict": "<strong>20% of {base} is {tax}. After what was withheld, the DARF is {due}.</strong>",
+  "none": "<strong>Earlier losses cover the gain. There is no tax.</strong> There are {left} of losses left for the coming months.",
+  "covered": "<strong>The tax is {tax}, and the withholding covers all of it.</strong> There is {over} left to deduct until December.",
+  "small": "<strong>The DARF would be {due}. Amounts below R$10 are not paid on their own.</strong> They add up into the next month.",
+  "note": "Simplified for study. Do not use it to calculate your own tax."
+}

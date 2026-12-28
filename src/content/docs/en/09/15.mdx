@@ -1,0 +1,48 @@
+---
+title: "Cumulative delta (CVD)"
+lesson: "09.15"
+question: "What is cumulative delta for?"
+description: "The line adds up each candle's delta and shows whether the hurry follows the trend or fell behind."
+level: essential
+minutes: 3
+tags: ["order flow", "delta"]
+synonyms: ["CVD", "cumulative volume delta", "cumulative delta"]
+prerequisites: ["09.14"]
+sourceHash: "39ef7cf56b3f"
+---
+
+import { FlowMap, Mistake, Exercise } from '@lesson';
+
+**Cumulative delta, or CVD, adds up delta candle after candle.** It turns the hurry of each moment into a line you can compare with price.
+
+## Both together
+
+<FlowMap kind="cvd" />
+
+## How to read it
+
+- **Same direction:** aggression follows. That is normal.
+- **Price rises, CVD sideways:** it rises with little hurry from buyers.
+- **Price sideways, CVD rising:** a lot of buying without result. Someone may be absorbing.
+
+## The number does not matter
+
+Its value depends on where the count began. Some platforms reset every day, others do not. Compare only **slope, highs and lows**.
+
+## CVD or OBV?
+
+OBV (lesson 07.24) gives the candle's whole volume to one side. CVD separates trade by trade. It is more precise, as long as the aggressor data is good.
+
+In crypto, each exchange has its own CVD, and they may disagree. One price, several flows.
+
+<Mistake>
+Trading against the trend because CVD "does not confirm". Price can go on like that for a long time, moved by passive orders that shift.
+</Mistake>
+
+<Exercise>
+Price fell 1% and CVD barely moved. What may have made price fall?
+
+<Fragment slot="answer">
+Buyers withdrew or lowered their passive orders. A little aggressive selling was enough for price to move.
+</Fragment>
+</Exercise>

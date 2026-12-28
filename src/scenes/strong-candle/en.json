@@ -1,0 +1,16 @@
+{
+  "title": "The same candle at the start and at the end of a move",
+  "tab.start": "Leaving a range",
+  "tab.late": "After a long rise",
+  "alt.start": "Price moves sideways between 30 and 31 and leaves with a large candle to 33.2. The move goes on.",
+  "alt.late": "After a long rise, a large candle reaches 34.9 and price gives it all back.",
+  "range": "range",
+  "force": "strong candle",
+  "rise": "rise under way",
+  "a1": "<strong>Price moves sideways.</strong> Buyers and sellers are balanced.",
+  "a2": "<strong>A body of 2.9 with wicks of 0.15.</strong> Buyers were in charge for the whole period.",
+  "a3": "<strong>This time, the move went on.</strong> The candle marked the end of the balance.",
+  "b1": "<strong>Price has been rising for a while.</strong> Those who bought early have a gain.",
+  "b2": "<strong>An almost identical candle appears.</strong> Entering now means paying a lot, with the stop far away.",
+  "b3": "<strong>Price gave back the whole candle.</strong> The strength was real, but it came late."
+}

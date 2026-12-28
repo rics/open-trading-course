@@ -1,0 +1,63 @@
+---
+/** Three questions about routine that rule out trading styles, each with its reason. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('style-lab', toLocale(Astro.locals.starlightRoute.locale));
+const questions = [
+	{ id: 'time', options: 3 },
+	{ id: 'calm', options: 2 },
+	{ id: 'night', options: 2 },
+];
+const styles = ['scalp', 'day', 'swing', 'position'];
+/** Styles that each answer rules out. */
+const rulesOut = { 'time-0': 'scalp day', 'time-1': 'scalp', 'calm-0': 'scalp day', 'night-0': 'swing position' };
+---
+<style-lab class="figure tool not-content" data-text={JSON.stringify(t)} data-rules={JSON.stringify(rulesOut)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	{questions.map((q) => (
+		<fieldset>
+			<legend>{t[q.id]}</legend>
+			{Array.from({ length: q.options }, (_, i) => (
+				<label><input type="radio" name={`style-${q.id}`} value={`${q.id}-${i}`} checked={i === q.options - 1} />{t[`${q.id}-${i}`]}</label>
+			))}
+		</fieldset>
+	))}
+	<ul class="styles">{styles.map((s) => <li data-style={s}><strong>{t[s]}</strong><span /></li>)}</ul>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</style-lab>
+<script>
+	class StyleLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const rules: Record<string, string> = JSON.parse(this.dataset.rules!);
+			const update = () => {
+				const answers = [...this.querySelectorAll<HTMLInputElement>('input:checked')].map((i) => i.value);
+				let fits = 0;
+				for (const li of this.querySelectorAll<HTMLElement>('[data-style]')) {
+					const reasons = answers.filter((a) => rules[a]?.split(' ').includes(li.dataset.style!)).map((a) => t[`why-${a.split('-')[0]}`]);
+					li.classList.toggle('out', reasons.length > 0);
+					li.querySelector('span')!.textContent = reasons.length ? reasons.join('; ') : t.fits;
+					if (!reasons.length) fits++;
+				}
+				this.querySelector('.verdict')!.innerHTML = fits ? t.some.replace('{n}', fits === 1 ? t['list-1'] : t['list-n'].replace('{n}', fits)) : t.none;
+			};
+			this.addEventListener('change', update);
+			update();
+		}
+	}
+	customElements.define('style-lab', StyleLab);
+</script>
+<style>
+	fieldset { margin: 1rem 0 0; padding: 0; border: 0; }
+	legend { padding: 0 0 0.35rem; font-weight: 600; color: var(--otc-ink); }
+	fieldset label { display: flex; gap: 0.6rem; align-items: baseline; padding: 0.25rem 0; cursor: pointer; }
+	input { accent-color: var(--otc-accent); }
+	.styles { margin: 1.25rem 0 0; padding: 0; list-style: none; }
+	.styles li { display: flex; flex-wrap: wrap; gap: 0 0.75rem; padding: 0.5rem 0; border-top: 1px solid var(--otc-rule); }
+	.styles strong { min-width: 8.5rem; color: var(--otc-ink); }
+	.styles strong::before { content: '✓'; display: inline-block; width: 1.4rem; color: var(--otc-up); }
+	.out strong { color: var(--otc-muted); }
+	.out strong::before { content: '✕'; color: var(--otc-down); }
+</style>

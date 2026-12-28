@@ -1,0 +1,51 @@
+---
+title: "Inside bar: high and low within the previous candle"
+lesson: "02.17"
+question: "What is an inside bar?"
+description: "A candle entirely within the high and low of the previous one. It shows a pause and gives two lines that are easy to mark."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["inside bar", "mother bar", "IB"]
+prerequisites: ["02.07"]
+sourceHash: "c5e5819f03a8"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**An inside bar is a candle whose high and low stay within those of the previous candle.** The previous one is the mother candle. Color and body do not matter: only the extremes count.
+
+## From the pause to the exit
+
+<LessonChart scene="inside-bar" />
+
+## What it shows
+
+The market moved and then went quiet. The range shrank. At some point it grows again, and the mother candle's two lines show on which side.
+
+## How to recognize it without error
+
+- a high lower than or equal to the mother candle's, **and**
+- a low higher than or equal to it.
+
+If either side goes past, even by one tick, it is not an inside bar. Several in a row share the same mother candle.
+
+## Where it is worth more
+
+- After an impulse, **with the trend**.
+- At an important level.
+- On the daily chart, where each candle gathers much more information.
+
+In the middle of a range, inside bars appear all the time and say nothing.
+
+<Mistake>
+Drawing the lines on the inside bar instead of the mother candle. The inside bar is smaller, and price leaves it several times for no reason.
+</Mistake>
+
+<Exercise>
+Candle 1: high 52.0 and low 49.0. Candle 2: high 51.6 and low 48.9. Is it an inside bar?
+
+<Fragment slot="answer">
+No. The second one's low, 48.9, went past the first one's low, 49.0.
+</Fragment>
+</Exercise>

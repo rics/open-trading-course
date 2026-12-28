@@ -1,0 +1,10 @@
+{
+  "title": "Saiu por cima, voltou e desceu",
+  "alt.main": "Em tendência de baixa, o preço sobe à resistência, forma um inside bar, passa da máxima por um pavio e cai.",
+  "zone": "resistência",
+  "trap": "saída falsa",
+  "low": "mínima da mãe",
+  "s1": "<strong>Inside bar em uma resistência, dentro de uma queda.</strong>",
+  "s2": "<strong>O preço passa da máxima e volta no mesmo candle.</strong> Quem comprou a saída está preso.",
+  "s3": "<strong>Ao perder a mínima do candle-mãe, os comprados saem.</strong> As vendas deles ajudam a queda."
+}

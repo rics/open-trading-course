@@ -1,0 +1,47 @@
+---
+title: "Rejeição em nível importante: como ler um pin bar"
+lesson: "06.05"
+question: "Como usar uma pin bar em um nível importante?"
+description: "A pin bar ganha sentido quando rejeita uma região marcada antes. Veja a leitura completa e um caso em que ela falha."
+level: essential
+minutes: 4
+tags: ["price action", "candle"]
+synonyms: ["pin bar", "rejeição", "rejection candle", "pavio longo"]
+prerequisites: ["02.14", "06.04"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Uma pin bar em um nível importante mostra que o preço testou a região e foi recusado.** A forma você já conhece da aula 02.14. Aqui o assunto é o lugar.
+
+## O mesmo candle, dois finais
+
+<LessonChart scene="pin-bar-at-level" />
+
+Nos dois casos a leitura estava correta. O resultado foi diferente, e isso é normal.
+
+## O que torna a rejeição mais clara
+
+- O pavio **entra na região** marcada, ou passa um pouco dela.
+- O candle **fecha fora** da região, de volta para o lado de onde veio.
+- Ele tem **tamanho parecido ou maior** que os vizinhos. Uma pin bar minúscula mostra pouca disputa.
+- A direção **concorda com a tendência** maior.
+
+## Do candle ao plano
+
+1. **Entrada:** um tick além da ponta do lado do corpo.
+2. **Stop:** além do pavio, com folga (aula 06.14).
+3. **Alvo:** antes do próximo nível (aula 06.15).
+4. **Validade:** se o candle seguinte não passar, cancele.
+
+<Mistake>
+Procurar pin bars no gráfico inteiro. Elas aparecem em todo lugar, e a maioria não significa nada. Marque as regiões primeiro e olhe só para o que acontece nelas.
+</Mistake>
+
+<Exercise>
+Uma resistência vai de 81 a 82. Um candle abre em 80,6, sobe até 82,3 e fecha em 80,3, com mínima de 80,1. É uma rejeição válida? Onde ficariam a entrada e o stop?
+
+<Fragment slot="answer">
+Sim: o pavio de 1,7 entrou na região e o fechamento ficou abaixo dela. A venda ficaria um tick abaixo de 80,1, e o stop um pouco acima de 82,3.
+</Fragment>
+</Exercise>

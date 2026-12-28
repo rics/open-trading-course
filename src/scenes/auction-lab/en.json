@@ -1,0 +1,13 @@
+{
+  "title": "The theoretical price of the auction",
+  "ask": "Nobody trades yet. The exchange looks for the price at which most orders meet.",
+  "buys": "Bid",
+  "sells": "Ask",
+  "price": "Price",
+  "traded": "Would trade",
+  "buyMarket": "Buy market orders",
+  "sellMarket": "Sell market orders",
+  "fresh": "Other orders",
+  "note": "Fictional orders, drawn by computer. The last price was 10.00.",
+  "verdict": "<strong>Theoretical price: {p}. Quantity: {q}.</strong> {l} would be left over on one side. Move the market orders and watch price change."
+}

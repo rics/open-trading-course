@@ -1,0 +1,67 @@
+---
+title: "Como usar este módulo e o mapa dos regimes"
+lesson: "19.01"
+question: "Como os impostos sobre trading estão organizados no Brasil?"
+description: "O imposto depende do regime, e não só do ativo. Este mapa mostra os quatro regimes, a aula de cada um e o que o módulo não faz."
+level: specialization
+minutes: 4
+tags: ["tributação", "Brasil"]
+synonyms: ["imposto de renda trader", "regimes de tributação", "mapa de impostos"]
+prerequisites: []
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**O imposto depende menos do ativo e mais do regime: onde você operou e se encerrou no mesmo dia.** O mesmo ganho pode pagar zero, 15% ou 20%.
+
+<LessonChart scene="same-gain" />
+
+## O mapa
+
+| Regime | O que entra | Quando paga | Aula |
+| --- | --- | --- | --- |
+| B3, operação comum | Ações, ETF, BDR, opções e futuros levados para outro dia | Todo mês | 19.04 |
+| B3, day trade | Qualquer ativo da bolsa, aberto e fechado no mesmo dia | Todo mês | 19.05 |
+| Cripto no Brasil | Corretora brasileira | Todo mês, se passar do limite | 19.08 |
+| Exterior | Corretora estrangeira, Forex, cripto em corretora de fora | Uma vez por ano | 19.10 |
+
+Dividendos e JCP têm regras próprias (aula 19.07).
+
+## Como usar o módulo
+
+1. Descubra o seu regime na aula 19.02.
+2. Leia a aula desse regime.
+3. Veja como pagar e declarar, na 19.03, e o que guardar, na 19.12.
+4. Leve as dúvidas anotadas para um contador.
+
+## O que este módulo não faz
+
+- Não calcula o seu imposto. As calculadoras são simplificadas de propósito.
+- Não cobre todas as exceções.
+- Não ensina a pagar menos por caminhos duvidosos.
+
+Cada aula mostra a **data da última revisão**, no topo, e as fontes, no fim. Regras de imposto mudam. Se a data for antiga, confira a fonte antes de usar.
+
+## Mora fora do Brasil?
+
+Estas regras valem para quem é **residente fiscal no Brasil**. Em outro país, a conta é outra, mesmo que o ativo seja da B3.
+
+<Mistake>
+Deixar para pensar em imposto quando chegar o lucro. O registro começa na primeira operação, e o prejuízo de hoje só abate o ganho de amanhã se estiver declarado.
+</Mistake>
+
+<Exercise>
+Escreva, em uma linha para cada, tudo o que você operou neste ano: o ativo, a corretora, e se fechou no mesmo dia. Quantos regimes do mapa aparecem?
+
+<Fragment slot="answer">
+Quem opera mini-índice e tem um pouco de cripto em corretora brasileira já está em dois ou três. Cada um tem a sua conta, e um não abate o outro.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Perguntas e Respostas IRPF 2026, perguntas 653, 680, 706 e 707](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Lei 11.033/2004, artigos 2º e 3º](https://www2.camara.leg.br/legin/fed/lei/2004/lei-11033-21-dezembro-2004-535177-normaatualizada-pl.pdf) (Câmara dos Deputados).
+</Sources>

@@ -1,0 +1,58 @@
+---
+title: "Robots in Profit: overview and risks"
+lesson: "18.33"
+question: "Is it worth using a robot for the minis?"
+description: "It follows rules without emotion, and it also follows bad rules without emotion. Understand what can be automated and the risks."
+level: essential
+minutes: 5
+tags: ["futures", "robots", "Brazil"]
+synonyms: ["trading robot", "automation", "NTSL"]
+prerequisites: ["13.19", "18.22"]
+reviewed: 2026-12-28
+sourceHash: "1ed298e90245"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**It is, to execute a rule you have already tested and understand. To profit from someone else's rule, almost never.** The robot does not think: it repeats.
+
+<LessonChart scene="robot-after-launch" />
+
+## How it works
+
+In Profit, the most used platform in Brazil, rules are written in a language called **NTSL**, in an automation module that is usually paid separately. On other platforms, the language changes. The computer, or a rented server, must stay on during the session.
+
+## What to automate first
+
+Not every robot needs to decide entries. The most useful ones to start with:
+
+1. Sending the stop and target together with your entry.
+2. Closing everything at a set time.
+3. Blocking new orders after the daily limit.
+4. Warning you when price reaches a level.
+
+## The risks
+
+| Risk | Protection |
+| --- | --- |
+| A rule fitted to the past | Out-of-sample test (lesson 13.11) |
+| Optimistic test prices | Include 2 or 3 ticks of slippage |
+| Power or internet failure | A stop at the exchange, not in the robot |
+| A bug that sends orders without stopping | A contract limit at the broker |
+| The wrong contract at rollover | Check every month |
+
+## Robots for sale
+
+Most show only the test, or one good month. Ask for six months of **broker statements**, with costs. Whoever sells guaranteed returns is breaking the law in Brazil and in many other countries (lesson 13.20). And if it earned what it promises, why sell it for the price of a dinner?
+
+<Mistake>
+Switching on a robot and going to work. It needs someone to notice when it is doing something silly.
+</Mistake>
+
+<Exercise>
+A robot makes 60 points per trade in the test, without slippage. In practice, there are 3 ticks of slippage per round trip and R$0.50 of fees. What is left?
+
+<Fragment slot="answer">
+15 points of slippage and 2.5 of fees: 42.5 points are left, or 71%. If the test average were 15 points, it would become a loss.
+</Fragment>
+</Exercise>

@@ -1,0 +1,10 @@
+{
+  "title": "The same day, with and without a limit",
+  "alt.main": "With a limit, the day ends at −3R. Without one, the person doubles the size and ends at −9R.",
+  "with": "stopped at −3R",
+  "without": "carried on",
+  "lim": "daily limit: −3R",
+  "x": "trades of the day",
+  "s1": "<strong>Six trades, five losses.</strong> The day reaches −3R, and the rule says stop.",
+  "s2": "<strong>Without the rule, the person doubles the size to win it back.</strong> Four trades later, it is −9R. A bad day became a bad month."
+}

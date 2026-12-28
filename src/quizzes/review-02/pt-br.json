@@ -1,0 +1,126 @@
+{
+  "title": "Doze perguntas sobre o Módulo 2",
+  "ask": "Se errar mais de duas, releia as aulas indicadas antes de seguir.",
+  "items": [
+    {
+      "q": "Quantos candles de 15 minutos formam um candle de 1 hora?",
+      "options": [
+        "2",
+        "4",
+        "15"
+      ],
+      "answer": 1,
+      "why": "60 ÷ 15 = 4. (Aula 02.03)"
+    },
+    {
+      "q": "O que o candle de 1 hora não mostra?",
+      "options": [
+        "A máxima da hora",
+        "O fechamento da hora",
+        "A ordem em que a máxima e a mínima aconteceram"
+      ],
+      "answer": 2,
+      "why": "Para saber o caminho, olhe um timeframe menor. (Aula 02.05)"
+    },
+    {
+      "q": "Quatro candles de alta com corpos cada vez menores. O que dá para afirmar?",
+      "options": [
+        "O preço vai cair",
+        "A alta está perdendo ritmo",
+        "A alta terminou"
+      ],
+      "answer": 1,
+      "why": "Perder ritmo não é virar. (Aula 02.06)"
+    },
+    {
+      "q": "Abertura 20,0, máxima 20,2, mínima 18,0 e fechamento 20,1. Que forma é essa?",
+      "options": [
+        "Pin bar, com rejeição de baixo",
+        "Candle de força",
+        "Indecisão"
+      ],
+      "answer": 0,
+      "why": "O pavio inferior tem 2,0 de uma amplitude de 2,2. (Aula 02.14)"
+    },
+    {
+      "q": "O ativo fechou ontem em 80 e hoje fez um candle de alta. O que é certo?",
+      "options": [
+        "Ele subiu em relação a ontem",
+        "Ele fechou acima da abertura de hoje",
+        "Os compradores venceram a semana"
+      ],
+      "answer": 1,
+      "why": "A cor compara só com a própria abertura. (Aula 02.08)"
+    },
+    {
+      "q": "Candle 1 vai de 50,0 a 49,0. Qual candle 2 faz um engolfo de alta?",
+      "options": [
+        "De 49,2 a 50,5",
+        "De 48,9 a 50,3",
+        "De 48,9 a 49,8"
+      ],
+      "answer": 1,
+      "why": "O corpo precisa cobrir de 49,0 a 50,0 por inteiro. (Aula 02.19)"
+    },
+    {
+      "q": "Uma pin bar perfeita aparece no meio de um range largo. O que fazer?",
+      "options": [
+        "Entrar, porque a forma é perfeita",
+        "Nada, porque falta um lugar que importe",
+        "Entrar com posição menor"
+      ],
+      "answer": 1,
+      "why": "Sem região e sem direção, a forma não informa. (Aula 02.29)"
+    },
+    {
+      "q": "Quando faz sentido manter um indicador na tela?",
+      "options": [
+        "Quando ele muda uma decisão sua de modo definido",
+        "Quando ele teria avisado da última perda",
+        "Quando muita gente usa"
+      ],
+      "answer": 0,
+      "why": "Se não muda uma decisão, é enfeite. (Aula 03.17)"
+    },
+    {
+      "q": "Martelo e enforcado diferem em quê?",
+      "options": [
+        "Na cor do corpo",
+        "No movimento que veio antes",
+        "No tamanho do pavio"
+      ],
+      "answer": 1,
+      "why": "A forma é a mesma. O contexto dá o nome. (Aula 02.15)"
+    },
+    {
+      "q": "Máxima menor e mínima maior do que as do candle anterior. O que é?",
+      "options": [
+        "Outside bar",
+        "Inside bar",
+        "Engolfo"
+      ],
+      "answer": 1,
+      "why": "O candle inteiro cabe dentro do anterior. (Aula 02.17)"
+    },
+    {
+      "q": "Um candle enorme aparece saindo de uma base parada. O que combina mais?",
+      "options": [
+        "Ignição",
+        "Exaustão",
+        "Doji"
+      ],
+      "answer": 0,
+      "why": "No fim de um movimento longo, a mesma forma poderia ser exaustão. (Aulas 02.25 e 02.26)"
+    },
+    {
+      "q": "Corpos de alta encolhendo e pavios de cima crescendo. O que isso sugere?",
+      "options": [
+        "Que a queda começou",
+        "Que a alta está cansando",
+        "Que a alta vai acelerar"
+      ],
+      "answer": 1,
+      "why": "Cansar não é virar. Falta a estrutura mudar. (Aula 02.27)"
+    }
+  ]
+}

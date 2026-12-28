@@ -1,0 +1,52 @@
+---
+title: "Gap risk and news risk"
+lesson: "11.12"
+question: "Does the stop protect you from a gap?"
+description: "No. It becomes an order at the first available price, which may be far away. What protects you is size and the calendar."
+level: essential
+minutes: 4
+tags: ["risk", "gap", "news"]
+synonyms: ["gap risk", "news risk", "overnight risk"]
+prerequisites: ["01.16", "11.11"]
+sourceHash: "5b04adf236a2"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A stop is a request to leave, not a price guarantee.** If the market jumps from 53 to 47, you leave at 47.
+
+## An example
+
+<LessonChart scene="gap-over-stop" />
+
+## When jumps happen
+
+- **Between two sessions:** nights, weekends, holidays.
+- **Company earnings**, usually outside trading hours.
+- **Interest rate decisions and inflation data**, in seconds, with the market open.
+- **Surprises:** politics, war, a defect in an airplane. They are on no calendar.
+
+## How to protect yourself
+
+1. **The calendar** in your morning routine. Know what comes out today and tomorrow.
+2. **Less exposure** before scheduled events, or none.
+3. **Size planned for the jump.** If this stock has opened 12% lower before, calculate with 12%.
+4. **Protective options**, which cost money and have a guaranteed price (Module 16).
+
+Some brokers sell a **guaranteed stop**. It exists mostly in CFDs, and has a cost and rules of its own.
+
+## What about trading the news?
+
+In the first seconds, the spread widens and orders fill far away. Price often goes both ways. Waiting for the first large candle to close costs part of the move and avoids the worst of it.
+
+<Mistake>
+Looking at the calendar after the loss. Earnings dates are public weeks in advance.
+</Mistake>
+
+<Exercise>
+Take a stock you follow and look at its last eight earnings reports. What was the largest jump at the next open? With that jump, how much would your normal position lose?
+
+<Fragment slot="answer">
+If it is more than 3R, you have two honest choices: reduce, or do not hold through earnings.
+</Fragment>
+</Exercise>

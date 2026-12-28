@@ -1,0 +1,44 @@
+---
+title: "Timeframe: o que é"
+lesson: "02.03"
+question: "O que muda quando troco o tempo do gráfico?"
+description: "Timeframe é o tempo que cada candle representa. Trocar de timeframe muda o detalhe, não o preço."
+level: essential
+minutes: 3
+tags: ["gráfico", "timeframe"]
+synonyms: ["tempo gráfico", "periodicidade", "timeframe", "M5", "H1", "diário"]
+prerequisites: ["02.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Timeframe é quanto tempo cada candle representa.** No gráfico de 5 minutos, um candle novo começa a cada 5 minutos. No diário, um por dia.
+
+## O mesmo preço, três zooms
+
+<LessonChart scene="timeframes" />
+
+Três candles de 5 minutos viram um de 15. Doze viram um de 1 hora. Nenhum preço mudou, só o jeito de agrupar.
+
+## O que muda para você
+
+| Timeframe menor | Timeframe maior |
+| --- | --- |
+| Mais sinais, e mais sinais ruins | Menos sinais, em geral mais limpos |
+| Stops mais curtos | Stops mais longos |
+| Custos pesam mais em cada operação | Custos pesam menos |
+| Exige estar na tela | Permite olhar poucas vezes ao dia |
+
+Não existe o melhor timeframe. Existe o que combina com o tempo que você tem e com o custo do ativo.
+
+<Mistake>
+Trocar de timeframe com a operação aberta até achar um que justifique ficar. Escolha antes: um para ver o contexto e outro para entrar.
+</Mistake>
+
+<Exercise>
+Quantos candles de 5 minutos formam um candle de 4 horas? E se você só pode olhar o mercado duas vezes por dia, qual é o problema de operar no gráfico de 5 minutos?
+
+<Fragment slot="answer">
+4 horas são 240 minutos, ou 48 candles. Olhando duas vezes por dia, você perderia quase todas as entradas e saídas. Um timeframe de 4 horas ou diário combina mais com essa rotina.
+</Fragment>
+</Exercise>

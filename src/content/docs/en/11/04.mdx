@@ -1,0 +1,51 @@
+---
+title: "Daily profit goal: does it help or hurt"
+lesson: "11.04"
+question: "Does a daily profit goal help?"
+description: "Little, and it can hurt. The market does not offer the same thing every day. The loss limit is another story: that one protects."
+level: essential
+minutes: 4
+tags: ["risk", "goal"]
+synonyms: ["daily profit target", "daily goal"]
+prerequisites: ["05.10", "11.01"]
+sourceHash: "54afef3e5bb7"
+---
+
+import { SizingLab, Mistake, Exercise } from '@lesson';
+
+**A daily profit goal does not change the rule's edge. It only decides how many trades you make.** If the rule is good, stopping early removes good trades. If it is bad, it removes bad ones.
+
+## The same luck, with and without a goal
+
+<SizingLab scheme="goal" win={45} pay={1.5} />
+
+Now lower the win rate to 35%. The goal starts to "help", only because you trade a losing rule less.
+
+## Where the goal hurts
+
+- **On a good day:** you stop when the market is on your side.
+- **On a weak day:** you are $80 short of the goal, and a trade that was not there appears.
+- **Near the goal:** you take profits early to "secure the day".
+
+## Where it helps
+
+Some people give everything back after a good day. For them, stopping is a rule of **behavior**, and it works. Find out whether that is you: in the journal, compare the results of the trades made before and after reaching the day's gain.
+
+## What to put in its place
+
+1. **A daily loss limit**, always (lesson 05.10).
+2. **A limit on trades** per day.
+3. **Process goals:** "follow the plan on all of them", "write everything down".
+4. If the day's profit is large, protect a part: stop if you give back half.
+
+<Mistake>
+Dividing the month's goal by 20 and demanding it from the market every day. Gains come concentrated in a few days.
+</Mistake>
+
+<Exercise>
+A +0.125R rule makes 5 trades a day. With the goal, that falls to 4. How much do you give up in 20 days, on average?
+
+<Fragment slot="answer">
+20 trades × 0.125R = 2.5R a month, on average.
+</Fragment>
+</Exercise>

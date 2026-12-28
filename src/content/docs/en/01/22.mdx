@@ -1,0 +1,63 @@
+---
+title: "Circuit breaker: when the market halts"
+lesson: "01.22"
+question: "Why does the exchange sometimes stop in the middle of the day?"
+description: "A circuit breaker halts trading in sharp falls. See the triggers in the US and Brazil and what happens to your stop."
+level: essential
+minutes: 4
+tags: ["market", "risk"]
+synonyms: ["circuit breaker", "trading halt", "market-wide halt"]
+prerequisites: ["01.16"]
+reviewed: 2026-12-28
+sourceHash: "9011b529fa43"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**A circuit breaker is a mandatory pause when the index falls a lot in one day.** It gives people time to think and orders time to reorganize. It does not prevent the fall.
+
+## How it works in practice
+
+<LessonChart scene="circuit-breaker" />
+
+## The rules
+
+| | United States (S&P 500) | Brazil (Ibovespa) |
+| --- | --- | --- |
+| Level 1 | −7%: 15 minutes | −10%: 30 minutes |
+| Level 2 | −13%: 15 minutes | −15%: 1 hour |
+| Level 3 | −20%: closed for the day | −20%: B3 sets the duration |
+
+Falls are measured from the previous close. In the US, the first two levels no longer halt the market after 3:25 pm New York time. In Brazil, it is not triggered in the last half hour of the session.
+
+It is rare, but it happens. According to B3, the Brazilian mechanism has existed since 1997 and has been used more than twenty times. The most recent we found was on **October 26, 2026**.
+
+## Pauses in a single asset
+
+These are far more common. When a stock moves too much in a short time, the exchange pauses it, and the rest of the market carries on.
+
+## What this changes for you
+
+- During the halt, **you cannot get out**. The stop order just waits.
+- When it returns there is an auction, and the price may be much worse than your stop.
+- High leverage on a day like this can leave a **negative balance** (lesson 01.18).
+
+<Mistake>
+Buying during the halt "because it fell too much and will come back". The pause is not a bottom. On some days the market recovers, and on others it triggers the next level.
+</Mistake>
+
+<Exercise>
+The S&P 500 closed yesterday at 7,000 points. At what values do the first and second levels halt trading?
+
+<Fragment slot="answer">
+The first at 6,510 (−7%). The second at 6,090 (−13%). Both use yesterday's close as the base, not the reopening price.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on December 28, 2026:
+
+- [Stock market circuit breakers](https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-market-circuit-breakers) (Investor.gov, SEC).
+- [Circuit breaker: rules](https://www.b3.com.br/pt_br/noticias/circuit-breaker-8AA8D0CC70EC15A20170EE77591A4B81.htm) (B3, in Portuguese).
+- [B3 triggers the circuit breaker, October 2026](https://borainvestir.b3.com.br/noticias/mercado/b3-aciona-circuit-breaker/) (B3, in Portuguese).
+</Sources>

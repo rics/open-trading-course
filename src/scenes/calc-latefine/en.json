@@ -1,0 +1,11 @@
+{
+  "title": "The fine on a late DARF",
+  "ask": "Choose the tax and the days late.",
+  "tax": "Tax",
+  "days": "Days late",
+  "taxBar": "Tax",
+  "fineBar": "Late payment fine",
+  "verdict": "<strong>A fine of {pct}: {fine}. Total of {total}, plus Selic interest.</strong>",
+  "cap": "<strong>The fine reached its cap of {pct}: {fine}. Total of {total}.</strong> Selic interest keeps running.",
+  "note": "0.33% a day, up to 20%, without interest. Sicalc, the tax authority's tool, does the full calculation."
+}

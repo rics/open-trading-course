@@ -1,0 +1,66 @@
+---
+title: "B3, operação comum: alíquota, isenção em ações e o que ela não cobre"
+lesson: "19.04"
+question: Quando o ganho com a venda de ações é isento e quando paga 15%?
+description: "Visão geral da tributação de operações comuns na B3: alíquota de 15%, isenção para vendas de ações até R$ 20 mil no mês e o que fica de fora."
+level: specialization
+minutes: 4
+tags: [tributação, B3, ações, Brasil]
+synonyms: [swing trade, isenção de 20 mil, imposto sobre ações, DARF 6015, capital gains tax Brazil]
+prerequisites: ["19.02", "19.03"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, TaxTool, Mistake, Exercise, Sources } from '@lesson';
+
+**Operação comum** é a que não é day trade: você compra em um dia e vende em outro. Para pessoa física, o ganho líquido em bolsa paga **15%**. Existe uma isenção para ações, e ela depende do **total vendido no mês**.
+
+## A isenção em uma imagem
+
+<LessonChart scene="tax-limit" />
+
+A regra vale para a soma das vendas de ações no mercado à vista dentro do mês, em todas as corretoras. Se a soma for **igual ou inferior a R$ 20 mil**, o ganho é isento. Se passar, o imposto incide sobre todo o ganho do mês, e não só sobre a parte que excedeu.
+
+## O que a isenção não cobre
+
+| Operação | Tem a isenção de R$ 20 mil? |
+| --- | --- |
+| Ações no mercado à vista, operação comum | Sim |
+| Day trade | Não. A alíquota é 20% (aula 19.05) |
+| ETF de ações | Não |
+| BDR | Não |
+| Opções, termo e futuros | Não. A lei fala em ações no mercado à vista |
+
+## O que acontece quando há imposto
+
+1. O ganho líquido é apurado mês a mês.
+2. A corretora retém 0,005% sobre o valor da venda. É uma antecipação, que pode ser descontada do imposto devido.
+3. O restante é pago por DARF, código 6015, até o **último dia útil do mês seguinte**.
+
+Custos, preço médio e prejuízos anteriores mudam essa conta. Eles são o tema da aula 19.06.
+
+<Mistake>
+Olhar para o lucro em vez do total vendido. Quem vende R$ 26 mil em ações e ganha R$ 500 passou do limite. Quem vende R$ 18 mil e ganha R$ 3 mil, não.
+</Mistake>
+
+<Exercise>
+Descubra em que ponto a regra muda e depois troque o ativo para ETF.
+
+<TaxTool />
+
+Uma pessoa vendeu R$ 12 mil em ações no dia 5 e R$ 9 mil em outras ações no dia 20 do mesmo mês, tudo operação comum. Ela está dentro do limite?
+
+<Fragment slot="answer">
+Não. As vendas do mês somam R$ 21 mil, acima dos R$ 20 mil. Não importa que cada venda, sozinha, tenha ficado abaixo.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Lei 11.033/2004, artigos 2º e 3º](https://www2.camara.leg.br/legin/fed/lei/2004/lei-11033-21-dezembro-2004-535177-normaatualizada-pl.pdf) (Câmara dos Deputados): alíquotas, retenção e isenção.
+- [Isenções](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/isencoes) (Receita Federal): limite mensal e exclusão de day trade e fundos de índice.
+- [Cálculo e pagamento do imposto](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/calculo-e-pagamento-do-imposto) (Receita Federal): exemplo com 15%, DARF 6015 e prazo.
+- [Retenções](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/retencoes) (Receita Federal): 0,005% sobre o valor da venda.
+- [Como declarar BDRs em 2026](https://borainvestir.b3.com.br/noticias/imposto-de-renda/renda-variavel-imposto-de-renda/como-declarar-bdrs-no-imposto-de-renda-2026-veja-guia-completo-para-nao-cometer-erros/) (B3): BDR sem isenção.
+</Sources>

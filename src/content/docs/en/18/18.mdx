@@ -1,0 +1,62 @@
+---
+title: "Interest rate futures (DI) and their effect on the index and the dollar"
+lesson: "18.18"
+question: "Why does the mini index fall when DI rises?"
+description: "Because higher rates make fixed income more attractive and make company debt more expensive. Understand DI without having to trade it."
+level: essential
+minutes: 5
+tags: ["futures", "interest rates", "Brazil"]
+synonyms: ["DI futures", "interest rate futures", "yield curve"]
+prerequisites: ["18.02", "18.03"]
+reviewed: 2026-12-28
+sourceHash: "3e74c44e853c"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Because DI shows the interest rates the market expects, and high rates take value away from stocks.** If fixed income promises 14% a year, why take risk for less?
+
+<LessonChart scene="di-day" />
+
+## What DI is
+
+It is a futures contract on the Brazilian interest rate until a date. The screen shows the **rate**, as a percentage per year. DI1F29 is the contract for January 2029. On 23 December 2026, it was at **13.38%**, with the central bank rate at 13.75%. The market expected slightly lower rates ahead.
+
+- **Short maturities** follow the decisions of the Central Bank.
+- **Long maturities** follow fear about inflation and public accounts.
+
+## The effect on the two minis
+
+| What happened | DI | WIN | WDO |
+| --- | --- | --- | --- |
+| Fear about government accounts | Rises | Falls | Rises |
+| A firmer Central Bank | Short rises, long may fall | Uncertain | May fall |
+| Inflation lower than expected | Falls | Rises | Tends to fall |
+| Rates rise in the United States | Rises | Falls | Rises |
+
+The table shows tendencies, not rules. The reason matters more than the direction.
+
+## How to use it
+
+Keep the two- or three-year DI in a corner of the screen. If it moves along with your market, the move has the same cause. If WIN rises and so does DI, be suspicious: one of them is wrong, or the reason is something else.
+
+Do not trade DI now. The contract is large, its points are worth money in a different way and the participants are almost all banks and funds.
+
+<Mistake>
+Reading "DI rose" as "sell WIN" without looking at why. On some days both rise together, because the economy is stronger.
+</Mistake>
+
+<Exercise>
+Inflation comes out well below expectations. What do you expect from short DI, WIN and WDO in the first minutes? What can you not know?
+
+<Fragment slot="answer">
+DI falls, WIN rises and WDO tends to fall. You cannot know whether the move continues after the first reaction.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [One-day interbank deposit futures](https://b3.com.br/pt_br/produtos-e-servicos/negociacao/juros/futuro-de-taxa-media-de-depositos-interfinanceiros-de-um-dia.htm) (B3, in Portuguese).
+- [Close of 23 December 2026](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/) (InfoMoney, in Portuguese).
+</Sources>

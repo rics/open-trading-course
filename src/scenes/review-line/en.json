@@ -1,0 +1,12 @@
+{
+  "x": "Tens of trades",
+  "title": "Has the result left the expected range?",
+  "alt.main": "A rising test line and a real result that falls below the expected limit.",
+  "test": "test",
+  "real": "real result",
+  "floor": "worst case in testing",
+  "s1": "<strong>The test on history rises little by little.</strong> Each step is ten trades, in R.",
+  "s2": "<strong>The real result keeps up and then falls.</strong> On its own, that still says nothing.",
+  "s3": "<strong>This is the worst case the test showed.</strong> Down to here, falling is part of it.",
+  "s4": "<strong>The result crossed the worst case.</strong> It is time to stop and review, as agreed beforehand."
+}

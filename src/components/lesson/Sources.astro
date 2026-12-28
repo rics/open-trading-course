@@ -1,0 +1,6 @@
+---
+import { toLocale } from '../../i18n/ui';
+const title = { 'pt-br': 'Fontes', en: 'Sources' }[toLocale(Astro.locals.starlightRoute.locale)];
+---
+<section class="sources"><h2>{title}</h2><slot /></section>
+<style>.sources { font-size: 0.925rem; } .sources h2 { font-size: 1.1rem !important; }</style>

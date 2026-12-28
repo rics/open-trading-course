@@ -1,0 +1,43 @@
+---
+title: "How many indicators are too many"
+lesson: "07.04"
+question: "How many indicators should I use?"
+description: "One from each family is enough. More than that repeats information and makes decisions harder."
+level: essential
+minutes: 4
+tags: ["indicators", "method"]
+synonyms: ["indicator overload", "redundancy", "cluttered chart", "excesso de indicadores"]
+prerequisites: ["07.02", "06.16"]
+sourceHash: "d2e2b0d691e8"
+---
+
+import { LessonChart, Exercise, Quiz, Mistake } from '@lesson';
+
+**Use at most one indicator for each question. For most people, that means one or two.** The problem is not the crowded screen. It is believing you have three pieces of evidence when you have one.
+
+## Three names, one piece of information
+
+<LessonChart scene="three-copies" />
+
+## The families
+
+| Family | Question | Examples |
+| --- | --- | --- |
+| Trend | Where is the average heading? | Moving averages, ADX |
+| Pace | Is the move speeding up or tiring? | RSI, stochastic, MACD |
+| Volatility | How much does it swing? | ATR, bands |
+| Participation | Was there a lot of trading? | Volume |
+
+Choose one per family, and only from the families your rule uses.
+
+## The removal test
+
+Hide one indicator for a week. If no decision changed, it was decoration. Do this with one at a time.
+
+<Exercise>
+<Quiz set="indicator-family" />
+</Exercise>
+
+<Mistake>
+Adding an indicator after each loss, to avoid that case. In the end, the rule explains the entire past and hardly ever gives an entry. Statistics books call this overfitting.
+</Mistake>

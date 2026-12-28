@@ -1,0 +1,20 @@
+{
+  "title": "Marque o que aconteceu nas últimas quatro semanas",
+  "ask": "Só você vê. Nada é guardado nem enviado.",
+  "items": [
+    "Pensei em operações quase o tempo todo, mesmo sem querer",
+    "Precisei de valores cada vez maiores para sentir a mesma coisa",
+    "Tentei parar ou diminuir e não consegui",
+    "Fiquei irritado ou inquieto quando não pude operar",
+    "Operei para fugir de um problema ou de uma tristeza",
+    "Voltei logo depois de uma perda para recuperar o dinheiro",
+    "Menti ou escondi quanto operei ou perdi",
+    "Usei dinheiro emprestado, de contas ou de outra pessoa",
+    "Deixei de lado trabalho, estudo, sono ou gente de quem gosto"
+  ],
+  "none": "Se nada disso aconteceu, ótimo. Volte a esta lista de tempos em tempos, sobretudo depois de uma fase ruim.",
+  "few": "<strong>Vale uma pausa.</strong> Fique uma semana sem operar e converse com alguém de confiança. Se a pausa for difícil de cumprir, isso já diz algo importante.",
+  "many": "<strong>Vale procurar ajuda agora, e pare de operar enquanto isso.</strong> Não é fraqueza nem falta de disciplina, e existe apoio gratuito.",
+  "link": "Veja onde procurar ajuda",
+  "note": "Esta lista não faz diagnóstico. Ela se inspira nos sinais usados para problemas com jogo."
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Sideways, only the edges",
+  "alt.main": "Price goes back and forth between 50 and 55.4.",
+  "top": "look for a sell",
+  "bottom": "look for a buy",
+  "mid": "middle: do not trade",
+  "s1": "<strong>Two edges touched more than once.</strong> Now there is a range.",
+  "s2": "<strong>At the edges, the stop is short and the target is the other side.</strong>",
+  "s3": "<strong>In the middle, gain and risk are equal, and price goes either way.</strong>"
+}

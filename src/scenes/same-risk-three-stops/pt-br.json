@@ -1,0 +1,13 @@
+{
+  "title": "Três distâncias, o mesmo risco de 100",
+  "alt.main": "Com stop de 2 pontos, 50 unidades. Com 4 pontos, 25 unidades. Com 10 pontos, 10 unidades. O risco é sempre 100.",
+  "l1": "stop de 2 pontos",
+  "l2": "stop de 4 pontos",
+  "l3": "stop de 10 pontos",
+  "n1": "50 × 2 = 100",
+  "n2": "25 × 4 = 100",
+  "n3": "10 × 10 = 100",
+  "s1": "<strong>Stop a 2 pontos: cabem 50 unidades.</strong> Cada ponto vale 1 por unidade.",
+  "s2": "<strong>O dobro da distância pede metade da posição.</strong> 25 unidades, e o risco continua em 100.",
+  "s3": "<strong>Stop a 10 pontos: 10 unidades.</strong> A distância mudou cinco vezes, e a perda possível, nenhuma."
+}

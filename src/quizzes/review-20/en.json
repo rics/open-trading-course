@@ -1,0 +1,106 @@
+{
+  "title": "Ten questions on Module 20",
+  "ask": "Each answer points to the lesson to review.",
+  "items": [
+    {
+      "q": "Which of these is a good reason to choose a market?",
+      "options": [
+        "You earn more with less there",
+        "The smallest position fits my risk",
+        "A friend trades it"
+      ],
+      "answer": 1,
+      "why": "Hours and minimum size come before everything else. (Lesson 20.01)"
+    },
+    {
+      "q": "An account of 5,000, a risk of 0.5%. The smallest position risks 35. Does it fit?",
+      "options": [
+        "Yes",
+        "No",
+        "Only with a closer stop"
+      ],
+      "answer": 1,
+      "why": "The limit is 25. Tightening the stop does not solve it. (Lesson 20.01)"
+    },
+    {
+      "q": "What is the best first setup?",
+      "options": [
+        "The one that made the most in someone's test",
+        "A simple one, showing up 10 to 30 times a month",
+        "Five setups, to diversify"
+      ],
+      "answer": 1,
+      "why": "You need practice and measurement. (Lesson 20.03)"
+    },
+    {
+      "q": "What allows you to go up a step with real money?",
+      "options": [
+        "Profit over the last 30 trades",
+        "Following the rule in 90% of 30 trades",
+        "A perfect week"
+      ],
+      "answer": 1,
+      "why": "Profit over 30 trades depends heavily on luck. (Lesson 20.07)"
+    },
+    {
+      "q": "One item is missing from the final checklist. What do you do?",
+      "options": [
+        "Start small",
+        "Wait and solve it",
+        "Tick it and fix it later"
+      ],
+      "answer": 1,
+      "why": "The market will be open next week. (Lesson 20.13)"
+    },
+    {
+      "q": "You can make 2 trades a week. How long until 100?",
+      "options": [
+        "About two months",
+        "About a year",
+        "Ten years"
+      ],
+      "answer": 1,
+      "why": "That is why the historical test matters more for slow styles. (Lesson 20.02)"
+    },
+    {
+      "q": "How do you know your plan is clear?",
+      "options": [
+        "It has many pages",
+        "Another person marks the same entries",
+        "It has made money"
+      ],
+      "answer": 1,
+      "why": "At least eight out of ten. (Lesson 20.04)"
+    },
+    {
+      "q": "Can a good rule have seven losses in a row within 100 trades?",
+      "options": [
+        "No, that proves it broke",
+        "Yes, it is normal",
+        "Only in crypto"
+      ],
+      "answer": 1,
+      "why": "Half of the simulations reached seven or more. (Lesson 20.08)"
+    },
+    {
+      "q": "In 90 days you made a profit, with 58% of trades within the rule. What do you adjust?",
+      "options": [
+        "The target",
+        "The execution",
+        "Nothing, it made money"
+      ],
+      "answer": 1,
+      "why": "Part of the profit came from outside the plan. (Lesson 20.09)"
+    },
+    {
+      "q": "When can mentoring be worth its price?",
+      "options": [
+        "In the first month",
+        "With a journal and a specific problem",
+        "When the discount is ending"
+      ],
+      "answer": 1,
+      "why": "Before that, it repeats the basics. (Lesson 20.10)"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+---
+title: "VWAP ancorada (anchored VWAP)"
+lesson: "07.13"
+question: "Para que ancorar a VWAP?"
+description: "Você escolhe de onde a conta começa: um fundo, um gap, um resultado. E vê se quem entrou ali está ganhando."
+level: essential
+minutes: 4
+tags: ["indicadores", "volume"]
+synonyms: ["anchored VWAP", "AVWAP"]
+prerequisites: ["07.12"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**A VWAP ancorada começa no candle que você escolher, em vez de zerar todo dia.** Mostra o preço médio de quem negociou desde aquele evento.
+
+## Escolha a âncora
+
+<IndicatorLab kind="anchored" />
+
+## Onde ancorar
+
+Em um momento que **muita gente reconhece**:
+
+- um topo ou fundo importante;
+- um gap ou a divulgação de um resultado;
+- o começo do mês ou do ano;
+- um candle de volume muito alto.
+
+O uso ficou popular com o trader americano Brian Shannon.
+
+## Como ler
+
+- **Preço acima:** quem entrou desde o evento está no lucro e tende a defender a posição.
+- **Preço abaixo:** está no prejuízo, e uma volta à linha pode trazer vendas de quem quer sair no zero a zero.
+
+É uma suposição sobre pessoas. A linha mostra a média, e não quem ainda está posicionado.
+
+## O risco
+
+Quem escolhe a âncora pode escolher a que combina com a opinião que já tem. Decida os critérios **antes** e use no máximo duas.
+
+<Mistake>
+Mover a âncora até a linha encostar no preço. Com liberdade para escolher, toda VWAP vira suporte.
+</Mistake>
+
+<Exercise>
+No exercício, mude a âncora do candle 1 para o 80. O que acontece com a linha?
+
+<Fragment slot="answer">
+Ela se aproxima do preço atual, porque há menos candles na conta. Âncoras recentes sempre ficam perto, e isso não faz delas níveis importantes.
+</Fragment>
+</Exercise>

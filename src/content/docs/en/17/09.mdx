@@ -1,0 +1,61 @@
+---
+title: "Funding rate: the cost of staying in a perpetual"
+lesson: "17.09"
+question: "What is funding, and who pays it?"
+description: "It is a charge between longs and shorts, several times a day, on the whole position. With leverage, it eats the margin even with price standing still."
+level: essential
+minutes: 4
+tags: ["crypto", "costs", "derivatives"]
+synonyms: ["funding rate", "perpetual funding"]
+prerequisites: ["17.08"]
+reviewed: 2026-12-28
+sourceHash: "33a90ae5e853"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**It is what one side pays the other to keep the perpetual close to spot.** Positive funding: longs pay shorts. Negative: the other way around. On most exchanges, it is charged every 8 hours.
+
+<CalcLab kind="funding" />
+
+## The trap
+
+Funding is calculated on the **position**, and comes out of your **margin**. With leverage of 10 times, 0.03% becomes 0.3% of the margin at each charge: almost 1% a day.
+
+In strong rises, the rate goes above 0.1%. Whoever gets in late, with leverage, pays a lot to wait.
+
+## How much it weighs in each style
+
+| Time in the trade | Weight |
+| --- | --- |
+| Minutes, without crossing the charge time | Zero |
+| A few days | Already counts against the target |
+| Weeks | Can exceed the gain |
+
+To stay for weeks, spot is almost always cheaper.
+
+## As a signal
+
+Very high funding shows that many people are long with borrowed money. It does not say price will fall tomorrow. It says that **if** it falls, there will be many liquidations to push it. Treat it as a warning of risk, not as an entry.
+
+## Earning the funding
+
+Some people buy on spot and sell the perpetual to receive the rate. It looks riskless, but it depends on the exchange, on neither leg being liquidated and on the rate staying positive. In the crash of October 2025, exchanges forcibly closed winning short positions, and the protection of many people disappeared.
+
+<Mistake>
+Looking at "0.03%" and thinking it is small. Multiply it by the leverage and by three charges a day.
+</Mistake>
+
+<Exercise>
+A margin of $200, leverage of 20 times, funding of 0.05% every 8 hours. How much do you pay per day when long?
+
+<Fragment slot="answer">
+A $4,000 position × 0.05% × 3 = $6 a day, or 3% of the margin.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [October 10 crypto crash explained](https://www.coingecko.com/learn/october-10-crypto-crash-explained) (CoinGecko): automatic closing of winning positions.
+</Sources>

@@ -1,0 +1,13 @@
+{
+  "title": "A abertura como divisor do dia",
+  "tab.trend": "Dia com direção",
+  "tab.chop": "Dia sem direção",
+  "alt.trend": "O preço abre em 53,8, volta uma vez à abertura e sobe até 57,6.",
+  "alt.chop": "O preço abre em 53,8 e cruza esse nível várias vezes.",
+  "open": "abertura do dia",
+  "a1": "<strong>O dia abre em 53,8.</strong> Quem comprou ali está no zero a zero.",
+  "a2": "<strong>O preço volta à abertura e não a perde.</strong> Os compradores do dia seguem ganhando.",
+  "a3": "<strong>E passa o resto do dia acima dela.</strong> Só dá para dizer isso no fim.",
+  "b1": "<strong>Mesma abertura, outro dia.</strong> O preço sobe, volta e atravessa.",
+  "b2": "<strong>Cruzou várias vezes.</strong> Ninguém está no comando. É o tipo de dia em que quem insiste perde nos dois lados."
+}

@@ -1,0 +1,14 @@
+{
+  "bidHead": "want to buy",
+  "askHead": "want to sell",
+  "title": "Bid, ask and the space between them",
+  "alt.main": "List of offers with the bid at 10.00, the ask at 10.02 and the spread of 0.02 between them.",
+  "n1": "bid 10.00",
+  "n2": "ask 10.02",
+  "n3": "spread 0.02",
+  "n4": "round-trip cost: 0.02",
+  "s1": "<strong>The bid is the highest price someone offers to buy at.</strong> It is where you sell if you are in a hurry.",
+  "s2": "<strong>The ask is the lowest price someone accepts to sell at.</strong> It is where you buy if you are in a hurry.",
+  "s3": "<strong>The spread is the distance between them.</strong> Here, 0.02.",
+  "s4": "<strong>Someone who buys at 10.02 and sells right away gets 10.00.</strong> Price did not move, and the trade already lost the spread."
+}

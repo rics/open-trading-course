@@ -1,0 +1,47 @@
+---
+title: "Capital and margin in each style"
+lesson: "10.11"
+question: "How much capital does each style need?"
+description: "A short stop needs a large position, and so leverage. A long stop needs patience and a minimum size that fits the risk."
+level: essential
+minutes: 4
+tags: ["styles", "capital"]
+synonyms: ["capital for day trading", "day trading margin"]
+prerequisites: ["10.07", "05.05"]
+sourceHash: "eade13e2bd7e"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**There is no minimum capital per style. There is a calculation: the smallest possible size, with the style's stop, must fit your risk per trade.** If it does not, you lack capital or need another asset.
+
+## The same risk, very different positions
+
+<LessonChart scene="position-for-same-risk" />
+
+## What this means
+
+- **Short horizons** almost always use leverage. The planned risk is the same, but a jump in price costs five times more.
+- **Long horizons** use little capital per position. The limit is the minimum size: one share, one contract.
+
+## Day and overnight margin
+
+In futures, many brokers ask for little margin during the day and **much more** to hold overnight. Whoever decides to "leave it for tomorrow" may be closed by force. The rules change by broker and asset: check yours (lesson 01.18).
+
+## Do the calculation
+
+> minimum capital = (stop in money of the smallest size) ÷ (risk per trade)
+
+A contract with a $60 stop and 1% risk asks for $6,000. With less, you risk more than planned.
+
+<Mistake>
+Using the minimum margin as if it were the capital you need. Margin says how much the broker demands to open. It does not say how much you can stand to lose.
+</Mistake>
+
+<Exercise>
+A $40 stop on the smallest contract, a $2,000 account. What share are you risking? How much would you need for 1%?
+
+<Fragment slot="answer">
+2%. For 1%, $4,000. Or an asset with a smaller contract.
+</Fragment>
+</Exercise>

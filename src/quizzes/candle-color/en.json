@@ -1,0 +1,25 @@
+{
+  "title": "Bullish or bearish?",
+  "ask": "Look only at the open and the close of each candle.",
+  "options": [
+    "Bullish",
+    "Bearish"
+  ],
+  "items": [
+    {
+      "q": "Open 10.0, high 12.0, low 9.8, close 9.9.",
+      "answer": 1,
+      "why": "It closed below the open. The high does not change the color."
+    },
+    {
+      "q": "Open 33.0, high 33.4, low 30.0, close 33.2.",
+      "answer": 0,
+      "why": "It closed above the open, despite the fall along the way."
+    },
+    {
+      "q": "Yesterday closed at 50.0. Today opened at 47.0 and closed at 48.5.",
+      "answer": 0,
+      "why": "Today's candle is bullish, because it is compared with its own open. Even so, the asset fell 1.5 on the day."
+    }
+  ]
+}

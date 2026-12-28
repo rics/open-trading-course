@@ -1,0 +1,13 @@
+{
+  "title": "Chance de perder metade da conta em 200 operações",
+  "alt.main": "Com risco de 1%, perto de 0%. Com 2%, 0,1%. Com 5%, 11%. Com 10%, 44%. Com 20%, 82%.",
+  "a": "risco 1%",
+  "b": "2%",
+  "c": "5%",
+  "d": "10%",
+  "e": "20%",
+  "s1": "<strong>Uma regra que ganha na média, com risco de 1% ou 2%.</strong> A chance de a conta cair pela metade é quase zero.",
+  "s2": "<strong>Com 5% por operação, ela sobe para 11%.</strong> Uma em cada nove pessoas.",
+  "s3": "<strong>Com 10%, são 44%. Com 20%, 82%.</strong> A regra é a mesma, e é boa. O tamanho da aposta é que quebra a conta.",
+  "source": "Simulação de 8.000 contas com uma regra de 40% de acerto, ganho de 2R e perda de 1R, sem custos."
+}

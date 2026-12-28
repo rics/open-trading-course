@@ -1,0 +1,135 @@
+---
+/** The smallest useful trade log. It stays in this browser and can be downloaded as CSV. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('trade-sheet', toLocale(Astro.locals.starlightRoute.locale));
+---
+<trade-sheet class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="scroll" tabindex="0" role="region" aria-label={t.title}>
+		<table>
+			<thead><tr>{['date', 'setup', 'side', 'entry', 'stop', 'exit', 'plan', 'r'].map((k) => <th>{t[k]}</th>)}<th /></tr></thead>
+			<tbody />
+		</table>
+	</div>
+	<div class="buttons"><button type="button" class="action add">{t.add}</button><button type="button" class="action save">{t.save}</button></div>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</trade-sheet>
+<script>
+	interface Row { date: string; setup: string; side: 'long' | 'short'; entry: string; stop: string; exit: string; plan: 'yes' | 'no' }
+	const KEY = 'otc-trade-sheet';
+	class TradeSheet extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const lang = document.documentElement.lang;
+			const body = this.querySelector('tbody')!;
+			const example: Row[] = [
+				{ date: '2026-12-01', setup: 'pullback', side: 'long', entry: '50', stop: '49', exit: '52', plan: 'yes' },
+				{ date: '2026-12-02', setup: 'pullback', side: 'short', entry: '52', stop: '52.5', exit: '52.5', plan: 'yes' },
+				{ date: '2026-12-02', setup: '?', side: 'long', entry: '51', stop: '50.5', exit: '50', plan: 'no' },
+			];
+			let rows: Row[] = example;
+			try { rows = JSON.parse(localStorage.getItem(KEY) ?? '') as Row[]; } catch { /* First visit, or storage turned off. */ }
+			const value = (text: string) => Number(text.replace(',', '.'));
+			/** Result divided by the planned risk. Null while a price is missing or the stop is on the wrong side. */
+			const result = (row: Row) => {
+				const sign = row.side === 'long' ? 1 : -1;
+				const [entry, stop, exit] = [value(row.entry), value(row.stop), value(row.exit)];
+				const risk = (entry - stop) * sign;
+				return row.entry && row.stop && row.exit && risk > 0 ? ((exit - entry) * sign) / risk : null;
+			};
+			const show = (v: number) => `${v > 0 ? '+' : v < 0 ? '\u2212' : ''}${Math.abs(v).toLocaleString(lang, { maximumFractionDigits: 2 })}R`;
+			const update = () => {
+				[...body.rows].forEach((tr, i) => {
+					const r = result(rows[i]);
+					const cell = tr.querySelector<HTMLElement>('.r')!;
+					cell.textContent = r === null ? '–' : show(r);
+					cell.classList.toggle('up', (r ?? 0) > 0);
+					cell.classList.toggle('down', (r ?? 0) < 0);
+				});
+				const sum = (plan: Row['plan']) => rows.filter((row) => row.plan === plan).reduce((a, row) => a + (result(row) ?? 0), 0);
+				this.querySelector('.verdict')!.innerHTML = t.verdict.replace('{a}', show(sum('yes'))).replace('{b}', show(sum('no')));
+				try { localStorage.setItem(KEY, JSON.stringify(rows)); } catch { /* The sheet still works without storage. */ }
+			};
+			const render = () => {
+				body.replaceChildren(...rows.map((row, i) => {
+					const tr = document.createElement('tr');
+					const cell = (child: Node) => { const td = document.createElement('td'); td.append(child); tr.append(td); return td; };
+					const input = (name: 'date' | 'setup' | 'entry' | 'stop' | 'exit', type = 'text') => {
+						const field = document.createElement('input');
+						field.type = type;
+						field.value = row[name];
+						field.ariaLabel = `${t[name]} ${i + 1}`;
+						if (['entry', 'stop', 'exit'].includes(name)) { field.inputMode = 'decimal'; field.className = 'price'; }
+						field.addEventListener('input', () => { row[name] = field.value; update(); });
+						cell(field);
+					};
+					const choose = <K extends 'side' | 'plan'>(name: K, options: Row[K][]) => {
+						const field = document.createElement('select');
+						field.ariaLabel = `${t[name]} ${i + 1}`;
+						options.forEach((o) => field.add(new Option(t[o], o, false, row[name] === o)));
+						field.addEventListener('change', () => { row[name] = field.value as Row[K]; update(); });
+						cell(field);
+					};
+					input('date', 'date');
+					input('setup');
+					choose('side', ['long', 'short']);
+					input('entry');
+					input('stop');
+					input('exit');
+					choose('plan', ['yes', 'no']);
+					cell(document.createTextNode('')).className = 'r';
+					const remove = document.createElement('button');
+					remove.type = 'button';
+					remove.textContent = '×';
+					remove.ariaLabel = `${t.remove} ${i + 1}`;
+					remove.addEventListener('click', () => { rows.splice(i, 1); render(); });
+					cell(remove);
+					return tr;
+				}));
+				update();
+			};
+			this.querySelector('.add')!.addEventListener('click', () => {
+				const now = new Date();
+				const date = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map((v) => String(v).padStart(2, '0')).join('-');
+				rows.push({ date, setup: '', side: 'long', entry: '', stop: '', exit: '', plan: 'yes' });
+				render();
+			});
+			this.querySelector('.save')!.addEventListener('click', () => {
+				// Spreadsheets in Portuguese expect semicolons and decimal commas.
+				const comma = lang.startsWith('pt');
+				const separator = comma ? ';' : ',';
+				const price = (text: string) => (comma ? text.replace('.', ',') : text.replace(',', '.'));
+				// A leading = + - or @ would run as a formula when the file is opened.
+				const safe = (text: string) => `"${(/^[=+\-@]/.test(text) ? `'${text}` : text).replaceAll('"', '""')}"`;
+				const lines = [
+					['date', 'setup', 'side', 'entry', 'stop', 'exit', 'plan', 'r'].map((k) => safe(t[k])),
+					...rows.map((row) => [row.date, safe(row.setup), t[row.side], price(row.entry), price(row.stop), price(row.exit), t[row.plan], price((result(row)?.toFixed(2)) ?? '')]),
+				];
+				const link = document.createElement('a');
+				link.href = URL.createObjectURL(new Blob([`\ufeff${lines.map((l) => l.join(separator)).join('\r\n')}`], { type: 'text/csv' }));
+				link.download = `${t.file}.csv`;
+				link.click();
+				URL.revokeObjectURL(link.href);
+			});
+			render();
+		}
+	}
+	customElements.define('trade-sheet', TradeSheet);
+</script>
+<style>
+	.scroll { margin-top: 1rem; overflow-x: auto; }
+	table { width: 100%; min-width: 40rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+	th { padding: 0.3rem; text-align: start; color: var(--otc-muted); font-size: 0.85rem; font-weight: 400; }
+	table :global(td) { padding: 0.2rem; border-top: 1px solid var(--otc-rule); }
+	table :global(:is(input, select)) { width: 100%; min-width: 3.9rem; padding: 0.4rem 0.3rem; border: 1px solid var(--otc-rule); border-radius: 6px; background: var(--otc-paper); color: var(--otc-ink); font: inherit; font-size: 0.9rem; }
+	table :global(select) { min-width: 5.4rem; }
+	table :global(.price) { text-align: end; }
+	table :global(.r) { padding-inline: 0.5rem; text-align: end; font-weight: 700; color: var(--otc-ink); white-space: nowrap; }
+	table :global(.up) { color: var(--otc-up); }
+	table :global(.down) { color: var(--otc-down); }
+	table :global(button) { width: 2rem; height: 2rem; border: 0; border-radius: 6px; background: none; color: var(--otc-muted); font-size: 1.2rem; cursor: pointer; }
+	.buttons { display: flex; flex-wrap: wrap; gap: 0 0.6rem; }
+</style>

@@ -1,0 +1,55 @@
+---
+title: "Correlation between WIN and the spot Ibovespa"
+lesson: "18.16"
+question: "Does WIN follow the Ibovespa, or the other way around?"
+description: "They move together, and the future usually reacts first. The number differs because of interest, not because one of them is wrong."
+level: essential
+minutes: 4
+tags: ["futures", "mini index"]
+synonyms: ["basis", "spot index", "arbitrage"]
+prerequisites: ["18.02"]
+reviewed: 2026-12-28
+sourceHash: "a59f0a290a52"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**They move side by side, and on news the future usually moves first.** Selling one contract is faster than selling dozens of stocks. Then arbitrage carries the price to the stocks.
+
+<LessonChart scene="win-and-ibov" />
+
+## Why the number is different
+
+The distance between the two is called the **basis**. It comes from the interest until expiry, minus the dividends of the period. With rates near 14% a year and 50 days ahead, the basis is close to 1.5% to 2%. It shrinks every day and ends at zero at expiry.
+
+Do not use Ibovespa levels directly in WIN. The 165,000 support of the index sits at another number in the contract.
+
+## What you can watch
+
+- **From 9:00 to 10:00**, WIN trades alone, with stocks still closed. The prices of that hour are more fragile.
+- **The large stocks.** If WIN rises and Vale, Itaú and Petrobras do not follow, the rise has little support.
+- **The stock calendar.** On the day a heavyweight reports, the index can move because of a single company.
+
+## What you cannot earn from this
+
+The difference between the two is fought over by computers in thousandths of a second. A person cannot profit from it. Use the relation to understand the context, not as a signal.
+
+<Mistake>
+Saying WIN is "expensive" because it is above the Ibovespa. Interest explains the difference.
+</Mistake>
+
+<Exercise>
+The Ibovespa is at 167,000, and there are 34 business days until expiry. With interest of 14% a year and no dividends, where should WIN be?
+
+<Fragment slot="answer">
+167,000 × 1.14^(34/252) ≈ 169,980. Close to 3,000 points higher.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Ibovespa futures and mini index](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3, in Portuguese).
+- [Pricing manual: futures](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3, in Portuguese).
+- [Close of 23 December 2026](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/) (InfoMoney, in Portuguese).
+</Sources>

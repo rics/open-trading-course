@@ -1,0 +1,10 @@
+{
+  "title": "O mesmo dia, com e sem limite",
+  "alt.main": "Com limite, o dia termina em −3R. Sem limite, a pessoa dobra a mão e termina em −9R.",
+  "with": "parou em −3R",
+  "without": "continuou",
+  "lim": "limite do dia: −3R",
+  "x": "operações do dia",
+  "s1": "<strong>Seis operações, cinco perdas.</strong> O dia chega a −3R, e a regra manda parar.",
+  "s2": "<strong>Sem a regra, a pessoa dobra o tamanho para recuperar.</strong> Quatro operações depois, está em −9R. Um dia ruim virou um mês ruim."
+}

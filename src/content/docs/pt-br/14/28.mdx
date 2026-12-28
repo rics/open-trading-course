@@ -1,0 +1,68 @@
+---
+title: "Swing: rompimento semanal"
+lesson: "14.28"
+question: "Como operar um rompimento no gráfico semanal?"
+description: "Regra completa do swing com rompimento semanal: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "swing trade", "rompimento"]
+synonyms: ["rompimento semanal", "weekly breakout", "swing breakout"]
+prerequisites: ["10.01", "14.02", "14.27"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **espera a semana inteira fechar acima de um topo de meses**. Você olha o gráfico na sexta à noite ou no fim de semana e decide com calma. A operação costuma durar semanas ou meses.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-weekly-breakout" />
+
+## Contexto em que vale
+
+1. **Range de pelo menos quinze semanas**, com dois ou mais toques no topo.
+2. **A empresa ou o ativo tem negócios todos os dias.**
+3. **O mercado como um todo não está em queda.** A maioria das ações acompanha.
+
+## Gatilho de entrada
+
+1. A semana **fecha** acima da região, no terço superior da amplitude.
+2. Ordem stop de compra acima da máxima dela, em 29,6, válida para a semana seguinte.
+
+## Stop
+
+Abaixo da mínima da semana de sinal: 27,5, com risco de 2,1. Em porcentagem, isso é cerca de 7% do preço. O stop é largo, então a posição é pequena. O risco em dinheiro continua o mesmo.
+
+## Alvo
+
+A altura do range, 4,3 pontos, projetada do topo: 32,8. São 3,2 de ganho, ou 1,5R. Como não há nada acima, muita gente prefere sair com trailing (aula 14.29).
+
+## Quando não operar
+
+- A semana ainda não terminou.
+- O rompimento veio de um único dia de notícia, com o resto da semana parado.
+- A semana de sinal andou mais do que duas semanas comuns.
+- O alvo depende de você não olhar a conta por meses, e você sabe que vai olhar.
+
+## Poucos sinais, muita espera
+
+Uma ação pode dar um sinal destes por ano, ou nenhum. Para ter operações suficientes, é preciso acompanhar dezenas de ativos com a mesma regra. Uma lista revisada uma vez por semana resolve.
+
+## Como testar
+
+1. Rode a regra em pelo menos trinta ações, por dez anos.
+2. Compare com comprar e segurar o índice no mesmo período, já com impostos e custos.
+3. Veja quantos sinais apareceram ao mesmo tempo. Eles não são independentes.
+4. Repita em um período guardado (aula 13.11).
+
+<Mistake>
+Comprar na quarta-feira para "garantir o preço". O candle semanal só existe na sexta. Até lá, você está operando outra regra.
+</Mistake>
+
+<Exercise>
+A sua regra deu seis sinais na mesma semana, todos em bancos. Você entra nos seis, com 1% de risco em cada?
+
+<Fragment slot="answer">
+São quase a mesma operação. Se os bancos caírem, os seis stops podem ser acionados juntos, com perda perto de 6%. Trate o grupo como uma posição só: divida o risco ou escolha um (aula 11.10).
+</Fragment>
+</Exercise>

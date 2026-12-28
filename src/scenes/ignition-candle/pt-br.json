@@ -1,0 +1,13 @@
+{
+  "title": "Um candle muito maior do que os outros",
+  "tab.works": "Continuou",
+  "tab.fails": "Falhou",
+  "alt.works": "Nove candles pequenos entre 49,8 e 50,7. Um candle grande vai a 53,0, e o preço segue até 55,3.",
+  "alt.fails": "A mesma base e o mesmo candle grande. Desta vez, o preço devolve tudo e perde a base.",
+  "base": "base parada",
+  "go": "ignição",
+  "s1": "<strong>O preço fica parado, com candles pequenos.</strong>",
+  "s2": "<strong>Um candle cinco vezes maior sai da base e fecha no extremo.</strong> Algo mudou.",
+  "s3": "<strong>Aqui, o movimento continuou.</strong> O candle marcou o começo.",
+  "f3": "<strong>Aqui, foi só um susto.</strong> O preço devolveu o corpo inteiro. No momento do candle, os dois gráficos eram iguais."
+}

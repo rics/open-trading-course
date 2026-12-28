@@ -1,0 +1,10 @@
+{
+  "title": "The candle that fits inside the previous one",
+  "alt.main": "A large candle spans 42.9 to 46.1. The next two stay entirely inside it. Then price goes past 46.1 and rises to 48.4.",
+  "mhigh": "high",
+  "mlow": "low",
+  "s1": "<strong>The large one is called the mother candle.</strong> Its high and low are the references.",
+  "s2": "<strong>The next two fit inside it.</strong> They are inside bars: the market stopped to breathe.",
+  "s3": "<strong>Price goes past the high of the mother candle.</strong> The pause is over.",
+  "s4": "<strong>Here, the rise continued.</strong> Many exits fail and come back inside. Lesson 06.20 deals with those."
+}

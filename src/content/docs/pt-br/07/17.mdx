@@ -1,0 +1,48 @@
+---
+title: "Envelopes de média"
+lesson: "07.17"
+question: "Para que servem os envelopes de média?"
+description: "São duas linhas a uma porcentagem fixa da média. Simples, e cegos para a volatilidade."
+level: essential
+minutes: 3
+tags: ["indicadores", "volatilidade"]
+synonyms: ["moving average envelope", "percentage bands"]
+prerequisites: ["07.14"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**Envelopes são linhas a uma porcentagem fixa acima e abaixo de uma média.** Mostram quando o preço está longe dela, com uma régua que não muda.
+
+## Ache a porcentagem
+
+<IndicatorLab kind="envelope" />
+
+Repare que 2% pode ser estreito em um gráfico e largo em outro. Esse é o defeito e também a utilidade.
+
+## Contra as outras bandas
+
+| | Régua |
+| --- | --- |
+| **Envelope** | Fixa: sempre a mesma porcentagem |
+| **Bollinger** | Muda com o desvio-padrão |
+| **Keltner** | Muda com o ATR |
+
+## Quando ainda faz sentido
+
+- **Comparar épocas.** Se 5% era muito no ano passado e hoje é comum, a volatilidade mudou.
+- **Um ativo só, no diário**, em que você sabe o que é um afastamento grande.
+
+Para o resto, uma banda que se adapta costuma servir melhor. Conheça os envelopes para entender material antigo.
+
+<Mistake>
+Usar a mesma porcentagem em ativos diferentes. Um afastamento de 3% é raro em um índice e rotina em uma criptomoeda.
+</Mistake>
+
+<Exercise>
+No exercício, ache uma distância em que de 5 a 10 fechamentos fiquem fora. Sorteie de novo. Ela ainda serve?
+
+<Fragment slot="answer">
+Muitas vezes não. A volatilidade do novo gráfico é outra, e a régua fixa não acompanha.
+</Fragment>
+</Exercise>

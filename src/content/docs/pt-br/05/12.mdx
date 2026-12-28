@@ -1,0 +1,45 @@
+---
+title: "Três erros que quebram contas: operar sem stop, aumentar mão na perda e alavancar demais"
+lesson: "05.12"
+question: "O que costuma destruir uma conta?"
+description: "Operar sem stop, aumentar a posição perdendo e alavancar demais. Veja como cada erro funciona e que regra o impede."
+level: essential
+minutes: 5
+tags: ["risco", "disciplina"]
+synonyms: ["preço médio", "martingale", "averaging down", "quebrar a conta", "recuperar prejuízo"]
+prerequisites: ["05.09", "05.10"]
+---
+
+import { LessonChart, Mistake, Exercise, Quiz } from '@lesson';
+
+**Contas raramente acabam por causa de muitas perdas pequenas. Elas acabam por uma perda que ficou sem limite.** Três erros fazem isso, e costumam aparecer juntos.
+
+## Três finais
+
+<LessonChart scene="three-ruins" />
+
+## 1. Operar sem stop
+
+Começa com "vou dar mais espaço". Sem um limite, a decisão de sair fica cada vez mais cara e mais difícil.
+
+**A regra que impede:** o stop entra junto com a ordem, e só pode se mover a favor.
+
+## 2. Aumentar a posição perdendo
+
+Comprar mais na queda baixa o preço médio e aumenta o risco. Funciona muitas vezes, e é por isso que é perigoso: a vez em que o preço não volta leva todos os ganhos anteriores. Dobrar a cada perda é a versão extrema, chamada martingale.
+
+**A regra que impede:** nunca aumentar uma posição que está no prejuízo.
+
+## 3. Alavancar demais
+
+Quase sempre para recuperar. Depois de uma perda, a próxima operação vira uma missão: o tamanho cresce, o critério some. Com alavancagem alta, uma oscilação comum já basta para zerar a conta (aula 01.17).
+
+**A regra que impede:** risco fixo por operação e stop diário (aula 05.10).
+
+<Mistake>
+Acreditar que isso só acontece com os outros. Os três erros parecem razoáveis no momento em que são cometidos. Por isso as regras são escritas antes.
+</Mistake>
+
+<Exercise>
+<Quiz set="account-killers" />
+</Exercise>

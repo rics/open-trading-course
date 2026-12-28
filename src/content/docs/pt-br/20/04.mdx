@@ -1,0 +1,60 @@
+---
+title: "Montando seu plano de trade em uma página"
+lesson: "20.04"
+question: "Como fica um plano de trade pronto, em uma página?"
+description: "Um exemplo completo, linha por linha, para copiar e adaptar. E o teste que mostra se o seu está claro."
+level: essential
+minutes: 5
+tags: ["plano", "começo"]
+synonyms: ["plano de trade exemplo", "modelo de plano de trading", "trading plan example"]
+prerequisites: ["13.01", "20.02", "20.03"]
+---
+
+import { LessonChart, PlanBuilder, Mistake, Exercise } from '@lesson';
+
+**Um plano pronto tem dez linhas, e cada uma responde a algo que você decidiria no calor do momento.** A aula 13.01 explica as perguntas. Aqui está um exemplo preenchido.
+
+<LessonChart scene="plan-on-chart" />
+
+## O exemplo
+
+> **Plano 1, versão de 4 de janeiro**
+>
+> 1. **Mercado:** três ETFs líquidos. Gráfico diário.
+> 2. **Quando olho:** à noite, das 20h às 20h30.
+> 3. **Contexto:** topos e fundos subindo, preço de volta à região de suporte.
+> 4. **Gatilho:** fechamento acima da máxima do dia anterior.
+> 5. **Stop:** abaixo da região, com folga de meio ATR.
+> 6. **Alvo:** 2R. Se houver resistência antes disso, não entro.
+> 7. **Risco:** 0,5% por operação. No máximo duas abertas.
+> 8. **Não opero:** na véspera de resultado de empresa ou de decisão de juros.
+> 9. **Paro:** com −2% no mês, até a revisão.
+> 10. **Reviso:** depois de 50 operações, com o mercado fechado.
+
+É um modelo de **clareza**, e não uma indicação de que essa regra dá lucro. Ela precisa de teste como qualquer outra.
+
+## Monte o seu
+
+<PlanBuilder />
+
+## O teste do amigo
+
+Entregue a página e dez gráficos antigos a alguém. Peça para marcar as entradas. Se as marcações não baterem com as suas em pelo menos **oito de dez**, alguma linha está vaga. Quase sempre é a do contexto.
+
+## O que fica fora da página
+
+- Meta de lucro por dia. Você não controla.
+- Previsões sobre o mercado.
+- Exceções. "Exceto quando estiver muito bom" anula o plano inteiro.
+
+<Mistake>
+Escrever um plano bonito e não abri-lo mais. Imprima. Ele precisa estar ao lado da tela, e a primeira linha do diário é "segui o plano?"
+</Mistake>
+
+<Exercise>
+Reescreva para que duas pessoas façam a mesma coisa: "entro quando o preço reagir bem no suporte, com stop curto".
+
+<Fragment slot="answer">
+Um exemplo: "entro na abertura seguinte, quando o dia fechar acima da máxima anterior, depois de tocar a região. Stop meio ATR abaixo da região".
+</Fragment>
+</Exercise>

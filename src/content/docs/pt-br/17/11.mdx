@@ -1,0 +1,65 @@
+---
+title: "Stablecoins e seus riscos"
+lesson: "17.11"
+question: "Uma stablecoin vale mesmo um dólar?"
+description: "Vale enquanto alguém troca por um dólar. Entenda o que sustenta o preço, como ela falha e o que mudou no Brasil."
+level: essential
+minutes: 5
+tags: ["cripto", "risco", "regulação"]
+synonyms: ["stablecoin", "USDT", "USDC", "depeg"]
+prerequisites: ["17.01"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Vale enquanto existir alguém disposto a trocá-la por um dólar.** Stablecoin é uma cripto feita para acompanhar uma moeda, quase sempre o dólar. Ela não é o dólar: é uma promessa de quem a emitiu.
+
+<LessonChart scene="stablecoin-peg" />
+
+## O que há por trás
+
+| Tipo | Apoio | Risco principal |
+| --- | --- | --- |
+| Com reservas (USDT, USDC) | Dinheiro e títulos | A qualidade das reservas, e o acesso a elas |
+| Com cripto em garantia | Outras criptos, em excesso | Queda rápida da garantia |
+| Algorítmica | Uma regra | Ir a zero |
+
+## Casos reais
+
+- **USDC, março de 2023.** Cerca de 8% das reservas estavam em um banco que quebrou. O preço foi a 86 ou 87 centavos e voltou em poucos dias.
+- **TerraUSD, maio de 2022.** Sem reservas suficientes, foi a quase zero.
+- **USDe, outubro de 2025.** Em uma única exchange, chegou a US$ 0,65, enquanto em outros lugares ficou perto de 1. Quem a usava de garantia ali foi liquidado.
+
+## Os riscos, um a um
+
+1. **Do emissor:** ele pode congelar endereços e pode falhar.
+2. **Do câmbio:** para quem gasta em real, ela sobe e desce com o dólar.
+3. **Do rendimento:** quem paga 10% ao ano "em dólar" está emprestando a sua moeda a alguém. Pergunte a quem.
+4. **Da rede:** enviar pela rede errada pode perder tudo.
+
+## No Brasil
+
+Desde fevereiro de 2026, comprar, vender e transferir stablecoins em prestadoras daqui segue regras de câmbio do Banco Central. Moedas sustentadas por algoritmo não são aceitas. Sobre imposto e IOF, veja a aula 19.08.
+
+<Mistake>
+Deixar toda a reserva em uma stablecoin "porque não oscila". Ela não oscila até o dia em que oscila.
+</Mistake>
+
+<Exercise>
+Você tem US$ 5.000 em uma stablecoin que cai a 87 centavos e volta em três dias. Quanto você perde se vender no pânico? E se for garantia de uma posição alavancada?
+
+<Fragment slot="answer">
+Vendendo, US$ 650. Como garantia, a queda de 13% pode liquidar a posição, e aí não importa que ela volte.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [In the Shadow of Bank Runs](https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html) (Federal Reserve, em inglês).
+- [Runs on Stablecoins](https://libertystreeteconomics.newyorkfed.org/2023/07/runs-on-stablecoins) (Federal Reserve Bank of New York, em inglês).
+- [October 10 crypto crash explained](https://www.coingecko.com/learn/october-10-crypto-crash-explained) (CoinGecko, em inglês).
+- [Ativos virtuais sob o Banco Central](https://fbispo.com.br/2026/10/07/ativos-virtuais-sob-o-banco-central/) (FBispo, outubro de 2026): Resoluções BCB 519, 520 e 521.
+- [Pedidos e autorizações no Banco Central](https://vaultcapital.com.br/blog/corretoras-cripto-no-banco-central-pedidos-e-autorizacoes) (Vault Capital, dezembro de 2026).
+</Sources>

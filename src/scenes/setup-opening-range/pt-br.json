@@ -1,0 +1,22 @@
+{
+  "title": "A faixa da primeira meia hora",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Candles de 5 minutos. A primeira meia hora vai de 49,4 a 51,3. Depois, um candle fecha acima dela. Compra a 51,8, stop em 50,3 e alvo em 54,8, atingido.",
+  "alt.bad": "Candles de 5 minutos. A primeira meia hora vai de 49,4 a 51,3. Depois, um candle fecha acima dela. Compra a 51,8. O preço volta e aciona o stop em 50,3.",
+  "alt.skip": "A primeira meia hora já andou de 48 a 53,6, mais do que um dia comum. O preço fica preso lá dentro.",
+  "entry": "compra 51,8",
+  "stop": "stop 50,3",
+  "target": "alvo 54,8",
+  "or": "primeira meia hora",
+  "s1": "<strong>Contexto.</strong> Os seis primeiros candles de 5 minutos formam a faixa. O preço fica dentro dela por um tempo.",
+  "s2": "<strong>Sinal.</strong> Um candle fecha acima da máxima da primeira meia hora.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da máxima do sinal.",
+  "s4": "<strong>Stop no meio da faixa, alvo em 2R.</strong> Risco de 1,5 e ganho de 3,0, ou 2R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +2R, menos os custos.",
+  "b5": "<strong>O preço volta para dentro da faixa e aciona o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>Abertura violenta.</strong> A primeira meia hora já andou tudo o que o ativo costuma andar em um dia.",
+  "k2": "<strong>A faixa é grande demais.</strong> O stop ficaria longe, e sobra pouco movimento para o resto do dia.",
+  "k3": "<strong>O preço passa o dia lá dentro.</strong> A regra manda descartar antes, pelo tamanho."
+}

@@ -1,0 +1,46 @@
+---
+title: "Three Line Break"
+lesson: "03.12"
+question: "When does Three Line Break change sides?"
+description: "Only when the close breaks the last three lines. See the rule, what it filters and what it costs."
+level: essential
+minutes: 3
+tags: ["charts", "trend"]
+synonyms: ["line break chart", "TLB"]
+prerequisites: ["03.06"]
+sourceHash: "be7c04a534ef"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**Three Line Break adds a line at each new closing extreme and only changes sides when price breaks the last three lines.** Time and wicks are left out.
+
+## Change the number of lines
+
+<ChartTypeLab type="break" />
+
+## The rule
+
+1. A close above the last rising line: draw **one more** rising line.
+2. A close in between: **draw nothing**.
+3. A close below the lowest point of the last three lines: draw the first **falling** line.
+
+## How it differs from Renko
+
+In Renko, the distance to turn is fixed. Here, it **adapts**. After long lines, price must travel far. After short lines, not much.
+
+## The cost of the filter
+
+Waiting for three lines avoids many false turns and gives back a good part of the gain when the turn is real. With two lines, you react sooner and are wrong more often. No number solves both sides.
+
+<Mistake>
+Using the turning line as a stop without measuring the distance. After three long lines, it may be so far away that the position must be much smaller (lesson 05.05).
+</Mistake>
+
+<Exercise>
+The last three rising lines run from 50 to 52, 52 to 53 and 53 to 56. What close turns the chart to falling?
+
+<Fragment slot="answer">
+Any close below 50, the lowest point of the three.
+</Fragment>
+</Exercise>

@@ -1,0 +1,12 @@
+{
+  "title": "Money within 1% of price, in millions of dollars",
+  "alt.main": "Bitcoin: 30 on Binance, 18 on Coinbase, 12 on other large ones. A small coin, 0.1.",
+  "a": "Binance",
+  "b": "Coinbase",
+  "c": "other large",
+  "d": "small coin",
+  "source": "The first three: bitcoin, Kaiko via CryptoSlate, April 2026, approximate values. The last is a made-up example.",
+  "s1": "<strong>In bitcoin, the largest exchanges had 16 to 30 million near the price.</strong> Your order does not even show.",
+  "s2": "<strong>Other large ones had 10 to 15 million.</strong> The same coin, with fewer orders.",
+  "s3": "<strong>In a small coin, 100 thousand dollars can be everything.</strong> One person selling already moves the price."
+}

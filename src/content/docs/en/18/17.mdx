@@ -1,0 +1,57 @@
+---
+title: "Correlation between WDO, the spot dollar and DXY"
+lesson: "18.17"
+question: "Does watching DXY help you trade the mini dollar?"
+description: "It helps you know whether the move is global or Brazilian. It does not work as an entry signal, because the relation fails."
+level: essential
+minutes: 5
+tags: ["futures", "mini dollar"]
+synonyms: ["DXY", "PTAX", "spot dollar", "correlation"]
+prerequisites: ["18.03", "16.16"]
+reviewed: 2026-12-28
+sourceHash: "6d5834b1c30b"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**It helps answer one question: is the dollar rising around the world, or only in Brazil?** If it is global, the move usually has more breath. If it is only local, look for the news from Brasília.
+
+<LessonChart scene="wdo-and-dxy" />
+
+## Four references
+
+| What to look at | What it shows |
+| --- | --- |
+| **Spot dollar** | The price of trades between banks. It moves right along with the future, which reacts first |
+| **DXY** | The dollar against the euro, the yen and four other currencies (lesson 16.16) |
+| **Similar currencies** | The Mexican peso, the South African rand. They show the mood toward emerging countries |
+| **DI** | Brazilian interest rates (lesson 18.18) |
+
+The Mexican peso often says more about the real than DXY, which has no emerging market currency at all.
+
+## The PTAX
+
+It is the average rate calculated by Brazil's Central Bank from enquiries to banks over the morning and early afternoon. On the **last business day of the month**, it settles many contracts. Those with a large position try to pull price to their side, and WDO can behave strangely at those times.
+
+## Measure instead of guessing
+
+Correlation changes. One month WDO moves with DXY, the next it does not. Before using it as a filter, do the math with your own data (lesson 11.10) and see whether the rule really improves.
+
+<Mistake>
+Buying WDO because DXY rose ten minutes ago. Those who needed to react already did.
+</Mistake>
+
+<Exercise>
+DXY is still, so is the Mexican peso, and WDO rises 1.2%. Where does the move come from, and what caution does it ask for?
+
+<Fragment slot="answer">
+From Brazil: a statement from an official, public accounts or a large outflow. These moves can go back as fast as they came, if the news changes.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Mini dollar futures](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3, in Portuguese).
+- [Pricing manual: futures](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3, in Portuguese).
+</Sources>

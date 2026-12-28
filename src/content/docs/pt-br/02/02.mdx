@@ -1,0 +1,49 @@
+---
+title: "Eixo de preço e eixo de tempo"
+lesson: "02.02"
+question: "Como ler os dois eixos de um gráfico?"
+description: "Tempo para o lado, preço para cima. Veja como medir distâncias e por que a tela pode exagerar um movimento."
+level: essential
+minutes: 3
+tags: ["gráficos"]
+synonyms: ["price axis", "time axis", "escala do gráfico", "zoom"]
+prerequisites: ["02.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O eixo horizontal mostra o tempo, e o vertical mostra o preço.** Todo gráfico deste curso segue essa regra, menos os do Módulo 3 que trocam o tempo por outra medida.
+
+## Os dois eixos em ação
+
+<LessonChart scene="two-axes" />
+
+## O zoom engana
+
+A plataforma estica o eixo de preço para ocupar a tela. Por isso, uma variação de 0,2% pode parecer um precipício em um gráfico de um minuto.
+
+Antes de achar que algo "despencou", **leia os números do eixo** e transforme em porcentagem:
+
+> variação ÷ preço inicial × 100
+
+## O tempo tem buracos
+
+A maioria das plataformas esconde noites, fins de semana e feriados. Dois candles vizinhos podem estar separados por três dias. Nos gráficos deste curso, um espaço vazio na vertical entre eles é um gap (aula 01.16).
+
+## Três hábitos
+
+1. Olhe primeiro o **timeframe** no canto da tela.
+2. Depois, o **preço atual**, no eixo da direita.
+3. Por último, o que há à **esquerda**: o passado dá sentido ao último candle.
+
+<Mistake>
+Comparar dois ativos pelo tamanho do movimento na tela. Um pode ter subido 1%, e o outro, 8%, com desenhos iguais. Compare porcentagens.
+</Mistake>
+
+<Exercise>
+Em um gráfico, o preço vai de 80 a 84 e ocupa a tela inteira. Em outro, vai de 20 a 22 e ocupa metade. Qual subiu mais?
+
+<Fragment slot="answer">
+O segundo: 2 ÷ 20 = 10%. O primeiro subiu 4 ÷ 80 = 5%, mesmo parecendo maior.
+</Fragment>
+</Exercise>

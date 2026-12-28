@@ -1,0 +1,14 @@
+{
+  "title": "Change the period of the average",
+  "ask": "Drag and watch the trade-off: smoother or faster.",
+  "period": "Candles in the average",
+  "price": "price",
+  "average": "average",
+  "verdict": "<strong>Average of {n}.</strong> It turned {k} after the top in price and was crossed {c}.",
+  "one": "1 candle",
+  "many": "{n} candles",
+  "once": "once",
+  "times": "{n} times",
+  "alt": "A line of closes with a moving average whose period changes.",
+  "note": "Fictional data, made for this lesson. The chart shows closes only."
+}

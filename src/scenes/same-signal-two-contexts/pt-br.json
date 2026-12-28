@@ -1,0 +1,16 @@
+{
+  "title": "O mesmo candle em dois lugares",
+  "tab.with": "Com contexto",
+  "tab.without": "Sem contexto",
+  "alt.with": "Candle de rejeição em um suporte, dentro de uma tendência de alta. O preço sobe.",
+  "alt.without": "O mesmo candle no meio de um range. O preço vai e volta.",
+  "zone": "suporte",
+  "top": "topo do range",
+  "bottom": "fundo do range",
+  "a1": "<strong>Tendência de alta, recuo até um suporte.</strong> Aqui já faz sentido esperar por algo.",
+  "a2": "<strong>Aparece um candle de rejeição.</strong> Ele responde à pergunta que o contexto fez.",
+  "a3": "<strong>Neste exemplo, a alta seguiu.</strong> E, se falhasse, o stop teria um lugar claro: abaixo do suporte.",
+  "b1": "<strong>O preço está no meio de um range.</strong> Longe do topo e longe do fundo.",
+  "b2": "<strong>Aparece um candle idêntico.</strong> Rejeitou o quê? Não há nada marcado ali.",
+  "b3": "<strong>O preço vagueia e volta ao fundo.</strong> Sem um lugar, a forma do candle dizia pouco."
+}

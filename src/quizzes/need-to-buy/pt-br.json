@@ -1,0 +1,46 @@
+{
+  "title": "Preciso pagar por isso para estudar?",
+  "ask": "Pense em quem está começando, sem operar com dinheiro real.",
+  "items": [
+    {
+      "q": "Um curso de 3.000 com \"acesso vitalício à sala\"",
+      "options": [
+        "Precisa",
+        "Não precisa",
+        "Pode ajudar mais tarde"
+      ],
+      "answer": 1,
+      "why": "O conteúdo básico existe de graça, neste curso e nos portais dos reguladores."
+    },
+    {
+      "q": "Gráficos com dados de alguns minutos de atraso",
+      "options": [
+        "De graça já serve",
+        "Precisa pagar pelo tempo real",
+        "Não servem para nada"
+      ],
+      "answer": 0,
+      "why": "Para estudar e testar no histórico, o atraso não muda nada."
+    },
+    {
+      "q": "Um segundo monitor",
+      "options": [
+        "Precisa",
+        "Não precisa",
+        "Só se for grande"
+      ],
+      "answer": 1,
+      "why": "Você vai olhar um gráfico por vez."
+    },
+    {
+      "q": "Dados em tempo real, quando for treinar day trade em demo",
+      "options": [
+        "Nunca vale",
+        "Pode valer nessa fase",
+        "Precisa desde o primeiro dia"
+      ],
+      "answer": 1,
+      "why": "Muitas corretoras oferecem sem custo. Confira as condições antes de pagar."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Wide stop, small position",
+  "ask": "Size comes from the balance, the risk and the distance of the stop.",
+  "balance": "Balance",
+  "risk": "Risk per trade",
+  "stop": "Distance of the stop",
+  "balanceBar": "Balance",
+  "sizeBar": "Value of the position",
+  "verdict": "<strong>A position of {size}, or {pct} of the balance, to risk {money}.</strong> If price jumps three times the distance of the stop, the loss is {gap}.",
+  "over": "<strong>The formula asks for {size}, more than your balance.</strong> It would need leverage. Buy less and accept risking less.",
+  "note": "An example with made-up numbers."
+}

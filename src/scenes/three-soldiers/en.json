@@ -1,0 +1,11 @@
+{
+  "title": "Three strong candles, at the start or at the end",
+  "tab.start": "Leaving a base",
+  "tab.late": "After a long rise",
+  "alt.start": "After a fall and a pause, three bullish candles with similar bodies. The rise continues.",
+  "alt.late": "After a rise from 28 to 36.6, three bullish candles with growing wicks. Price falls next.",
+  "g1": "<strong>Three similar bodies, closing near the high.</strong> The move is just beginning, leaving a base.",
+  "g2": "<strong>Here, it continued.</strong> But whoever bought at the end of the third paid 4.7 more than at the base.",
+  "l1": "<strong>The same three candles, at the end of a long rise.</strong> Bodies shrink, and the upper wicks grow.",
+  "l2": "<strong>Price gives back almost everything.</strong> This tired version is called an <em>advance block</em>."
+}

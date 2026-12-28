@@ -1,0 +1,75 @@
+---
+title: "Swing: compra em suporte do gráfico diário"
+lesson: "14.27"
+question: "Como operar um suporte do gráfico diário e segurar por dias?"
+description: "Regra completa do swing em suporte do diário: contexto, gatilho, stop, alvo, risco de gap, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "swing trade", "suporte e resistência"]
+synonyms: ["swing trade", "daily support", "compra em suporte"]
+prerequisites: ["10.01", "14.04", "14.06"]
+---
+
+import { LessonChart, SizeLab, Mistake, Exercise } from '@lesson';
+
+Este setup leva a compra em suporte para o gráfico diário. **A decisão é tomada uma vez por dia, depois do fechamento**, e a operação dura de alguns dias a poucas semanas.
+
+A regra de entrada você já conhece. O que muda é dormir com a posição.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-daily-support" />
+
+## Contexto em que vale
+
+1. **Tendência de alta ou range** no gráfico semanal.
+2. **Suporte do diário**, marcado antes, com pelo menos uma reação clara.
+3. **Nenhum resultado da empresa** marcado para os próximos dias.
+
+## Gatilho de entrada
+
+1. O dia entra na região e **fecha acima dela**, na metade superior da amplitude.
+2. À noite, deixe pronta a ordem stop de compra um centavo acima da máxima, em 34,8.
+3. A ordem vale só para o pregão seguinte.
+
+## Stop
+
+Abaixo do suporte e do pavio: 32,5, com risco de 2,3.
+
+**O stop não protege contra um gap.** No segundo gráfico, a ação fecha em 34,2 e abre em 31,8. A perda foi de 3,0, e não de 2,3. Conte com isso no tamanho da posição (aula 01.16).
+
+## Alvo
+
+Antes do último topo: 38,8. São 4,0 de ganho, ou 1,7R. Se depois de quinze pregões nada aconteceu, reveja se o motivo ainda existe.
+
+## Quando não operar
+
+- O gráfico semanal está em queda.
+- A empresa divulga resultado antes de o alvo ser provável.
+- Você já tem duas posições do mesmo setor. Elas caem juntas (aula 11.10).
+- A ação negocia pouco, e o spread come uma parte do alvo.
+
+## Quanto comprar
+
+Com R$ 10.000 e risco de 1%, o limite é R$ 100. Dividindo por 2,3, são 43 ações, perto de R$ 1.500 em posição. Com o gap do exemplo, a perda seria de cerca de R$ 130. Se esse valor assusta, use 0,5%. A calculadora anda de 0,25 em 0,25, então use 2,25.
+
+<SizeLab account="10000" risk="1" stop="2.25" />
+
+## Como testar
+
+1. Use dados diários ajustados por dividendos e desdobramentos.
+2. Inclua ações que saíram da bolsa, para evitar o viés de sobrevivência (aula 13.08).
+3. Registre as perdas pelo preço de abertura quando houver gap, e não pelo stop.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Olhar o gráfico de 5 minutos durante o dia e mexer no stop. A regra foi feita com candles diários. Entre um fechamento e outro, não há nada a decidir.
+</Mistake>
+
+<Exercise>
+O sinal apareceu hoje, e a empresa divulga resultado depois de amanhã. O que fazer?
+
+<Fragment slot="answer">
+A regra descarta. Depois do resultado, o preço pode saltar para qualquer lado, e o stop não segura um salto. Se o suporte sobreviver, outro sinal aparece.
+</Fragment>
+</Exercise>

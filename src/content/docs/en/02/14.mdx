@@ -1,0 +1,49 @@
+---
+title: "Rejection candle (pin bar): the shape"
+lesson: "02.14"
+question: "How do you recognize a pin bar?"
+description: "A pin bar has a long wick on one side and a small body at the other end. Learn to measure the shape and read what it shows."
+level: essential
+minutes: 4
+tags: ["candles", "rejection"]
+synonyms: ["hammer", "shooting star", "rejection candle", "martelo"]
+prerequisites: ["02.07", "02.10"]
+sourceHash: "df48f00e3c75"
+---
+
+import { LessonChart, CandleLab, Mistake, Exercise } from '@lesson';
+
+**A pin bar is a candle with a long wick on one side only and a small body at the other end.** Price went somewhere, met a reaction and came back before the close.
+
+## The shape in context
+
+<LessonChart scene="pin-bar" />
+
+## The measurement
+
+1. The long wick takes up **60% or more** of the range.
+2. The body sits at the opposite end.
+3. The other wick is short, up to 20%.
+
+These are the limits of this course. What matters is always using the same ones.
+
+<CandleLab open={78} high={92} low={12} close={86} />
+
+## Bullish and bearish
+
+- **Wick pointing down**: the fall was rejected. After a fall, it is also called a hammer.
+- **Wick pointing up**: the rise was rejected. After a rise, it is also called a shooting star.
+
+The color of the body matters little. The wick tells the story.
+
+<Mistake>
+Seeing a pin bar in every candle with a wick. If the body is in the middle, it is indecision. And if the shape is far from any important area, it has nothing to reject.
+</Mistake>
+
+<Exercise>
+Open 45.8, high 46.1, low 43.1 and close 45.9. Calculate each part. Is it a pin bar?
+
+<Fragment slot="answer">
+The range is 3.0. The lower wick is 2.7, or 90%. The body is 0.1 and the upper wick is 0.2. The shape is a pin bar, rejecting lower prices. Whether it is worth a trade depends on the place.
+</Fragment>
+</Exercise>

@@ -1,0 +1,85 @@
+{
+  "title": "Eight questions about Module 3",
+  "items": [
+    {
+      "q": "On a logarithmic scale, which move takes up more height?",
+      "options": [
+        "From 100 to 120",
+        "From 10 to 15",
+        "Both the same"
+      ],
+      "answer": 1,
+      "why": "50% against 20%. Height follows percentage. (Lesson 03.01)"
+    },
+    {
+      "q": "What does a line chart not show?",
+      "options": [
+        "The close",
+        "The trend",
+        "Highs and lows"
+      ],
+      "answer": 2,
+      "why": "That is why it is no good for testing a stop. (Lesson 03.02)"
+    },
+    {
+      "q": "The Heikin Ashi close is",
+      "options": [
+        "An average of four prices",
+        "The last traded price",
+        "The candle's high"
+      ],
+      "answer": 0,
+      "why": "Do not use its prices in orders. (Lesson 03.05)"
+    },
+    {
+      "q": "Renko bricks of 1, with the last rising one ending at 30. When is a falling one born?",
+      "options": [
+        "At 29",
+        "At 28",
+        "At 27"
+      ],
+      "answer": 1,
+      "why": "It takes two sizes from the end of the brick. (Lesson 03.06)"
+    },
+    {
+      "q": "Which of these counts quantity rather than number of trades?",
+      "options": [
+        "Tick chart",
+        "Volume bars",
+        "Kagi"
+      ],
+      "answer": 1,
+      "why": "A large order weighs more in volume bars. (Lessons 03.08 and 03.09)"
+    },
+    {
+      "q": "A short, wide box in Equivolume shows",
+      "options": [
+        "A lot of volume and little progress",
+        "Little volume and a lot of progress",
+        "Little interest"
+      ],
+      "answer": 0,
+      "why": "A lot of effort, little result. (Lesson 03.13)"
+    },
+    {
+      "q": "What does a non-time-based chart hide?",
+      "options": [
+        "Price",
+        "Direction",
+        "The clock"
+      ],
+      "answer": 2,
+      "why": "Keep a time chart beside it. (Lesson 03.14)"
+    },
+    {
+      "q": "What is the best starting point for setting up your screen?",
+      "options": [
+        "Five indicators",
+        "Candles and a few areas",
+        "Renko and footprint"
+      ],
+      "answer": 1,
+      "why": "Add only what changes a decision. (Lesson 03.17)"
+    }
+  ]
+}

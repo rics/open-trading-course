@@ -1,0 +1,8 @@
+{
+  "title": "Volume over a trading session",
+  "alt.main": "Sixteen bars, one per half hour, over an eight-hour session. Volume is high at the open, falls in the middle of the day and rises again at the end.",
+  "s1": "<strong>The first hour and a half concentrates a lot of volume.</strong> The market digests what came out since yesterday. There is movement, and also more noise.",
+  "s2": "<strong>In the middle of the day, volume falls.</strong> The spread can widen, and breakouts fail more easily.",
+  "s3": "<strong>At the end, it returns.</strong> Many people need to close positions before the close.",
+  "source": "A typical shape, with fictional values. Each bar is half an hour in an eight-hour session."
+}

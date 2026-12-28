@@ -1,0 +1,72 @@
+---
+title: "Bollinger: mean reversion in a sideways market"
+lesson: "14.16"
+question: "When can you buy at the lower band and sell at the upper one?"
+description: "Complete rule for mean reversion with Bollinger Bands: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "bollinger", "mean reversion"]
+synonyms: ["mean reversion", "Bollinger bounce", "Bollinger band reversal"]
+prerequisites: ["07.14", "06.26", "14.01"]
+sourceHash: "11baf035b3d2"
+---
+
+import { LessonChart, RuleLab, Mistake, Exercise } from '@lesson';
+
+This setup **bets that price returns to the average, and it only applies in a sideways market**. In a trend, the same buy at the lower band is a buy against the move.
+
+To sell at the upper band, flip it.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-bollinger-reversion" />
+
+## Context where it applies
+
+1. **A visible range**, with at least two touches on each edge.
+2. **A nearly flat average**: it changed by less than half an ATR over the last ten candles.
+3. **Bands that are not opening up.**
+
+## Entry trigger
+
+1. Price goes beyond the lower band.
+2. A candle **closes back** inside the bands.
+3. Buy stop order one tick above its high, at 48.3, valid for the next candle.
+
+## Stop
+
+Below the low of the signal: 47.0, with a risk of 1.3.
+
+## Target
+
+A little before the **average**, at 49.7. That is 1.4 of gain, or 1.1R. The average moves, so redo the math when it changes.
+
+This setup pays little per trade, so it needs a higher win rate. At 1.1R, the break-even point is near 48%, not counting costs. If your plan requires 1.5R, it is not for you, unless you aim for the opposite band and accept being right less often.
+
+## When not to trade
+
+- The bands are opening up.
+- Two or more candles in a row closed outside the band.
+- There is news on the way.
+- Price has touched the same edge many times. Worn levels break (lesson 06.09).
+
+<RuleLab rule="reversion" />
+
+## How to test it
+
+1. Define "sideways market" with a number, such as an ADX below 20 (lesson 07.23).
+2. Separate the results of trades in a range and in a trend.
+3. Pay attention to the worst streak. Mean reversion wins a little many times and loses several together when the range ends.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Buying because price "cannot stay outside the band". It can, and in a strong trend it stays there for many candles.
+</Mistake>
+
+<Exercise>
+The average is at 49.8, and the lower band is at 47.4. Price closes at 47.1, and one candle earlier the lower band was at 48.0. What are the bands saying?
+
+<Fragment slot="answer">
+They are opening fast, and price closed outside. Volatility is increasing in the direction of the fall. There is no buy signal until a close back inside, with the bands no longer opening.
+</Fragment>
+</Exercise>

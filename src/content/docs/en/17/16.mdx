@@ -1,0 +1,52 @@
+---
+title: "On-chain analysis: overview"
+lesson: "17.16"
+question: "What is on-chain analysis?"
+description: "It is reading the public record of the network: who moved, how much and when. It shows facts, not intention. See what is useful."
+level: essential
+minutes: 4
+tags: ["crypto", "context"]
+synonyms: ["on-chain analysis", "whales", "exchange flow", "MVRV"]
+prerequisites: ["17.01"]
+reviewed: 2026-12-28
+sourceHash: "a0d872071835"
+---
+
+import { Quiz, Mistake, Exercise } from '@lesson';
+
+**It is reading the network's own record.** Since the blockchain is public, you can see how much goes in and out of exchanges, how long coins have been still and the size of the large wallets. No other market shows this.
+
+<Quiz set="on-chain" />
+
+## Four figures you will see a lot
+
+| Figure | What it measures | Caution |
+| --- | --- | --- |
+| **Flow to exchanges** | Coins arriving at the platforms | It may be collateral, not a sale |
+| **Coins still for more than a year** | Those who have not sold | Part is lost forever |
+| **MVRV** | Market price against the average price at which coins last moved | It stays "expensive" for months before a fall |
+| **Network fees** | How many people compete for space | Changes with fashion or technical rules |
+
+## What it does not see
+
+- Buying and selling **inside** exchanges, which is where almost everything happens.
+- Funds, futures and options.
+- The **owner** of an address. The names shown on websites are estimates.
+
+## How to use it in trading
+
+It is **slow** information. It works as context for weeks or months, in swing and position trading. For day trading, it adds nothing: price has already moved when the alert reaches your phone.
+
+If you want to test it, treat it like any filter (lesson 13.18): write the rule first, count the cases and see whether the result improves. Most filters do not help.
+
+<Mistake>
+Getting in because of a "whale" alert. You do not know who it is, why they moved or whether they already did the opposite elsewhere.
+</Mistake>
+
+<Exercise>
+20,000 bitcoins leave the exchanges in a month. Write one optimistic and one neutral explanation.
+
+<Fragment slot="answer">
+Optimistic: people are holding and do not intend to sell. Neutral: a custody company changed wallets. The figure is the same.
+</Fragment>
+</Exercise>

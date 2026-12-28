@@ -1,0 +1,22 @@
+{
+  "title": "Your spreadsheet, now",
+  "ask": "Edit the sample rows. R calculates itself.",
+  "date": "Date",
+  "setup": "Setup",
+  "side": "Side",
+  "entry": "Entry",
+  "stop": "Stop",
+  "exit": "Exit",
+  "plan": "In the plan?",
+  "r": "Result",
+  "long": "buy",
+  "short": "sell",
+  "yes": "yes",
+  "no": "no",
+  "add": "New row",
+  "save": "Download CSV",
+  "remove": "Delete row",
+  "file": "trade-journal",
+  "verdict": "<strong>In the plan: {a}. Outside the plan: {b}.</strong> This is the comparison that teaches most.",
+  "note": "The data stays only in this browser. Download a copy now and then: clearing the browser deletes everything."
+}

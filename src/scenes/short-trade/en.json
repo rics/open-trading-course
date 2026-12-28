@@ -1,0 +1,11 @@
+{
+  "title": "A sale that wins and then loses",
+  "alt.main": "Sell at 22.2. Price falls to 20.0 and then rises to 23.6, above the entry.",
+  "entry": "sell 22.2",
+  "gain": "+2.2",
+  "loss": "−1.4",
+  "s1": "<strong>Price is going nowhere, and you expect a fall.</strong> You can trade that idea too.",
+  "s2": "<strong>Sell at 22.2. Now you are short.</strong> You gain if price falls and lose if it rises.",
+  "s3": "<strong>Price falls to 20.0.</strong> Buying back here gains 2.2: you sold at 22.2 and paid 20.0.",
+  "s4": "<strong>Those who did not buy back saw price return.</strong> At 23.6, buying back costs 1.4 more than the sale brought in."
+}

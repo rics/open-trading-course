@@ -1,0 +1,12 @@
+{
+  "title": "Pontos em reais no WIN",
+  "ask": "Escolha o nível do índice, o movimento e os contratos.",
+  "level": "Índice",
+  "points": "Movimento, em pontos",
+  "contracts": "Contratos",
+  "marginBar": "Margem mínima exigida",
+  "resultBar": "Resultado",
+  "verdict": "<strong>Você controla {size}. Um movimento de {pct} dá {result}.</strong> Cada ponto vale R$ 0,20 por contrato.",
+  "past": "<strong>Você controla {size}. Um movimento de {pct} dá {result}, mais do que a margem mínima.</strong> A margem é a entrada, e não o limite da perda.",
+  "note": "Conta simplificada, sem imposto. Margem mínima de day trade da B3 em dezembro de 2026: R$ 155 por contrato."
+}

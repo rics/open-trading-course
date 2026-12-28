@@ -1,0 +1,12 @@
+{
+  "title": "Uma rejeição em um lugar que importa",
+  "alt.main": "O preço volta ao suporte entre 77,6 e 78,6, cai até 77,1 e fecha em 79,0. Depois sobe até 81,4.",
+  "zone": "suporte",
+  "pin": "pin bar",
+  "entry": "gatilho 79,25",
+  "stop": "stop 76,9",
+  "s1": "<strong>O preço volta ao suporte.</strong> A queda anterior parou aqui.",
+  "s2": "<strong>Ele cai até 77,1 e fecha em 79,0.</strong> O pavio inferior ocupa 75% do candle: é uma pin bar.",
+  "s3": "<strong>A forma já dá as referências.</strong> O gatilho fica acima da máxima, e o stop, abaixo do pavio.",
+  "s4": "<strong>Neste exemplo, o preço passou da máxima e subiu.</strong> Se tivesse perdido 76,9, a rejeição teria falhado."
+}

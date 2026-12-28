@@ -1,0 +1,38 @@
+{
+  "title": "Traduza para o que você já sabe",
+  "ask": "Cada termo novo tem um conhecido. Qual é?",
+  "options": [
+    "Topo mais alto",
+    "Rompimento falso",
+    "Origem do movimento",
+    "Perda do último fundo",
+    "Recuo a uma zona"
+  ],
+  "items": [
+    {
+      "q": "BOS em uma alta",
+      "answer": 0,
+      "why": "Aula 04.02: a tendência continua enquanto faz topos mais altos."
+    },
+    {
+      "q": "Liquidity sweep",
+      "answer": 1,
+      "why": "Aula 04.13: passou do nível e fechou de volta."
+    },
+    {
+      "q": "Order block",
+      "answer": 2,
+      "why": "Aula 06.10: o lugar de onde o preço saiu com força."
+    },
+    {
+      "q": "CHoCH em uma alta",
+      "answer": 3,
+      "why": "Aula 04.02: o fim da sequência de fundos ascendentes."
+    },
+    {
+      "q": "Mitigação de um order block",
+      "answer": 4,
+      "why": "Aula 06.11: o preço volta à região de onde saiu."
+    }
+  ]
+}

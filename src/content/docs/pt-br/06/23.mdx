@@ -1,0 +1,50 @@
+---
+title: "Order block: o que é e o que não prova"
+lesson: "06.23"
+question: "Order block mostra onde os grandes compraram?"
+description: "Ele marca a origem de um movimento forte. Quem comprou ali, o gráfico não diz. Faça o teste com candles sorteados."
+level: essential
+minutes: 5
+tags: ["price action", "senso crítico"]
+synonyms: ["OB", "bloco de ordens", "supply and demand", "oferta e demanda"]
+prerequisites: ["06.22", "06.10"]
+---
+
+import { LessonChart, RandomPatternLab, Mistake, Exercise } from '@lesson';
+
+**Order block é o último candle contrário antes de um movimento forte.** É um jeito de marcar a origem do movimento. Dizer que instituições compraram ali é uma interpretação, e o gráfico de candles não consegue mostrar isso.
+
+## Como marcar
+
+<LessonChart scene="order-block" />
+
+## O mesmo teste da aula anterior
+
+<RandomPatternLab kind="block" />
+
+Se a regra encontra order blocks em candles sorteados, encontrar um no seu gráfico **não é prova de instituição**. Sempre existe um último candle contrário antes de qualquer alta.
+
+## O que se pode dizer
+
+| Afirmação | Situação |
+| --- | --- |
+| "Um movimento forte começou aqui" | Dá para ver no gráfico |
+| "Alguém pode agir aqui de novo" | Hipótese razoável |
+| "Os bancos deixaram ordens aqui" | Não dá para saber |
+| "O preço vai reagir" | Precisa ser testado no seu mercado |
+
+## Um uso honesto
+
+Trate como a **zona de origem** da aula 06.10: um lugar para esperar um sinal, com stop do outro lado e alvo definido. Se funcionar nas suas estatísticas, ótimo. O nome não faz diferença.
+
+<Mistake>
+Aumentar a posição porque "aqui estão os bancos". Uma história convincente não muda a chance de acerto e costuma mudar o tamanho da aposta.
+</Mistake>
+
+<Exercise>
+Marque no seu gráfico os cinco últimos order blocks e veja quantos reagiram. Depois, faça o mesmo com cinco zonas escolhidas ao acaso. O que mudou?
+
+<Fragment slot="answer">
+Se as duas contagens ficaram parecidas, a regra não está acrescentando nada. Com só cinco casos, qualquer diferença pode ser sorte. Siga até 30.
+</Fragment>
+</Exercise>

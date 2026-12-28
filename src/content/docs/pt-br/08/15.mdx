@@ -1,0 +1,56 @@
+---
+title: "Retângulo / consolidação retangular"
+lesson: "08.15"
+question: "Como operar um retângulo?"
+description: "É um range com bordas claras. Dá para operar as bordas ou esperar a saída, nunca as duas coisas ao mesmo tempo."
+level: essential
+minutes: 4
+tags: ["padrões", "lateralização"]
+synonyms: ["rectangle pattern", "consolidação", "range", "caixote"]
+prerequisites: ["04.15", "06.26"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O retângulo é uma faixa lateral com teto e piso bem definidos.** É o padrão mais honesto da lista: não sugere lado nenhum. No Brasil, também se diz "caixote".
+
+## O mesmo padrão, dois finais
+
+<LessonChart scene="rectangle" />
+
+## Duas operações diferentes
+
+| | Dentro da faixa | Na saída |
+| --- | --- | --- |
+| **Ideia** | As bordas seguram | Uma borda cede |
+| **Entrada** | Perto da borda, com sinal | Fechamento fora ou reteste |
+| **Stop** | Logo além da borda | Dentro da faixa |
+| **Alvo** | A outra borda | Altura da faixa |
+| **Perde quando** | Rompe | Volta |
+
+Uma ganha quando a outra perde. Escolha antes.
+
+## Ficha da saída
+
+| | |
+| --- | --- |
+| **O que define** | Dois toques ou mais em cada borda |
+| **Confirma** | Fechamento fora da faixa |
+| **Falha** | Volta e passa do meio da faixa |
+| **Alvo de referência** | Altura da faixa |
+
+## Largura mínima
+
+Se a altura da faixa é menor que uns 3 ATRs, não sobra espaço para operar por dentro: custo e ruído comem o ganho. Espere a saída.
+
+<Mistake>
+Operar no meio da faixa. Ali, o stop e o alvo ficam à mesma distância, e não há motivo para nenhum lado.
+</Mistake>
+
+<Exercise>
+Faixa de 70 a 76, ATR de 1,5. Dá para operar por dentro? Qual é a projeção da saída por baixo?
+
+<Fragment slot="answer">
+A altura é de 4 ATRs: dá, com cuidado. Projeção: 70 − 6 = 64.
+</Fragment>
+</Exercise>

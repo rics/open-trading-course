@@ -1,0 +1,13 @@
+{
+  "title": "The auction looks for the price that trades the most",
+  "alt.main": "Quantity that would trade at each price: 300 at 29.80; 500 at 29.90; 900 at 30.00; 500 at 30.10; 200 at 30.20.",
+  "a": "29.80",
+  "b": "29.90",
+  "c": "30.00",
+  "d": "30.10",
+  "e": "30.20",
+  "win": "price",
+  "s1": "<strong>Before the open, orders pile up without trading.</strong> For each price, the system works out how many units would change hands.",
+  "s2": "<strong>At 30.00 it would be 900, the highest number.</strong> This is the indicative price, and it changes with every new order.",
+  "s3": "<strong>When the auction ends, every trade happens at 30.00.</strong> Anyone willing to pay 30.20 also pays 30.00."
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Where the volume of the Brazilian exchange is",
+  "alt.main": "Ibovespa stocks account for about 85% of trades and volume. All the others share 15%.",
+  "a": "Ibovespa stocks",
+  "b": "all the others",
+  "source": "B3, Ibovespa page, checked in December 2026. Approximate values.",
+  "s1": "<strong>Ibovespa stocks concentrate about 85% of the volume.</strong> That is a few dozen companies.",
+  "s2": "<strong>All the others share the rest.</strong> That is where you find wide spreads and orders that never fill."
+}

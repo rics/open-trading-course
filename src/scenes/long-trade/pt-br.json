@@ -1,0 +1,11 @@
+{
+  "title": "Uma compra que ganha e depois perde",
+  "alt.main": "Compra em 20,8. O preço sobe até 23,0 e depois cai até 19,8, abaixo da entrada.",
+  "entry": "compra 20,8",
+  "gain": "+2,2",
+  "loss": "−1,0",
+  "s1": "<strong>Antes da entrada, você não tem nada em jogo.</strong> O nome disso é estar zerado, ou fora.",
+  "s2": "<strong>Compra a 20,8. Agora você está comprado.</strong> Ganha se o preço subir e perde se cair.",
+  "s3": "<strong>O preço sobe até 23,0.</strong> O ganho é de 2,2 por unidade, mas só existe de fato quando você vende.",
+  "s4": "<strong>Quem não vendeu viu o ganho virar perda.</strong> A 19,8, a posição perde 1,0 por unidade."
+}

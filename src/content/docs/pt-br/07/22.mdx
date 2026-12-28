@@ -1,0 +1,50 @@
+---
+title: "CCI"
+lesson: "07.22"
+question: "O que é o CCI?"
+description: "Mede quanto o preço se afastou da própria média, em relação ao afastamento comum. Não tem teto."
+level: essential
+minutes: 3
+tags: ["indicadores", "momentum"]
+synonyms: ["Commodity Channel Index", "CCI"]
+prerequisites: ["07.19"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**O CCI mostra se o preço está mais longe da média do que costuma ficar.** Foi criado por **Donald Lambert** em 1980 para commodities e hoje é usado em qualquer mercado.
+
+## Conte os extremos
+
+<IndicatorLab kind="cci" />
+
+## Como ler
+
+- Perto de **0**: preço junto da média.
+- Acima de **+100** ou abaixo de **−100**: afastamento maior que o comum.
+- Não há limite. Pode chegar a 300.
+
+## Dois usos opostos
+
+| Uso | Ideia |
+| --- | --- |
+| **Volta** | Passou de 100 e retornou: vender. Pensado para lateral |
+| **Força** | Passou de 100: comprar. Era a proposta do criador |
+
+Os dois aparecem em livros, com o mesmo número e ações contrárias. Isso ensina algo sobre indicadores: **o sinal não está na linha. Está no contexto.**
+
+## Vale a pena?
+
+Se você já usa RSI, o CCI não acrescenta. A diferença útil é não ter teto: em movimentos fortes, ele ainda distingue "muito" de "demais".
+
+<Mistake>
+Achar que −200 é "mais compra" do que −100. Um valor extremo mostra queda forte, que pode seguir.
+</Mistake>
+
+<Exercise>
+Procure no exercício um gráfico em que o CCI ficou acima de 100 por vários candles. O preço caiu depois?
+
+<Fragment slot="answer">
+Varia. Muitas vezes seguiu subindo por um tempo. O extremo descreve o presente.
+</Fragment>
+</Exercise>

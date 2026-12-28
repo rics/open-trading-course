@@ -1,0 +1,53 @@
+---
+title: "ADX and DMI: trend strength"
+lesson: "07.23"
+question: "How do I tell whether there is a trend with ADX?"
+description: "ADX measures strength without saying the side. Above 25, there is usually a trend. And it warns late."
+level: essential
+minutes: 4
+tags: ["indicators", "trend"]
+synonyms: ["ADX", "DMI", "average directional index"]
+prerequisites: ["07.03", "04.04"]
+sourceHash: "6b469e7b0355"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**ADX measures how much the market is moving in one direction, from 0 to 100. It does not say which direction.** The +DI and −DI lines do. It all comes from **J. Welles Wilder**, 1978.
+
+## The three lines
+
+<IndicatorLab kind="adx" />
+
+## How to read it
+
+| ADX | Usual reading |
+| --- | --- |
+| Below 20 | No trend |
+| 20 to 25 | Doubt |
+| Above 25 | Trend |
+| Rising | The trend gains strength |
+| Falling from a high value | It loses strength, without having turned |
+
+- **+DI above −DI:** rises dominate.
+- **−DI above +DI:** falls dominate.
+
+## A surprise
+
+In the exercise, price is random, and ADX goes past 25 many times. Random draws also create stretches that **look like** trends. ADX confirms that price moved, not that it will continue.
+
+## The best use
+
+Choosing the **tool**: with a low ADX, range rules. With a high and rising ADX, pullbacks in favor. It is a filter, not an entry.
+
+<Mistake>
+Reading a rising ADX as a rising price. In a strong fall, ADX rises too.
+</Mistake>
+
+<Exercise>
+ADX at 38, −DI at 30 and +DI at 12. What is the market doing?
+
+<Fragment slot="answer">
+Falling with force. The side comes from −DI being above +DI.
+</Fragment>
+</Exercise>

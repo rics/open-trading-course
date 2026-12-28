@@ -1,0 +1,50 @@
+---
+title: "DOM / escada de preços"
+lesson: "09.12"
+question: "Para que serve o DOM?"
+description: "É o book em forma de escada, feito para enviar ordens com um clique. Entre na fila e veja quando você é executado."
+level: essential
+minutes: 4
+tags: ["fluxo", "execução"]
+synonyms: ["DOM", "depth of market", "price ladder", "escada de preços", "superdom"]
+prerequisites: ["09.05"]
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**O DOM é o book desenhado como uma escada: os preços ficam parados, e as quantidades se movem.** Serve para ver as filas e enviar ordens clicando no preço.
+
+## Entre na fila
+
+<FlowLab scene="queue" show="book" />
+
+## A fila importa
+
+No mesmo preço, quem chegou antes executa antes, na maioria das bolsas. Por isso, o preço pode **tocar** a sua ordem e não executá-la. Isso muda duas coisas:
+
+- Resultados de teste que supõem execução no toque são otimistas demais (aula 13.10).
+- Mudar a ordem de preço faz você perder o lugar. Aumentar a quantidade, em geral, também.
+
+## Vantagens e riscos
+
+| Vantagem | Risco |
+| --- | --- |
+| Rapidez | Clicar no preço errado |
+| Ver a sua posição na fila | Olhar tanto a escada que esquece o gráfico |
+| Mover o stop arrastando | Mover o stop por impulso |
+
+## Antes de usar com dinheiro
+
+Treine no simulador até errar zero em 50 envios. Descubra onde fica o botão que **zera tudo**. Ligue a confirmação de ordens nos primeiros dias, mesmo que seja mais lento.
+
+<Mistake>
+Usar o clique rápido com a quantidade errada. Confira o tamanho no começo do dia e depois de cada mudança de ativo.
+</Mistake>
+
+<Exercise>
+Você deixou uma compra 2 preços abaixo. O preço tocou ali e subiu, e a ordem não executou. É erro da corretora?
+
+<Fragment slot="answer">
+Provavelmente não. Foram negociadas só as ordens da frente da fila. A sua ainda esperava.
+</Fragment>
+</Exercise>

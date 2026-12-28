@@ -1,0 +1,58 @@
+---
+/** The same cost per trade, compared with the typical target of each style. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('style-costs', toLocale(Astro.locals.starlightRoute.locale));
+/** Typical target in % of price and trades per month. */
+const styles = [['scalp', 0.15, 200], ['day', 0.8, 40], ['swing', 6, 5], ['position', 25, 0.5]] as const;
+---
+<style-costs class="figure tool not-content" data-verdict={t.verdict}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<label class="field">{t.cost}<output /><input type="range" min="0.01" max="0.15" step="0.01" value="0.04" /></label>
+	<table>
+		<thead><tr><th>{t.style}</th><th>{t.share}</th><th>{t.even}</th><th>{t.year}</th></tr></thead>
+		<tbody>{styles.map(([k, target, trades]) => <tr data-target={target} data-trades={trades}><th scope="row">{t[k]}<small>{t[`${k}Info`]}</small></th><td class="bar"><i /><b /></td><td /><td /></tr>)}</tbody>
+	</table>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</style-costs>
+<script>
+	class StyleCosts extends HTMLElement {
+		connectedCallback() {
+			const input = this.querySelector('input')!;
+			const lang = document.documentElement.lang;
+			const num = (v: number, d = 0) => `${v.toLocaleString(lang, { maximumFractionDigits: d })}%`;
+			const show = () => {
+				const cost = input.valueAsNumber;
+				this.querySelector('output')!.textContent = num(cost, 2);
+				this.querySelectorAll<HTMLElement>('tbody tr').forEach((row) => {
+					const [target, trades] = [Number(row.dataset.target), Number(row.dataset.trades)];
+					const share = (cost / target) * 100;
+					const [bar, even, year] = row.querySelectorAll('td');
+					bar.querySelector('i')!.style.width = `${Math.min(100, share)}%`;
+					bar.querySelector('b')!.textContent = num(share, share < 1 ? 1 : 0);
+					// Target and stop of the same size, both paying the cost.
+					const needed = (target + cost) / (2 * target) * 100;
+					even.textContent = needed >= 100 ? '100%' : num(needed, 1);
+					year.textContent = num(cost * trades * 12, cost * trades * 12 < 10 ? 1 : 0);
+				});
+				const scalp = ((cost / 0.15) * 100);
+				this.querySelector('.verdict')!.innerHTML = this.dataset.verdict!.replace('{s}', num(scalp)).replace('{w}', num((cost / 6) * 100, 1));
+			};
+			input.addEventListener('input', show);
+			show();
+		}
+	}
+	customElements.define('style-costs', StyleCosts);
+</script>
+<style>
+	table { width: 100%; margin-top: 0.6rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+	th, td { padding: 0.5rem 0.4rem; border-bottom: 1px solid var(--otc-rule); text-align: end; color: var(--otc-ink); font-weight: 500; }
+	th:first-child { text-align: start; }
+	th small { display: block; font-weight: 400; color: var(--otc-muted); line-height: 1.3; }
+	thead th { color: var(--otc-muted); font-size: 0.85rem; font-weight: 400; line-height: 1.3; vertical-align: bottom; }
+	.bar { position: relative; min-width: 5rem; }
+	.bar i { position: absolute; inset-block: 25%; inset-inline-start: 0; border-radius: 2px; background: var(--otc-down); opacity: 0.35; }
+	.bar b { position: relative; font-weight: 600; }
+</style>

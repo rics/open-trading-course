@@ -1,0 +1,46 @@
+---
+title: "Range: topo, fundo e meio do range"
+lesson: "04.15"
+question: "Onde operar quando o preço anda de lado?"
+description: "Um range tem topo, fundo e meio. A conta entre ganho e risco só fecha perto das bordas."
+level: essential
+minutes: 4
+tags: ["estrutura", "lateralização"]
+synonyms: ["range trading", "canal lateral", "trading range", "caixote"]
+prerequisites: ["04.04", "04.10"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Range é um mercado lateral com bordas reconhecíveis.** Ele tem três partes: topo, fundo e meio. O lugar da entrada decide se a conta fecha.
+
+## O mesmo range, duas entradas
+
+<LessonChart scene="range-areas" />
+
+## Regras simples
+
+1. **No fundo**, procure reação para comprar, com stop abaixo da faixa.
+2. **No topo**, procure reação para vender, com stop acima da faixa.
+3. **No meio**, espere.
+4. O alvo fica **antes** da borda contrária, porque o preço nem sempre chega até ela.
+
+## Quando o range não presta
+
+- É estreito, e os custos comem boa parte do caminho.
+- As bordas estão irregulares, e cada um desenharia uma faixa diferente.
+- Já houve muitos toques. Uma hora ele rompe, e a sua entrada na borda será a que perde.
+
+Quem opera as bordas ganha várias vezes e perde quando o range acaba. O stop existe para que essa perda seja do tamanho normal.
+
+<Mistake>
+Sair do range no prejuízo e entrar logo na direção contrária, com raiva. O rompimento pode ser falso, e você perde duas vezes no mesmo lugar.
+</Mistake>
+
+<Exercise>
+Um range vai de 100 a 110, com faixas de 1 ponto em cada borda. Você entra vendido em 108,5, com stop em 110,8 e alvo em 101,5. Qual é a relação entre ganho e risco?
+
+<Fragment slot="answer">
+O risco é 2,3 e o ganho, 7,0. São cerca de 3 para 1, antes dos custos. A mesma venda a 105 teria risco de 5,8 e ganho de 3,5.
+</Fragment>
+</Exercise>

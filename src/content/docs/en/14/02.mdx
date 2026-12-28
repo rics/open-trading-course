@@ -1,0 +1,78 @@
+---
+title: "Breakout of a high/low"
+lesson: "14.02"
+question: "How do you trade a breakout without waiting for the retest?"
+description: "Complete rule for the direct breakout of a high or low: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "breakout"]
+synonyms: ["breakout entry", "resistance breakout", "support breakdown"]
+prerequisites: ["04.12", "04.13", "14.01"]
+sourceHash: "5a79955e14c4"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **enters right after the close beyond the level**, without waiting for price to return. It catches the breakouts that leave without looking back. In exchange, it buys higher and suffers more from the false ones.
+
+The rule describes the buy. To sell, flip it: a close below the low and a stop above the candle.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-breakout" />
+
+## Context where it applies
+
+1. **A high with at least two touches**, marked before the breakout.
+2. **Price spent time near it.** A pause just below the top is better than a vertical climb into it.
+3. **Room to the next obstacle** on the larger chart, of at least 1.5 times the risk.
+
+## Entry trigger
+
+1. A candle closes above the whole zone, in the upper third of its own range.
+2. Place a buy stop order one tick above its high, at 53.8.
+3. The order is valid for the next candle only.
+
+## Stop
+
+Below the low of the signal candle, with a buffer: 51.7. The risk is 2.1. A very large signal candle leaves the stop too far away. In that case, the retest (lesson 14.03) is usually the better choice.
+
+## Target
+
+The **height of the range**, projected from the top. The range is 4.4 points tall, and 52.6 plus 4.4 is 57. That is 3.2 of gain, or 1.5R.
+
+## When not to trade
+
+- The candle closes inside the zone, however high the wick went.
+- Price has already made several large candles in a row, far from any base.
+- The signal candle is so large that the target pays less than 1.5R.
+- The breakout comes out together with a news release.
+
+## Direct or with a retest?
+
+| | Direct | With a retest |
+| --- | --- | --- |
+| Catches those that never return | Yes | No |
+| Entry price | Worse | Better |
+| False breakouts | Enters more of them | Avoids some |
+
+Neither is the right one in every market. Choose one beforehand and measure.
+
+## How to test it
+
+1. Mark every range in a period, with the same two-touch rule.
+2. On each breakout, note the result of both entries: direct and with a retest.
+3. Also record the size of the signal candle. See whether the larger ones pay less.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Buying the moment price touches the line, before the candle closes. Many candles go beyond the top and come back before the close.
+</Mistake>
+
+<Exercise>
+The breakout candle closed at 53.5, but its low was 50.1. The target is still 57.0. What changes?
+
+<Fragment slot="answer">
+The correct stop moves to around 50.0, and the risk rises to 3.8. The gain of 3.2 no longer pays even 1R. The plan fails the 1.5R minimum. Wait for a retest or let it go.
+</Fragment>
+</Exercise>

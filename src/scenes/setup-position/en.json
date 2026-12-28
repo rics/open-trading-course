@@ -1,0 +1,22 @@
+{
+  "title": "Months inside the same trend",
+  "tab.good": "Made a profit",
+  "tab.bad": "Made a loss",
+  "tab.skip": "Do not trade",
+  "alt.good": "A rising weekly chart, with the 15-week average going up. Price makes a new high after a correction. Buy at 25.0, initial stop at 21.7 and exit at 38.5.",
+  "alt.bad": "A rising weekly chart, with the 15-week average going up. Price makes a new high after a correction. Buy at 25.0 and exit at 23.6, at a loss.",
+  "alt.skip": "The 15-week average is falling, and price is below it.",
+  "entry": "buy 25.0",
+  "stop": "stop 21.7",
+  "exit": "exit",
+  "avg": "15-week average",
+  "s1": "<strong>Context.</strong> Each candle is one week. The 15-week average is rising, and the last correction stopped near it.",
+  "s2": "<strong>Signal.</strong> The week closes at a new high.",
+  "s3": "<strong>Trigger.</strong> In the following week, price passes that high.",
+  "s4": "<strong>Initial stop below the last correction. After that, the exit is the average.</strong> The initial risk is 3.3.",
+  "g5": "<strong>A week closes below the average, and the exit comes at the next open.</strong> That is 13.5 of gain, or +4.1R, minus costs.",
+  "b5": "<strong>The rise does not continue, and a week closes below the average. The exit comes before the stop.</strong> The result is −0.4R, plus costs.",
+  "k1": "<strong>The average is falling</strong>, and price is below it.",
+  "k2": "<strong>A rise to near the average.</strong> In a downtrend, that is only a correction.",
+  "k3": "<strong>The fall continues.</strong> The setup only buys trends that already exist."
+}

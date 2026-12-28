@@ -1,0 +1,49 @@
+---
+title: "The day's VWAP in WIN and WDO"
+lesson: "18.24"
+question: "How do you use the day's VWAP in WIN and WDO?"
+description: "As a reference for the side of the day: above it, buyers are winning. It works best when it is sloping."
+level: essential
+minutes: 4
+tags: ["futures", "VWAP"]
+synonyms: ["VWAP", "intraday VWAP"]
+prerequisites: ["07.12", "18.11"]
+reviewed: 2026-12-28
+sourceHash: "8e0fb85905d1"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**It shows the average price of everything traded since the open.** If price is above it and the line rises, the day's buyers are in profit. If price crosses the line all the time, nobody owns the day.
+
+<LessonChart scene="win-vwap-day" />
+
+## Why it is watched so much here
+
+Funds and banks measure their own execution against it. Whoever needs to buy a lot in one day tries to buy near or below the VWAP. That creates real interest there, on some days.
+
+## Details of WIN and WDO
+
+- It **restarts at 9:00**. In the first 30 minutes, it changes a lot with each candle. Wait.
+- The **auction** counts, if your platform includes it. Two platforms may show slightly different values.
+- In WIN, compare with the opening of stocks, at 10:00. Some traders use a second VWAP starting there.
+- In WDO, large orders arrive in bursts and pull the line at once.
+
+## Two rules to test
+
+1. **Pullback** to a sloping VWAP, with a candle in its favor (lesson 14.19).
+2. **No trend trades** if price has crossed the line three times in the last hour.
+
+The second one creates no entries. It removes bad trades, and often helps more than the first.
+
+<Mistake>
+Buying every touch of the VWAP. On a day without direction, price touches it ten times, and each one costs a stop.
+</Mistake>
+
+<Exercise>
+It is 11:00. Price has crossed the VWAP five times, and the line is flat. A bullish candle appears on top of it. What do you do?
+
+<Fragment slot="answer">
+Nothing, by the second rule. The day has no direction.
+</Fragment>
+</Exercise>

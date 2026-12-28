@@ -1,0 +1,13 @@
+{
+  "title": "Quanto do alvo fica no custo",
+  "ask": "Um lote de EUR/USD. Some o spread e a comissão, e compare com o alvo.",
+  "spread": "Spread, em pips",
+  "fee": "Comissão por lote, ida e volta",
+  "target": "Alvo, em pips",
+  "costBar": "Custo, em pips",
+  "targetBar": "Alvo, em pips",
+  "light": "<strong>O custo é de {cost} pips, ou {share} do alvo.</strong> Ele pesa pouco nesta operação.",
+  "heavy": "<strong>O custo é de {cost} pips, ou {share} do alvo.</strong> Ele sai em todas as operações, nas que ganham e nas que perdem.",
+  "all": "<strong>O custo é de {cost} pips, e o alvo não cobre isso.</strong> Mesmo acertando, você perde.",
+  "note": "Exemplo com números fictícios."
+}

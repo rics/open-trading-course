@@ -1,0 +1,51 @@
+---
+title: "CCI"
+lesson: "07.22"
+question: "What is CCI?"
+description: "It measures how far price has moved from its own average, compared with the usual distance. It has no ceiling."
+level: essential
+minutes: 3
+tags: ["indicators", "momentum"]
+synonyms: ["Commodity Channel Index", "CCI"]
+prerequisites: ["07.19"]
+sourceHash: "0bbeb51bade4"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**CCI shows whether price is farther from its average than it usually is.** It was created by **Donald Lambert** in 1980 for commodities and is used today in any market.
+
+## Count the extremes
+
+<IndicatorLab kind="cci" />
+
+## How to read it
+
+- Near **0**: price close to the average.
+- Above **+100** or below **−100**: a distance larger than usual.
+- There is no limit. It can reach 300.
+
+## Two opposite uses
+
+| Use | Idea |
+| --- | --- |
+| **Return** | It passed 100 and came back: sell. Meant for sideways markets |
+| **Strength** | It passed 100: buy. That was the creator's proposal |
+
+Both appear in books, with the same number and opposite actions. That teaches something about indicators: **the signal is not in the line. It is in the context.**
+
+## Is it worth it?
+
+If you already use RSI, CCI adds nothing. The useful difference is having no ceiling: in strong moves, it still tells "a lot" from "too much".
+
+<Mistake>
+Thinking −200 is "more of a buy" than −100. An extreme value shows a strong fall, which may continue.
+</Mistake>
+
+<Exercise>
+Look in the exercise for a chart where CCI stayed above 100 for several candles. Did price fall afterwards?
+
+<Fragment slot="answer">
+It varies. Often it kept rising for a while. The extreme describes the present.
+</Fragment>
+</Exercise>

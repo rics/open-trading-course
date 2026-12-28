@@ -1,0 +1,48 @@
+---
+title: "Time-based vs non-time-based charts: what each one hides"
+lesson: "03.14"
+question: "What does each type of chart hide?"
+description: "By time, the chart fills with quiet hours. By price, the clock vanishes. Compare the same day both ways."
+level: essential
+minutes: 4
+tags: ["charts"]
+synonyms: ["non-time-based chart", "activity-based chart", "event-based chart"]
+prerequisites: ["03.06", "03.08"]
+sourceHash: "add33ebd9893"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Every chart throws information away. What changes is which.** Time-based ones keep the clock and mix busy hours with quiet ones. The others do the opposite.
+
+## The same day, both ways
+
+<LessonChart scene="time-vs-price" />
+
+## What each family measures
+
+| Family | Closes a bar when | Hides |
+| --- | --- | --- |
+| **Time**: candle, bar, line | The period ends | The activity inside it |
+| **Price**: Renko, range, Kagi, P&F, Line Break | Price travels far enough | Quiet time |
+| **Activity**: tick chart, volume bars | There have been enough trades | The clock and the schedule |
+
+## The clock matters
+
+The open, news and the close change how price behaves. A non-time-based chart does not warn you that the session ends in ten minutes. If you use one, **keep a time chart beside it**.
+
+## Time is information too
+
+A price that spends hours right on a resistance without falling says something different from one that touches it and turns back. On price-based charts, the two may look the same.
+
+<Mistake>
+Looking for the chart "with no noise". What vanishes from the screen keeps happening, and your stop is still exposed to all of it.
+</Mistake>
+
+<Exercise>
+You use Renko, and the last brick was born at 10:00. It is 15:00. What is the chart saying?
+
+<Fragment slot="answer">
+That price has gone five hours without traveling one brick. Renko does not show that wait. Only a time chart would.
+</Fragment>
+</Exercise>

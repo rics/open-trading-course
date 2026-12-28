@@ -1,0 +1,60 @@
+---
+title: "Funding rate: o custo de ficar posicionado no perpétuo"
+lesson: "17.09"
+question: "O que é funding e quem paga?"
+description: "É uma cobrança entre comprados e vendidos, várias vezes por dia, sobre a posição inteira. Com alavancagem, ela consome a garantia mesmo com o preço parado."
+level: essential
+minutes: 4
+tags: ["cripto", "custos", "derivativos"]
+synonyms: ["funding rate", "taxa de financiamento", "perpétuo"]
+prerequisites: ["17.08"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**É o que um lado paga ao outro para manter o perpétuo perto do spot.** Funding positivo: comprados pagam aos vendidos. Negativo: o contrário. Na maioria das exchanges, a cobrança é a cada 8 horas.
+
+<CalcLab kind="funding" />
+
+## A armadilha
+
+O funding é calculado sobre a **posição**, e sai da sua **garantia**. Com alavancagem de 10 vezes, 0,03% viram 0,3% da garantia a cada cobrança: quase 1% por dia.
+
+Em altas fortes, a taxa passa de 0,1%. Quem entra atrasado, com alavancagem, paga caro para esperar.
+
+## Quanto pesa em cada estilo
+
+| Tempo na operação | Peso |
+| --- | --- |
+| Minutos, sem passar pelo horário | Zero |
+| Alguns dias | Já entra na conta do alvo |
+| Semanas | Pode passar do ganho |
+
+Para ficar semanas, o spot quase sempre sai mais barato.
+
+## Como sinal
+
+Funding muito alto mostra que muita gente está comprada com dinheiro emprestado. Isso não diz que o preço vai cair amanhã. Diz que, **se** cair, haverá muita liquidação para empurrar. Trate como aviso de risco, e não como entrada.
+
+## Ganhar com o funding
+
+Existe quem compre no spot e venda no perpétuo para receber a taxa. Parece sem risco, mas depende da exchange, da liquidação de uma das pernas e de a taxa continuar positiva. No tombo de outubro de 2025, exchanges fecharam à força posições vendidas que estavam ganhando, e a proteção de muita gente sumiu.
+
+<Mistake>
+Olhar "0,03%" e achar que é pouco. Multiplique pela alavancagem e por três cobranças ao dia.
+</Mistake>
+
+<Exercise>
+Garantia de US$ 200, alavancagem de 20 vezes, funding de 0,05% a cada 8 horas. Quanto você paga por dia comprado?
+
+<Fragment slot="answer">
+Posição de US$ 4.000 × 0,05% × 3 = US$ 6 por dia, ou 3% da garantia.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [October 10 crypto crash explained](https://www.coingecko.com/learn/october-10-crypto-crash-explained) (CoinGecko, em inglês): fechamento automático de posições vencedoras.
+</Sources>

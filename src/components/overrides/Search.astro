@@ -1,0 +1,40 @@
+---
+// The course has one search box, at the top of the index. This slot holds the
+// button that folds the index on desktop and a shortcut to search on mobile.
+import { Icon } from '@astrojs/starlight/components';
+import { localeUrl } from '../../lib/course';
+import { toLocale, ui } from '../../i18n/ui';
+const locale = toLocale(Astro.locals.starlightRoute.locale);
+const t = ui(locale);
+const { hasSidebar } = Astro.locals.starlightRoute;
+---
+{hasSidebar && (
+	<button class="toggle" type="button" aria-expanded="true" aria-controls="starlight__sidebar" title={t.toggleIndex} aria-label={t.toggleIndex}>
+		<Icon name="bars" size="1.2rem" />
+	</button>
+)}
+<a class="go" href={localeUrl(locale, 'search')} aria-label={t.searchPage}><Icon name="magnifier" size="1.25rem" /></a>
+<script is:inline>
+	(() => {
+		const root = document.documentElement;
+		const button = document.querySelector('header .toggle');
+		if (!button) return;
+		const apply = (closed) => {
+			closed ? (root.dataset.index = 'closed') : delete root.dataset.index;
+			button.setAttribute('aria-expanded', String(!closed));
+		};
+		try { apply(localStorage.getItem('otc-index') === 'closed'); } catch {}
+		button.addEventListener('click', () => {
+			const closed = root.dataset.index !== 'closed';
+			apply(closed);
+			try { localStorage.setItem('otc-index', closed ? 'closed' : 'open'); } catch {}
+		});
+	})();
+</script>
+<style>
+	.toggle { display: none; }
+	.toggle, .go { align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem; border: 0; border-radius: 8px; background: none; color: var(--otc-text); cursor: pointer; }
+	.toggle:hover, .go:hover { background: var(--otc-panel); color: var(--otc-ink); }
+	.go { display: flex; }
+	@media (min-width: 50rem) { .toggle { display: flex; } .go { display: none; } }
+</style>

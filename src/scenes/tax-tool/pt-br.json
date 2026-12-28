@@ -1,0 +1,12 @@
+{
+  "title": "Simule um mês",
+  "ask": "Mude o ativo, o total vendido e o ganho para ver qual regra se aplica.",
+  "stocks": "Ações à vista",
+  "etf": "ETF de ações",
+  "sold": "Total vendido no mês",
+  "gain": "Ganho do mês",
+  "exempt": "<strong>Ganho isento.</strong> O total vendido em ações ficou em até R$ 20 mil. Quem entrega a declaração anual ainda precisa informar esse ganho.",
+  "taxed": "<strong>Ganho tributado: 15% de {gain} = {tax}.</strong> O total vendido passou de R$ 20 mil, e o imposto é calculado sobre todo o ganho.",
+  "etfTaxed": "<strong>Ganho tributado: 15% de {gain} = {tax}.</strong> A isenção de R$ 20 mil não vale para ETF, qualquer que seja o total vendido.",
+  "note": "Simplificação: ignora custos, prejuízos anteriores e o imposto retido na fonte. Não use para calcular o seu imposto."
+}

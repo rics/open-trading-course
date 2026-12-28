@@ -1,0 +1,14 @@
+{
+  "title": "The cost of a month in the mini index",
+  "ask": "Twenty trading days. Add up the fees and the slippage of each round trip.",
+  "trades": "Trades per day",
+  "contracts": "Contracts",
+  "fee": "Fees per contract, round trip",
+  "slip": "Slippage, in points",
+  "target": "Average target, in points",
+  "targetBar": "Target of one contract",
+  "eachBar": "Cost of one contract",
+  "light": "<strong>Each trade costs {each} per contract, or {share} of the target. In the month, {month}.</strong>",
+  "heavy": "<strong>Each trade costs {each} per contract, or {share} of the target. In the month, {month}.</strong> A larger target or fewer trades reduce that weight.",
+  "note": "R$0.50 is the approximate B3 fee in December 2026, without commission. Check your own statement."
+}

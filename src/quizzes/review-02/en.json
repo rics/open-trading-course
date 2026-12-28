@@ -1,0 +1,126 @@
+{
+  "title": "Twelve questions on Module 2",
+  "ask": "If you miss more than two, reread the lessons shown before moving on.",
+  "items": [
+    {
+      "q": "How many 15-minute candles make up an hourly candle?",
+      "options": [
+        "2",
+        "4",
+        "15"
+      ],
+      "answer": 1,
+      "why": "60 ÷ 15 = 4. (Lesson 02.03)"
+    },
+    {
+      "q": "What does an hourly candle not show?",
+      "options": [
+        "The high of the hour",
+        "The close of the hour",
+        "The order in which the high and the low happened"
+      ],
+      "answer": 2,
+      "why": "To know the path, look at a smaller timeframe. (Lesson 02.05)"
+    },
+    {
+      "q": "Four bullish candles with smaller and smaller bodies. What can you say?",
+      "options": [
+        "Price will fall",
+        "The rise is losing pace",
+        "The rise is over"
+      ],
+      "answer": 1,
+      "why": "Losing pace is not turning. (Lesson 02.06)"
+    },
+    {
+      "q": "Open 20.0, high 20.2, low 18.0 and close 20.1. What shape is this?",
+      "options": [
+        "A pin bar, rejecting lower prices",
+        "A strong candle",
+        "Indecision"
+      ],
+      "answer": 0,
+      "why": "The lower wick is 2.0 out of a range of 2.2. (Lesson 02.14)"
+    },
+    {
+      "q": "The asset closed yesterday at 80 and made a bullish candle today. What is certain?",
+      "options": [
+        "It rose compared with yesterday",
+        "It closed above today's open",
+        "Buyers won the week"
+      ],
+      "answer": 1,
+      "why": "The color compares only with its own open. (Lesson 02.08)"
+    },
+    {
+      "q": "Candle 1 goes from 50.0 to 49.0. Which candle 2 makes a bullish engulfing pattern?",
+      "options": [
+        "From 49.2 to 50.5",
+        "From 48.9 to 50.3",
+        "From 48.9 to 49.8"
+      ],
+      "answer": 1,
+      "why": "The body has to cover 49.0 to 50.0 entirely. (Lesson 02.19)"
+    },
+    {
+      "q": "A perfect pin bar appears in the middle of a wide range. What should you do?",
+      "options": [
+        "Enter, because the shape is perfect",
+        "Nothing, because it lacks a place that matters",
+        "Enter with a smaller position"
+      ],
+      "answer": 1,
+      "why": "Without an area and a direction, the shape says little. (Lesson 02.29)"
+    },
+    {
+      "q": "When does it make sense to keep an indicator on the screen?",
+      "options": [
+        "When it changes one of your decisions in a defined way",
+        "When it would have warned you of the last loss",
+        "When many people use it"
+      ],
+      "answer": 0,
+      "why": "If it does not change a decision, it is decoration. (Lesson 03.17)"
+    },
+    {
+      "q": "How do a hammer and a hanging man differ?",
+      "options": [
+        "In the color of the body",
+        "In the move that came before",
+        "In the size of the wick"
+      ],
+      "answer": 1,
+      "why": "The shape is the same. Context gives the name. (Lesson 02.15)"
+    },
+    {
+      "q": "A lower high and a higher low than the previous candle. What is it?",
+      "options": [
+        "Outside bar",
+        "Inside bar",
+        "Engulfing"
+      ],
+      "answer": 1,
+      "why": "The whole candle fits inside the previous one. (Lesson 02.17)"
+    },
+    {
+      "q": "A huge candle appears, leaving a quiet base. What fits best?",
+      "options": [
+        "Ignition",
+        "Exhaustion",
+        "Doji"
+      ],
+      "answer": 0,
+      "why": "At the end of a long move, the same shape could be exhaustion. (Lessons 02.25 and 02.26)"
+    },
+    {
+      "q": "Bullish bodies shrinking and upper wicks growing. What does it suggest?",
+      "options": [
+        "That the fall has begun",
+        "That the rise is tiring",
+        "That the rise will speed up"
+      ],
+      "answer": 1,
+      "why": "Tiring is not turning. The structure still has to change. (Lesson 02.27)"
+    }
+  ]
+}

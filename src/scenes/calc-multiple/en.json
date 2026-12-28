@@ -1,0 +1,13 @@
+{
+  "title": "Profit times multiple",
+  "ask": "Today’s price is the profit per share times the multiple the market pays. Change next year.",
+  "profit": "Profit per share today",
+  "multiple": "Multiple today (P/E)",
+  "growth": "Profit growth",
+  "next": "Multiple next year",
+  "now": "Price today",
+  "later": "Price next year",
+  "verdict": "<strong>From {now} to {later}: {change}.</strong> Part came from profit, and part from how much people pay for it.",
+  "against": "<strong>Profit grew {growth}, and price moved {change}.</strong> The market now pays less for each dollar of profit.",
+  "note": "An example with made-up numbers."
+}

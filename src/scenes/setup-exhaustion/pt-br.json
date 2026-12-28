@@ -1,0 +1,22 @@
+{
+  "title": "A compra acaba no topo",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Subida até 51,6 com a compra agressiva diminuindo a cada candle. O preço fecha em 50,9. Venda a 50,7, stop em 52,1 e alvo em 48,6, atingido.",
+  "alt.bad": "Subida até 51,6 com a compra agressiva diminuindo a cada candle. O preço fecha em 50,9. Venda a 50,7. O preço volta e aciona o stop em 52,1.",
+  "alt.skip": "O preço sobe com a compra agressiva ainda crescendo.",
+  "entry": "venda 50,7",
+  "stop": "stop 52,1",
+  "target": "alvo 48,6",
+  "delta": "delta: compra menos venda agressiva",
+  "s1": "<strong>Contexto.</strong> O preço sobe em poucos candles, longe da última pausa, com muita compra agressiva.",
+  "s2": "<strong>Sinal.</strong> O preço ainda faz máximas novas, mas a compra quase sumiu. Depois, um candle fecha abaixo dos dois últimos.",
+  "s3": "<strong>Gatilho.</strong> O preço passa da mínima desse candle. A venda acontece ali.",
+  "s4": "<strong>Stop acima da máxima, alvo no meio da subida.</strong> Risco de 1,4 e ganho de 2,1, ou 1,5R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,5R, menos os custos.",
+  "b5": "<strong>Novos compradores chegam, e o preço faz outra máxima.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>A mesma subida</strong> até aqui.",
+  "k2": "<strong>A compra não diminui. Ela cresce.</strong> Não há exaustão nenhuma, só um preço alto.",
+  "k3": "<strong>O preço continua subindo.</strong> \"Já subiu demais\" não é um sinal."
+}

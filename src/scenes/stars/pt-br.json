@@ -1,0 +1,17 @@
+{
+  "title": "Força, pausa e virada",
+  "tab.morning": "Estrela da manhã",
+  "tab.evening": "Estrela da noite",
+  "alt.morning": "Depois de uma queda, um candle grande de baixa, um pequeno mais abaixo e um grande de alta que fecha acima da metade do primeiro.",
+  "alt.evening": "Depois de uma alta, um candle grande de alta, um pequeno mais acima e um grande de baixa que fecha abaixo da metade do primeiro.",
+  "star": "estrela",
+  "half": "metade do 1º",
+  "m1": "<strong>Primeiro, um candle grande a favor da queda.</strong>",
+  "m2": "<strong>Depois, um candle pequeno.</strong> A venda não conseguiu ir muito além. É a estrela.",
+  "m3": "<strong>O terceiro sobe e fecha acima da metade do primeiro.</strong> Só agora o padrão existe.",
+  "m4": "<strong>Aqui, a alta seguiu.</strong> Quando o terceiro candle fecha, boa parte do movimento já aconteceu.",
+  "e1": "<strong>Primeiro, um candle grande a favor da alta.</strong>",
+  "e2": "<strong>Depois, a estrela: um candle pequeno no alto.</strong>",
+  "e3": "<strong>O terceiro cai e fecha abaixo da metade do primeiro.</strong>",
+  "e4": "<strong>Aqui, a queda seguiu.</strong> É a mesma sequência, invertida."
+}

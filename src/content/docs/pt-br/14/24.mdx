@@ -1,0 +1,75 @@
+---
+title: "Máxima/mínima do dia anterior como gatilho"
+lesson: "14.24"
+question: "O que fazer quando o preço chega à máxima ou à mínima de ontem?"
+description: "Regra completa para usar a máxima e a mínima do dia anterior como gatilho: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "day trade", "suporte e resistência"]
+synonyms: ["PDH", "PDL", "previous day high", "previous day low", "máxima de ontem"]
+prerequisites: ["04.24", "06.19", "14.02"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+A máxima de ontem é um nível que muita gente enxerga, com ordens dos dois lados dela. Este setup **espera um candle fechar e deixa o fechamento dizer o lado**.
+
+A regra completa abaixo é a da rejeição, com venda. Se o candle fechar além do nível, use a regra do rompimento (aula 14.02).
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-previous-day" />
+
+## Contexto em que vale
+
+1. **Máxima e mínima de ontem marcadas antes da abertura.**
+2. **O preço chega ao nível pela primeira vez hoje.**
+3. **Espaço dentro do dia**: até a mínima de hoje cabem pelo menos 1,5R.
+
+## Gatilho de entrada
+
+1. O preço passa da máxima de ontem.
+2. No mesmo candle ou no seguinte, ele **fecha de volta** abaixo dela.
+3. Ordem stop de venda um tick abaixo da mínima desse candle, em 52,8, válida para o candle seguinte.
+
+## Stop
+
+Acima do pavio: 54,4, com risco de 1,6.
+
+## Alvo
+
+Antes da mínima de hoje: 50,4. São 2,4 de ganho, ou 1,5R.
+
+## Quando não operar
+
+- O candle fecha além do nível.
+- O dia é de tendência forte, com a VWAP bem inclinada para cima.
+- O preço já testou o nível várias vezes hoje.
+- Ontem foi um dia minúsculo. A máxima e a mínima dele ficam dentro do ruído.
+
+## A decisão em uma linha
+
+| O candle... | Você... |
+| --- | --- |
+| passou e fechou de volta | procura a rejeição |
+| passou e fechou além | procura o rompimento |
+| nem chegou | espera |
+
+## Como testar
+
+1. Registre todas as chegadas ao nível, com o resultado dos dois caminhos.
+2. Separe por horário. A primeira hora se comporta diferente do meio do dia.
+3. Compare com um nível qualquer, sorteado perto do preço. Se der igual, a máxima de ontem não acrescenta nada no seu mercado.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Deixar uma ordem limitada de venda exatamente na máxima de ontem. Nos dias em que o preço rompe e segue, ela é executada sempre.
+</Mistake>
+
+<Exercise>
+O preço passou da máxima de ontem e o candle fechou exatamente em cima dela. E agora?
+
+<Fragment slot="answer">
+A regra pede fechamento abaixo, e isso não aconteceu. Também não fechou além. Espere o próximo candle. Uma regra boa também diz quando ainda não há resposta.
+</Fragment>
+</Exercise>

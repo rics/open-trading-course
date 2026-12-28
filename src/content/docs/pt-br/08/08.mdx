@@ -1,0 +1,50 @@
+---
+title: "Triângulo ascendente"
+lesson: "08.08"
+question: "O que mostra um triângulo ascendente?"
+description: "Uma resistência fixa com fundos cada vez mais altos. A pressão é de alta, e o rompimento ainda precisa acontecer."
+level: essential
+minutes: 3
+tags: ["padrões", "rompimento"]
+synonyms: ["ascending triangle"]
+prerequisites: ["08.02", "04.12"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O triângulo ascendente tem um teto na mesma altura e fundos cada vez mais altos.** Os vendedores defendem um preço fixo, e os compradores aceitam pagar mais a cada recuo. O espaço acaba, e alguém cede.
+
+## O mesmo padrão, dois finais
+
+<LessonChart scene="ascending-triangle" />
+
+## Ficha
+
+| | |
+| --- | --- |
+| **O que define** | Pelo menos dois toques no teto e dois fundos ascendentes |
+| **Confirma** | Fechamento acima do teto |
+| **Falha** | Perde o último fundo |
+| **Alvo de referência** | Altura da parte mais larga |
+
+## O que ajuda
+
+- **Tendência de alta anterior.** Aí ele funciona como pausa.
+- Saída **antes do bico**. Triângulos que se arrastam até o fim costumam sair sem força.
+- Espaço livre até a próxima resistência.
+
+## A saída pode ser para baixo
+
+A pressão é de alta, mas o rompimento pode vir pelo outro lado. Por isso, muitos traders não compram dentro do triângulo. Esperam.
+
+<Mistake>
+Comprar dentro, encostado no teto, para "não perder o rompimento". É o pior preço do padrão, com o stop mais distante.
+</Mistake>
+
+<Exercise>
+Teto em 25, fundos em 22, 23 e 24. Qual é a projeção, e onde a compra no rompimento teria o stop?
+
+<Fragment slot="answer">
+Projeção: 25 + 3 = 28. Stop abaixo de 24, com folga.
+</Fragment>
+</Exercise>

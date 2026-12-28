@@ -1,0 +1,48 @@
+---
+title: "Quanto arriscar: 0,5%, 1%, 2% — o que muda"
+lesson: "05.07"
+question: "Devo arriscar 0,5%, 1% ou 2% por operação?"
+description: "Um risco maior acelera os ganhos e também as quedas. Compare as mesmas operações com três tamanhos."
+level: essential
+minutes: 4
+tags: ["risco"]
+synonyms: ["porcentagem de risco", "fixed fractional", "regra do 1%", "1% rule"]
+prerequisites: ["05.01", "05.03"]
+---
+
+import { LessonChart, SimLab, Mistake, Exercise } from '@lesson';
+
+**Dobrar o risco por operação dobra a velocidade dos ganhos e, mais ou menos, a profundidade das quedas.** Os acertos continuam os mesmos.
+
+## As mesmas operações
+
+<LessonChart scene="risk-sizes" />
+
+## Para comparar
+
+| Risco | Depois de 10 perdas seguidas | Para quem pode servir |
+| --- | --- | --- |
+| 0,25% a 0,5% | Cai cerca de 2% a 5% | Quem está começando com dinheiro real |
+| 1% | Cai 10% | Quem já tem regra testada e diário |
+| 2% | Cai 18% | Quem tem histórico longo e aceita quedas maiores |
+| Acima de 2% | Cai rápido demais | Fora do que este curso recomenda |
+
+São referências para pensar, e não uma prescrição. A sua regra pode ter sequências piores do que as testadas.
+
+## Sorteie e compare
+
+<SimLab win={45} pay={1.5} risk={2} />
+
+Deixe os acertos fixos e mude só o risco, de 0,5% a 5%. Veja o que acontece com a maior queda.
+
+<Mistake>
+Aumentar o risco depois de uma fase boa. A maior posição acaba caindo justamente no começo da fase ruim, e devolve em dias o que levou meses.
+</Mistake>
+
+<Exercise>
+Duas pessoas usam a mesma regra. Uma arrisca 0,5%, a outra 3%. Depois de oito perdas seguidas, quanto cada uma perdeu, aproximadamente?
+
+<Fragment slot="answer">
+A primeira perdeu cerca de 4%. A segunda, cerca de 22%. A primeira ainda consegue seguir a regra com calma, e é isso que importa.
+</Fragment>
+</Exercise>

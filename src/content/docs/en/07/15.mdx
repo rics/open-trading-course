@@ -1,0 +1,49 @@
+---
+title: "Keltner Channels"
+lesson: "07.15"
+question: "How is Keltner different from Bollinger?"
+description: "Its width comes from ATR, not from standard deviation. The lines are smoother and react less to a single candle."
+level: essential
+minutes: 3
+tags: ["indicators", "volatility"]
+synonyms: ["Keltner Channel"]
+prerequisites: ["07.14"]
+sourceHash: "b0c6672c581a"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**Keltner Channels sit a few ATRs away from an exponential average.** They play the same role as Bollinger Bands, with more regular edges.
+
+## Change the width
+
+<IndicatorLab kind="keltner" />
+
+## Side by side
+
+| | Bollinger | Keltner |
+| --- | --- | --- |
+| **Center** | 20 SMA | 20 EMA |
+| **Width** | 2 standard deviations | 1.5 to 2 ATRs |
+| **After a huge candle** | Opens a lot | Opens a little |
+| **Good for** | Seeing volatility change | Seeing whether a move is strong for this asset |
+
+The original version is by **Chester Keltner**, from 1960. The current one, with EMA and ATR, was popularized by **Linda Raschke**.
+
+## Uses
+
+- **Strength:** several closes outside the channel show a trend.
+- **Pullbacks:** in a rise, the return to the middle line is an area to look for a signal.
+- **Double squeeze:** when Bollinger Bands go inside the Keltner Channel, volatility is very low.
+
+<Mistake>
+Using Bollinger and Keltner together as two confirmations. Both measure volatility. Together, they only serve to spot the squeeze.
+</Mistake>
+
+<Exercise>
+EMA at 50, ATR of 1.2 and a multiple of 2. Where are the edges?
+
+<Fragment slot="answer">
+At 52.4 and 47.6.
+</Fragment>
+</Exercise>

@@ -1,0 +1,13 @@
+{
+  "title": "Duas ações com a mesma alta",
+  "tab.liquid": "Muito negociada",
+  "tab.thin": "Pouco negociada",
+  "alt.liquid": "Gráfico contínuo, com candles de corpo e sombra.",
+  "alt.thin": "Gráfico com traços soltos e saltos entre um negócio e outro.",
+  "n1": "há negócios em cada centavo",
+  "n2": "um negócio só fez esta mínima",
+  "a1": "<strong>Candles completos, um encostado no outro.</strong> Há compradores e vendedores o tempo todo.",
+  "a2": "<strong>Um recuo passa por todos os preços do caminho.</strong> O stop tem com quem negociar.",
+  "b1": "<strong>Traços soltos.</strong> Cada um é um único negócio, às vezes com minutos entre eles.",
+  "b2": "<strong>O preço pula de um lado para o outro do spread.</strong> Suportes e indicadores aqui não querem dizer nada."
+}

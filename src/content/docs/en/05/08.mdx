@@ -1,0 +1,55 @@
+---
+title: "Losing streaks: how many in a row to expect"
+lesson: "05.08"
+question: "How many losses in a row are normal?"
+description: "Bad streaks happen even with good rules. See the chance of each and prepare the account beforehand."
+level: essential
+minutes: 4
+tags: ["risk", "statistics"]
+synonyms: ["losing streak", "run of losses", "sequência de perdas"]
+prerequisites: ["05.07"]
+sourceHash: "fc523f5b6e6b"
+---
+
+import { LessonChart, SimLab, Mistake, Exercise } from '@lesson';
+
+**Losing several times in a row is normal, even with a rule that makes money.** The lower the win rate, the longer the streak you should expect.
+
+## How many to expect
+
+<LessonChart scene="losing-streaks" />
+
+The chance of seeing at least one such streak in 100 trades, with independent results:
+
+| Win rate | 5 or more losses | 7 or more | 10 or more |
+| --- | --- | --- | --- |
+| 60% | 46% | 9% | 0.6% |
+| 50% | 81% | 32% | 4% |
+| 40% | 98% | 69% | 21% |
+| 30% | 99.9% | 95% | 58% |
+
+In the real market, losses tend to come even closer together, because the market goes through phases that do not suit the rule.
+
+## Feel it in practice
+
+<SimLab win={40} pay={2} risk={1} />
+
+Draw ten times and write down the worst streak of each.
+
+## How to prepare
+
+- Choose your risk with the **bad** streak in mind, not the average.
+- Write down beforehand what you will do after 5 and after 10 losses: review, reduce or stop.
+- Do not switch rules in the middle of a streak you already expected.
+
+<Mistake>
+"I have lost six, the next one has to work." Each trade has the same chance as before. The streak does not create a debt in your favor.
+</Mistake>
+
+<Exercise>
+A rule wins 50% of the time. You made 100 trades and had seven losses in a row. Is that a reason to abandon it?
+
+<Fragment slot="answer">
+Not on its own. There is a 32% chance of it happening in 100 trades. Check whether you followed the rule on all of them and whether costs match what you planned. Only then draw conclusions.
+</Fragment>
+</Exercise>

@@ -1,0 +1,53 @@
+---
+title: "Island reversal"
+lesson: "08.20"
+question: "What is an island reversal?"
+description: "A group of candles isolated by two gaps in opposite directions. Rare, clear, and with a well-defined failure point."
+level: essential
+minutes: 3
+tags: ["patterns", "gap", "reversal"]
+synonyms: ["island reversal"]
+prerequisites: ["08.19"]
+sourceHash: "adef7b8d0df6"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**An island is a group of candles separated from the rest by two gaps: one on the way in and one on the way out.** Everyone who bought there was on the wrong side at the same time.
+
+## The same pattern, two endings
+
+<LessonChart scene="island-reversal" />
+
+## Summary card
+
+| | |
+| --- | --- |
+| **What defines it** | Two gaps in opposite directions, in roughly the same price band |
+| **Confirms** | The second gap, at the day's close |
+| **Fails** | The second gap is closed |
+| **Reference target** | The next level on the chart |
+
+## Where it exists
+
+It needs gaps, so it needs a market that **closes**. It appears in stocks, on the daily chart. In forex and crypto, which hardly stop, it is extremely rare.
+
+## What usually causes it
+
+Two news items in sequence: earnings that excited and a revision that disappointed, for example. The chart shows the change, not the reason.
+
+## One caution
+
+The open of the second gap can be very far from the stop. Calculate the risk with the **actual opening price**, not with what you saw at the close.
+
+<Mistake>
+Calling two small gaps inside a sideways range an island. They are common in stocks with little liquidity and mean nothing.
+</Mistake>
+
+<Exercise>
+An upward gap between 40 and 41, six days above it, and an open at 40.2 with the day's high at 40.6. Is it an island?
+
+<Fragment slot="answer">
+Yes. No trade happened between 40.6 and the island's low, which stayed above 41. It fails if price returns to it.
+</Fragment>
+</Exercise>

@@ -1,0 +1,22 @@
+{
+  "title": "A week that closes above and a week that returns",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "A weekly chart with a top near 28.2 touched three times. One week closes at 29.3. Buy at 29.6, stop at 27.5 and target at 32.8, which is reached.",
+  "alt.bad": "A weekly chart with a top near 28.2 touched three times. One week closes at 29.3. Buy at 29.6. Price turns back and hits the stop at 27.5.",
+  "alt.skip": "The week goes above 29 on Wednesday but closes at 27.6. Price falls again.",
+  "entry": "buy 29.6",
+  "stop": "stop 27.5",
+  "target": "target 32.8",
+  "zone": "high of several months",
+  "s1": "<strong>Context.</strong> Each candle is one week. For months, price has been stopping in the same area.",
+  "s2": "<strong>Signal.</strong> The week closes above the whole area.",
+  "s3": "<strong>Trigger.</strong> In the following week, price passes the high of the signal.",
+  "s4": "<strong>Stop below the signal week, target from the height of the range.</strong> Risk of 2.1 and gain of 3.2, or 1.5R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.5R, minus costs.",
+  "b5": "<strong>Weeks later, price returns into the range and hits the stop.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>The same range of several months.</strong>",
+  "k2": "<strong>On Wednesday, it looked like a breakout.</strong> On Friday, the week closed back inside, leaving a wick.",
+  "k3": "<strong>Price falls again.</strong> Whoever waited for Friday did not enter."
+}

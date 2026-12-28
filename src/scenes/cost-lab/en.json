@@ -1,0 +1,13 @@
+{
+  "title": "How much is left after costs?",
+  "ask": "Each trade risks $100. Change the average result, the cost and the number of trades.",
+  "edge": "Average result, before costs",
+  "cost": "Total cost per trade",
+  "n": "Trades per month",
+  "gross": "before costs",
+  "net": "after costs",
+  "win": "<strong>{t} is left in the month.</strong> Costs took {s} of the gain.",
+  "zero": "<strong>Nothing is left.</strong> Costs took the whole gain.",
+  "lose": "<strong>The rule wins before costs and loses {t} a month after them.</strong> Making more trades only increases the loss.",
+  "note": "Expected averages, not a forecast. A real month can be far from them."
+}

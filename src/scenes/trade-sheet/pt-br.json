@@ -1,0 +1,22 @@
+{
+  "title": "A sua planilha, agora",
+  "ask": "Edite as linhas de exemplo. O R se calcula sozinho.",
+  "date": "Data",
+  "setup": "Setup",
+  "side": "Lado",
+  "entry": "Entrada",
+  "stop": "Stop",
+  "exit": "Saída",
+  "plan": "No plano?",
+  "r": "Resultado",
+  "long": "compra",
+  "short": "venda",
+  "yes": "sim",
+  "no": "não",
+  "add": "Nova linha",
+  "save": "Baixar CSV",
+  "remove": "Apagar linha",
+  "file": "diario-de-operacoes",
+  "verdict": "<strong>No plano: {a}. Fora do plano: {b}.</strong> Esta é a comparação que mais ensina.",
+  "note": "Os dados ficam só neste navegador. Baixe uma cópia de vez em quando: limpar o navegador apaga tudo."
+}

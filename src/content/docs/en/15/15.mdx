@@ -1,0 +1,52 @@
+---
+title: "Fundamental vs technical analysis in stocks"
+lesson: "15.15"
+question: "Technical or fundamental analysis: which one for stocks?"
+description: "They answer different questions. One asks how much the company is worth, and the other what price is doing."
+level: essential
+minutes: 4
+tags: ["stocks", "analysis"]
+synonyms: ["fundamental analysis", "technical analysis", "fundamentals"]
+prerequisites: ["15.01"]
+sourceHash: "8f1f281989b3"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**It depends on the horizon, because they answer different questions.** Fundamental analysis asks *how much the company is worth*. Technical analysis asks *what price is doing now*.
+
+<LessonChart scene="price-and-value" />
+
+## Side by side
+
+| | Fundamental | Technical |
+| --- | --- | --- |
+| Looks at | Profit, debt, industry, management | Price, volume, structure |
+| Usual horizon | Years | Minutes to months |
+| Good at saying | What to buy | When, and with what stop |
+| Bad at saying | When price will react | What the company is worth |
+| Fails when | The estimate is wrong | The pattern was just noise |
+
+## What a trader can use from fundamentals
+
+For a trade of a few days, an estimate of value changes almost nothing. Three simple things help:
+
+1. **Filter.** Avoid companies in bankruptcy protection or with debt they cannot pay. The jumps are huge.
+2. **Calendar.** Know when earnings come out.
+3. **Context.** A company that has been growing for years helps a position of months. In a day trade, it makes no difference.
+
+## The danger of mixing them
+
+You will recognize the sentence: "I got in because of the chart, it fell, but the company is good, so I will hold". That is changing methods to avoid accepting the stop. **The reason for the entry is the reason for the exit.** If you entered because of the chart, you leave because of the chart.
+
+<Mistake>
+Becoming a "long-term investor" at the moment the stop should be executed.
+</Mistake>
+
+<Exercise>
+You bought a breakout, with a stop at 48. The stock is at 47.50, and a report says it is worth 70. What do you do?
+
+<Fragment slot="answer">
+Exit. The report may even be right, but it is not part of the trade you opened. If you want to invest in the company, decide that on another day and in another account (lesson 15.21).
+</Fragment>
+</Exercise>

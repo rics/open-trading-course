@@ -1,0 +1,15 @@
+{
+  "title": "What moves the dollar index",
+  "ask": "How much did the dollar rise or fall against each currency? The index starts at 100.",
+  "euro": "Against the euro (57.6%)",
+  "yen": "Against the yen (13.6%)",
+  "pound": "Against the pound (11.9%)",
+  "rest": "Against the other three (16.9%)",
+  "euroBar": "Pull of the euro, in points",
+  "yenBar": "Pull of the yen, in points",
+  "poundBar": "Pull of the pound, in points",
+  "restBar": "Pull of the others, in points",
+  "verdict": "<strong>DXY goes from 100 to {index}, or {total}.</strong> The euro decides more than half.",
+  "against": "<strong>DXY goes to {index}, against the direction of the euro.</strong> It took all the others together to do that.",
+  "note": "Made-up changes, with the official weights. The other three are the Canadian dollar, the Swedish krona and the Swiss franc."
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Ombro-cabeça-ombro",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Três topos, o do meio mais alto, perda da linha em 53,7 e queda até 47,4.",
+  "alt.fail": "O mesmo desenho, seguido de alta até 61,5.",
+  "s1": "<strong>O topo do meio é o mais alto. O terceiro não o alcança.</strong> A alta perdeu fôlego.",
+  "s2": "<strong>A perda da linha de pescoço confirma.</strong> O stop fica acima do ombro direito.",
+  "line": "linha de pescoço",
+  "stop": "stop",
+  "target": "projeção",
+  "ls": "ombro",
+  "head": "cabeça",
+  "rs": "ombro",
+  "e.ok": "<strong>Testou a linha por baixo e caiu até perto da projeção.</strong>",
+  "e.fail": "<strong>Passou do ombro direito: a ideia acabou.</strong> O stop evitou o resto."
+}

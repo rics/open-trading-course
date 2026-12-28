@@ -1,0 +1,44 @@
+---
+title: "Going long"
+lesson: "01.06"
+question: "What does it mean to be long?"
+description: "Going long means buying to sell at a higher price later. See how the result changes and what the maximum loss is."
+level: essential
+minutes: 3
+tags: ["orders", "position"]
+synonyms: ["long position", "buy", "bullish position", "comprado"]
+prerequisites: ["01.03"]
+sourceHash: "e12c84751418"
+---
+
+import { LessonChart, PositionLab, Mistake, Exercise } from '@lesson';
+
+**Being long means buying an asset and hoping to sell it at a higher price.** You gain when price rises and lose when it falls.
+
+## From start to finish
+
+<LessonChart scene="long-trade" />
+
+## The math
+
+> Result = (exit price − entry price) × quantity − costs
+
+While the position is open, the gain or loss is **unrealized**. It changes with every trade in the market and becomes final only when you leave.
+
+<PositionLab side="long" />
+
+## What is the maximum loss
+
+Without leverage, the worst price is zero, and you lose what you paid. With leverage, the account can reach zero much earlier. Lesson 01.17 shows how.
+
+<Mistake>
+Counting on an unrealized gain as if it were already yours. It depends on the price you get when you leave, not on the best price that showed up on the screen.
+</Mistake>
+
+<Exercise>
+You bought 200 units at 15.40 and sold at 14.90. Costs added up to 6. What was the result?
+
+<Fragment slot="answer">
+(14.90 − 15.40) × 200 = −100. With costs, −106.
+</Fragment>
+</Exercise>

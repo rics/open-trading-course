@@ -1,0 +1,45 @@
+---
+title: "Média móvel simples (SMA)"
+lesson: "07.06"
+question: "O que a média móvel mostra?"
+description: "A média móvel simples soma os últimos fechamentos e divide pela quantidade. Mude o período e veja a linha reagir."
+level: essential
+minutes: 4
+tags: ["indicadores", "médias"]
+synonyms: ["SMA", "MM20", "média aritmética", "moving average"]
+prerequisites: ["07.02"]
+---
+
+import { LessonChart, AverageLab, Mistake, Exercise } from '@lesson';
+
+**A média móvel simples (SMA) é a média dos últimos fechamentos, recalculada a cada candle.** Com período 20, ela usa os 20 mais recentes, todos com o mesmo peso.
+
+## Como ela anda
+
+<LessonChart scene="moving-average" />
+
+## Teste o período
+
+<AverageLab />
+
+Repare que não há um ajuste sem custo. Períodos curtos viram cedo e são cruzados o tempo todo. Períodos longos ignoram o ruído e avisam tarde.
+
+## O que ela mostra
+
+- **Inclinação:** a média sobe, cai ou está quase reta.
+- **Distância:** quão esticado o preço está em relação à própria média.
+- **Lado:** se o preço está acima ou abaixo (aula 07.09).
+
+Períodos como 9, 20, 50 e 200 são **costume**, e não números especiais. Usar um deles tem a vantagem de ser comparável com o que outras pessoas veem.
+
+<Mistake>
+Procurar o período perfeito. Sempre existe um que teria funcionado melhor no mês passado, e ele quase nunca é o melhor do mês seguinte.
+</Mistake>
+
+<Exercise>
+Os últimos cinco fechamentos são 10, 11, 12, 11 e 13. Qual é a média de 5? O próximo candle fecha em 15. Qual é a nova média?
+
+<Fragment slot="answer">
+A soma é 57, e a média, 11,4. Com o 15, sai o 10 mais antigo: 62 ÷ 5 = 12,4.
+</Fragment>
+</Exercise>

@@ -1,0 +1,46 @@
+---
+title: "Exit at a fixed target"
+lesson: "06.28"
+question: "When should I exit at a fixed target?"
+description: "You know the gain before entering and have nothing to decide afterwards. The price is missing the long moves."
+level: essential
+minutes: 4
+tags: ["price action", "exit"]
+synonyms: ["fixed target", "take profit", "R target"]
+prerequisites: ["06.15", "06.31"]
+sourceHash: "5325dab4c4f1"
+---
+
+import { ExitLab, Mistake, Exercise } from '@lesson';
+
+**With a fixed target, you decide the exit price before entering and leave the order in the market.** It is the simplest exit to execute and to test.
+
+## Change the target and watch the average
+
+<ExitLab mode="target" />
+
+## What the exercise shows
+
+With a price that has no direction, a close target wins often and gains little, a distant one does the opposite, and **the average is the same**. The exit does not create an edge. It shapes the result of an entry that already has one.
+
+## When it makes sense
+
+- **In a range**, with the other edge in sight.
+- **In day trading**, with limited time.
+- **To begin with.** One decision fewer is one mistake fewer.
+
+## Where to place it
+
+Before the next level (lesson 06.15), and only if it gives the multiple of R in your plan. "A 2R target" with nothing on the chart at that price is a loose number.
+
+<Mistake>
+Moving the target closer when the trade starts winning, "to be safe". The win rate rises a little and the average falls, because the losses stay whole.
+</Mistake>
+
+<Exercise>
+In the exercise, with a 1R target, the win rate is near 50%. With 3R, near how much? Try it.
+
+<Fragment slot="answer">
+Near 25%. The formula is 1 ÷ (1 + target): the same break-even point as in lesson 05.06.
+</Fragment>
+</Exercise>

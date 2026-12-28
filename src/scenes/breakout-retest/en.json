@@ -1,0 +1,22 @@
+{
+  "title": "Breakout with a retest in three situations",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "A range with its top between 52.0 and 52.8. Price breaks out, returns to the area, is rejected and rises. Buy at 53.7, stop at 51.7 and target at 56.9, reached.",
+  "alt.bad": "The same breakout, retest and entry. Price rises a little, loses the area and hits the stop at 51.7.",
+  "alt.skip": "Price breaks out and, two candles later, closes back inside the area. There is no rejection, and the idea is cancelled.",
+  "zone": "top of the range",
+  "entry": "buy 53.7",
+  "stop": "stop 51.7",
+  "target": "target 56.9",
+  "s1": "<strong>Context.</strong> A range whose top was tested twice, and a candle that closes above the whole area.",
+  "s2": "<strong>Retest.</strong> Price returns, enters the area and closes above it, with a lower wick. The former resistance held this time.",
+  "s3": "<strong>Trigger.</strong> The next candle goes past the high of the retest, and the order at 53.7 is filled.",
+  "s4": "<strong>Stop below the area, target from the height of the range.</strong> A risk of 2.0 and a gain of 3.2, or 1.6R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.6R, minus costs.",
+  "b5": "<strong>Price goes back into the range and hits the stop.</strong> The result is −1R, plus costs. The plan was followed.",
+  "k1": "<strong>The breakout looks the same</strong>, with a close above the area.",
+  "k2": "<strong>The retest candle closes inside the area.</strong> Without a rejection there is no signal, and the order is never sent.",
+  "k3": "<strong>Price goes back into the range.</strong> It was a false breakout. Anyone who waited for the retest lost nothing."
+}

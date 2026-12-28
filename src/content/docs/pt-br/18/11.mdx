@@ -1,0 +1,63 @@
+---
+title: "Horários do pregão e janelas de liquidez"
+lesson: "18.11"
+question: "Em que horário operar WIN e WDO?"
+description: "O pregão começa às 9h. As janelas com mais ordens são a manhã e o meio da tarde. A grade muda com o horário de verão dos Estados Unidos."
+level: essential
+minutes: 5
+tags: ["futuros", "rotina", "Brasil"]
+synonyms: ["horário do pregão", "horário WIN", "horário WDO"]
+prerequisites: ["01.20"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**As melhores janelas costumam ser a manhã, depois dos primeiros minutos, e o meio da tarde.** O pregão é mais longo do que isso, mas nem todo minuto tem ordens suficientes.
+
+<LessonChart scene="win-volume-hours" />
+
+## A grade em dezembro de 2026
+
+| Horário de Brasília | O que acontece |
+| --- | --- |
+| 8h55 | Pré-abertura do índice |
+| **9h00** | Abrem WIN e WDO |
+| 10h00 | Abre o mercado de ações |
+| 10h30 | Hora dos principais dados dos Estados Unidos |
+| 11h30 | Abre a bolsa de Nova York |
+| 15h50 às 16h00 | Janela do ajuste do dólar |
+| 17h55 às 18h00 | Leilão de fechamento das ações |
+| **18h25** | Fecha o WIN |
+| **18h30** | Fecha o WDO |
+
+Essa grade vale desde 3 de novembro de 2026. Quando os Estados Unidos entrarem no horário de verão, em **14 de março de 2027**, Nova York passa a abrir às 10h30 daqui, e a B3 costuma mudar os seus horários também. Confira na B3.
+
+## Escolha uma janela
+
+1. Olhe os seus últimos 30 dias de registro, ou de simulador.
+2. Separe o resultado por hora.
+3. Fique com uma janela de até duas horas e feche a plataforma no resto.
+
+O dia de **vencimento** do índice é diferente: o contrato que vence para às 18h, e o movimento da tarde pode ser estranho.
+
+<Mistake>
+Ficar das 9h às 18h na tela porque o mercado está aberto. A atenção não dura nove horas, e as piores operações costumam vir do cansaço.
+</Mistake>
+
+<Exercise>
+Em abril de 2027, a que horas de Brasília sai um dado americano das 8h30 de Nova York? E abre a bolsa de lá?
+
+<Fragment slot="answer">
+Às 9h30 sai o dado, e às 10h30 abre a bolsa, porque os Estados Unidos estarão no horário de verão.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Ofício Circular 055/2026: novos horários de negociação](https://www.b3.com.br/data/files/BE/16/C1/59/2F881A10F75B881AAC094EA8/OC%20055-2026-VNC%20NOVOS%20HORARIOS%20DE%20NEGOCIACAO_PT.pdf) (B3).
+- [Horário da bolsa em dezembro de 2026](https://www.traderbrasil.com/blog/horario-bolsa-de-valores-b3-que-horas-abre-e-fecha.php) (Trader Brasil).
+- [Manual de Apreçamento: Futuros](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3).
+- [Horário de verão em 2027](https://timeanddate.com/time/dst/2027.html) (timeanddate).
+</Sources>

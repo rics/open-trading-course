@@ -1,0 +1,36 @@
+{
+  "title": "What does each sentence claim?",
+  "ask": "Separate what is seen, what can be tested and what has no basis.",
+  "options": [
+    "Observation",
+    "Hypothesis to test",
+    "No basis"
+  ],
+  "items": [
+    {
+      "q": "\"Price made three higher and higher lows.\"",
+      "answer": 0,
+      "why": "It is on the chart. Anyone can check."
+    },
+    {
+      "q": "\"In this asset, buying the pullback to the 20 average had a positive result over 200 cases.\"",
+      "answer": 1,
+      "why": "It has a rule, a count and can be redone. It still needs to hold outside the sample."
+    },
+    {
+      "q": "\"Price will go to 80, the chart already showed it.\"",
+      "answer": 2,
+      "why": "No chart shows the future."
+    },
+    {
+      "q": "\"High-volume breakouts continue more often.\"",
+      "answer": 1,
+      "why": "It is plausible and depends on the market. Count it in yours."
+    },
+    {
+      "q": "\"This pattern wins 90% of the time.\"",
+      "answer": 2,
+      "why": "Without asset, period, rule and number of cases, it means nothing."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "title": "Ten questions on Module 9",
+  "ask": "Answer without looking back at the lessons.",
+  "items": [
+    {
+      "q": "What does the book show?",
+      "options": [
+        "Completed trades",
+        "Orders that are waiting",
+        "The intention of the big players"
+      ],
+      "answer": 1,
+      "why": "They are visible limit orders, and they can be cancelled. (Lesson 09.02)"
+    },
+    {
+      "q": "What makes price rise?",
+      "options": [
+        "More buyers",
+        "The ask queue at that price running out",
+        "A larger bid side"
+      ],
+      "answer": 1,
+      "why": "Aggression consumes the queue, and price moves to the next. (Lesson 09.01)"
+    },
+    {
+      "q": "A buy limit order at the best ask price is",
+      "options": [
+        "Passive",
+        "Aggressive"
+      ],
+      "answer": 1,
+      "why": "It executes at once. (Lesson 09.05)"
+    },
+    {
+      "q": "A lot of aggressive buying with price standing still shows",
+      "options": [
+        "Absorption",
+        "Exhaustion",
+        "Spoofing"
+      ],
+      "answer": 0,
+      "why": "Someone passive takes it all. (Lesson 09.07)"
+    },
+    {
+      "q": "What is missing for absorption to become an entry?",
+      "options": [
+        "A large lot",
+        "The other side starting to attack",
+        "The book emptying"
+      ],
+      "answer": 1,
+      "why": "Without that, the wall may still give way. (Lesson 09.07)"
+    },
+    {
+      "q": "What makes spoofing illegal?",
+      "options": [
+        "Cancelling orders",
+        "The intent to cancel in order to deceive",
+        "Using robots"
+      ],
+      "answer": 1,
+      "why": "Cancelling is normal. Placing the order to deceive is not. (Lesson 09.10)"
+    },
+    {
+      "q": "700 bought at market and 450 sold. What is the delta?",
+      "options": [
+        "+250",
+        "+1,150",
+        "−250"
+      ],
+      "answer": 0,
+      "why": "700 − 450. (Lesson 09.14)"
+    },
+    {
+      "q": "The POC is the price",
+      "options": [
+        "That is the day's highest",
+        "With the most volume",
+        "Of the open"
+      ],
+      "answer": 1,
+      "why": "It is the profile's point of control. (Lesson 09.17)"
+    },
+    {
+      "q": "The opening auction chooses the price that",
+      "options": [
+        "Pleases sellers most",
+        "Trades the largest quantity",
+        "Is the average of the orders"
+      ],
+      "answer": 1,
+      "why": "Ties go to the smallest leftover. (Lesson 09.20)"
+    },
+    {
+      "q": "Where is order flow most complete?",
+      "options": [
+        "Spot forex",
+        "Exchange futures",
+        "A single crypto exchange"
+      ],
+      "answer": 1,
+      "why": "One book per contract. (Lesson 09.26)"
+    }
+  ]
+}

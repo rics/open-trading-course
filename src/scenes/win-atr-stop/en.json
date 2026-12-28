@@ -1,0 +1,12 @@
+{
+  "title": "A stop inside and outside the noise",
+  "alt.main": "A 250-point stop is hit by an ordinary swing; an 850-point stop stays outside it, and price rises.",
+  "atr": "average candle: 500 points",
+  "entry": "entry",
+  "tight": "250-point stop",
+  "wide": "850-point stop",
+  "s1": "<strong>On this chart, an ordinary candle moves close to 500 points.</strong> That is the ATR.",
+  "s2": "<strong>You buy, with a 250-point stop.</strong> That is half an ordinary candle.",
+  "s3": "<strong>A normal swing takes the stop.</strong> The idea was not wrong. The stop was.",
+  "s4": "<strong>With 1.7 ATR, the trade survives.</strong> But each contract risks three times more, so there are fewer contracts."
+}

@@ -1,0 +1,64 @@
+---
+/** Statistics of a list of results in R typed by the reader. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const locale = toLocale(Astro.locals.starlightRoute.locale);
+const t = stringsFor('stats-lab', locale);
+const example = [-1, 2, -1, -1, 1.5, 2, -1, -1, -1, 2, -1.2, 2, -1, 0.8, -1, 2, -1, -1, 2, -1];
+const rows = ['count', 'win', 'gain', 'loss', 'edge', 'factor', 'fall', 'streak'];
+---
+<stats-lab class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<label>{t.label}<textarea rows="3" inputmode="text" spellcheck="false">{example.map((v) => v.toLocaleString(locale)).join('  ')}</textarea></label>
+	<dl>{rows.map((r) => <div><dt>{t[r]}</dt><dd data-row={r} /></div>)}</dl>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</stats-lab>
+<script>
+	class StatsLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const lang = document.documentElement.lang;
+			const num = (v: number, d = 2) => v.toLocaleString(lang, { maximumFractionDigits: d }).replace('-', '−');
+			const r = (v: number) => `${v > 0 ? '+' : ''}${num(v)}R`;
+			const area = this.querySelector('textarea')!;
+			const update = () => {
+				const list = area.value.split(/[\s;]+/).map((v) => Number(v.replace(',', '.').replace('−', '-').replace(/R$/i, ''))).filter((v, i, all) => Number.isFinite(v) && area.value.trim() !== '' && all.length > 0);
+				const wins = list.filter((v) => v > 0);
+				const losses = list.filter((v) => v < 0);
+				const sum = (a: number[]) => a.reduce((x, y) => x + y, 0);
+				let [total, peak, fall, run, worst] = [0, 0, 0, 0, 0];
+				for (const v of list) {
+					total += v;
+					peak = Math.max(peak, total);
+					fall = Math.max(fall, peak - total);
+					run = v < 0 ? run + 1 : 0;
+					worst = Math.max(worst, run);
+				}
+				const out: Record<string, string> = {
+					count: String(list.length),
+					win: `${num((wins.length / list.length) * 100, 0)}%`,
+					gain: wins.length ? r(sum(wins) / wins.length) : '0R',
+					loss: losses.length ? r(sum(losses) / losses.length) : '0R',
+					edge: r(sum(list) / list.length),
+					factor: losses.length ? num(sum(wins) / -sum(losses)) : t.noloss,
+					fall: r(-fall),
+					streak: worst === 1 ? t.one : t.losses.replace('{n}', worst),
+				};
+				for (const dd of this.querySelectorAll<HTMLElement>('dd')) dd.textContent = list.length ? out[dd.dataset.row!] : '–';
+				this.querySelector('.verdict')!.innerHTML = !list.length ? t.empty : (list.length < 50 ? t.few : t.some).replace('{n}', list.length);
+			};
+			area.addEventListener('input', update);
+			update();
+		}
+	}
+	customElements.define('stats-lab', StatsLab);
+</script>
+<style>
+	label { display: grid; gap: 0.4rem; margin-top: 1rem; font-weight: 600; color: var(--otc-ink); }
+	textarea { width: 100%; padding: 0.7rem 0.8rem; border: 1px solid var(--otc-rule); border-radius: var(--otc-radius); background: var(--otc-paper); color: var(--otc-ink); font: inherit; font-weight: 400; font-variant-numeric: tabular-nums; line-height: 1.6; resize: vertical; }
+	dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.9rem 1.5rem; margin: 1.25rem 0 0; }
+	dt { font-size: 0.875rem; color: var(--otc-muted); }
+	dd { margin: 0; font-size: 1.2rem; font-weight: 700; color: var(--otc-ink); font-variant-numeric: tabular-nums; }
+</style>

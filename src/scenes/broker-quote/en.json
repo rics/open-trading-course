@@ -1,0 +1,14 @@
+{
+  "title": "The same pair, in two sources",
+  "tab.others": "Other brokers",
+  "tab.yours": "Your broker",
+  "alt.others": "Price never reaches the stop.",
+  "alt.yours": "An isolated wick hits the stop, and price goes on rising.",
+  "stop": "stop",
+  "spike": "only here",
+  "a1": "<strong>In three other sources, price pulls back and stays above the stop.</strong>",
+  "a2": "<strong>Then it rises.</strong> The trade would be in profit.",
+  "b1": "<strong>At your broker, everything looks the same.</strong>",
+  "b2": "<strong>A wick appears only there and fills your stop.</strong> It may be a price glitch, a spread that widened, or bad faith.",
+  "b3": "<strong>Price rises without you.</strong> In a CFD, the broker sets the price that counts for your contract."
+}

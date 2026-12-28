@@ -1,0 +1,13 @@
+{
+  "title": "The same stock, two horizons",
+  "tab.day": "Day trade",
+  "tab.swing": "Swing",
+  "alt.day": "One session. The captured move is 24 cents.",
+  "alt.swing": "Six weeks. The captured move is 2.70.",
+  "gd": "24 cents",
+  "gs": "2.70",
+  "a1": "<strong>One session, in 15-minute candles.</strong> The whole day covered 40 cents.",
+  "a2": "<strong>A good trade caught 24 cents.</strong> With 4 cents of cost, a sixth of the gain is gone.",
+  "b1": "<strong>Six weeks, in daily candles.</strong>",
+  "b2": "<strong>A good trade caught 2.70.</strong> The same 4 cents are 1.5% of the gain. In exchange, it spent 14 nights exposed."
+}

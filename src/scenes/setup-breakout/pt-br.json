@@ -1,0 +1,22 @@
+{
+  "title": "Rompimento direto em três situações",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Range entre 48 e 52,6. Um candle fecha acima do topo, em 53,5. Compra a 53,8, stop em 51,7 e alvo em 57,0, atingido.",
+  "alt.bad": "Range entre 48 e 52,6. Um candle fecha acima do topo, em 53,5. Compra a 53,8. O preço volta e aciona o stop em 51,7.",
+  "alt.skip": "O preço passa do topo, mas o candle fecha dentro da faixa e deixa um pavio longo. O preço cai.",
+  "entry": "compra 53,8",
+  "stop": "stop 51,7",
+  "target": "alvo 57,0",
+  "zone": "topo do range",
+  "s1": "<strong>Contexto.</strong> Um range com topo e fundo tocados mais de uma vez.",
+  "s2": "<strong>Sinal.</strong> Um candle de corpo grande fecha acima da faixa inteira, perto da própria máxima.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da máxima do sinal. A compra acontece ali, sem esperar a volta.",
+  "s4": "<strong>Stop abaixo do candle de sinal, alvo pela altura do range.</strong> Risco de 2,1 e ganho de 3,2, ou 1,5R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,5R, menos os custos.",
+  "b5": "<strong>O preço volta para dentro do range e aciona o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>O mesmo range</strong>, com o preço chegando ao topo.",
+  "k2": "<strong>O preço passa do topo, mas fecha dentro da faixa.</strong> O pavio é longo, e o corpo é pequeno. Não há sinal.",
+  "k3": "<strong>O preço volta a cair.</strong> Quem comprou no instante em que a linha foi tocada ficou preso no topo."
+}

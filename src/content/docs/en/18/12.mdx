@@ -1,0 +1,58 @@
+---
+title: "Opening auction in WIN and WDO"
+lesson: "18.12"
+question: "How does the opening auction work in WIN and WDO?"
+description: "Minutes before 9:00, orders pile up without trading. The price that matches the largest volume becomes the open."
+level: essential
+minutes: 4
+tags: ["futures", "auction", "Brazil"]
+synonyms: ["opening auction", "pre-open", "theoretical price"]
+prerequisites: ["01.21"]
+reviewed: 2026-12-28
+sourceHash: "d34a5cc87133"
+---
+
+import { AuctionLab, Mistake, Exercise, Sources } from '@lesson';
+
+**A few minutes before 9:00, everyone sends orders, but nothing trades.** The exchange calculates the price that serves the largest volume, and all the opening trades happen at it. That is what prevents an absurd first price.
+
+<AuctionLab />
+
+## What you see on the screen
+
+- **Theoretical price:** where the open would be if it were now. It changes with each order.
+- **Theoretical quantity:** how much would trade.
+- **Imbalance:** the side left without a match.
+
+Orders come and go until the last second. The 8:56 price says little about the 9:00 one.
+
+## What decides the open
+
+What happened while B3 was closed: stock markets in Asia and Europe, US futures, oil, iron ore and news from the government. The difference from yesterday's close is the **gap** (lesson 01.16).
+
+## If you are starting
+
+1. **Do not send a market order in the auction.** You accept whatever price comes out.
+2. Write down the theoretical price and yesterday's settlement. The distance between them tells you whether the day starts nervous.
+3. Wait for normal trading to begin. The first hour is the next lesson.
+
+During the day, a very fast move can stop trading and start a new auction. And the open can be delayed: on 31 July 2026, a technical problem postponed the start of WIN and WDO.
+
+<Mistake>
+Buying in the auction because the theoretical price is rising. Someone may cancel a large order one second before.
+</Mistake>
+
+<Exercise>
+At 8:58, the theoretical price of WIN is 167,900. Yesterday's settlement was 166,800. What does that indicate, and what does it not?
+
+<Fragment slot="answer">
+It indicates an open about 1,100 points higher, if nothing changes. It does not say whether price will keep rising or fill the gap.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Circular 055/2026: new trading hours](https://www.b3.com.br/data/files/BE/16/C1/59/2F881A10F75B881AAC094EA8/OC%20055-2026-VNC%20NOVOS%20HORARIOS%20DE%20NEGOCIACAO_PT.pdf) (B3, in Portuguese).
+- [Notice of 31 July 2026: delayed open](https://b3.com.br/pt_br/noticias/aviso-ao-mercado-8AE490C99FB04F9C019FB7FB2C5953F7.htm) (B3, in Portuguese).
+</Sources>

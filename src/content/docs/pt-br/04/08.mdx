@@ -1,0 +1,58 @@
+---
+title: Suporte
+lesson: "04.08"
+question: O que é um suporte e como reconhecer um no gráfico?
+description: Suporte é uma região de preço onde a queda já parou antes porque a compra venceu a venda. Veja como reconhecer um e por que ele pode falhar.
+level: essential
+minutes: 4
+tags: [estrutura de preço, níveis, suporte e resistência]
+synonyms: [support, região de compra, demanda, demand zone, fundo relevante]
+prerequisites: ["02.05", "04.01"]
+---
+
+import { LessonChart, LevelFinder, Mistake, Exercise } from '@lesson';
+
+**Suporte é uma região de preço onde a queda já parou antes**, porque ali a compra foi mais forte do que a venda. Quando o preço volta a essa região, muita gente observa se a reação vai se repetir.
+
+## Veja um suporte se formar
+
+<LessonChart scene="support" />
+
+## Por que o preço reage ali
+
+Um fundo no gráfico registra um momento em que faltou gente disposta a vender mais barato. Quando o preço volta, três grupos podem comprar na mesma região:
+
+- quem perdeu a primeira subida e esperava uma nova chance;
+- quem comprou ali antes, ganhou e quer repetir;
+- quem vendeu a descoberto e recompra para encerrar a posição.
+
+Essa é uma explicação plausível, não uma regra. O gráfico mostra que o preço reagiu, mas não mostra quem comprou nem por quê.
+
+## Como reconhecer
+
+1. Procure **fundos próximos entre si**, em momentos diferentes. Um fundo é uma pista. Dois ou mais formam uma região.
+2. Marque **uma faixa, não uma linha**. Os fundos quase nunca param no mesmo preço.
+3. Veja **a força da reação**. Uma subida longa depois do toque diz mais do que uma pausa de dois candles.
+4. Confira **se o preço está acima da faixa**. Se ele já está abaixo, a região deixou de funcionar como suporte.
+
+## O que o suporte não garante
+
+Todo suporte pode ser rompido. Um número maior de toques deixa a região mais conhecida, mas não a torna mais segura: cada visita consome parte das compras que estavam ali. No gráfico acima, a terceira subida foi a menor, e a visita seguinte rompeu a faixa.
+
+Por isso o suporte serve para **decidir onde prestar atenção**. Sozinho, ele não é motivo para comprar.
+
+<Mistake>
+Comprar só porque o preço encostou no suporte. O toque informa onde o preço está, e não o que ele vai fazer. Antes de qualquer entrada, você precisa de contexto, de um gatilho e de um stop para o caso de a região falhar.
+</Mistake>
+
+<Exercise>
+Use o gráfico abaixo e, antes de mover a faixa, tente achar a região só com os olhos.
+
+<LevelFinder />
+
+Depois, abra um gráfico diário qualquer, marque uma faixa de suporte e responda: quantos fundos ela pega? O preço está acima ou abaixo dela hoje?
+
+<Fragment slot="answer">
+A faixa entre 46,6 e 47,8 pega três fundos. O fundo em 49,8 ficou de fora porque o preço reagiu ali uma única vez. No seu gráfico, desconfie se precisou de uma faixa muito larga para juntar os fundos: talvez sejam duas regiões diferentes, ou nenhuma.
+</Fragment>
+</Exercise>

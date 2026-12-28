@@ -1,0 +1,16 @@
+{
+  "title": "One hour, inside and out",
+  "tab.path": "Inside: 12 five-minute candles",
+  "tab.whole": "Outside: 1 hourly candle",
+  "alt.path": "In one hour, price opens at 50, falls to 48.45, rises to 52.55 and closes at 51.6.",
+  "alt.whole": "A bullish candle with open 50, high 52.55, low 48.45 and close 51.6.",
+  "o": "open 50.0",
+  "h": "high 52.55",
+  "l": "low 48.45",
+  "c": "close 51.6",
+  "p1": "<strong>The hour starts at 50.0.</strong> That first price is the open.",
+  "p2": "<strong>Price falls to 48.45.</strong> It is the low of the period.",
+  "p3": "<strong>Then it rises to 52.55.</strong> It is the high.",
+  "p4": "<strong>The last trade is at 51.6.</strong> It is the close.",
+  "w1": "<strong>Four prices, one candle.</strong> The body goes from the open to the close, and the wicks reach the high and the low. The path between them is lost."
+}

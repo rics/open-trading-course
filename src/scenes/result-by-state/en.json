@@ -1,0 +1,11 @@
+{
+  "title": "Average result by state, in R",
+  "alt.main": "Calm +0.3R, bored +0.1R, anxious −0.4R and irritated −0.9R.",
+  "a": "calm",
+  "b": "bored",
+  "c": "anxious",
+  "d": "irritated",
+  "s1": "<strong>Calm: +0.3R per trade.</strong> This is how the rule really works.",
+  "s2": "<strong>Bored: almost zero.</strong> The same rule, applied to worse signals.",
+  "s3": "<strong>Anxious and irritated: the whole loss of the month lives here.</strong> No indicator would show this."
+}

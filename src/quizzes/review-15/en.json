@@ -1,0 +1,86 @@
+{
+  "title": "Eight questions about stocks",
+  "ask": "Each answer points to the lesson to review.",
+  "items": [
+    {
+      "q": "Is a $90 stock more expensive than a $9 one?",
+      "options": [
+        "Always",
+        "Price alone cannot tell",
+        "Only if both are common shares"
+      ],
+      "answer": 1,
+      "why": "The price of a piece depends on the number of pieces. (Lesson 15.01)"
+    },
+    {
+      "q": "Your risk allows 37 shares. What do you do?",
+      "options": [
+        "Round up to 100",
+        "Buy an odd lot of 37",
+        "Do not trade"
+      ],
+      "answer": 1,
+      "why": "Size comes from the stop, and odd lots exist for that. (Lesson 15.04)"
+    },
+    {
+      "q": "In a T+2 market, you sold on Monday, with no holidays. When can you withdraw?",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "answer": 2,
+      "why": "Settlement takes two business days. (Lesson 15.05)"
+    },
+    {
+      "q": "The stock closes at 40 and pays a 1.20 dividend. With no other news, it opens near…",
+      "options": [
+        "41.20",
+        "40.00",
+        "38.80"
+      ],
+      "answer": 2,
+      "why": "The amount leaves the price on the ex-date. (Lesson 15.06)"
+    },
+    {
+      "q": "The chart shows a 75% fall overnight and no bad news. First hypothesis?",
+      "options": [
+        "A 1-for-4 split",
+        "A broker error",
+        "A good buy"
+      ],
+      "answer": 0,
+      "why": "Check the company events and turn on price adjustment. (Lesson 15.07)"
+    },
+    {
+      "q": "Earnings come out tonight, and your stop is 4% away. What is the maximum loss?",
+      "options": [
+        "4%",
+        "8%",
+        "There is no way to know"
+      ],
+      "answer": 2,
+      "why": "The open can jump over the stop. Only size protects. (Lesson 15.14)"
+    },
+    {
+      "q": "In short selling, the largest possible loss is…",
+      "options": [
+        "the amount sold",
+        "the collateral",
+        "unlimited"
+      ],
+      "answer": 2,
+      "why": "Price can rise without a ceiling. (Lesson 15.17)"
+    },
+    {
+      "q": "Risk allows 600 shares, the limit per stock 225, volume 1,000. How many?",
+      "options": [
+        "225",
+        "600",
+        "1,000"
+      ],
+      "answer": 0,
+      "why": "The smallest of the three always applies. (Lesson 15.20)"
+    }
+  ]
+}

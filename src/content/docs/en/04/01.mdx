@@ -1,0 +1,39 @@
+---
+title: "Highs and lows: how to identify them"
+lesson: "04.01"
+question: "How do you mark highs and lows the same way every time?"
+description: "A high is a point with lower highs on both sides. A low is the opposite. Use a fixed rule and accept the delay."
+level: essential
+minutes: 4
+tags: ["structure", "highs and lows"]
+synonyms: ["swing high", "swing low", "pivot", "topo e fundo"]
+prerequisites: ["02.05", "02.03"]
+sourceHash: "930f704c5ae8"
+---
+
+import { LessonChart, Mistake, Exercise, ChartQuiz } from '@lesson';
+
+**A high is a point where price stopped rising and turned. A low is a point where it stopped falling and turned.** To mark them the same way every time, use a fixed rule. These points are also called swing highs and swing lows.
+
+## The rule of this course
+
+- **High**: the candle's high is above that of the **two candles before and the two after**.
+- **Low**: the candle's low is below that of the two before and the two after.
+
+<LessonChart scene="swing-points" />
+
+## Why two candles
+
+It is a choice. With one candle on each side, too many points show up. With five, only the large ones are left, and confirmation takes longer. What matters is not changing the rule halfway through.
+
+## The delay is part of the rule
+
+A high only exists after the next candles confirm it. On a finished chart, everything looks obvious. At the right edge, you have to live with doubt.
+
+<Mistake>
+Marking every little bend. If there are more than five or six points on the screen, you are looking at noise. Go up a timeframe or require more candles on each side.
+</Mistake>
+
+<Exercise>
+<ChartQuiz scene="swing-quiz" />
+</Exercise>

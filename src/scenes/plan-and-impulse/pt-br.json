@@ -1,0 +1,10 @@
+{
+  "title": "As mesmas 30 entradas, duas pessoas",
+  "alt.main": "Quem segue o plano termina em +6R. Quem corta cinco ganhos e deixa três perdas crescerem termina em −5R.",
+  "plan": "seguiu o plano",
+  "imp": "mudou no caminho",
+  "x": "operações",
+  "s1": "<strong>Uma regra com ganho de 2R e perda de 1R.</strong> Seguida à risca, 30 operações somam +6R.",
+  "s2": "<strong>A segunda pessoa fez as mesmas entradas.</strong> Cortou cinco ganhos por medo e deixou três perdas passarem do stop.",
+  "s3": "<strong>Oito decisões mudaram o resultado para −5R.</strong> A técnica era igual. O que mudou foi a pessoa sob pressão."
+}

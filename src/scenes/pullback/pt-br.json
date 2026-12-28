@@ -1,0 +1,23 @@
+{
+  "title": "Quanto o preço devolve",
+  "tab.shallow": "Rasa",
+  "tab.deep": "Funda",
+  "tab.broken": "Virou queda",
+  "alt.shallow": "Depois de subir 8 pontos, o preço devolve 2,5 e volta a subir.",
+  "alt.deep": "Depois de subir 8 pontos, o preço devolve 4,6 e volta a subir.",
+  "alt.broken": "Depois de subir 8 pontos, o preço devolve 6,6, reage pouco e perde o último fundo.",
+  "up": "impulso: +8",
+  "shallow": "devolveu 31%",
+  "deep": "devolveu 58%",
+  "gone": "devolveu 83%",
+  "low": "último fundo, 71,6",
+  "a1": "<strong>O preço sobe 8 pontos, de 72 a 80.</strong> Uma pausa seria natural.",
+  "a2": "<strong>Ele devolve 2,5 pontos, ou 31%.</strong> Quem quer comprar não esperou um preço muito melhor.",
+  "a3": "<strong>Neste caso, a alta continuou.</strong> Correções rasas costumam aparecer em tendências fortes.",
+  "b1": "<strong>O mesmo impulso.</strong> De 72 a 80.",
+  "b2": "<strong>Agora devolve 4,6 pontos, ou 58%.</strong> Mais da metade, mas ainda longe do último fundo.",
+  "b3": "<strong>A alta continuou, com menos pressa.</strong> A estrutura aguentou.",
+  "c1": "<strong>De novo, 8 pontos de alta.</strong> Até aqui, é igual às outras.",
+  "c2": "<strong>Devolve 6,6 pontos, ou 83%.</strong> Quase tudo, e com velocidade.",
+  "c3": "<strong>O preço perde o último fundo.</strong> O que parecia correção era o fim da tendência."
+}

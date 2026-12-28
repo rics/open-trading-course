@@ -1,0 +1,10 @@
+{
+  "title": "Projecting the next leg from the previous one",
+  "alt.main": "A rise from 50 to 60, a pullback to 55 and another rise to 65.",
+  "leg": "+10",
+  "p100": "100%: 65",
+  "p162": "161.8%: 71.2",
+  "s1": "<strong>First leg: 10 points. The pullback ends at 55.</strong>",
+  "s2": "<strong>Add the leg to the low of the pullback.</strong> 55 + 10 = 65, and 55 + 16.2 = 71.2.",
+  "s3": "<strong>The second leg reached 65, the same size as the first.</strong> It could have stopped earlier. It is a reference for the target."
+}

@@ -1,0 +1,48 @@
+---
+title: "Volatility: what it is and a simple way to measure it"
+lesson: "01.05"
+question: "How do you know whether an asset moves a lot or a little?"
+description: "Volatility is the size of price swings. See how to measure it with simple math and why it changes your stop and position size."
+level: essential
+minutes: 4
+tags: ["market", "risk"]
+synonyms: ["price swings", "range", "ATR", "volatilidade"]
+prerequisites: ["01.02"]
+sourceHash: "17fb8ed564d8"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Volatility is how much price swings in a period, whatever the direction.** Two assets can rise by the same amount, one in an almost straight line and the other in jolts.
+
+## The same destination, two paths
+
+<LessonChart scene="volatility" />
+
+## A simple measure
+
+1. Take the last 10 candles.
+2. For each one, calculate **high − low**. That is its range.
+3. Take the average.
+
+The result tells you how far price usually moves in one candle of that timeframe. ATR, in lesson 07.11, is a fuller version of the same idea.
+
+## What it is for
+
+- **Stop.** A distance smaller than the normal swing gets hit by chance.
+- **Position size.** More volatility calls for a farther stop and a smaller position, to risk the same money.
+- **Comparison.** Compare as a percentage of price: 1 point is a lot for an asset at 20 and little for one at 500.
+
+Volatility changes. A calm asset can turn restless after news, and you have to measure again.
+
+<Mistake>
+Using the same stop, in points, for everything. What protects you in a calm asset is noise in a restless one.
+</Mistake>
+
+<Exercise>
+The ranges of the last five candles were 1.2, 0.8, 1.5, 1.0 and 1.0. What is the average? Does a stop 0.4 away from the entry look reasonable?
+
+<Fragment slot="answer">
+The average is 1.1. A stop 0.4 away sits inside the normal movement of a single candle, and it would be hit often even when the idea was right.
+</Fragment>
+</Exercise>

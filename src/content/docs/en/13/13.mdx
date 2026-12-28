@@ -1,0 +1,53 @@
+---
+title: "Small sample: why 20 trades prove nothing"
+lesson: "13.13"
+question: "Are twenty trades enough to know if a rule works?"
+description: "No. In small samples, luck speaks louder than the rule. Draw forty people and see it for yourself."
+level: essential
+minutes: 4
+tags: ["statistics", "testing"]
+synonyms: ["sample size", "statistical significance", "luck", "amostra"]
+prerequisites: ["05.08", "13.05"]
+sourceHash: "0af24e649cd0"
+---
+
+import { SampleLab, Mistake, Exercise } from '@lesson';
+
+**With twenty trades, you are measuring luck.** A good rule may be losing, and a bad one may be winning. The rule only shows with more cases.
+
+## Forty people, the same rule
+
+<SampleLab />
+
+## The numbers
+
+For a rule that wins 40%, with gains of 2R and losses of 1R, averaging +0.2R per trade:
+
+| Trades | Chance of being at a loss |
+| --- | --- |
+| 20 | 25% |
+| 100 | 9% |
+| 200 | 2% |
+
+The opposite misleads too. A **losing** rule, which wins only 30% with the same 2R, ends 20 trades in profit in **39%** of cases. This is how many people convince themselves they have found something.
+
+## What to do about it
+
+- Do not change or celebrate a rule before **50 trades**. Prefer 100 or more.
+- Pool trades from the **same rule**. Twenty from each of five rules are not a hundred.
+- Use **tests on past data** to gather cases faster.
+- While the sample is small, judge **whether you followed the rule**. You can know that from the first trade.
+
+Even 200 trades do not guarantee the future, because the market changes. They only reduce the chance that luck is fooling you.
+
+<Mistake>
+Raising the risk after twenty good trades. That result often appears by chance, and the increase puts in more money exactly when information is missing.
+</Mistake>
+
+<Exercise>
+A video shows a setup that won 14 of 20 trades. Which three questions would you ask?
+
+<Fragment slot="answer">
+How many trades were made in total, and were these twenty picked? What were the average gain and loss, in R? Are costs included?
+</Fragment>
+</Exercise>

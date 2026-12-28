@@ -1,0 +1,47 @@
+---
+title: "Fair value gap / imbalance: what it is and what it does not prove"
+lesson: "06.22"
+question: "Does a fair value gap prove anything?"
+description: "It shows that price moved fast. See the same pattern appear on random charts, with no institution around."
+level: essential
+minutes: 5
+tags: ["price action", "critical thinking"]
+synonyms: ["FVG", "imbalance", "inefficiency"]
+prerequisites: ["06.02", "06.10"]
+sourceHash: "26cd04a44912"
+---
+
+import { LessonChart, RandomPatternLab, Mistake, Exercise } from '@lesson';
+
+**A fair value gap (FVG) is the space between the high of the first candle and the low of the third, when the middle one is very large.** It shows speed. It does not prove that an institution was there or that price has to come back.
+
+## How to mark it
+
+<LessonChart scene="fair-value-gap" />
+
+## The test: random charts
+
+People who teach FVGs often say that price returns to "fill the inefficiency". See what happens on charts drawn at random by a computer:
+
+<RandomPatternLab kind="gap" />
+
+They appear and are revisited **even with nobody trading**. So "price came back to the FVG" is not, by itself, a sign of anything. What you would need to show is that price **reacts** there more than at any other place.
+
+## An honest use
+
+- As a **speed gauge**: many FVGs in favor show a strong move.
+- As a **pullback area**, together with structure and a level, like any other zone.
+
+The term was popularized by Michael Huddleston (ICT). The idea of imbalance is much older (lesson 06.02).
+
+<Mistake>
+Entering on every touch of an FVG with a stop on the other side. In a strong trend there are dozens of them, and many are crossed without a reaction.
+</Mistake>
+
+<Exercise>
+First candle: high 100. Third: low 99.5. Is there a bullish FVG?
+
+<Fragment slot="answer">
+No. The low of the third was below the high of the first. The wicks overlap, and no space was left.
+</Fragment>
+</Exercise>

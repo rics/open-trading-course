@@ -1,0 +1,10 @@
+{
+  "title": "From noon to 13:30",
+  "alt.main": "After a rising morning, price moves sideways in a narrow range, breaks upward for one candle, comes back and falls.",
+  "lunch": "lunch",
+  "fake": "breaks and returns",
+  "s1": "<strong>In the morning, price moves with energy.</strong>",
+  "s2": "<strong>Near noon, the candles shrink.</strong> Banks and funds have fewer people at the desk.",
+  "s3": "<strong>A breakout on low volume.</strong> One medium order was enough to pierce the range. Nobody was there to continue it.",
+  "s4": "<strong>When volume returns, price goes the other way.</strong> In this example. On other days, it follows the morning."
+}

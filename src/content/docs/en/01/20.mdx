@@ -1,0 +1,58 @@
+---
+title: "Trading hours and why they matter"
+lesson: "01.20"
+question: "Does the time of day change anything?"
+description: "It changes volume, spread and the size of the moves. See the typical shape of the day and how to choose your window."
+level: essential
+minutes: 4
+tags: ["market", "routine"]
+synonyms: ["trading hours", "market hours", "best time to trade"]
+prerequisites: ["01.04"]
+reviewed: 2026-12-28
+sourceHash: "f6f12501779d"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**The same rule can work at one time and fail at another, because volume changes a lot during the day.** Choose a window and test your rule only within it.
+
+## The typical shape
+
+<LessonChart scene="volume-by-hour" />
+
+## Hours in some markets
+
+| Market | Main session |
+| --- | --- |
+| **US stocks** | 9:30 am to 4:00 pm, New York time |
+| **Brazilian stocks (B3)** | 10:00 am to 5:55 pm, Brasília time, plus a closing auction until 6:00 pm |
+| **Currencies** | 24 hours on business days, with more volume when London and New York are both open |
+| **Crypto** | Never closes. Liquidity drops overnight and on weekends |
+
+Futures and funds have their own hours. **Daylight saving time shifts the overlap** between countries, and some exchanges, such as Brazil's, adjust their schedule because of it. Always check the exchange's site.
+
+## How to choose your window
+
+1. See at what hours you can be **rested and undisturbed**.
+2. Among them, prefer those with more volume.
+3. Avoid the **first few minutes** until you have a test showing they are worth it.
+4. Set a time to **stop**.
+
+<Mistake>
+Trading at lunchtime, because it is your free time, with a rule tested at the open. They are different markets with the same name.
+</Mistake>
+
+<Exercise>
+Take your asset on the 30-minute chart and look at ten days. In which period is volume highest? And in which could you trade?
+
+<Fragment slot="answer">
+If the two do not overlap, swing trading on the daily chart may suit you better than reshaping your life to fit the session.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on December 28, 2026:
+
+- [Trading hours for stocks](https://www.b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/horario-de-negociacao/acoes/) (B3, in Portuguese).
+- [B3 adjusts its trading hours](https://www.b3.com.br/pt_br/noticias/b3-ajusta-horarios-de-negociacao-de-acoes-e-derivativos-acompanhando-fim-do-horario-de-verao-nos-eua.htm) (B3, in Portuguese).
+</Sources>

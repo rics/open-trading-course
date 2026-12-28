@@ -1,0 +1,12 @@
+{
+  "title": "What is left after ten losses in a row",
+  "alt.main": "After ten losses in a row, 90% of the account is left when risking 1%, 82% with 2%, 60% with 5% and 35% with 10%.",
+  "l1": "1%",
+  "l2": "2%",
+  "l5": "5%",
+  "l10": "10%",
+  "s1": "<strong>Risking 1% per trade, 90% of the account is left.</strong> It hurts, but you carry on.",
+  "s2": "<strong>With 2%, 82% is left.</strong> Recovery is still within reach.",
+  "s3": "<strong>With 5%, 60% is left.</strong> Getting back to the start takes a gain of 67%.",
+  "s4": "<strong>With 10%, 35% is left.</strong> The rule may even be good, but the account will not last long enough to prove it."
+}

@@ -1,0 +1,14 @@
+{
+  "title": "De 50 a 52, por dois caminhos",
+  "tab.calm": "Pouca volatilidade",
+  "tab.wild": "Muita volatilidade",
+  "alt.calm": "Preço sobe de 50 a 52 com candles pequenos e nunca chega a 49.",
+  "alt.wild": "Preço vai de 50 a 52 com candles grandes, passando por 48 e 54 no caminho, e aciona um stop em 49.",
+  "stop": "stop em 49",
+  "c1": "<strong>Candles pequenos.</strong> Cada um percorre cerca de 0,6 ponto.",
+  "c2": "<strong>O preço chega a 52 devagar.</strong> Quase não há sustos.",
+  "c3": "<strong>Um stop em 49 não seria tocado.</strong> A distância é grande para este ativo.",
+  "w1": "<strong>Candles grandes.</strong> Cada um percorre cerca de 3 pontos.",
+  "w2": "<strong>O preço também chega a 52.</strong> No caminho, foi abaixo de 49 e acima de 53.",
+  "w3": "<strong>O mesmo stop em 49 é acionado cedo.</strong> A distância que servia para o outro ativo é curta para este."
+}

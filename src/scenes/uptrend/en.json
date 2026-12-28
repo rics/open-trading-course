@@ -1,0 +1,17 @@
+{
+  "title": "An uptrend, from start to finish",
+  "alt.main": "Highs at 44.4, 47.4 and 49.9 and lows at 41.6, 44.2 and 46.4, each one higher. In the end, price makes a lower high and loses the last low.",
+  "h1": "high 1",
+  "h2": "high 2",
+  "h3": "high 3",
+  "h4": "lower high",
+  "l1": "low 1",
+  "l2": "low 2",
+  "l3": "low 3",
+  "break": "last low, 46.4",
+  "s1": "<strong>One rise is not a trend.</strong> There is only one high so far.",
+  "s2": "<strong>The pullback stops at 41.6, above the start.</strong> Price rises again and passes high 1.",
+  "s3": "<strong>Again: a higher low and a higher high.</strong> The sequence is formed.",
+  "s4": "<strong>Low 3 is still above low 2.</strong> The trend is still standing.",
+  "s5": "<strong>The next high is lower, and price loses low 3.</strong> The sequence is over. That does not mean a long fall has begun."
+}

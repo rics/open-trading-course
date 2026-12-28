@@ -1,0 +1,16 @@
+{
+  "title": "Find the rule",
+  "ask": "The sequence 2, 4, 6 follows a rule I chose. Test others and find out what it is.",
+  "first": "First number",
+  "second": "Second number",
+  "third": "Third number",
+  "test": "Test",
+  "yes": "follows the rule",
+  "no": "does not",
+  "know": "I know the rule",
+  "hint": "Test as many as you like. When you are sure, press the second button.",
+  "rule": "<strong>The rule is: three numbers in increasing order.</strong>",
+  "none": "You tested none. Almost everyone thinks \"going up by two\" and feels sure already.",
+  "confirmed": "Tests made: {n}, and all of them fit. None tried to knock your idea down, so none could show it was wrong.",
+  "broke": "Tests made: {n}. Those that did not follow the rule: {r}. They taught you the most."
+}

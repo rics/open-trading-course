@@ -1,0 +1,68 @@
+---
+title: "Which regime applies to you: what you traded, where, and whether you closed it the same day"
+lesson: "19.02"
+question: "Which tax rule applies to each trade?"
+description: "Three questions lead to the right regime: what you traded, where, and whether you closed on the same day. With six cases to practice."
+level: specialization
+minutes: 4
+tags: ["taxes", "B3", "crypto"]
+synonyms: ["trader tax regime Brazil", "day trade or swing trade", "tax by trade"]
+prerequisites: ["19.01"]
+reviewed: 2026-12-28
+sourceHash: "fd9ceff7d856"
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+In Brazil, **answer three questions in this order: where you traded, what you traded and whether you closed on the same day.** The first one already removes most doubts.
+
+<Quiz set="which-regime" />
+
+## 1. Where?
+
+- **On B3**, through a Brazilian broker: go to question 2.
+- **At a foreign broker**, whatever the asset: the regime for investments abroad (lesson 19.10).
+- **At a Brazilian crypto exchange**, or in your own wallet: crypto rules (lesson 19.08).
+
+## 2. What?
+
+Stocks have a monthly exemption that other assets do not. Units of a **real estate fund** (FII) pay 20% on the gain from a sale, not 15%. ETFs, BDRs, options and minis follow the general rate.
+
+## 3. Did you close on the same day?
+
+On the exchange, the answer separates day trades, at 20%, from regular trades, at 15%. **The two calculations are separate**: a loss in one does not offset a gain in the other (lesson 19.06).
+
+## One month, several regimes
+
+Being in more than one is common. In the same month you may have:
+
+1. A day trade gain in WIN, at 20%.
+2. A loss in stock swing trades, which is carried forward.
+3. A crypto sale within the limit, exempt.
+
+Those are three calculations. Mixing them into one balance gives the wrong tax, either too much or too little.
+
+## Cases that confuse people
+
+- **BDR**: the company is foreign, but the certificate trades on B3. B3 rules.
+- **Crypto ETF on B3**: B3 rules.
+- **A swing trade that became a day trade**: the day you closed is what counts. Intention does not matter.
+
+<Mistake>
+Using the rule of the first broker you had. The stock exemption does not apply to minis, and the exemption for crypto in Brazil does not apply at a foreign platform.
+</Mistake>
+
+<Exercise>
+In March you made R$800 day trading stocks, lost R$500 swing trading stocks and made R$300 at a Forex broker abroad. How many separate calculations are there?
+
+<Fragment slot="answer">
+Three. The day trade pays 20% of R$800, without deducting the R$500. The swing loss is kept for future gains of the same kind. The R$300 goes into the annual calculation for investments abroad.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026. All sources are in Portuguese:
+
+- [Income tax Q&A 2026, questions 653, 705, 706, 707 and 709](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Questions and answers on Law 14,754/2023, questions 16 to 23 and 45](https://www.gov.br/fazenda/pt-br/acesso-a-informacao/perguntas-frequentes/tributacao-offshore/perguntas-e-respostas-offshores-in-rfb-2-180-22-05-24.pdf) (Ministério da Fazenda).
+</Sources>

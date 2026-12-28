@@ -1,0 +1,15 @@
+{
+  "title": "Abrir e encerrar no mesmo dia",
+  "alt.main": "Compra a 81,0 depois da abertura, alvo em 84,6 atingido no mesmo dia. No dia seguinte, o preço abre em 80,8.",
+  "open": "abertura",
+  "entry": "compra 81,0",
+  "stop": "stop 79,4",
+  "target": "alvo 84,6",
+  "close": "fechamento",
+  "next": "dia seguinte",
+  "s1": "<strong>O pregão abre com movimentos grandes.</strong> Muitos planos começam por esperar.",
+  "s2": "<strong>O preço recua, e a compra sai a 81,0.</strong> Stop em 79,4, alvo em 84,6.",
+  "s3": "<strong>O alvo é atingido no meio do dia.</strong> São 2,25R, antes dos custos.",
+  "s4": "<strong>O pregão fecha, e não há nada aberto.</strong> Essa é a regra que define o estilo.",
+  "s5": "<strong>No dia seguinte, o preço abre 3,6 abaixo.</strong> Quem encerrou não sentiu. Também não ganharia se o gap fosse a favor."
+}

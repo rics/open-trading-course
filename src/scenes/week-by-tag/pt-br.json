@@ -1,0 +1,13 @@
+{
+  "title": "A mesma semana, separada por motivo",
+  "alt.main": "Seguindo a regra, +3,2R. Setup com regra quebrada, −1,1R. Sem setup, −3,4R.",
+  "t1": "seguiu",
+  "t2": "quebrou",
+  "t3": "sem setup",
+  "n1": "9 vezes",
+  "n2": "3 vezes",
+  "n3": "4 vezes",
+  "s1": "<strong>Nove operações dentro da regra somaram +3,2R.</strong>",
+  "s2": "<strong>Três tinham setup, mas a execução saiu do plano: −1,1R.</strong>",
+  "s3": "<strong>Quatro nem tinham setup: −3,4R.</strong> A semana fechou em −1,3R, e o problema não é a regra."
+}

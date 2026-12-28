@@ -1,0 +1,40 @@
+{
+  "title": "Which one answers better?",
+  "ask": "Choose the tool for each question.",
+  "options": [
+    "Chart",
+    "Order flow"
+  ],
+  "items": [
+    {
+      "q": "Where is the most important support of the week?",
+      "answer": 0,
+      "why": "A level is a matter for the larger chart."
+    },
+    {
+      "q": "At this level, are sellers still in a hurry?",
+      "answer": 1,
+      "why": "That is what aggression shows."
+    },
+    {
+      "q": "Is the daily trend up?",
+      "answer": 0,
+      "why": "A few minutes of flow do not know that."
+    },
+    {
+      "q": "Is there enough quantity for me to exit at once?",
+      "answer": 1,
+      "why": "The book shows the depth right now."
+    },
+    {
+      "q": "Where is my idea wrong?",
+      "answer": 0,
+      "why": "The stop comes from the structure."
+    },
+    {
+      "q": "Is the current breakout moving with the aggression?",
+      "answer": 1,
+      "why": "It is the reading of lesson 09.21."
+    }
+  ]
+}

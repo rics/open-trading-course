@@ -1,0 +1,64 @@
+---
+title: "Plataformas: MetaTrader 4 e 5"
+lesson: "16.19"
+question: "MetaTrader 4 ou 5: qual usar?"
+description: "O 5, se você está começando agora. Veja as diferenças, as cinco configurações que evitam erros e o detalhe do horário do servidor."
+level: essential
+minutes: 5
+tags: ["forex", "plataformas"]
+synonyms: ["MetaTrader", "MT4", "MT5", "MetaQuotes"]
+prerequisites: ["16.08"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**O 5, se você está começando agora.** Os dois são da mesma empresa, a MetaQuotes. A empresa não vende mais licenças novas do 4 e coloca as novidades só no 5. O 4 ainda funciona em muitas corretoras.
+
+## O que muda entre eles
+
+| | MT4 | MT5 |
+| --- | --- | --- |
+| Tempos gráficos | 9 | 21 |
+| Mercados | Forex e CFD | Também bolsas, como a B3 |
+| Teste de robôs | Um ativo por vez | Vários ativos, mais rápido |
+| Linguagem | MQL4 | MQL5 |
+
+Um robô de um não roda no outro. O indicador também precisa ser refeito.
+
+## O horário do servidor muda o gráfico
+
+<LessonChart scene="server-time" />
+
+A plataforma mostra o horário do **servidor da corretora**, que não é o seu. É ele que decide quando um candle diário fecha. Por isso, dois traders veem candles diferentes no mesmo par.
+
+## Cinco configurações antes da primeira ordem
+
+1. **Tamanho padrão** em 0,01.
+2. **Linha do ask** visível, para enxergar o spread.
+3. **Tipo de conta**: em uma conta *netting*, uma venda reduz a compra. Em uma *hedging*, as duas ficam abertas, pagando dois spreads.
+4. **Stop na ordem**, e não na cabeça. Confira se a unidade é ponto ou pip.
+5. **Login de investidor** se quiser mostrar a conta a alguém: ele só lê, não opera.
+
+## A plataforma não garante a corretora
+
+Qualquer empresa pode alugar um servidor, e existem cópias falsas do programa que inventam preços. Baixe só do site oficial e confira a corretora pelo caminho da aula 16.04.
+
+<Mistake>
+Dar a senha principal a um "gestor" que vai operar para você. Ele pode perder tudo e receber comissão por cada ordem.
+</Mistake>
+
+<Exercise>
+O seu setup usa o candle diário. No MT5 da corretora A, são cinco candles por semana, e na B, seis. O que fazer antes de comparar resultados?
+
+<Fragment slot="answer">
+Usar um só corte de dia. Escolha a fonte que fecha às 17h de Nova York, ou refaça o teste no servidor em que vai operar.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [MetaTrader 4 brokers](https://www.easytradeweb.com/en/metatrader-4-brokers/) (EasyTradeWeb, dezembro de 2026, em inglês): situação das licenças.
+- [MetaTrader 5](https://www.metatrader5.com/) (MetaQuotes).
+</Sources>

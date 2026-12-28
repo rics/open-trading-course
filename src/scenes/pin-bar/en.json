@@ -1,0 +1,12 @@
+{
+  "title": "A rejection in a place that matters",
+  "alt.main": "Price returns to support between 77.6 and 78.6, falls to 77.1 and closes at 79.0. Then it rises to 81.4.",
+  "zone": "support",
+  "pin": "pin bar",
+  "entry": "trigger 79.25",
+  "stop": "stop 76.9",
+  "s1": "<strong>Price returns to support.</strong> The previous fall stopped here.",
+  "s2": "<strong>It falls to 77.1 and closes at 79.0.</strong> The lower wick takes up 75% of the candle: it is a pin bar.",
+  "s3": "<strong>The shape already gives the references.</strong> The trigger goes above the high, and the stop below the wick.",
+  "s4": "<strong>In this example, price passed the high and rose.</strong> If it had lost 76.9, the rejection would have failed."
+}

@@ -1,0 +1,23 @@
+{
+  "title": "An inside bar with and without a trend",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "An uptrend with a large candle up to 50 and an inside bar within it. Buy at 50.1, stop at 48.9 and target at 52.5, which is reached.",
+  "alt.bad": "An uptrend with a large candle up to 50 and an inside bar within it. Buy at 50.1. Price turns back and hits the stop at 48.9.",
+  "alt.skip": "An inside bar in the middle of a range. Price leaves through the top, returns and leaves through the bottom.",
+  "entry": "buy 50.1",
+  "stop": "stop 48.9",
+  "target": "target 52.5",
+  "mt": "mother bar high",
+  "mb": "mother bar low",
+  "s1": "<strong>Context.</strong> An uptrend. The last candle, the mother bar, is large and in its favor.",
+  "s2": "<strong>Signal.</strong> The next candle fits entirely inside the mother bar. The market paused.",
+  "s3": "<strong>Trigger.</strong> Price passes the high of the mother bar, at 50.",
+  "s4": "<strong>Stop below the inside bar, target at 2R.</strong> Risk of 1.2 and gain of 2.4, or 2R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +2R, minus costs.",
+  "b5": "<strong>Price goes back through the pause and hits the stop.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>No trend.</strong> Price goes back and forth inside a range.",
+  "k2": "<strong>An inside bar shows up.</strong> The pause has no move to continue.",
+  "k3": "<strong>Price leaves through the top, returns and leaves through the bottom.</strong> In the middle of the range, both sides are a trap."
+}

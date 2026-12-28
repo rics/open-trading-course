@@ -1,0 +1,22 @@
+{
+  "title": "Buying runs out at the top",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "A rise to 51.6 with aggressive buying shrinking at each candle. Price closes at 50.9. Sell at 50.7, stop at 52.1 and target at 48.6, which is reached.",
+  "alt.bad": "A rise to 51.6 with aggressive buying shrinking at each candle. Price closes at 50.9. Sell at 50.7. Price turns back and hits the stop at 52.1.",
+  "alt.skip": "Price rises with aggressive buying still growing.",
+  "entry": "sell 50.7",
+  "stop": "stop 52.1",
+  "target": "target 48.6",
+  "delta": "delta: aggressive buying minus selling",
+  "s1": "<strong>Context.</strong> Price rises in a few candles, far from the last pause, with heavy aggressive buying.",
+  "s2": "<strong>Signal.</strong> Price still makes new highs, but the buying has almost vanished. Then a candle closes below the last two.",
+  "s3": "<strong>Trigger.</strong> Price passes the low of that candle. The sale happens there.",
+  "s4": "<strong>Stop above the high, target at the middle of the rise.</strong> Risk of 1.4 and gain of 2.1, or 1.5R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.5R, minus costs.",
+  "b5": "<strong>New buyers arrive, and price makes another high.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>The same rise</strong> up to here.",
+  "k2": "<strong>Buying does not shrink. It grows.</strong> There is no exhaustion at all, only a high price.",
+  "k3": "<strong>Price keeps rising.</strong> \"It has already risen too much\" is not a signal."
+}

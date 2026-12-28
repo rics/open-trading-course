@@ -1,0 +1,11 @@
+{
+  "title": "Months to gather 100 trades",
+  "alt.main": "Half a month in scalping, 2.5 months in day trading, 20 in swing and 200 in position trading.",
+  "scalp": "scalp",
+  "day": "day",
+  "swing": "swing",
+  "position": "position",
+  "s1": "<strong>In scalping, two weeks. In day trading, two and a half months.</strong> Ten and two trades a day.",
+  "s2": "<strong>In swing trading, 20 months,</strong> with five trades a month.",
+  "s3": "<strong>In position trading, 200 months, almost 17 years.</strong> In this style, testing on history is essential."
+}

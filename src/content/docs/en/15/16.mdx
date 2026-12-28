@@ -1,0 +1,54 @@
+---
+title: "Valuation in one lesson: what it is and how it helps in swing trading"
+lesson: "15.16"
+question: "What does it mean for a stock to be expensive or cheap?"
+description: "That price is high or low compared with the company's profit. Understand the P/E ratio in one lesson, and its limited use in swing trading."
+level: essential
+minutes: 5
+tags: ["stocks", "valuation"]
+synonyms: ["valuation", "P/E ratio", "multiples", "price to earnings"]
+prerequisites: ["15.15"]
+sourceHash: "2dd07dd53ff6"
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**It means price is high or low compared with what the company earns, not with yesterday's price.** Valuation is the attempt to estimate how much a company is worth.
+
+<CalcLab kind="multiple" />
+
+## The P/E ratio
+
+It is the **price divided by the profit per share**. A $40 stock with a profit of $4 per share has a P/E of 10: you pay ten years of today's profit.
+
+- High P/E: the market expects growth, or profit has just fallen.
+- Low P/E: the market expects little, or sees a risk.
+
+Low is not the same as cheap. A company at the peak of a cycle shows a huge profit and a P/E of 3 shortly before the profit disappears.
+
+## Other names you will meet
+
+- **P/B:** price divided by book value. Common for banks.
+- **EV/EBITDA:** the value of the company including debt, divided by its approximate cash generation.
+- **Discounted cash flow:** adds up the money the company should generate in the future, brought to today. A small change in the rate or in growth changes the result a lot.
+
+All of them compare. A multiple only makes sense next to the company's own history and to others in the same industry.
+
+## For swing trading
+
+A multiple does not say when to buy. An expensive stock can get more expensive for years. It helps with two questions:
+
+1. **How far can it fall in a scare?** With a P/E of 60, any disappointment brings it down more.
+2. **What is already in the price?** Good news in an expensive stock tends to yield less.
+
+<Mistake>
+Shorting only because the P/E is 80. Price can double before anyone agrees with you.
+</Mistake>
+
+<Exercise>
+A stock has a profit of $2 and a P/E of 25. The next year, profit rises 20%, and the market starts to pay 15 times. What is the new price?
+
+<Fragment slot="answer">
+From $50 to 2.40 × 15 = $36. Profit grew 20%, and the stock fell 28%.
+</Fragment>
+</Exercise>

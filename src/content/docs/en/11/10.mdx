@@ -1,0 +1,50 @@
+---
+title: "Correlation: two positions, one risk"
+lesson: "11.10"
+question: "Are two positions two risks?"
+description: "Only if they move independently. Two stocks in the same sector are almost the same bet at double the size."
+level: essential
+minutes: 4
+tags: ["risk", "correlation"]
+synonyms: ["correlation", "diversification"]
+prerequisites: ["05.01"]
+sourceHash: "0fbec5bfbf5b"
+---
+
+import { CorrelationLab, Mistake, Exercise } from '@lesson';
+
+**Correlation measures how much two assets move together, from −1 to +1.** Near +1, two positions of 1% are one of 2%.
+
+## Change the correlation
+
+<CorrelationLab />
+
+## Where it hides
+
+- **Same sector:** two banks, two oil companies.
+- **Same currency:** long EUR/USD and long GBP/USD, you are short the dollar twice.
+- **Same factor:** growth stocks and crypto often fall together when interest rates rise.
+- **An index and its largest stocks.**
+- **Opposite directions count too:** long the stock index and short the dollar in Brazil is usually the same bet.
+
+## Simple rules
+
+1. Add up the risk of positions in the same group and treat it as **one**.
+2. Set a **ceiling on open risk** overall. One example: 4%.
+3. If two identical setups appear together, choose the better one, or split the size.
+
+## Do not trust the number too much
+
+Last year's correlation does not guarantee next week's. In crises, almost everything falls together. Diversification tends to fail at the very moment it is most needed.
+
+<Mistake>
+Opening five 1% positions in five banks and calling it diversified. It is a risk of almost 5% in one sector.
+</Mistake>
+
+<Exercise>
+You are long two bank stocks (1% each), a mining company (1%) and gold (1%). How many independent ideas is that?
+
+<Fragment slot="answer">
+About three: banks (2%), mining and gold. The largest risk is in the banks, and one piece of sector news hits both.
+</Fragment>
+</Exercise>

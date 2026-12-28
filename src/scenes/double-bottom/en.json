@@ -1,0 +1,16 @@
+{
+  "title": "Double bottom",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "Two lows near 50, a close above 54.4 and a rise to 59.4.",
+  "alt.fail": "The same drawing, followed by a fall to 48.",
+  "s1": "<strong>Two lows in the same area, with a high between them.</strong>",
+  "s2": "<strong>The close above the middle high confirms.</strong> Stop below the lows.",
+  "line": "line",
+  "stop": "stop",
+  "target": "projection",
+  "a": "low 1",
+  "b": "low 2",
+  "e.ok": "<strong>It tested the line from above and reached the projection.</strong>",
+  "e.fail": "<strong>The rise stopped just past the line, and price lost the lows.</strong> The downtrend went on."
+}

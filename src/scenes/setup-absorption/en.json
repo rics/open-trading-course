@@ -1,0 +1,23 @@
+{
+  "title": "Heavy selling, and price stops",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "A fall to 44. Three candles of heavy aggressive selling do not push price lower, and it closes at 45.2. Buy at 45.4, stop at 43.2 and target at 48.7, which is reached.",
+  "alt.bad": "A fall to 44. Three candles of heavy aggressive selling do not push price lower, and it closes at 45.2. Buy at 45.4. Price turns back and hits the stop at 43.2.",
+  "alt.skip": "The same aggressive selling, except that price falls with every candle.",
+  "entry": "buy 45.4",
+  "stop": "stop 43.2",
+  "target": "target 48.7",
+  "zone": "defended area",
+  "delta": "delta: aggressive buying minus selling",
+  "s1": "<strong>Context.</strong> Price falls into a marked area, with aggressive selling increasing.",
+  "s2": "<strong>Signal.</strong> The panel shows the heaviest selling on the chart, and price makes no new low. Then a candle closes above the area.",
+  "s3": "<strong>Trigger.</strong> Price passes the high of that candle.",
+  "s4": "<strong>Stop below the defended area, target before the last high.</strong> Risk of 2.2 and gain of 3.3, or 1.5R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.5R, minus costs.",
+  "b5": "<strong>Whoever was defending the area left, and price goes straight through.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>Selling increases</strong>, as in the other chart.",
+  "k2": "<strong>This time, every wave of selling pushes price.</strong> Nobody is absorbing. It is just a fall.",
+  "k3": "<strong>The fall continues.</strong> A very negative delta alone is not a buy signal."
+}

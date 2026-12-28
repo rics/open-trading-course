@@ -1,0 +1,16 @@
+{
+  "title": "The same chart, two activities",
+  "tab.invest": "The investor",
+  "tab.trade": "The trader",
+  "alt.invest": "A single buy near 20.5, held while price moves around and reaches 28.3.",
+  "alt.trade": "On the same chart, four short trades: two with a gain and two with a loss.",
+  "buy": "buy",
+  "win": "gain",
+  "loss": "loss",
+  "i1": "<strong>One purchase.</strong> An investor picks the company for what it may be worth in years.",
+  "i2": "<strong>Price falls along the way.</strong> The fall changes the decision only if the reason for investing has changed.",
+  "i3": "<strong>The result depends on the long run.</strong> It comes from price growth and dividends. It can also be negative.",
+  "t1": "<strong>A short trade.</strong> Entry, exit and maximum loss were already set.",
+  "t2": "<strong>Another trade, with a loss.</strong> Price went the wrong way, and the rule said to leave.",
+  "t3": "<strong>Many decisions in the same period.</strong> The result is the sum of gains and losses, minus the costs of each trade."
+}

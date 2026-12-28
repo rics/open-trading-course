@@ -1,0 +1,60 @@
+---
+title: "Lote padrão e mercado fracionário"
+lesson: "15.04"
+question: "Dá para comprar menos de 100 ações?"
+description: "Sim, no mercado fracionário, de 1 a 99 ações. Entenda o F no final do código e o que muda para quem opera."
+level: essential
+minutes: 4
+tags: ["ações", "B3"]
+synonyms: ["lote padrão", "mercado fracionário", "fracionário", "odd lot"]
+prerequisites: ["15.02", "05.05"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Sim. De 1 a 99 ações, você usa o mercado fracionário.** Na B3, o lote padrão das ações costuma ser de 100, e as quantidades menores são negociadas em um livro separado.
+
+<LessonChart scene="round-and-odd" />
+
+## Como funciona
+
+- No lote padrão, o código é o normal, como ABCD3. As ordens são de 100, 200, 300.
+- No fracionário, ele ganha um **F**: ABCD3F. As ordens vão de 1 a 99.
+- As ações são as mesmas, com os mesmos direitos. Juntou 100, você pode vender no lote padrão.
+
+Muitas corretoras fazem a divisão sozinhas: 130 ações viram uma ordem de 100 e outra de 30.
+
+## O que muda para o trader
+
+| | Lote padrão | Fracionário |
+| --- | --- | --- |
+| Spread | Menor | Costuma ser maior |
+| Quantidade em cada preço | Maior | Menor |
+| Corretagem fixa | Pesa menos | Pesa muito |
+| Tamanho certo pelo risco | Mais difícil em conta pequena | Fácil |
+
+A última linha é a mais importante. Se o seu risco permite 37 ações, o fracionário deixa você comprar 37. Arredondar para 100 quase triplicaria o risco.
+
+## Em outros países
+
+Nos Estados Unidos, muitas corretoras vendem até frações de uma ação. Alguns produtos da B3 têm lote de uma unidade, como os BDRs e a maioria dos ETFs.
+
+<Mistake>
+Comprar 100 ações porque "é o lote", arriscando o dobro ou o triplo do planejado. O tamanho vem do stop, e o fracionário existe para isso.
+</Mistake>
+
+<Exercise>
+A sua conta permite arriscar R$ 60 por operação. O stop fica a R$ 1,50 da entrada. Quantas ações, e em qual mercado?
+
+<Fragment slot="answer">
+60 dividido por 1,50 dá 40 ações, no fracionário. Com 100, o risco seria de R$ 150.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Mercado fracionário de ações](https://www.infomoney.com.br/guias/mercado-fracionario-de-acoes/) (InfoMoney, com explicações da B3).
+- [BDR não patrocinado nível I](https://b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/brazilian-depositary-receipts-bdrs-nao-patrocinados-nivel-i.htm) (B3): lote padrão de um BDR.
+</Sources>

@@ -1,0 +1,53 @@
+---
+title: "Padrões harmônicos: visão geral e limites"
+lesson: "07.33"
+question: "O que são padrões harmônicos?"
+description: "Desenhos de quatro pernas com proporções de Fibonacci. Têm regras claras e nenhuma prova de que as proporções importem."
+level: essential
+minutes: 4
+tags: ["análise técnica", "senso crítico"]
+synonyms: ["harmonic patterns", "Gartley", "butterfly", "bat", "crab", "XABCD"]
+prerequisites: ["07.31"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Padrões harmônicos são sequências de quatro pernas com proporções exatas de Fibonacci.** Quando a última perna termina na proporção certa, o ponto D é a entrada. Regra clara, evidência fraca.
+
+## O mais conhecido: Gartley
+
+<LessonChart scene="harmonic-gartley" />
+
+A origem é um livro de **H. M. Gartley** de 1935, que descrevia a forma sem proporções exatas. As medidas vieram depois, com autores como **Scott Carney**, que batizou o Bat e o Crab.
+
+## Mudam as medidas, a ideia fica
+
+| Padrão | B, em relação a XA | D, em relação a XA |
+| --- | --- | --- |
+| **Gartley** | 61,8% | 78,6% |
+| **Bat** (morcego) | 38,2% a 50% | 88,6% |
+| **Butterfly** (borboleta) | 78,6% | 127% |
+| **Crab** (caranguejo) | 38,2% a 61,8% | 161,8% |
+
+## O que há de bom
+
+- Entrada, stop e alvo são definidos antes.
+- Obrigam a esperar.
+
+## O que falta
+
+- Se 61,8% não é especial (aula 07.31), a combinação de vários também não é.
+- Com tolerância de alguns pontos em cada perna, padrões aparecem em qualquer gráfico.
+- Gartley e Bat são, no fundo, **recuos profundos**. Você já sabe operá-los pela estrutura.
+
+<Mistake>
+Comprar em D no Crab ou na Butterfly sem perceber que o preço já passou do fundo X. A estrutura de alta foi quebrada, e a compra é contra a tendência.
+</Mistake>
+
+<Exercise>
+X em 100 e A em 120. Onde fica D em um Gartley? E em um Bat?
+
+<Fragment slot="answer">
+Gartley: 120 − 0,786 × 20 = 104,3. Bat: 120 − 0,886 × 20 = 102,3.
+</Fragment>
+</Exercise>

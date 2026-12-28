@@ -1,0 +1,36 @@
+{
+  "title": "Que pergunta ele responde?",
+  "ask": "Indicadores da mesma família repetem a mesma informação.",
+  "options": [
+    "Tendência",
+    "Ritmo",
+    "Volatilidade"
+  ],
+  "items": [
+    {
+      "q": "Média móvel de 50",
+      "answer": 0,
+      "why": "Mostra a direção média dos últimos 50 candles."
+    },
+    {
+      "q": "RSI",
+      "answer": 1,
+      "why": "Compara a força das altas e das quedas recentes."
+    },
+    {
+      "q": "ATR",
+      "answer": 2,
+      "why": "Mede quanto o preço oscila, em qualquer direção."
+    },
+    {
+      "q": "Estocástico",
+      "answer": 1,
+      "why": "Mostra onde o preço está na faixa recente. É primo do RSI."
+    },
+    {
+      "q": "Bandas de Bollinger, pela largura",
+      "answer": 2,
+      "why": "A largura cresce quando a oscilação aumenta."
+    }
+  ]
+}

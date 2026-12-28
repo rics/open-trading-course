@@ -1,0 +1,15 @@
+{
+  "title": "O mesmo padrão, dentro e fora de lugar",
+  "tab.level": "No suporte",
+  "tab.middle": "No meio",
+  "alt.level": "Alta, recuo até o suporte, engolfo de alta e continuação.",
+  "alt.middle": "Mercado lateral com três engolfos de alta que não levam a nada.",
+  "zone": "suporte",
+  "in": "entrada",
+  "out": "stop",
+  "a1": "<strong>O recuo chega ao suporte com candles cada vez menores.</strong>",
+  "a2": "<strong>Um corpo de alta cobre o corpo anterior.</strong> Em um só candle, os compradores desfizeram a última queda.",
+  "a3": "<strong>Entrada acima da máxima, stop abaixo da região.</strong> Desta vez, seguiu.",
+  "b1": "<strong>Três engolfos de alta no meio da lateral.</strong>",
+  "b2": "<strong>Nenhum levou a lugar nenhum.</strong> A forma era a mesma. Faltava o lugar."
+}

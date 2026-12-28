@@ -1,0 +1,13 @@
+{
+  "title": "Em quantas operações cada moeda aparece",
+  "alt.main": "Dólar em 89,2% das operações, euro em 28,9%, iene em 16,8%, libra em 10,2% e real em 0,9%.",
+  "usd": "dólar",
+  "eur": "euro",
+  "jpy": "iene",
+  "gbp": "libra",
+  "brl": "real",
+  "source": "BIS, pesquisa trienal, abril de 2025. A soma de todas as moedas é 200%, porque cada operação tem duas.",
+  "s1": "<strong>O dólar está em 89 de cada 100 operações.</strong> É a moeda que liga todas as outras.",
+  "s2": "<strong>Euro, iene e libra vêm depois.</strong>",
+  "s3": "<strong>O real aparece em menos de 1%.</strong> Pares com o real têm spread maior e menos horas de liquidez."
+}

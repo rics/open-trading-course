@@ -1,0 +1,17 @@
+{
+  "title": "Three channels",
+  "tab.up": "Rising",
+  "tab.down": "Falling",
+  "tab.flat": "Sideways",
+  "alt.up": "Higher highs and higher lows between two parallel lines.",
+  "alt.down": "Lower highs and lower lows between two parallel lines.",
+  "alt.flat": "Price swings between 50 and 54.5.",
+  "top": "top of the channel",
+  "bottom": "bottom of the channel",
+  "u1": "<strong>One line through the lows and a parallel one through the highs.</strong> Price rises between the two.",
+  "u2": "<strong>Near the bottom, buying in line with the rise has a short stop.</strong> Near the top, buying means paying a high price.",
+  "d1": "<strong>The same drawing, the other way around.</strong> Now the main line runs through the highs.",
+  "d2": "<strong>Near the top of the channel, selling in line with the fall has a short stop.</strong>",
+  "f1": "<strong>Horizontal lines: this is the range from lesson 04.15.</strong> Neither side makes progress.",
+  "f2": "<strong>Here no side is in favor.</strong> The range rule applies: the edges matter, the middle does not."
+}

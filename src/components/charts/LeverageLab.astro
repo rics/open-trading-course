@@ -1,0 +1,57 @@
+---
+/** Interactive exercise: effect of leverage and price change on the account. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const locale = toLocale(Astro.locals.starlightRoute.locale);
+const t = stringsFor('leverage-lab', locale);
+const currency = locale === 'en' ? 'USD' : 'BRL';
+const capital = (1000).toLocaleString(locale === 'en' ? 'en' : 'pt-BR', { style: 'currency', currency, maximumFractionDigits: 0 });
+---
+<leverage-lab class="figure tool not-content" data-text={JSON.stringify(t)} data-currency={currency}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask.replace('{c}', capital)}</p>
+	<div class="tank" aria-hidden="true"><i /><b></b></div>
+	<label class="field">{t.lev}<output /><input type="range" min="1" max="50" step="1" value="10" /></label>
+	<label class="field">{t.move}<output /><input type="range" min="-20" max="20" step="0.5" value="-3" /></label>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</leverage-lab>
+<script>
+	const CAPITAL = 1000;
+	class LeverageLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const [lev, move] = [...this.querySelectorAll('input')];
+			const lang = document.documentElement.lang;
+			const money = (v: number) => v.toLocaleString(lang, { style: 'currency', currency: this.dataset.currency, maximumFractionDigits: 0 });
+			const percent = (v: number, sign = false) => `${sign && v > 0 ? '+' : ''}${v.toLocaleString(lang, { maximumFractionDigits: 1 }).replace('-', '\u2212')}%`;
+			const bar = this.querySelector<HTMLElement>('.tank i')!;
+			const update = () => {
+				const [x, m] = [Number(lev.value), Number(move.value)];
+				const result = (CAPITAL * x * m) / 100;
+				const balance = Math.max(0, CAPITAL + result);
+				const outputs = this.querySelectorAll('output');
+				outputs[0].textContent = `${x}x`;
+				outputs[1].textContent = percent(m, true);
+				bar.style.transform = `scaleX(${Math.min(balance / (CAPITAL * 2), 1)})`;
+				bar.className = balance < CAPITAL ? 'down' : 'up';
+				this.querySelector('.tank b')!.textContent = `${t.left}: ${money(balance)}`;
+				const edge = percent(100 / x);
+				const main = balance === 0 ? t.bust : `${t.pos} ${x === 1 ? t.none : t.safe}`;
+				this.querySelector('.verdict')!.innerHTML = main
+					.replace('{r}', `${result > 0 ? '+' : ''}${money(result).replace('-', '\u2212')}`).replace('{p}', percent((result / CAPITAL) * 100, true))
+					.replace('{n}', money(CAPITAL * x)).replace('{m}', percent(m, true)).replace('{x}', String(x)).replace('{b}', edge);
+			};
+			[lev, move].forEach((i) => i.addEventListener('input', update));
+			update();
+		}
+	}
+	customElements.define('leverage-lab', LeverageLab);
+</script>
+<style>
+	.tank { position: relative; height: 3rem; margin-top: 1rem; border-radius: 6px; background: var(--otc-panel-2); overflow: hidden; }
+	.tank i { position: absolute; inset: 0; transform-origin: left; transition: transform 0.25s ease-out; }
+	.tank i.up { background: var(--otc-up); }
+	.tank i.down { background: var(--otc-down); }
+	.tank b { position: absolute; inset-inline-end: 0.8rem; top: 0; line-height: 3rem; color: var(--otc-ink); background: var(--otc-panel-2); padding-inline: 0.5rem; height: 100%; margin-inline-end: -0.8rem; }
+</style>

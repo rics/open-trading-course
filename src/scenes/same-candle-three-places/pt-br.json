@@ -1,0 +1,23 @@
+{
+  "title": "A mesma pin bar em três lugares",
+  "tab.support": "No suporte",
+  "tab.middle": "No meio do range",
+  "tab.resistance": "Sob a resistência",
+  "alt.support": "A pin bar aparece no suporte, depois de um recuo em uma alta, e o preço sobe.",
+  "alt.middle": "A pin bar aparece no meio de um range e o preço não vai a lugar nenhum.",
+  "alt.resistance": "A pin bar aparece logo abaixo de uma resistência e o preço cai.",
+  "support": "suporte",
+  "top": "topo do range",
+  "bottom": "fundo do range",
+  "resistance": "resistência",
+  "pin": "pin bar",
+  "a1": "<strong>O preço sobe e recua até um suporte.</strong> Há um motivo para prestar atenção aqui.",
+  "a2": "<strong>A pin bar mostra rejeição na região.</strong> O stop fica perto, abaixo do pavio, e há espaço até o último topo.",
+  "a3": "<strong>Neste exemplo, o preço subiu.</strong> O candle confirmou uma ideia que já existia.",
+  "b1": "<strong>O preço está no meio de um range.</strong> Nenhuma borda por perto.",
+  "b2": "<strong>O mesmo candle, com as mesmas medidas.</strong> Não há região para rejeitar, e as duas bordas estão longe.",
+  "b3": "<strong>O preço ficou onde estava.</strong> A forma não acrescentou nada.",
+  "c1": "<strong>O preço volta a uma resistência que já segurou duas vezes.</strong> O espaço para subir é pequeno.",
+  "c2": "<strong>De novo, o mesmo candle.</strong> Ele parece de compra, mas o alvo está a menos de um ponto.",
+  "c3": "<strong>Neste exemplo, o preço caiu.</strong> Mesmo que subisse, o ganho possível não compensava o risco."
+}

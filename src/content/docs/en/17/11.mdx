@@ -1,0 +1,66 @@
+---
+title: "Stablecoins and their risks"
+lesson: "17.11"
+question: "Is a stablecoin really worth one dollar?"
+description: "It is while someone swaps it for one. Understand what holds the price up, how it fails and what regulators changed."
+level: essential
+minutes: 5
+tags: ["crypto", "risk", "regulation"]
+synonyms: ["stablecoin", "USDT", "USDC", "depeg"]
+prerequisites: ["17.01"]
+reviewed: 2026-12-28
+sourceHash: "c62aab358d54"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**It is, while someone is willing to swap it for a dollar.** A stablecoin is a crypto made to follow a currency, almost always the dollar. It is not the dollar: it is a promise from whoever issued it.
+
+<LessonChart scene="stablecoin-peg" />
+
+## What stands behind it
+
+| Type | Backing | Main risk |
+| --- | --- | --- |
+| With reserves (USDT, USDC) | Cash and bonds | The quality of the reserves, and access to them |
+| Backed by crypto | Other cryptos, in excess | A fast fall in the collateral |
+| Algorithmic | A rule | Going to zero |
+
+## Real cases
+
+- **USDC, March 2023.** About 8% of the reserves were in a bank that failed. Price went to 86 or 87 cents and returned within days.
+- **TerraUSD, May 2022.** Without enough reserves, it went to almost zero.
+- **USDe, October 2025.** On a single exchange, it reached $0.65, while elsewhere it stayed near 1. Those who used it as collateral there were liquidated.
+
+## The risks, one by one
+
+1. **The issuer:** it can freeze addresses, and it can fail.
+2. **Currency:** if you spend in another currency, it rises and falls with the dollar.
+3. **Yield:** whoever pays 10% a year "in dollars" is lending your coin to someone. Ask to whom.
+4. **The network:** sending on the wrong network can lose everything.
+
+## Regulation
+
+Several countries now have rules for issuers and for transfers. In Brazil, since February 2026, buying, selling and transferring stablecoins through local providers follows foreign exchange rules, and coins held up by an algorithm are not accepted.
+
+<Mistake>
+Keeping your whole reserve in a stablecoin "because it does not move". It does not move until the day it does.
+</Mistake>
+
+<Exercise>
+You have $5,000 in a stablecoin that falls to 87 cents and returns in three days. How much do you lose if you sell in a panic? And if it is the collateral of a leveraged position?
+
+<Fragment slot="answer">
+Selling, $650. As collateral, the 13% fall may liquidate the position, and then it does not matter that it comes back.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [In the Shadow of Bank Runs](https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html) (Federal Reserve).
+- [Runs on Stablecoins](https://libertystreeteconomics.newyorkfed.org/2023/07/runs-on-stablecoins) (Federal Reserve Bank of New York).
+- [October 10 crypto crash explained](https://www.coingecko.com/learn/october-10-crypto-crash-explained) (CoinGecko).
+- [Virtual assets under the Central Bank](https://fbispo.com.br/2026/10/07/ativos-virtuais-sob-o-banco-central/) (FBispo, October 2026, in Portuguese): BCB Resolutions 519, 520 and 521.
+- [Applications and authorizations at the Central Bank](https://vaultcapital.com.br/blog/corretoras-cripto-no-banco-central-pedidos-e-autorizacoes) (Vault Capital, December 2026, in Portuguese).
+</Sources>

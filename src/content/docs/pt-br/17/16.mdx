@@ -1,0 +1,51 @@
+---
+title: "Análise on-chain: visão geral"
+lesson: "17.16"
+question: "O que é análise on-chain?"
+description: "É ler o registro público da rede: quem moveu, quanto e quando. Mostra fatos, mas não a intenção. Veja o que dá para usar."
+level: essential
+minutes: 4
+tags: ["cripto", "contexto"]
+synonyms: ["on-chain", "baleias", "fluxo de exchange", "MVRV"]
+prerequisites: ["17.01"]
+reviewed: 2026-12-28
+---
+
+import { Quiz, Mistake, Exercise } from '@lesson';
+
+**É ler o próprio registro da rede.** Como a blockchain é pública, dá para ver quanto entra e sai das exchanges, há quanto tempo as moedas estão paradas e o tamanho das grandes carteiras. Nenhum outro mercado mostra isso.
+
+<Quiz set="on-chain" />
+
+## Quatro dados que aparecem muito
+
+| Dado | O que mede | Cuidado |
+| --- | --- | --- |
+| **Fluxo para exchanges** | Moedas que chegam às plataformas | Pode ser garantia, e não venda |
+| **Moedas paradas há mais de um ano** | Quem não vendeu | Parte está perdida para sempre |
+| **MVRV** | Preço de mercado contra o preço médio em que as moedas se moveram | Fica "caro" por meses antes de cair |
+| **Taxas da rede** | Quanta gente disputa espaço | Muda por moda ou por regra técnica |
+
+## O que ela não vê
+
+- Compra e venda **dentro** das exchanges, que é onde quase tudo acontece.
+- Fundos, futuros e opções.
+- O **dono** de um endereço. Os nomes que os sites mostram são estimativas.
+
+## Como usar em trading
+
+É uma informação **lenta**. Serve para contexto de semanas ou meses, em swing e position. Para day trade, não acrescenta nada: o preço já andou quando o alerta aparece no seu celular.
+
+Se quiser testar, trate como qualquer filtro (aula 13.18): escreva a regra antes, conte os casos e veja se o resultado melhora. A maioria dos filtros não melhora.
+
+<Mistake>
+Entrar por causa de um alerta de "baleia". Você não sabe quem é, por que moveu nem se já fez o contrário em outro lugar.
+</Mistake>
+
+<Exercise>
+Saem 20 mil bitcoins das exchanges em um mês. Escreva uma explicação otimista e uma neutra.
+
+<Fragment slot="answer">
+Otimista: as pessoas estão guardando e não pretendem vender. Neutra: uma empresa de custódia mudou de carteira. O dado é o mesmo.
+</Fragment>
+</Exercise>

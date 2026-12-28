@@ -1,0 +1,12 @@
+{
+  "title": "A mesma ideia, dois momentos de entrar",
+  "tab.early": "Antecipada",
+  "tab.late": "Confirmada",
+  "alt.early": "Compra em 52,2, na região, com stop em 51 e alvo em 56,2.",
+  "alt.late": "Compra em 53,6, depois da reação, com stop em 51 e alvo em 56,2.",
+  "zone": "suporte",
+  "a0": "<strong>Entrada em 52,2, assim que o preço toca a região.</strong> Risco de 1,2 e alvo a 4: 3,3R.",
+  "a1": "<strong>Desta vez deu certo.</strong> Quando a região cede, porém, esta entrada perde sempre. Não houve nenhum aviso.",
+  "c0": "<strong>Espera o preço reagir e passar da máxima da reação.</strong>",
+  "c1": "<strong>Entrada em 53,6, com o mesmo stop.</strong> Risco de 2,6 e alvo a 2,6: 1R. Menos perdas, e muito menos ganho em cada acerto."
+}

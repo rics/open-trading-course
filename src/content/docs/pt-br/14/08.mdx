@@ -1,0 +1,67 @@
+---
+title: "Rompimento falso do inside bar"
+lesson: "14.08"
+question: "Como operar o rompimento do inside bar que falhou?"
+description: "Regra completa do rompimento falso do inside bar: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "candles", "rompimento falso"]
+synonyms: ["fakey", "inside bar falso", "inside bar false break", "hikkake"]
+prerequisites: ["06.07", "14.07"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **espera o inside bar romper para um lado, falhar e voltar, e entra para o outro**. Os vendedores que entraram no rompimento precisam recomprar, e isso pode ajudar a alta.
+
+O padrão é conhecido como *fakey* e é parente do *hikkake*, nome dado por Daniel Chesler. Para a venda, inverta.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-inside-bar-trap" />
+
+## Contexto em que vale
+
+1. **Um suporte marcado antes**, perto da mínima da barra-mãe.
+2. **A favor da tendência maior.** O rompimento falso vai contra ela, e a entrada vai a favor.
+3. **Um inside bar completo**, dentro da barra-mãe.
+
+## Gatilho de entrada
+
+1. O preço passa da mínima da barra-mãe.
+2. No mesmo candle ou no seguinte, ele **fecha de volta** dentro da barra-mãe.
+3. Ordem stop de compra um tick acima da máxima do candle que voltou, em 52,1.
+
+## Stop
+
+Abaixo do pavio do rompimento falso: 49,9. O risco é de 2,2.
+
+## Alvo
+
+Pouco antes do último topo: 55,8. São 3,7 de ganho, ou 1,7R.
+
+## Quando não operar
+
+- O candle fecha fora da barra-mãe. O rompimento ainda vale.
+- Não há nível nenhum onde o preço voltou.
+- A volta demora mais de dois candles.
+- A tendência maior aponta para o lado do rompimento.
+
+## Como testar
+
+1. Conte todos os inside bars em nível, e o que veio depois: rompeu e andou, rompeu e voltou, ou não rompeu.
+2. Só o segundo grupo é este setup. Os outros mostram com que frequência ele aparece.
+3. Anote se a volta foi no mesmo candle ou no seguinte, e compare.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Comprar enquanto o preço ainda está fora, imaginando que ele vai voltar. O sinal é a volta. Antes dela, existe só uma queda.
+</Mistake>
+
+<Exercise>
+O preço furou a barra-mãe e voltou. A ordem ficou em 52,1, mas o candle seguinte só chegou a 51,9 e fechou em 51,2. O que fazer?
+
+<Fragment slot="answer">
+Cancelar. A ordem valia para um candle, e o preço não mostrou força para seguir. Não houve operação, e o resultado é zero.
+</Fragment>
+</Exercise>

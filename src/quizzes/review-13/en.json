@@ -1,0 +1,124 @@
+{
+  "title": "Twelve questions on Module 13",
+  "ask": "Each answer points to the lesson to review.",
+  "items": [
+    {
+      "q": "Which sentence belongs in a trading plan?",
+      "options": [
+        "Make 3% a month",
+        "Stop below the wick, with 0.25 ATR of slack",
+        "Trade with confidence"
+      ],
+      "answer": 1,
+      "why": "A plan holds only what you do, with measurements. (Lesson 13.01)"
+    },
+    {
+      "q": "Your checklist approves everything, always. What does that suggest?",
+      "options": [
+        "That you are disciplined",
+        "That it is not filtering anything",
+        "That the setup is great"
+      ],
+      "answer": 1,
+      "why": "Useful items fail now and then. (Lesson 13.02)"
+    },
+    {
+      "q": "You left early at +0.2R, and the target would have given +1.6R. What goes in the journal?",
+      "options": [
+        "Only the +0.2R",
+        "Both numbers and \"I did not follow the rule\"",
+        "Nothing, because it made money"
+      ],
+      "answer": 1,
+      "why": "The difference shows how much execution costs. (Lesson 13.03)"
+    },
+    {
+      "q": "The week closed negative because of trades without a setup. What do you change?",
+      "options": [
+        "The setup",
+        "Entering without the checklist",
+        "The timeframe"
+      ],
+      "answer": 1,
+      "why": "The problem lies in trades the rule did not ask for. (Lesson 13.04)"
+    },
+    {
+      "q": "In the replay, you accidentally saw the next candles. What now?",
+      "options": [
+        "Use the information",
+        "Skip that stretch",
+        "Count half"
+      ],
+      "answer": 1,
+      "why": "The decision is already contaminated. (Lesson 13.05)"
+    },
+    {
+      "q": "A total cost of 5, a risk of 50. What is the cost in R?",
+      "options": [
+        "0.05R",
+        "0.1R",
+        "0.5R"
+      ],
+      "answer": 1,
+      "why": "5 ÷ 50 = 0.1. (Lesson 13.10)"
+    },
+    {
+      "q": "A rule lost over 20 trades, all well executed. What do you conclude?",
+      "options": [
+        "The rule does not work",
+        "You cannot conclude yet",
+        "The rule works"
+      ],
+      "answer": 1,
+      "why": "A good rule can lose in 1 of every 4 samples like this. (Lesson 13.13)"
+    },
+    {
+      "q": "Gains add up to 30R and losses to 25R. What is the profit factor?",
+      "options": [
+        "0.83",
+        "1.2",
+        "5"
+      ],
+      "answer": 1,
+      "why": "30 ÷ 25 = 1.2. (Lesson 13.14)"
+    },
+    {
+      "q": "You tested 80 versions and chose the best. The main risk is",
+      "options": [
+        "Overfitting",
+        "Lack of liquidity",
+        "Slippage"
+      ],
+      "answer": 0,
+      "why": "Among many attempts, one shines by luck. (Lesson 13.07)"
+    },
+    {
+      "q": "The test buys at the open using the close of the same day. That is",
+      "options": [
+        "Normal",
+        "Look-ahead bias",
+        "Survivorship bias"
+      ],
+      "answer": 1,
+      "why": "The close did not exist yet. (Lesson 13.09)"
+    },
+    {
+      "q": "The reserved period may be opened",
+      "options": [
+        "As often as you like",
+        "Once"
+      ],
+      "answer": 1,
+      "why": "After adjusting to it, it becomes part of the test. (Lesson 13.11)"
+    },
+    {
+      "q": "A robot with a straight curve and no falls probably",
+      "options": [
+        "Found an edge",
+        "Uses a grid or martingale"
+      ],
+      "answer": 1,
+      "why": "The loss is hidden, and arrives all at once. (Lesson 13.20)"
+    }
+  ]
+}

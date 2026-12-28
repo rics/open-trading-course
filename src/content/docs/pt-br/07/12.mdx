@@ -1,0 +1,51 @@
+---
+title: "VWAP: o preço médio ponderado por volume"
+lesson: "07.12"
+question: "O que a VWAP mostra?"
+description: "O preço médio do dia, pesado pelo volume. Acima dela, quem comprou hoje está ganhando, em média."
+level: essential
+minutes: 4
+tags: ["indicadores", "volume", "day trade"]
+synonyms: ["VWAP", "volume weighted average price", "preço médio ponderado"]
+prerequisites: ["07.10", "04.25"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**A VWAP é o preço médio pago no dia, dando mais peso aos preços em que se negociou mais.** Responde se quem comprou hoje está, em média, ganhando ou perdendo.
+
+## Três dias seguidos
+
+<IndicatorLab kind="vwap" />
+
+## A conta
+
+> VWAP = soma de (preço × volume) ÷ soma do volume
+
+Ela **zera a cada sessão**. De manhã, anda rápido. À tarde, com muito volume acumulado, quase não se mexe.
+
+## Por que tanta gente olha
+
+Fundos e corretoras usam a VWAP para **avaliar a própria execução**: comprar abaixo dela é ter comprado melhor do que a média do dia. É um dos poucos indicadores com uso profissional conhecido.
+
+## Como usar
+
+- **Lado do dia:** preço acima de uma VWAP que sobe favorece compras.
+- **Recuo:** em um dia com direção, a volta até ela é uma região de interesse.
+- **Cruzou muitas vezes?** O dia não tem dono (aula 04.25).
+
+## Limites
+
+Precisa de volume confiável. Em forex à vista, é aproximada. No diário, a VWAP de sessão não faz sentido: use a ancorada (aula 07.13).
+
+<Mistake>
+Comprar todo toque na VWAP. Em dia sem direção, o preço a atravessa dezenas de vezes.
+</Mistake>
+
+<Exercise>
+100 unidades foram negociadas a 10 e 300 a 12. Qual é a VWAP? E a média simples dos dois preços?
+
+<Fragment slot="answer">
+(1.000 + 3.600) ÷ 400 = 11,5. A média simples seria 11. O volume puxou para o lado em que houve mais negócio.
+</Fragment>
+</Exercise>

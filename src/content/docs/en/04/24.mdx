@@ -1,0 +1,46 @@
+---
+title: "Previous day's high and low"
+lesson: "04.24"
+question: "Why mark yesterday's high and low?"
+description: "They are the two levels everyone sees without drawing anything. See the day's three scenarios."
+level: essential
+minutes: 4
+tags: ["structure", "day trade"]
+synonyms: ["previous day high", "PDH", "PDL", "previous day low"]
+prerequisites: ["04.13", "04.15"]
+sourceHash: "afe98d62eb2c"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**The previous day's high and low are objective levels: they do not depend on who is drawing.** Many people look at them at the same moment, which is why price often reacts there.
+
+## Two days in a row
+
+<LessonChart scene="previous-day" />
+
+## Three scenarios for today
+
+1. **Inside.** Price stays between the two. They work as the top and bottom of a range.
+2. **Breaks and accepts.** It closes outside and stays outside. The day may have direction.
+3. **Breaks and returns.** It goes slightly past and comes back. That is a false breakout, very common at the open.
+
+There is no way to know which one beforehand. Marking the levels helps you **recognize** the scenario when it appears.
+
+## In practice
+
+- Mark both lines before the open and erase the ones from two days ago.
+- Add yesterday's **close**: it is the base of the daily change shown on screen.
+- In 24-hour markets, such as crypto and forex, define when your day begins. Someone else may use another time and see other levels.
+
+<Mistake>
+Buying every pass above yesterday's high. The second and third scenarios begin the same way. Wait for the close or for the retest.
+</Mistake>
+
+<Exercise>
+Yesterday: high 128, low 122. Today it opened at 129 and, within half an hour, was back at 126. Which scenario is most likely so far?
+
+<Fragment slot="answer">
+The third: it opened outside and came back in. Yesterday's high is now resistance until price recovers it.
+</Fragment>
+</Exercise>

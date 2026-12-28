@@ -1,0 +1,76 @@
+---
+title: "Position: long-running trend with a trailing stop"
+lesson: "14.29"
+question: "How do you follow a trend for months without leaving too early?"
+description: "Complete rule for position trading with a trailing stop: context, trigger, stop, exit, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "position trading", "trend"]
+synonyms: ["position trade", "trend following", "trailing stop"]
+prerequisites: ["06.29", "10.14", "14.15"]
+sourceHash: "77acd2e21f1d"
+---
+
+import { LessonChart, ExitLab, Mistake, Exercise } from '@lesson';
+
+This setup **joins a trend that already exists and stays in it until a week closes below the average**. You look at the chart once a week. The hard work is doing nothing the rest of the time.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-position" />
+
+## Context where it applies
+
+1. **The 15-week average is rising.**
+2. **Price made a correction** that stopped above the last important low.
+3. **The money can sit still for months** without being missed (lesson 05.11).
+
+## Entry trigger
+
+1. A week closes above the last high.
+2. Buy stop order slightly above its high, at 25.0, valid for one week.
+
+## Stop
+
+Below the last correction: 21.7, with a risk of 3.3. As a percentage, that is 13% of price. With 1% risk on the account, the position is close to 8% of the capital.
+
+## Target
+
+There is no target. Every weekend, compare the close with the 15-week average:
+
+- it closed above: do nothing;
+- it closed below: sell at the next open.
+
+In the example, the exit is at 38.5: 13.5 of gain, or 4.1R. The high was 41.4. The rule gave some back, and along the way there were two falls of about 2 points without leaving.
+
+## When not to trade
+
+- The average is flat or falling.
+- You need the money in the coming months.
+- The position would be so large that a 13% fall would cost you sleep.
+- The portfolio already holds several positions from the same group.
+
+## Change the exit and see
+
+The same entry, with three different exits. None of them always wins.
+
+<ExitLab mode="trail" />
+
+## How to test it
+
+1. Test the rule on several classes: stocks, indices, currencies and commodities.
+2. Compare the worst drawdown of the strategy with the worst drawdown of buying and holding.
+3. Count taxes and dividends, which weigh more over long periods.
+4. Accept that there will be few trades per asset. That is why you need many assets.
+
+<Mistake>
+Selling at 2R because "a good profit is one in your pocket". This setup loses small many times and depends on a few large wins. Cutting those wins removes the reason it exists.
+</Mistake>
+
+<Exercise>
+The position is up 3R, and price fell 6% in one week, still closing above the average. The news talks about a crisis. What does the rule say?
+
+<Fragment slot="answer">
+Nothing to do. The week closed above the average. The rule was written precisely for weeks like this, when the urge to leave is strongest.
+</Fragment>
+</Exercise>

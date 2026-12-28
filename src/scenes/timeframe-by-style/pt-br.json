@@ -1,0 +1,21 @@
+{
+  "title": "O mesmo desenho, quatro prazos",
+  "tab.scalp": "Scalp",
+  "tab.day": "Day trade",
+  "tab.swing": "Swing",
+  "tab.position": "Position",
+  "alt.scalp": "Gráfico de 1 minuto, com risco de 15 centavos.",
+  "alt.day": "Gráfico de 5 minutos, com risco de 60 centavos.",
+  "alt.swing": "Gráfico diário, com risco de 1,70.",
+  "alt.position": "Gráfico semanal, com risco de 4,50.",
+  "risk": "risco",
+  "reward": "alvo",
+  "scalp1": "<strong>1 minuto.</strong> Cada candle dura um minuto. O gráfico inteiro cabe em meia hora.",
+  "scalp2": "<strong>Risco de 0,15 e alvo de 0,60.</strong> Oito minutos de operação.",
+  "day1": "<strong>5 minutos.</strong> O gráfico mostra uma manhã.",
+  "day2": "<strong>Risco de 0,60 e alvo de 2.</strong> Uma hora de operação.",
+  "swing1": "<strong>Diário.</strong> São quase dois meses de candles.",
+  "swing2": "<strong>Risco de 1,70 e alvo de 5,50.</strong> Pouco mais de duas semanas.",
+  "position1": "<strong>Semanal.</strong> São mais de seis meses.",
+  "position2": "<strong>Risco de 4,50 e alvo de 22.</strong> Três meses de espera."
+}

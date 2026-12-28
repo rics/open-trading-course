@@ -1,0 +1,36 @@
+{
+  "title": "What is this sentence worth?",
+  "ask": "Decide whether it proves anything.",
+  "items": [
+    {
+      "q": "\"Look at my screenshot: +8,500 today.\"",
+      "options": [
+        "Proves they can trade",
+        "Proves almost nothing",
+        "Proves the method works"
+      ],
+      "answer": 1,
+      "why": "It may be a demo, a chosen day or one of several accounts. The losses are missing."
+    },
+    {
+      "q": "\"I publish 200 trades, with losses, costs and the largest fall, checked by a third party.\"",
+      "options": [
+        "The right information to start judging",
+        "A guarantee of gains for me",
+        "Useless"
+      ],
+      "answer": 0,
+      "why": "It is rare, and it is what you should ask for. Even so, it guarantees neither the future nor that you can execute it."
+    },
+    {
+      "q": "\"I earn more from the room than from trading.\"",
+      "options": [
+        "Saying so is dishonest",
+        "Useful information about their interests",
+        "Shows they trade badly"
+      ],
+      "answer": 1,
+      "why": "Someone who lives on subscriptions needs subscribers. Knowing that helps you weigh the rest."
+    }
+  ]
+}

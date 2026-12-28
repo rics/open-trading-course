@@ -1,0 +1,44 @@
+---
+title: "R: measuring everything in multiples of risk"
+lesson: "05.03"
+question: "How do you compare trades of different sizes?"
+description: "R is the amount you risked. Measuring everything in R separates the quality of the trade from the size of the position."
+level: essential
+minutes: 3
+tags: ["risk", "method"]
+synonyms: ["R multiple", "initial risk", "múltiplo de R"]
+prerequisites: ["05.01", "05.02"]
+sourceHash: "754d5d16fccd"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**R is how much you risked in a trade.** If the stop costs 50, then 1R = 50. A gain of 100 is +2R, and a loss at the stop is −1R.
+
+> Result in R = result in money ÷ initial risk
+
+The term became well known through Van Tharp, an author of books on position sizing.
+
+## A single ruler
+
+<LessonChart scene="trades-in-r" />
+
+## What R shows
+
+- **It compares what is different.** A small trade and a large one end up on the same scale.
+- **It exposes carelessness.** Losses beyond −1R point to a moved stop, slippage or a gap.
+- **It sums up a period.** "The month closed at +4R" says more than an amount of money.
+
+If you risk 1% per trade, each R is worth about 1% of the account. A month of +4R means close to +4%, before costs.
+
+<Mistake>
+Recalculating R after moving the stop. R is the **initial** risk, set at the entry. If it changes along with the stop, every loss will look normal.
+</Mistake>
+
+<Exercise>
+Entry at 12.00, stop at 11.60 and exit at 13.00, with 100 units. What is the risk in money, and what was the result in R?
+
+<Fragment slot="answer">
+The risk is 0.40 × 100 = 40, and that is 1R. The gain was 1.00 × 100 = 100, or +2.5R.
+</Fragment>
+</Exercise>

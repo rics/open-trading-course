@@ -1,0 +1,10 @@
+{
+  "title": "One minute of news",
+  "alt.main": "Price sits near 40.1. In the minute of the news, a candle goes from 41.7 to 38.2 and closes at 38.7. Then price returns to 41.",
+  "entry": "buy 40.1",
+  "stop": "stop 39.6",
+  "news": "data is out",
+  "s1": "<strong>Before the data, price almost stops.</strong> Many people pull their orders, and the book empties.",
+  "s2": "<strong>In the minute of the announcement, price goes both ways.</strong> The stop at 39.6 is run through and may fill well below.",
+  "s3": "<strong>Then price returns and rises.</strong> The buy was \"right\", and still lost more than planned."
+}

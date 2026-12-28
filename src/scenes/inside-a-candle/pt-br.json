@@ -1,0 +1,16 @@
+{
+  "title": "Uma hora por dentro e por fora",
+  "tab.path": "Por dentro: 12 candles de 5 min",
+  "tab.whole": "Por fora: 1 candle de 1 hora",
+  "alt.path": "Em uma hora, o preço abre em 50, cai a 48,45, sobe a 52,55 e fecha em 51,6.",
+  "alt.whole": "Um candle de alta com abertura 50, máxima 52,55, mínima 48,45 e fechamento 51,6.",
+  "o": "abertura 50,0",
+  "h": "máxima 52,55",
+  "l": "mínima 48,45",
+  "c": "fechamento 51,6",
+  "p1": "<strong>A hora começa a 50,0.</strong> Esse primeiro preço é a abertura.",
+  "p2": "<strong>O preço cai até 48,45.</strong> É a mínima do período.",
+  "p3": "<strong>Depois, sobe até 52,55.</strong> É a máxima.",
+  "p4": "<strong>O último negócio sai a 51,6.</strong> É o fechamento.",
+  "w1": "<strong>Quatro preços, um candle.</strong> O corpo vai da abertura ao fechamento, e os pavios vão até a máxima e a mínima. O caminho entre eles se perde."
+}

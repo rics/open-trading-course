@@ -1,0 +1,56 @@
+---
+title: "Changing one variable at a time"
+lesson: "13.18"
+question: "Why change one thing at a time?"
+description: "Because only then do you know what had an effect. Two changes together can hide that one made everything worse."
+level: essential
+minutes: 3
+tags: ["testing", "method"]
+synonyms: ["change one variable", "testing changes"]
+prerequisites: ["13.04", "13.07"]
+sourceHash: "cd6b0092868f"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Change one variable, keep the rest and compare on the same sample.** It is slow, and it is the only way to learn something from the change.
+
+## What two changes hide
+
+<LessonChart scene="one-change" />
+
+## The cycle
+
+1. **Write the hypothesis:** "the stop is too short, because 40% of the losses reached the target afterwards".
+2. **Change only that.**
+3. **Test on the same data** as the previous version.
+4. **Confirm** on the reserved period (lesson 13.11).
+5. **Record it** in a list of versions, with date and result.
+
+## A simple record
+
+| Version | Change | Test | Decision |
+| --- | --- | --- | --- |
+| 1.0 | Original | +12R | |
+| 1.1 | Stop from 1.5 to 2 ATR | +18R | Stays |
+| 1.2 | Target from 2R to 3R | +15R | Back to 1.1 |
+
+## When to change
+
+Only in the monthly review, with the market closed and at least **30 new trades**. Changes in the middle of a session are reactions, not tests.
+
+## A limit
+
+Each version tested is one more attempt, and attempts accumulate luck (lesson 13.07). Five well-considered versions a year are worth more than fifty.
+
+<Mistake>
+Changing the rule and the size on the same day. If the result improves, you do not know whether it was the rule or the larger size.
+</Mistake>
+
+<Exercise>
+A setup loses more on Mondays and Fridays, and you want to remove both days and change the target. Where do you start?
+
+<Fragment slot="answer">
+Choose one. And first ask whether there is a reason for the days. Five weekdays are five attempts, and one will always be the worst.
+</Fragment>
+</Exercise>

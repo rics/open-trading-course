@@ -1,0 +1,68 @@
+---
+title: "Oversold RSI within an uptrend"
+lesson: "14.18"
+question: "How do you use a low RSI with the trend instead of against it?"
+description: "Complete rule for the oversold RSI within an uptrend: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "rsi", "pullback"]
+synonyms: ["RSI pullback", "oversold in an uptrend", "RSI 40"]
+prerequisites: ["07.19", "14.05"]
+sourceHash: "3d12ac30f729"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **uses the RSI to measure when a correction has been deep, within an uptrend**. The 40 level, instead of the classic 30, comes from an observation by Andrew Cardwell, popularized by Constance Brown: in a rise, the RSI tends to stop higher. Treat it as a starting point.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-rsi-pullback" />
+
+## Context where it applies
+
+1. **Higher highs and higher lows.** Without them, stop here.
+2. **The correction did not break the last low.**
+3. **At least 1.5R** to the last high.
+
+## Entry trigger
+
+1. The 7-period RSI closes below 40.
+2. One or a few candles later, it closes back above 40.
+3. Buy stop order one tick above the high of that candle, at 45.7, valid for the next candle.
+
+## Stop
+
+Below the low of the correction: 44.0, with a risk of 1.7.
+
+## Target
+
+Just before the last high: 50.0. That is 4.3 of gain, or 2.5R.
+
+## When not to trade
+
+- The trend is down. The RSI can stay low for weeks.
+- The correction broke the last low.
+- You are also waiting for the average, the stochastic and the CCI. They measure almost the same thing (lesson 06.17).
+
+## RSI or price?
+
+Notice that the trend, the stop and the target come from price. The RSI answers a single question: has the correction been large enough? If you remove the indicator and the result does not change, it was decoration.
+
+## How to test it
+
+1. Test 30, 35, 40 and 45 with the same rule. Look for a good region, not the best number.
+2. Compare with the same setup without the RSI, buying any up candle after three down ones.
+3. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Buying the moment the RSI goes below 40. The signal is the return. On the way down, price is still falling.
+</Mistake>
+
+<Exercise>
+The RSI is at 12, the lowest of the year. Price broke the last low yesterday. Is this a better or worse buy than the one in the example?
+
+<Fragment slot="answer">
+Worse. The broken low undoes the uptrend, and the rule stops at the first item. Such a low RSI shows the strength of the fall.
+</Fragment>
+</Exercise>

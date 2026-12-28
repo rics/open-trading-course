@@ -1,0 +1,14 @@
+{
+  "title": "Simulador de expectativa",
+  "ask": "Escolha a taxa de acerto e o ganho médio. As linhas mostram cinco sequências sorteadas de 100 operações com esses mesmos números.",
+  "alt": "Gráfico com cinco curvas de resultado acumulado em R ao longo de 100 operações e uma linha reta com o resultado esperado.",
+  "win": "Taxa de acerto",
+  "pay": "Ganho médio, para cada 1R de perda",
+  "again": "Sortear de novo",
+  "expected": "esperado",
+  "pos": "<strong>Expectativa de {e} por operação.</strong> Em 100 operações, a média esperada é {t}, antes dos custos. Mesmo assim, as sequências ficam bem diferentes umas das outras.",
+  "zero": "<strong>Expectativa zero.</strong> Antes dos custos, a conta empata na média. Depois dos custos, perde.",
+  "neg": "<strong>Expectativa de {e} por operação.</strong> Em 100 operações, a média esperada é {t}. Algumas sequências podem até ganhar por sorte, mas o tempo joga contra.",
+  "even": "Com esse ganho médio, é preciso acertar {b} para empatar.",
+  "note": "Sorteio feito no seu navegador. Os acertos são independentes, o que é uma simplificação: no mercado, eles podem vir agrupados."
+}

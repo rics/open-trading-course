@@ -1,0 +1,46 @@
+{
+  "title": "Is this a financial market?",
+  "ask": "Look for the three parts: something traded, people on both sides and a price that changes.",
+  "items": [
+    {
+      "q": "People buy and sell parts of a company on an electronic system.",
+      "options": [
+        "Yes, for stocks",
+        "Yes, for currencies",
+        "No"
+      ],
+      "answer": 0,
+      "why": "What is traded is stocks, and the system belongs to the exchange."
+    },
+    {
+      "q": "Banks and companies exchange euros for dollars.",
+      "options": [
+        "Yes, for stocks",
+        "Yes, for currencies",
+        "No"
+      ],
+      "answer": 1,
+      "why": "The currency market is not in one place. It is a network of institutions."
+    },
+    {
+      "q": "You buy bread at a fixed price in a bakery.",
+      "options": [
+        "Yes, for commodities",
+        "Yes, for futures",
+        "A market, but not a financial one"
+      ],
+      "answer": 2,
+      "why": "There is no contest over price every second, and no resale. The wheat in the flour, on the other hand, is traded on exchanges."
+    },
+    {
+      "q": "Farmers sell today, at an agreed price, the soybeans they will deliver later.",
+      "options": [
+        "Yes, for derivatives",
+        "Yes, for stocks",
+        "No"
+      ],
+      "answer": 0,
+      "why": "An agreement for the future about another asset is a derivative."
+    }
+  ]
+}

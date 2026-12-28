@@ -1,0 +1,12 @@
+{
+  "title": "The cost of a single trade",
+  "alt.main": "Bars with commission of 2, fees of 1, spread of 5, slippage of 4 and a total of 12.",
+  "l1": "Commission",
+  "l2": "Fees",
+  "l3": "Spread",
+  "l4": "Slippage",
+  "l5": "Total",
+  "s1": "<strong>These show up on the statement.</strong> Commission of 2 and exchange fees of 1, adding up entry and exit.",
+  "s2": "<strong>These show up nowhere.</strong> A spread of 5 and slippage of 4 are already inside the prices.",
+  "s3": "<strong>The total is 12, and only a quarter of it was on the statement.</strong> In a trade that seeks 60, a fifth of the gain is already gone."
+}

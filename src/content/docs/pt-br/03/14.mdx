@@ -1,0 +1,47 @@
+---
+title: "Gráfico temporal x gráfico atemporal: o que cada um esconde"
+lesson: "03.14"
+question: "O que cada tipo de gráfico esconde?"
+description: "Por tempo, o gráfico se enche de horas paradas. Por preço, o relógio some. Compare o mesmo dia dos dois jeitos."
+level: essential
+minutes: 4
+tags: ["gráficos"]
+synonyms: ["gráfico atemporal", "non-time-based chart", "activity-based chart"]
+prerequisites: ["03.06", "03.08"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Todo gráfico joga informação fora. O que muda é qual.** Os temporais guardam o relógio e misturam horas agitadas com horas paradas. Os atemporais fazem o contrário.
+
+## O mesmo dia, dos dois jeitos
+
+<LessonChart scene="time-vs-price" />
+
+## O que cada família mede
+
+| Família | Fecha uma barra quando | Esconde |
+| --- | --- | --- |
+| **Tempo**: candle, barra, linha | O período acaba | A atividade dentro dele |
+| **Preço**: Renko, range, Kagi, P&F, Line Break | O preço anda o bastante | O tempo parado |
+| **Atividade**: tick chart, volume bars | Há negócios suficientes | O relógio e os horários |
+
+## O relógio importa
+
+Abertura, notícias e fechamento mudam o comportamento do preço. Um gráfico atemporal não avisa que faltam dez minutos para o fim do pregão. Se usar um, **deixe um gráfico de tempo ao lado**.
+
+## Tempo também é informação
+
+Um preço que passa horas em cima de uma resistência sem cair conta algo diferente de um que toca nela e volta. Nos gráficos por preço, os dois podem ficar iguais.
+
+<Mistake>
+Procurar o gráfico "sem ruído". O que some da tela continua acontecendo, e o seu stop continua exposto a tudo.
+</Mistake>
+
+<Exercise>
+Você usa Renko e o último bloco nasceu às 10h. São 15h. O que o gráfico está dizendo?
+
+<Fragment slot="answer">
+Que o preço ficou cinco horas sem andar um bloco. O Renko não mostra essa espera. Só um gráfico por tempo mostraria.
+</Fragment>
+</Exercise>

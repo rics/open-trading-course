@@ -1,0 +1,16 @@
+{
+  "title": "Four steps of risk",
+  "alt.main": "Risk per trade at each stage: demo, 0.1%, 0.2% and 0.5% of the account.",
+  "a": "demo",
+  "b": "stage 1",
+  "c": "stage 2",
+  "d": "stage 3",
+  "na": "50 trades",
+  "nb": "30 trades",
+  "nc": "30 trades",
+  "nd": "normal plan",
+  "s1": "<strong>Demo: 50 trades following the rule.</strong> The money does not exist, and the records are already complete.",
+  "s2": "<strong>Stage 1: the smallest possible quantity, near 0.1%.</strong> The goal is not to earn. It is to find out what changes in you.",
+  "s3": "<strong>Stage 2: 0.2%.</strong> Only after 30 trades with at least 90% within the rule.",
+  "s4": "<strong>Stage 3: 0.5%, the risk in the plan.</strong> If discipline drops or the drawdown limit is reached, you go down one step."
+}

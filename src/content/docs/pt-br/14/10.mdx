@@ -1,0 +1,67 @@
+---
+title: "Bandeira de continuação"
+lesson: "14.10"
+question: "Como operar a saída de uma bandeira?"
+description: "Regra completa da bandeira de continuação: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "padrões", "continuação"]
+synonyms: ["bandeira", "bull flag", "flag"]
+prerequisites: ["08.11", "14.02"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **entra quando o preço sai de uma pausa curta depois de um movimento forte**. O padrão foi explicado na aula 08.11. Aqui, ele vira regra.
+
+Na bandeira de baixa, inverta.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-flag" />
+
+## Contexto em que vale
+
+1. **Um mastro**: pelo menos quatro candles seguidos na mesma direção, maiores do que os anteriores.
+2. **Uma bandeira curta**, de 5 a 15 candles, inclinada contra o mastro ou de lado.
+3. **O recuo não passa da metade do mastro.** Aqui, a metade está em 49,0.
+
+## Gatilho de entrada
+
+1. Um candle fecha acima da linha superior da bandeira.
+2. Ordem stop de compra um tick acima da máxima dele, em 51,3.
+3. Se o preço não executar no candle seguinte, a ordem é cancelada, mas a bandeira continua valendo.
+
+## Stop
+
+Abaixo da mínima da bandeira, com folga: 49,0. O risco é de 2,3.
+
+## Alvo
+
+O **tamanho do mastro**, 5 pontos, somado ao ponto de saída da bandeira, perto de 50,6. Dá 55,6, e o alvo fica um pouco antes, em 55,5. São 4,2 de ganho, ou 1,8R.
+
+## Quando não operar
+
+- O recuo passou da metade do mastro.
+- A bandeira já dura mais candles do que o mastro levou para subir três vezes.
+- O mastro foi um único candle de notícia.
+- É a terceira bandeira da mesma tendência.
+
+## Como testar
+
+1. Escreva o mínimo do mastro em ATR, por exemplo 3 vezes, e o máximo de recuo.
+2. Anote também as bandeiras que saíram para o lado errado. Elas são fáceis de esquecer.
+3. Compare o alvo do mastro inteiro com um alvo de 1,5R fixo.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Chamar qualquer correção de bandeira. Sem um mastro forte antes, o que existe é só um canal de queda.
+</Mistake>
+
+<Exercise>
+O mastro foi de 30 a 38. A bandeira recuou até 33,5. O setup ainda vale?
+
+<Fragment slot="answer">
+Não. O mastro tem 8 pontos, e a metade fica em 34. O recuo já passou dela.
+</Fragment>
+</Exercise>

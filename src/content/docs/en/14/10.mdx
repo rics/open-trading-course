@@ -1,0 +1,68 @@
+---
+title: "Continuation flag"
+lesson: "14.10"
+question: "How do you trade the exit from a flag?"
+description: "Complete rule for the continuation flag: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "patterns", "continuation"]
+synonyms: ["bull flag", "bear flag", "flag breakout"]
+prerequisites: ["08.11", "14.02"]
+sourceHash: "020318ab012f"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **enters when price leaves a short pause after a strong move**. The pattern was explained in lesson 08.11. Here, it becomes a rule.
+
+For a bear flag, flip it.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-flag" />
+
+## Context where it applies
+
+1. **A pole**: at least four candles in a row in the same direction, larger than the ones before.
+2. **A short flag**, 5 to 15 candles long, sloping against the pole or sideways.
+3. **The pullback does not go past half of the pole.** Here, half is at 49.0.
+
+## Entry trigger
+
+1. A candle closes above the upper line of the flag.
+2. Buy stop order one tick above its high, at 51.3.
+3. If price does not fill it on the next candle, the order is cancelled, but the flag is still valid.
+
+## Stop
+
+Below the low of the flag, with a buffer: 49.0. The risk is 2.3.
+
+## Target
+
+The **size of the pole**, 5 points, added to the point where price leaves the flag, near 50.6. That gives 55.6, and the target sits a little before it, at 55.5. That is 4.2 of gain, or 1.8R.
+
+## When not to trade
+
+- The pullback went past half of the pole.
+- The flag has already lasted three times as many candles as the pole.
+- The pole was a single news candle.
+- It is the third flag of the same trend.
+
+## How to test it
+
+1. Write the minimum pole in ATR, for example 3 times, and the maximum pullback.
+2. Also record the flags that left the wrong way. They are easy to forget.
+3. Compare the full-pole target with a fixed 1.5R target.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Calling any correction a flag. Without a strong pole first, all you have is a falling channel.
+</Mistake>
+
+<Exercise>
+The pole went from 30 to 38. The flag pulled back to 33.5. Is the setup still valid?
+
+<Fragment slot="answer">
+No. The pole is 8 points tall, and half is at 34. The pullback has already gone past it.
+</Fragment>
+</Exercise>

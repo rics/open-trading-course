@@ -1,0 +1,54 @@
+---
+title: "Look-ahead bias: using future information without noticing"
+lesson: "13.09"
+question: "How does a test see the future by accident?"
+description: "By using data that did not exist yet at the time of the decision. One wrong line is enough for any rule to look brilliant."
+level: essential
+minutes: 4
+tags: ["testing", "bias"]
+synonyms: ["look-ahead bias", "repaint"]
+prerequisites: ["13.06"]
+sourceHash: "b5a2bddfba74"
+---
+
+import { LookAheadLab, Mistake, Exercise } from '@lesson';
+
+**Look-ahead bias is deciding with information that did not exist yet at that moment.** Almost nobody does it on purpose. Almost everybody does it once.
+
+## One line of difference
+
+<LookAheadLab />
+
+## The most common cases
+
+- **Buying at the open** using the close, high or volume of the same day.
+- **Pivots and highs:** a high is only a high a few candles later. The indicator draws in the past.
+- **Indicators that repaint:** the signal looks perfect in the history and was not there live.
+- **Earnings** used on the date of the quarter, not on that of the release, weeks later.
+- **The whole chart on screen** in a manual test.
+
+## The quick test
+
+For each piece of data in the rule, ask: **at what time would I know this?** The order must come after it.
+
+## How to get suspicious
+
+| Sign | What it usually is |
+| --- | --- |
+| A win rate above 80% with gains equal to losses | The future leaking in |
+| A curve with almost no falls | The future leaking in |
+| The result vanishes when the entry is delayed by one candle | The future leaking in |
+
+Delaying everything by one candle is the cheapest proof there is. An honest rule gets a little worse. One that sees the future collapses.
+
+<Mistake>
+Celebrating a straight curve. Before telling anyone, delay the entry by one candle and run it again.
+</Mistake>
+
+<Exercise>
+"Buy at the day's low when the day closes higher." Where is the future in this sentence?
+
+<Fragment slot="answer">
+In two places: the low is only known at the end of the day, and so is the close.
+</Fragment>
+</Exercise>

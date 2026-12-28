@@ -1,0 +1,15 @@
+{
+  "title": "The WIN morning, with New York at 11:30",
+  "tab.turn": "Turns",
+  "tab.go": "Continues",
+  "alt.turn": "After rising in the morning, price makes one last push up at the New York open and falls.",
+  "alt.go": "After rising in the morning, price dips at the New York open and keeps rising.",
+  "ny": "New York opens",
+  "up": "last push",
+  "a1": "<strong>WIN rises in the morning.</strong>",
+  "a2": "<strong>At 11:30, many new orders arrive.</strong> The candles grow.",
+  "a3": "<strong>The indexes there open lower, and WIN turns with them.</strong> The morning guaranteed nothing.",
+  "b1": "<strong>The same morning.</strong>",
+  "b2": "<strong>The open shakes price.</strong>",
+  "b3": "<strong>This time, it goes on.</strong> You only know afterwards. Decide what to do with your position before the hour."
+}

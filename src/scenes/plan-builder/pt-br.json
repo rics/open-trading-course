@@ -1,0 +1,45 @@
+{
+  "title": "Monte o seu plano em uma página",
+  "ask": "Preencha com as suas regras. Os exemplos em cinza são só um modelo.",
+  "fields": [
+    [
+      "Mercado e ativo",
+      "mini-índice, só o contrato principal"
+    ],
+    [
+      "Gráfico e horário",
+      "15 minutos, das 10h às 11h30"
+    ],
+    [
+      "Contexto",
+      "tendência de alta, preço em um suporte marcado antes"
+    ],
+    [
+      "Gatilho",
+      "um tick acima da máxima do candle de rejeição"
+    ],
+    [
+      "Stop",
+      "abaixo do suporte e do pavio, com 0,25 ATR de folga"
+    ],
+    [
+      "Alvo",
+      "antes do último topo, com pelo menos 1,5R"
+    ],
+    [
+      "Risco por operação",
+      "0,5% da conta"
+    ],
+    [
+      "Quando eu paro",
+      "−2R no dia ou 3 operações"
+    ]
+  ],
+  "heading": "Meu plano de trade",
+  "copy": "Copiar o plano",
+  "copied": "Copiado",
+  "pending": "Faltam {n} campos. Um plano incompleto deixa a decisão para a hora errada.",
+  "last": "Falta 1 campo.",
+  "done": "<strong>Plano completo.</strong> Copie, ponha a data e deixe ao lado da tela.",
+  "note": "O texto fica só nesta página e some quando você sai. Copie para guardar."
+}

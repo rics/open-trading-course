@@ -1,0 +1,40 @@
+{
+  "title": "Is it in the book or not?",
+  "ask": "Say whether the information appears on the order book screen.",
+  "options": [
+    "Shown in the book",
+    "Not shown"
+  ],
+  "items": [
+    {
+      "q": "A buy limit order two prices below",
+      "answer": 0,
+      "why": "It is exactly what the book lists."
+    },
+    {
+      "q": "A sell stop that has not triggered yet",
+      "answer": 1,
+      "why": "It only becomes an order when price gets there. Until then, usually nobody sees it."
+    },
+    {
+      "q": "The rest of an iceberg order",
+      "answer": 1,
+      "why": "Only the displayed part is on screen. (Lesson 09.09)"
+    },
+    {
+      "q": "Someone who will buy at market one second from now",
+      "answer": 1,
+      "why": "Market orders do not wait in the queue."
+    },
+    {
+      "q": "Whether whoever placed the order intends to keep it",
+      "answer": 1,
+      "why": "The screen shows quantity, not intention."
+    },
+    {
+      "q": "The spread at this instant",
+      "answer": 0,
+      "why": "It is the difference between the best bid and the best ask."
+    }
+  ]
+}

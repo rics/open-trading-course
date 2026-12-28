@@ -1,0 +1,50 @@
+---
+title: "Exit with a trailing stop"
+lesson: "06.29"
+question: "How does a trailing stop work?"
+description: "The stop follows price and never moves back. It catches the long moves and gives back part of all of them."
+level: essential
+minutes: 5
+tags: ["price action", "exit"]
+synonyms: ["trailing stop", "moving stop"]
+prerequisites: ["06.14", "06.28"]
+sourceHash: "f9f137cde806"
+---
+
+import { ExitLab, Mistake, Exercise } from '@lesson';
+
+**A trailing stop follows price in your favor and never moves back.** You do not choose where to exit. The market does, when it pulls back far enough.
+
+## Change the distance
+
+<ExitLab mode="trail" />
+
+Look at the "Largest" column: that is where trailing stands out. Notice too how many trades end with a small gain.
+
+## Three ways to move the stop
+
+1. **By structure:** below each new confirmed low. Slow and logical.
+2. **By a distance:** twice the ATR below the high, for example (lesson 07.11).
+3. **By an average:** exiting on a close below it.
+
+Choose one and use it in every trade.
+
+## The difficulty
+
+Trailing depends on **a few large gains** to pay for many small results. If you exit early in half the cases, you remove precisely the ones that hold up the account. It is the exit that demands the most discipline.
+
+## When it makes sense
+
+In trends with room, in swing and position trading. In a range, it gives back almost everything it gained.
+
+<Mistake>
+Tightening the trailing stop as soon as there is a profit. With a distance shorter than a normal pullback, you leave at the first breath.
+</Mistake>
+
+<Exercise>
+A rise with lows at 50, 53 and 56. Price is at 60. By the structure method, where is the stop? And if price falls to 57?
+
+<Fragment slot="answer">
+Slightly below 56. At 57, nothing happens: the stop was not hit, and it does not move down either.
+</Fragment>
+</Exercise>

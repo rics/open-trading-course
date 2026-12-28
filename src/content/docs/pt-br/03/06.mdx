@@ -1,0 +1,45 @@
+---
+title: "Renko"
+lesson: "03.06"
+question: "Como funciona um gráfico Renko?"
+description: "Blocos de tamanho fixo, sem relógio. O ruído some, mas o tempo e os pavios também."
+level: essential
+minutes: 4
+tags: ["gráficos", "tendência"]
+synonyms: ["renko bricks", "tijolos", "blocos"]
+prerequisites: ["03.05"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**O Renko só desenha um bloco novo quando o preço anda uma distância fixa.** Se ele não anda, o gráfico para, mesmo que se passem horas.
+
+## Mude o tamanho do bloco
+
+<ChartTypeLab type="renko" />
+
+## A regra
+
+1. Escolha o tamanho do bloco.
+2. A favor do movimento, cada bloco novo exige **um tamanho** de distância.
+3. Para virar, o preço precisa andar **dois tamanhos** contra o fim do último bloco: um para voltar por ele e outro para formar o novo.
+
+Como escolher o tamanho? Um valor próximo de uma fração do ATR (Módulo 7) é um começo comum. Bloco pequeno demais traz o ruído de volta. Grande demais chega tarde.
+
+## O que some
+
+- **O tempo.** Dez blocos podem ser dez minutos ou dez dias.
+- **Os pavios.** Muitas plataformas não mostram até onde o preço foi contra você.
+- **Os gaps.** Eles viram vários blocos em preços que nunca foram negociados.
+
+<Mistake>
+Acreditar em testes feitos em Renko. O teste supõe compras no preço exato do bloco, que muitas vezes não existia mais. Refaça a conta com os preços reais.
+</Mistake>
+
+<Exercise>
+Blocos de 2. O último bloco de alta terminou em 60. Em que preço nasce um bloco de queda?
+
+<Fragment slot="answer">
+Em 56: dois tamanhos abaixo de 60. O bloco novo vai de 58 a 56.
+</Fragment>
+</Exercise>

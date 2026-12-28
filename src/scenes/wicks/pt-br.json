@@ -1,0 +1,10 @@
+{
+  "title": "Preços visitados e abandonados",
+  "alt.main": "Um candle com pavio inferior até 38,1 e, mais tarde, outro com pavio superior até 44,6.",
+  "low": "caiu a 38,1 e voltou",
+  "high": "subiu a 44,6 e voltou",
+  "s1": "<strong>Pavios curtos.</strong> O preço quase não saiu da região dos corpos.",
+  "s2": "<strong>Pavio inferior longo.</strong> Alguém vendeu até 38,1, mas os compradores trouxeram o preço de volta antes do fechamento.",
+  "s3": "<strong>Pavio superior longo.</strong> Agora foi o contrário: o preço chegou a 44,6 e não se manteve.",
+  "s4": "<strong>O pavio mostra onde o preço não ficou.</strong> Ele não garante que o preço vá para o lado oposto."
+}

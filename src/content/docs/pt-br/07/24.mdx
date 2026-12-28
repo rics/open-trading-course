@@ -1,0 +1,47 @@
+---
+title: "OBV"
+lesson: "07.24"
+question: "O que o OBV acrescenta ao preço?"
+description: "Soma o volume dos dias de alta e subtrai o dos dias de queda. A direção da linha importa, o número não."
+level: essential
+minutes: 3
+tags: ["indicadores", "volume"]
+synonyms: ["On-Balance Volume", "OBV", "saldo de volume"]
+prerequisites: ["07.10"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**O OBV soma o volume quando o fechamento sobe e subtrai quando cai.** Se a linha sobe junto com o preço, há mais volume nas altas do que nas quedas. Foi publicado por **Joseph Granville** em 1963.
+
+## Compare as direções
+
+<IndicatorLab kind="obv" />
+
+## Como ler
+
+- **Os dois sobem:** a participação acompanha.
+- **Preço sobe, OBV não:** a alta acontece com menos volume. É uma divergência.
+- **Preço parado, OBV sobe:** alguns leem como acumulação. É uma hipótese.
+
+O **valor** não quer dizer nada, porque depende de onde a conta começou. Olhe só a inclinação e os topos.
+
+## O defeito
+
+Um dia que fecha 0,01 acima soma **todo** o volume, como se tivesse sido só de compra. Um único candle de volume enorme desloca a linha inteira.
+
+## Por que incluir
+
+Ao contrário de RSI e MACD, ele usa **outra informação**: o volume. Em mercados com volume confiável, pode ser um segundo fator de verdade (aula 06.17).
+
+<Mistake>
+Dizer que "o dinheiro está entrando" porque o OBV sobe. Em todo negócio, entra e sai a mesma quantia. O OBV só mostra em que dias houve mais negócio.
+</Mistake>
+
+<Exercise>
+Fechamentos 10, 11, 10,5 e 12. Volumes 100, 200, 150 e 300. Começando em 0, qual é o OBV final?
+
+<Fragment slot="answer">
++200 − 150 + 300 = 350. O primeiro dia não conta, porque não há fechamento anterior.
+</Fragment>
+</Exercise>

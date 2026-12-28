@@ -1,0 +1,26 @@
+h1, h2, h3 { font-family: var(--otc-display); letter-spacing: -0.015em; text-wrap: balance; }
+.sl-markdown-content h2:not(:where(.not-content *)) { margin-top: 2.75rem; }
+.sl-markdown-content p { text-wrap: pretty; }
+.content-panel + .content-panel { border-top: 0; padding-top: 0; }
+.site-title { font-family: var(--otc-display); font-size: 1.1rem; color: var(--otc-ink); }
+:focus-visible { outline: 2px solid var(--otc-accent); outline-offset: 2px; border-radius: 3px; }
+
+/* Desktop: the index can be folded away. */
+@media (min-width: 50rem) {
+	:root[data-index='closed'] { --sl-content-inline-start: 0rem !important; }
+	:root[data-index='closed'] .sidebar-pane { display: none !important; }
+}
+/* Keep the title at its own width, so the header does not shift when the index folds. */
+@media (min-width: 50rem) {
+	header .header { grid-template-columns: auto 1fr auto !important; }
+}
+
+/* Exercise and mistake blocks. */
+.block { margin-block: 2rem; padding: 1.25rem 1.4rem; border-radius: var(--otc-radius); background: var(--otc-panel); }
+.block > h2 { margin: 0 0 0.6rem !important; font-size: 1.25rem; }
+.block > :last-child { margin-bottom: 0; }
+starlight-lang-select label { --sl-select-width: 8.5em !important; }
+.block details { border-inline-start: 0 !important; padding-inline-start: 0 !important; margin-top: 1rem; border-top: 1px solid var(--otc-rule); padding-top: 0.8rem; }
+.block summary { cursor: pointer; font-weight: 600; color: var(--otc-accent); }
+.block.mistake { background: none; box-shadow: inset 0 0 0 1.5px var(--otc-down); }
+.block.mistake > h2 { color: var(--otc-down); }

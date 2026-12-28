@@ -1,0 +1,62 @@
+---
+title: "Custos no mini: corretagem, emolumentos e taxas"
+lesson: "18.21"
+question: "Quanto custa operar minicontratos?"
+description: "Cerca de R$ 0,50 por WIN e R$ 2,30 por WDO, ida e volta, só de B3. Some corretagem, plataforma, spread e slippage."
+level: essential
+minutes: 5
+tags: ["futuros", "custos", "Brasil"]
+synonyms: ["corretagem", "emolumentos", "taxa B3", "custo mini índice"]
+prerequisites: ["18.07", "18.08"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Perto de R$ 0,50 por WIN e de R$ 2,30 por WDO, na ida e volta, só em tarifas da B3.** Corretagem zero não é custo zero: o spread e o slippage costumam ser a parte maior.
+
+<CalcLab kind="minicost" />
+
+## O que entra na conta
+
+| Custo | WIN | WDO |
+| --- | --- | --- |
+| Tarifas da B3, ida e volta em day trade | Perto de R$ 0,50 | Perto de R$ 2,30 |
+| Corretagem | De zero a alguns reais | De zero a alguns reais |
+| Spread de 1 tick, a mercado | R$ 1,00 | R$ 5,00 |
+| Slippage | Depende da hora | Depende da hora |
+| Plataforma | Grátis com condições, ou por mês | Igual |
+
+As tarifas são para quem negocia poucos contratos por dia, na tabela de dezembro de 2026. A do dólar é definida em dólar e convertida todo mês. Quem negocia muito paga menos por contrato.
+
+## Corretagem zero
+
+A corretora ganha de outros jeitos. Um deles é o **RLP**: ela mesma, ou um parceiro, fica do outro lado da sua ordem, pelo preço do livro ou melhor. É permitido, e você pode aceitar ou não. Outro é a taxa de zeragem (aula 18.15). Leia a tabela de custos antes.
+
+## O imposto vem depois
+
+Day trade paga 20% sobre o lucro do mês (Módulo 19). O custo da operação reduz esse lucro, então guarde as notas.
+
+## Onde cortar
+
+Operar menos é a economia maior. Depois, usar ordens limitadas quando a sua regra permite.
+
+<Mistake>
+Fazer a conta por operação e não por mês. R$ 2,50 parecem nada. Em 10 operações por dia, com 3 contratos, são R$ 1.500 em 20 dias.
+</Mistake>
+
+<Exercise>
+Você faz 6 operações por dia com 2 WIN, a R$ 2 por contrato, ida e volta. Qual o custo em 20 dias? Sobre uma conta de R$ 4.000, quanto é?
+
+<Fragment slot="answer">
+6 × 2 × 2 × 20 = R$ 480, ou 12% da conta em um mês. Você precisa ganhar isso só para empatar.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Tarifas de futuros de Ibovespa](https://www.b3.com.br/pt_br/produtos-e-servicos/tarifas/listados-a-vista-e-derivativos/renda-variavel/tarifas-de-ibovespa-e-indice-brasil-50/futuros-e-estruturadas/) (B3).
+- [Tarifas de futuros de dólar](https://www.b3.com.br/pt_br/produtos-e-servicos/tarifas/listados-a-vista-e-derivativos/moedas/tarifas-de-dolar-dos-estados-unidos/futuros-de-dolar/) (B3).
+- [Corretoras e plataformas para day trade](https://www.idinheiro.com.br/investimentos/corretoras/melhores-corretoras-para-day-trade/) (iDinheiro).
+</Sources>

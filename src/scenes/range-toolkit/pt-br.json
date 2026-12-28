@@ -1,0 +1,10 @@
+{
+  "title": "Em lateralidade, só as bordas",
+  "alt.main": "O preço vai e volta entre 50 e 55,4.",
+  "top": "procurar venda",
+  "bottom": "procurar compra",
+  "mid": "meio: não operar",
+  "s1": "<strong>Duas bordas tocadas mais de uma vez.</strong> Agora existe um range.",
+  "s2": "<strong>Nas bordas, o stop é curto e o alvo é o outro lado.</strong>",
+  "s3": "<strong>No meio, ganho e risco ficam iguais, e o preço vai para qualquer lado.</strong>"
+}

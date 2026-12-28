@@ -1,0 +1,14 @@
+{
+  "title": "The same buy, seen from afar",
+  "tab.small": "15 minutes",
+  "tab.large": "1 hour",
+  "alt.small": "A steady rise from 53 to 61.",
+  "alt.large": "Price rose to 62, fell to 53 and returned to 61, just below the previous high.",
+  "buy": "looks great",
+  "wall": "resistance",
+  "room": "more risk",
+  "a1": "<strong>On the smaller chart, everything is rising.</strong>",
+  "a2": "<strong>Higher highs and lows, strong candles.</strong> It looks like a buy. Now switch to the 1-hour chart.",
+  "b1": "<strong>Price is right up against the resistance that has already knocked it down once.</strong> The smaller chart did not show that.",
+  "b2": "<strong>There is less than 1 point left to it, with 3 of risk to the stop.</strong> The reading of the smaller chart was right. The place was bad."
+}

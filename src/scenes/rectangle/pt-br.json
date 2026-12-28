@@ -1,0 +1,15 @@
+{
+  "title": "Retângulo",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Faixa entre 51,6 e 56,4, saída para cima e alta até 61,4.",
+  "alt.fail": "A mesma faixa, com saída falsa e queda até 50,6.",
+  "s1": "<strong>Topos na mesma altura, fundos na mesma altura.</strong> Um equilíbrio com bordas visíveis.",
+  "s2": "<strong>Fechou acima do teto.</strong> O stop pode ficar dentro da faixa, perto do meio.",
+  "line": "teto",
+  "stop": "stop",
+  "target": "projeção",
+  "box": "faixa",
+  "e.ok": "<strong>Testou o teto por cima e andou a altura da faixa.</strong>",
+  "e.fail": "<strong>Voltou, atravessou a faixa inteira e saiu por baixo.</strong>"
+}

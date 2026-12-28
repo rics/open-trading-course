@@ -1,0 +1,52 @@
+---
+title: "Short selling: how it really works"
+lesson: "01.08"
+question: "How can I sell something I do not own?"
+description: "You borrow the asset, sell it and buy it back later. See the steps, the costs and why the loss has no ceiling."
+level: essential
+minutes: 5
+tags: ["market", "selling"]
+synonyms: ["short selling", "shorting", "stock lending", "venda a descoberto"]
+prerequisites: ["01.07"]
+sourceHash: "32ed11d01188"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**In a short sale, you first sell a borrowed asset and buy it later to return it.** The gain is the difference, if price falls.
+
+## Step by step, in stocks
+
+1. Someone who owns the stock **lends** it, through the broker, and receives a fee.
+2. You **sell** the borrowed stock at 40.
+3. Price falls, and you **buy it back** at 32.
+4. You **return** the stock and keep 8, minus costs.
+
+In a day trade, the broker usually handles the loan without you noticing. If you hold the sale for days, you pay the borrowing fee for all that time.
+
+## In futures contracts it is simpler
+
+There is no loan. A contract is an agreement, and you just take the seller's side. That is why selling is so common in index and currency futures.
+
+## The risk is not the same as when buying
+
+<LessonChart scene="short-outcomes" />
+
+## Risks a buy does not have
+
+- **The borrowing fee can rise** while you hold the position.
+- **The owner can ask for the stock back**, depending on the rules of the loan.
+- **Dividends** paid during the period are owed to the owner of the stock.
+- **Short squeeze**: many sellers try to buy back at once, and the rise accelerates.
+
+<Mistake>
+Selling because "it has already gone up too much". A high price is not a sign of a fall, and the loss on a sale grows while the rise continues. A sale needs context, a trigger and a stop, like any trade.
+</Mistake>
+
+<Exercise>
+You sold 100 shares at 40, with a buy stop at 42. News comes out overnight, and the stock opens at 50. How much do you lose?
+
+<Fragment slot="answer">
+The buy back happens near 50: (50 − 40) × 100 = 1,000. The plan was to lose 200. Gaps hurt both buyers and sellers, but upward they have no limit.
+</Fragment>
+</Exercise>

@@ -1,0 +1,48 @@
+---
+title: "RSI"
+lesson: "07.19"
+question: "Is RSI above 70 a time to sell?"
+description: "Not by itself. RSI measures how much of the recent movement was upward. In a trend, it lives at the extreme."
+level: essential
+minutes: 4
+tags: ["indicators", "momentum"]
+synonyms: ["RSI", "relative strength index", "overbought", "oversold"]
+prerequisites: ["07.03"]
+sourceHash: "374cf2d8b0fd"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**RSI compares recent rises with recent falls and puts the result between 0 and 100.** Above 70, almost everything was a rise. That shows strength, and strength is not a sign of a turn.
+
+It was created by **J. Welles Wilder** in 1978.
+
+## Count the extremes
+
+<IndicatorLab kind="rsi" />
+
+On random candles, the move back after an extreme happens **about half the time**. The number 70 alone predicts nothing.
+
+## Context changes the reading
+
+| Market | RSI at 30 to 40 | RSI above 70 |
+| --- | --- | --- |
+| **Rising** | A pullback, a possible buying area | Strength. Do not sell because of it |
+| **Falling** | Weakness | A rare bounce |
+| **Sideways** | Near the lower edge | Near the upper edge |
+
+## The names mislead
+
+"Overbought" suggests that price went past a limit. There is no limit. Read it as **"it rose almost without stopping over the last 14 candles"**.
+
+<Mistake>
+Selling every RSI above 70 in an uptrend. It is the most common way to lose money with this indicator.
+</Mistake>
+
+<Exercise>
+Lower the period to 5 in the exercise. What happens to the visits to the extremes?
+
+<Fragment slot="answer">
+They increase a lot. With fewer candles in the calculation, it is easier for almost all of them to be on the same side.
+</Fragment>
+</Exercise>

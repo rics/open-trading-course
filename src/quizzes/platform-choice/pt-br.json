@@ -1,0 +1,46 @@
+{
+  "title": "A plataforma serve?",
+  "ask": "Quatro cenas. O que importa em cada uma?",
+  "items": [
+    {
+      "q": "A plataforma tem 140 indicadores. Você usa dois.",
+      "options": [
+        "Boa razão para pagar",
+        "Não muda nada para você",
+        "Sinal de qualidade"
+      ],
+      "answer": 1,
+      "why": "Pague pelo que usa: ordem com stop, gráfico estável, registro."
+    },
+    {
+      "q": "Você envia a entrada, e o stop precisa ser digitado depois.",
+      "options": [
+        "Tudo bem, dá tempo",
+        "Procure o modo que envia os dois juntos",
+        "Usa stop mental"
+      ],
+      "answer": 1,
+      "why": "Entre a entrada e o stop, você está sem proteção. As boas plataformas enviam os dois."
+    },
+    {
+      "q": "No simulador, a sua ordem limitada executa sempre que o preço toca nela.",
+      "options": [
+        "O mercado real é igual",
+        "Na vida real, há fila",
+        "O simulador está quebrado"
+      ],
+      "answer": 1,
+      "why": "Só executa quem estava na frente. O simulador é otimista."
+    },
+    {
+      "q": "A internet cai com a posição aberta.",
+      "options": [
+        "Reza",
+        "Liga para a mesa ou usa o celular, com o plano já escrito",
+        "Espera voltar"
+      ],
+      "answer": 1,
+      "why": "O stop já estava na plataforma, e o telefone da corretora, anotado."
+    }
+  ]
+}

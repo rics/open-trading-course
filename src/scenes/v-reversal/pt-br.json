@@ -1,0 +1,12 @@
+{
+  "title": "Reversão em V",
+  "tab.ok": "V de verdade",
+  "tab.fail": "Só um repique",
+  "alt.ok": "Queda rápida até 50 e recuperação rápida até 60,5.",
+  "alt.fail": "Queda rápida até 50, repique até 54,4 e nova queda até 46,4.",
+  "s1": "<strong>Queda rápida, sem parada.</strong> O candle do fundo só parece especial depois.",
+  "s2": "<strong>Recuperou quase metade.</strong> Neste ponto, os dois gráficos são iguais.",
+  "half": "metade da queda",
+  "e.ok": "<strong>Passou da metade e voltou ao começo.</strong>",
+  "e.fail": "<strong>Parou antes da metade e fez um fundo novo.</strong>"
+}

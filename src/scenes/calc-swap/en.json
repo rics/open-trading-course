@@ -1,0 +1,14 @@
+{
+  "title": "Who pays to hold overnight",
+  "ask": "0.1 lot, with the pair quoted near 1. Choose the interest rates of the two currencies.",
+  "base": "Interest rate of the base currency",
+  "quote": "Interest rate of the quote currency",
+  "keep": "What the broker keeps",
+  "nights": "Nights",
+  "longBar": "Long",
+  "shortBar": "Short",
+  "long": "<strong>Long, you receive {long}. Short, you pay {short}.</strong> The rate gap is {gap} a year.",
+  "short": "<strong>Short, you receive {short}. Long, you pay {long}.</strong> The rate gap is {gap} a year.",
+  "both": "<strong>Both sides pay: {long} when long and {short} when short.</strong> The gap of {gap} does not cover what the broker keeps.",
+  "note": "A simplified calculation. Each broker publishes its own swap table, and one night of the week usually counts three times."
+}

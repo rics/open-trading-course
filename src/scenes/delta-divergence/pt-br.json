@@ -1,0 +1,13 @@
+{
+  "title": "Topo novo com menos agressão",
+  "tab.turned": "Virou",
+  "tab.kept": "Continuou",
+  "alt.turned": "Preço com topo mais alto, delta acumulado com topo mais baixo e queda.",
+  "alt.kept": "A mesma divergência, seguida de nova alta.",
+  "cvd": "delta acumulado",
+  "price": "topos subindo",
+  "s1": "<strong>Primeiro topo, com muita compra agressiva.</strong>",
+  "s2": "<strong>Topo mais alto, delta acumulado mais baixo.</strong> O preço subiu sem a mesma pressa.",
+  "a3": "<strong>Desta vez, os vendedores apareceram, e o preço caiu.</strong>",
+  "b3": "<strong>Aqui, a agressão voltou depois do recuo.</strong> A divergência não valeu nada."
+}

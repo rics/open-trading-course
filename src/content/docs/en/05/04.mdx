@@ -1,0 +1,48 @@
+---
+title: "Stop in points vs stop in money"
+lesson: "05.04"
+question: "Does a farther stop mean more risk?"
+description: "Not necessarily. The distance comes from the chart, and the risk in money comes from how much you buy."
+level: essential
+minutes: 3
+tags: ["risk", "stop"]
+synonyms: ["stop in points", "stop in ticks", "dollar risk", "stop financeiro"]
+prerequisites: ["05.02", "05.03"]
+sourceHash: "9fdfda7c921a"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A stop in points is a distance on the chart. A stop in money is the loss it causes.** What connects the two is the position size.
+
+> Loss = distance in points × value of the point × quantity
+
+## The same risk, three distances
+
+<LessonChart scene="same-risk-three-stops" />
+
+## The most expensive confusion
+
+"I always use a 100-point stop" sounds like discipline, but it ignores the chart and the asset. On a calm day, it is too far. On a restless day, it sits inside the noise.
+
+The right order is:
+
+1. The **chart** sets the distance.
+2. The **account** sets the money at risk.
+3. The **division** sets the quantity.
+
+## Find out the value of a point
+
+Each asset has its own. In stocks, a move of 1.00 is worth 1.00 per share. In futures, the contract sets a multiplier. In forex, it depends on the lot and the pair. Look it up in the contract specification before trading.
+
+<Mistake>
+Comparing stops on different assets by their points. 50 points in one asset can cost less than 5 in another.
+</Mistake>
+
+<Exercise>
+A contract is worth 0.20 per point. The technical stop is 300 points away. How much is lost per contract? With 180 at risk, how many contracts fit?
+
+<Fragment slot="answer">
+300 × 0.20 = 60 per contract. With 180, 3 contracts fit.
+</Fragment>
+</Exercise>

@@ -1,0 +1,12 @@
+{
+  "title": "The same asset, at the same moment",
+  "tab.short": "5 minutes",
+  "tab.mid": "20 minutes",
+  "tab.long": "1 hour",
+  "alt.short": "Thirty candles falling from 58 to 54.",
+  "alt.mid": "Thirty candles: a rise, a pullback, another rise and a pullback.",
+  "alt.long": "Ten candles: a rise from 40 to 57, with pullbacks of one or two candles.",
+  "short": "<strong>On the 5-minute chart, price is falling.</strong> You see only the last two and a half hours.",
+  "mid": "<strong>On the 20-minute chart, it is the second pullback of a rise.</strong> The earlier fall became part of the story.",
+  "long": "<strong>On the 1-hour chart, the asset is rising.</strong> Each pullback became just one or two candles. All three charts are right."
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Price jumps over the stop",
+  "alt.main": "Price closes at 52.4 and opens the next day at 49.6. A stop at 51 is filled near 49.6.",
+  "stop": "stop 51.0",
+  "gap": "no trades",
+  "s1": "<strong>The day closes at 52.4.</strong> There is a stop at 51.0, and everything looks protected.",
+  "s2": "<strong>The next day, the first trade is at 49.6.</strong> Nobody traded at the prices in between.",
+  "s3": "<strong>The stop triggers, but is filled near 49.6.</strong> There was no buyer at 51.0.",
+  "s4": "<strong>The loss was 1.4 larger per unit.</strong> The stop worked. Price just never went through it."
+}

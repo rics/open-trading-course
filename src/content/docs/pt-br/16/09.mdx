@@ -1,0 +1,52 @@
+---
+title: "Spread no Forex e custo real da operação"
+lesson: "16.09"
+question: "Quanto custa de verdade uma operação de Forex?"
+description: "Some spread, comissão e slippage, e compare com o alvo. Em alvos curtos, o custo decide o resultado."
+level: essential
+minutes: 5
+tags: ["forex", "custos"]
+synonyms: ["spread forex", "conta raw", "comissão", "custo por operação"]
+prerequisites: ["16.07", "16.08"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**Some o spread, a comissão e o slippage, e divida pelo alvo.** O número que importa não é o custo em pips, e sim a parte do alvo que ele leva.
+
+<CalcLab kind="fxcost" />
+
+## Os dois tipos de conta
+
+- **Só spread:** 1,2 pip, por exemplo, e nenhuma comissão. É mais simples de ver.
+- **Spread baixo e comissão:** 0,2 pip mais US$ 6 por lote. Seis dólares são 0,6 pip, então o total é 0,8.
+
+Converta a comissão em pips e as duas ficam comparáveis: no EUR/USD, cada US$ 10 por lote são 1 pip.
+
+## O spread anunciado é o melhor do dia
+
+"A partir de 0,0" descreve o melhor instante. Ele abre:
+
+- na troca do dia em Nova York, quando os bancos param por alguns minutos;
+- segundos antes e depois de notícias;
+- na madrugada, em pares cruzados e exóticos;
+- na abertura de domingo.
+
+O stop de uma posição comprada é executado no *bid*, e o de uma vendida, no *ask*. Se o spread vai de 1 para 12 pips, ele pode atingir o seu stop **sem o gráfico chegar lá**, porque a maioria dos gráficos mostra só o bid.
+
+## Meça o seu
+
+Durante 20 operações, anote o preço que você pediu e o que recebeu. O custo real é essa diferença, mais o spread, mais a comissão, mais o swap se dormiu.
+
+<Mistake>
+Escolher corretora só pelo spread e ignorar a execução. Meio pip de spread a menos não compensa um pip de slippage em cada stop.
+</Mistake>
+
+<Exercise>
+Você faz 100 operações por mês com 0,1 lote e custo total de 1,8 pip. Quanto paga? Quanto da sua conta de US$ 1.000 isso representa?
+
+<Fragment slot="answer">
+1,8 × US$ 1 × 100 = US$ 180, ou 18% da conta por mês, só em custo.
+</Fragment>
+</Exercise>

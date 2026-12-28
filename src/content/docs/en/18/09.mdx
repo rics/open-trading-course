@@ -1,0 +1,56 @@
+---
+title: "Margin requirement for the mini contracts"
+lesson: "18.09"
+question: "How much do you need to trade a mini contract?"
+description: "B3 requires at least R$155 per WIN and R$140 per WDO for day trading. To take a normal day, you need much more."
+level: essential
+minutes: 5
+tags: ["futures", "leverage", "risk"]
+synonyms: ["margin", "collateral", "day trade margin", "forced closing"]
+prerequisites: ["01.18", "18.02"]
+reviewed: 2026-12-28
+sourceHash: "0b3c708a93c7"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**To open, R$155 per WIN and R$140 per WDO for day trading. To trade with 1% risk, a few thousand reais.** Margin is the collateral the exchange asks for. It is neither the price of the contract nor the limit of the loss.
+
+<CalcLab kind="minimargin" />
+
+## Two kinds of margin
+
+| | Day trade | Holding overnight |
+| --- | --- | --- |
+| Who sets it | B3 sets the minimum, and the broker can ask for more | B3's risk system |
+| Size | Very small | Many times larger |
+| Accepts other assets | Depends on the broker | Government bonds, stocks and others, under the rules |
+
+Brokers often raise the requirement on days of important news. B3 reviews the values: in February 2026, the WIN minimum went from R$100 to R$155.
+
+## Forced closing
+
+If the loss reaches a percentage of your balance, or if you forget an open position near the end of the session, the broker closes it **at market**, without asking. Many charge for it. In a fast move, the price can be worse than expected, and **you end up owing money**.
+
+## So how much should you have
+
+Start from the stop, not from the margin. A 250-point stop in WIN is R$50. If that is 1% of the account, the account needs **R$5,000** for one contract. With R$500, each stop takes 10%.
+
+<Mistake>
+Calculating how many contracts "fit" in the margin. With R$1,000, 6 WIN fit, and a 0.5% fall already takes the whole balance.
+</Mistake>
+
+<Exercise>
+The broker asks for R$155 per WIN, and you have R$2,000. How many contracts does the margin allow? And how many with 1% risk and a 200-point stop?
+
+<Fragment slot="answer">
+Margin allows 12. By risk: R$20 ÷ R$40 per contract = zero. With that stop, the account would need R$4,000.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Minimum margin for mini contracts](https://b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/regras-e-parametros-de-negociacao/margem-minima-requerida-e-guia-educacional-para-minicontratos/) (B3, in Portuguese).
+- [Leverage, margin and forced closing](https://investidorinvest.com.br/trader/alavancagem-e-zeragem) (InvestidorInvest, in Portuguese).
+</Sources>

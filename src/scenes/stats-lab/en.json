@@ -1,0 +1,20 @@
+{
+  "title": "Calculate your statistics",
+  "ask": "Write your results in R, separated by spaces, in the order they happened. Replace the example with yours.",
+  "label": "Results in R",
+  "count": "Trades",
+  "win": "Win rate",
+  "gain": "Average gain",
+  "loss": "Average loss",
+  "edge": "Expectancy per trade",
+  "factor": "Profit factor",
+  "fall": "Largest fall",
+  "streak": "Worst streak",
+  "losses": "{n} losses",
+  "one": "1 loss",
+  "noloss": "no losses",
+  "few": "<strong>{n} trades are still few.</strong> Read the numbers as a draft and keep recording.",
+  "some": "<strong>{n} trades already show something.</strong> Check that the largest fall and the worst streak fit your plan.",
+  "empty": "Write at least one result.",
+  "note": "Everything is calculated in your browser. Nothing is stored or sent."
+}

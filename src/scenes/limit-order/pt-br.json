@@ -1,0 +1,17 @@
+{
+  "title": "Uma compra limitada a 25,00",
+  "tab.filled": "O preço chega",
+  "tab.missed": "O preço não chega",
+  "alt.filled": "O preço cai de 26 até tocar 25,0, a ordem é executada e depois ele sobe.",
+  "alt.missed": "O preço cai até 25,15, não toca a ordem em 25,0 e sobe sem ela.",
+  "limit": "compra limitada 25,0",
+  "miss": "faltou 0,15",
+  "f1": "<strong>O preço está em 26,2, e você quer pagar no máximo 25,0.</strong> A ordem fica no livro, esperando.",
+  "f2": "<strong>O preço vem na sua direção.</strong> Nada acontece ainda.",
+  "f3": "<strong>Alguém vende a 25,0.</strong> A ordem é executada no seu preço.",
+  "f4": "<strong>Você entrou onde queria.</strong> Desta vez, o preço subiu depois.",
+  "m1": "<strong>A mesma ordem, no mesmo lugar.</strong> Compra limitada a 25,0.",
+  "m2": "<strong>O preço cai de novo.</strong> Parece que vai chegar.",
+  "m3": "<strong>A mínima foi 25,15.</strong> Ninguém vendeu a 25,0, e a ordem continua na fila.",
+  "m4": "<strong>O preço sobe sem você.</strong> Quem escolhe o preço aceita a chance de não ser atendido."
+}

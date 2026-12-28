@@ -1,0 +1,46 @@
+{
+  "title": "O fim do pregão",
+  "ask": "Quatro situações no fim da tarde. O que fazer?",
+  "items": [
+    {
+      "q": "São 18h15, e você está perdendo 180 pontos em um WIN de day trade. \"Amanhã volta.\"",
+      "options": [
+        "Carrega para amanhã",
+        "Fecha agora",
+        "Compra mais um"
+      ],
+      "answer": 1,
+      "why": "A margem para dormir posicionado é muito maior, e a corretora vai fechar por você, a mercado."
+    },
+    {
+      "q": "São 15h50, e o WDO começa a andar sem notícia.",
+      "options": [
+        "Começou a janela do ajuste",
+        "Alguém sabe de algo",
+        "É erro do gráfico"
+      ],
+      "answer": 0,
+      "why": "O preço médio desses dez minutos define o ajuste do contrato mais próximo, e muita gente tem ordem ali."
+    },
+    {
+      "q": "O último negócio foi 167.420, e o ajuste saiu 167.300. Qual vale para o acerto do dia?",
+      "options": [
+        "167.420",
+        "167.300",
+        "A média dos dois"
+      ],
+      "answer": 1,
+      "why": "O ajuste é o preço oficial."
+    },
+    {
+      "q": "Você fechou o dia às 16h com lucro. Às 17h aparece um setup \"perfeito\".",
+      "options": [
+        "Entra com o lucro do dia",
+        "Fora da janela, só registra",
+        "Entra com metade"
+      ],
+      "answer": 1,
+      "why": "Se a sua janela acabou, acabou. Anote e estude depois."
+    }
+  ]
+}

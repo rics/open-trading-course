@@ -1,0 +1,19 @@
+{
+  "title": "The same cost, four styles",
+  "ask": "Change the cost of getting in and out, as a percentage of price.",
+  "cost": "Cost per trade",
+  "style": "Style",
+  "share": "Cost over target",
+  "even": "Win rate to break even",
+  "year": "Cost in a year",
+  "scalp": "Scalping",
+  "scalpInfo": "0.15% target",
+  "day": "Day trading",
+  "dayInfo": "0.8% target",
+  "swing": "Swing trading",
+  "swingInfo": "6% target",
+  "position": "Position",
+  "positionInfo": "25% target",
+  "note": "An example with target and stop of the same size and 200, 40, 5 and 0.5 trades per month. Real numbers vary.",
+  "verdict": "<strong>In scalping, the cost takes {s} of each target. In swing trading, {w}.</strong> The cost in a year is over the value traded each time."
+}

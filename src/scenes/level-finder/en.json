@@ -1,0 +1,10 @@
+{
+  "title": "Find the support",
+  "alt": "Candlestick chart moving between 47 and 54. Three lows sit between 46.9 and 47.4, and one isolated low sits at 49.8.",
+  "ask": "Move the band to the region where the fall stopped most often.",
+  "field": "Center of the band",
+  "v0": "No lows inside the band. Look for where the lower wicks end.",
+  "v1": "Only one low inside the band. It is a reaction, but it does not show a repeating region yet.",
+  "v2": "Two lows inside the band. You are close: adjust it a little to catch one more.",
+  "v3": "Three lows in the same band. This is the support region on this chart. Notice that the lows do not stop at the same price, which is why we use a band."
+}

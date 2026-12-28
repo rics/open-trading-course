@@ -1,0 +1,13 @@
+{
+  "title": "Sua ordem cabe nesta ação?",
+  "ask": "Compare a ordem com 1% do que a ação negocia por dia.",
+  "order": "Sua ordem",
+  "volume": "Volume financeiro por dia",
+  "spread": "Spread",
+  "orderBar": "Sua ordem",
+  "limitBar": "1% do volume do dia",
+  "costBar": "Custo do spread, na ida e volta",
+  "fits": "<strong>Cabe: a ordem é {share} do volume do dia.</strong> O spread leva {cost} na ida e volta.",
+  "heavy": "<strong>Pesada: a ordem é {share} do volume do dia.</strong> Para não passar de 1%, a saída levaria {days} dias. O spread leva {cost}.",
+  "note": "O limite de 1% é um ponto de partida para quem está começando, e não uma regra da bolsa."
+}

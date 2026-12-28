@@ -1,0 +1,12 @@
+{
+  "title": "Quanto o EUR/USD anda em cada bloco de quatro horas",
+  "alt.main": "14 pips na Ásia, 38 na manhã de Londres, 46 na sobreposição e 17 na tarde de Nova York.",
+  "a": "Ásia",
+  "b": "manhã de Londres",
+  "c": "Londres + NY",
+  "d": "tarde de NY",
+  "s1": "<strong>Na Ásia, 14 pips.</strong> Um alvo de 20 pips quase não tem chance.",
+  "s2": "<strong>Na manhã de Londres, 38.</strong>",
+  "s3": "<strong>Com as duas cidades abertas, 46.</strong> O spread também costuma ser o menor do dia.",
+  "s4": "<strong>À tarde em Nova York, 17.</strong> Londres foi embora."
+}

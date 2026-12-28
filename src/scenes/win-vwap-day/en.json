@@ -1,0 +1,16 @@
+{
+  "title": "VWAP on two kinds of day",
+  "tab.trend": "Trend day",
+  "tab.range": "Day without direction",
+  "alt.trend": "Price stays above the VWAP all day and returns close to it twice before rising again.",
+  "alt.range": "Price crosses the VWAP several times without moving away.",
+  "vwap": "VWAP",
+  "t1": "1st return",
+  "t2": "2nd return",
+  "a1": "<strong>Price opens and moves away from the VWAP.</strong> Those who bought today are, on average, winning.",
+  "a2": "<strong>It comes back close to it and holds.</strong>",
+  "a3": "<strong>Later, it returns again, now further from the line.</strong> Not every pullback gets there.",
+  "a4": "<strong>While the slope is the same, this is the side of the day.</strong>",
+  "b1": "<strong>Here, price crosses the line all the time.</strong> It is almost flat.",
+  "b2": "<strong>Neither side won.</strong> The trend setup loses several times in a row on a day like this."
+}

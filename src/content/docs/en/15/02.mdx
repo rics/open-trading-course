@@ -1,0 +1,50 @@
+---
+title: "The stock exchange and how a stock trades"
+lesson: "15.02"
+question: "What happens between your click and buying the stock?"
+description: "An exchange matches buyers and sellers, by price and by order of arrival. Follow an order from sending to filling."
+level: essential
+minutes: 4
+tags: ["stocks", "exchange"]
+synonyms: ["stock exchange", "order book", "how stocks trade"]
+prerequisites: ["15.01", "01.09"]
+sourceHash: "fe3381037e04"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**The exchange is the place where buy and sell orders meet.** It does not sell you stocks. Another investor does.
+
+<LessonChart scene="stock-book" />
+
+## Who does what
+
+| Who | Role |
+| --- | --- |
+| You | Decide and send the order |
+| Broker | Takes the order to the exchange and controls your limit |
+| Exchange | Matches buys and sells, by price and then by time |
+| Clearing house | Guarantees that one delivers and the other pays |
+| Depository | Keeps the record of who owns what |
+
+In Brazil, shares are registered **in your own name** at the B3 depository. In other countries, they are often held in the name of the broker on your behalf. Find out how it works where you live, because it matters if the broker closes.
+
+## Two markets
+
+In the **primary** market, the company sells new shares and receives the money (lesson 15.08). In the **secondary** market, one investor sells to another, and the company receives nothing. Almost everything you see on a chart is secondary.
+
+## Who sets the price
+
+Nobody in particular. The price on the screen is that of the last trade. The next one depends on who gives in first, buyer or seller (lesson 06.02).
+
+<Mistake>
+Thinking that the broker chooses the price or that "the exchange" is on the other side. Your counterparty is another participant, with a reason you do not know.
+</Mistake>
+
+<Exercise>
+You want to buy 700 shares now. In the book, there are 300 for sale at 32.12, 600 at 32.13 and 900 at 32.14. What will your average price be with a market order?
+
+<Fragment slot="answer">
+300 at 32.12 and 400 at 32.13. The average is about 32.126. Your own order moved the price.
+</Fragment>
+</Exercise>

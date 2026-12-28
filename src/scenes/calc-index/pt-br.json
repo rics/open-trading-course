@@ -1,0 +1,18 @@
+{
+  "title": "Um índice de cinco empresas",
+  "ask": "Mude a variação de cada uma. O peso está no nome.",
+  "a": "Mineradora, peso 35%",
+  "b": "Banco, peso 25%",
+  "c": "Petróleo, peso 18%",
+  "d": "Energia, peso 12%",
+  "e": "Varejo, peso 10%",
+  "aBar": "Mineradora, em pontos percentuais",
+  "bBar": "Banco",
+  "cBar": "Petróleo",
+  "dBar": "Energia",
+  "eBar": "Varejo",
+  "verdict": "<strong>O índice varia {total}, com {rose} das cinco em alta.</strong>",
+  "against": "<strong>O índice varia {total}, mesmo com {rose} das cinco em alta.</strong> As que caíram pesam mais.",
+  "flat": "<strong>O índice não sai do lugar.</strong> As altas e as quedas se cancelaram, com {rose} das cinco subindo.",
+  "note": "Índice fictício. No Ibovespa, os pesos mudam com o preço e são refeitos a cada quatro meses."
+}

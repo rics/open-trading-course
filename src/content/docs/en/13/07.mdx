@@ -1,0 +1,60 @@
+---
+title: "Overfitting: fitting the past too closely"
+lesson: "13.07"
+question: "Why is my test beautiful and my account not?"
+description: "Because you tested versions until one worked by chance. The more attempts, the prettier chance looks."
+level: essential
+minutes: 5
+tags: ["testing", "overfitting"]
+synonyms: ["overfitting", "curve fitting"]
+prerequisites: ["13.06", "13.13"]
+reviewed: 2026-12-28
+sourceHash: "e695e77fd107"
+---
+
+import { OverfitLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Overfitting is adjusting the rule until it describes the past, including the part that was luck.** The test looks excellent, and the future has nothing to do with it.
+
+## Find a rule in a price with no pattern
+
+<OverfitLab kind="map" />
+
+Press "Another price" five times. There will always be a winning square, and it moves with every draw.
+
+## The problem has a name in academia
+
+Bailey, Borwein, López de Prado and Zhu showed in 2014 that testing a **relatively small** number of configurations already produces an excellent backtest by chance. And almost nobody says how many they tried.
+
+## Signs of too much fitting
+
+- Strange numbers: a 37 average, a 1.73 ATR stop.
+- **Many conditions** and few trades.
+- Change the parameter a little and the profit vanishes.
+- It only works on one asset or in one year.
+
+## How to reduce it
+
+1. **Few parameters:** two or three.
+2. An **explanation** before the test: why would this exist?
+3. Look for a **region** of good results, not an isolated peak.
+4. **Count the attempts** and write them down.
+5. Set a period aside without looking (lesson 13.11).
+
+<Mistake>
+Adding a filter for each loss in the history. Each filter erases a loss that already happened, and none of the next ones.
+</Mistake>
+
+<Exercise>
+You tested 60 versions and the best made +25R. A friend tested a single one and it made +12R. Which deserves more trust?
+
+<Fragment slot="answer">
+Probably your friend's. The best of 60 attempts has a lot of luck built in.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Pseudo-mathematics and financial charlatanism: the effects of backtest overfitting on out-of-sample performance](https://scholarworks.wmich.edu/math_pubs/40/) (Bailey, Borwein, López de Prado and Zhu, *Notices of the AMS*, 2014).
+</Sources>

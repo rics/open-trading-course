@@ -1,0 +1,54 @@
+---
+title: "The first hour: volatility and traps"
+lesson: "18.13"
+question: "Is it worth trading the first hour?"
+description: "It has more movement and also more traps. Start by watching, and trade it only with a rule tested for it."
+level: essential
+minutes: 4
+tags: ["futures", "routine"]
+synonyms: ["first hour", "open", "volatility"]
+prerequisites: ["18.11"]
+reviewed: 2026-12-28
+sourceHash: "6fcf2e31cbfc"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**At the beginning, only to watch.** The open gathers orders from the night, stops, robots and curious people. Price moves a lot, and in several directions.
+
+<LessonChart scene="first-hour" />
+
+## Three traps
+
+1. **The first large candle.** It looks like a breakout. Sometimes it is only the auction settling.
+2. **The gap that "must fill".** Sometimes it fills, sometimes the whole day goes on without looking back (lessons 14.22 and 14.23).
+3. **10:00.** Stocks open, the index gets real prices, and the move of the first hour can turn.
+
+## What to do in that time
+
+- Mark yesterday's high and low, the settlement price and the open.
+- Mark the high and low of the first 15 or 30 minutes.
+- Measure whether the day is more agitated than normal: compare with the average of earlier opens.
+
+## If you want to trade the open
+
+Treat it as a separate setup, with its own rule and record, such as the opening range breakout (lesson 14.21). A wider stop asks for **fewer contracts**. And do not mix these results with those of the rest of the day, or you will not know what works.
+
+<Mistake>
+Starting the day with a trade at 9:01 to "catch the move". A stop in the first five minutes spoils your head for the other hours.
+</Mistake>
+
+<Exercise>
+Your rule asks for a 200-point stop. In the first 15 minutes, the 5-minute candles are 500 points tall. What do you do?
+
+<Fragment slot="answer">
+Either wait for the market to calm down, or use a wider stop with fewer contracts. With 200 points, you leave because of noise.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Circular 055/2026: new trading hours](https://www.b3.com.br/data/files/BE/16/C1/59/2F881A10F75B881AAC094EA8/OC%20055-2026-VNC%20NOVOS%20HORARIOS%20DE%20NEGOCIACAO_PT.pdf) (B3, in Portuguese).
+- [Exchange hours in December 2026](https://www.traderbrasil.com/blog/horario-bolsa-de-valores-b3-que-horas-abre-e-fecha.php) (Trader Brasil, in Portuguese).
+</Sources>

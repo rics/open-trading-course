@@ -1,0 +1,86 @@
+{
+  "title": "Revisão do módulo de tributação",
+  "ask": "Oito perguntas, em ordem misturada.",
+  "items": [
+    {
+      "q": "Você vendeu R$ 19 mil em ações no mês, tudo swing, com R$ 2 mil de ganho. Quanto paga?",
+      "options": [
+        "Nada",
+        "R$ 300",
+        "R$ 400"
+      ],
+      "answer": 0,
+      "why": "O total vendido ficou até R$ 20 mil. (Aula 19.04)"
+    },
+    {
+      "q": "Ganhou R$ 1.000 líquidos no mês em day trade de WIN. Qual é o imposto?",
+      "options": [
+        "Zero, porque é pouco",
+        "R$ 150",
+        "R$ 200"
+      ],
+      "answer": 2,
+      "why": "20%, sem isenção. (Aula 19.05)"
+    },
+    {
+      "q": "Perdeu R$ 600 em day trade e ganhou R$ 600 em swing de ETF. E agora?",
+      "options": [
+        "Zerou, não há imposto",
+        "Paga 15% sobre os R$ 600",
+        "Paga 20% sobre os R$ 600"
+      ],
+      "answer": 1,
+      "why": "Uma espécie não abate a outra. A perda fica guardada. (Aula 19.06)"
+    },
+    {
+      "q": "Trocou R$ 40 mil de bitcoin por USDT em corretora brasileira. Isso é venda?",
+      "options": [
+        "Não, não virou reais",
+        "Sim, e passou do limite do mês",
+        "Só quando sacar"
+      ],
+      "answer": 1,
+      "why": "A troca conta pelo valor em reais. (Aula 19.08)"
+    },
+    {
+      "q": "Vendeu US$ 500 em ações em uma corretora de fora, com ganho. Há isenção?",
+      "options": [
+        "Sim, até R$ 35 mil",
+        "Sim, até R$ 20 mil",
+        "Não"
+      ],
+      "answer": 2,
+      "why": "No exterior não há isenção mensal. (Aula 19.10)"
+    },
+    {
+      "q": "Quando vence o DARF de um ganho de março?",
+      "options": [
+        "No fim de março",
+        "No último dia útil de abril",
+        "Na declaração anual"
+      ],
+      "answer": 1,
+      "why": "Último dia útil do mês seguinte. (Aula 19.03)"
+    },
+    {
+      "q": "O 1% retido no day trade é:",
+      "options": [
+        "O imposto inteiro",
+        "Um adiantamento",
+        "Uma multa"
+      ],
+      "answer": 1,
+      "why": "Você desconta dos 20%. (Aula 19.05)"
+    },
+    {
+      "q": "Quem precisa enviar a DeCripto?",
+      "options": [
+        "Todo mundo que tem cripto",
+        "Quem passou de R$ 35 mil no mês sem corretora brasileira",
+        "Só quem teve lucro"
+      ],
+      "answer": 1,
+      "why": "O lucro não importa. (Aula 19.09)"
+    }
+  ]
+}

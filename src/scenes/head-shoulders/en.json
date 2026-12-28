@@ -1,0 +1,17 @@
+{
+  "title": "Head and shoulders",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "Three highs, the middle one highest, a loss of the line at 53.7 and a fall to 47.4.",
+  "alt.fail": "The same drawing, followed by a rise to 61.5.",
+  "s1": "<strong>The middle high is the highest. The third does not reach it.</strong> The rise lost breath.",
+  "s2": "<strong>The loss of the neckline confirms.</strong> The stop goes above the right shoulder.",
+  "line": "neckline",
+  "stop": "stop",
+  "target": "projection",
+  "ls": "shoulder",
+  "head": "head",
+  "rs": "shoulder",
+  "e.ok": "<strong>It tested the line from below and fell close to the projection.</strong>",
+  "e.fail": "<strong>It passed the right shoulder: the idea is over.</strong> The stop avoided the rest."
+}

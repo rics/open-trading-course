@@ -1,0 +1,36 @@
+{
+  "title": "O que cada frase afirma?",
+  "ask": "Separe o que se vê, o que se pode testar e o que não tem base.",
+  "options": [
+    "Observação",
+    "Hipótese a testar",
+    "Sem base"
+  ],
+  "items": [
+    {
+      "q": "\"O preço fez três fundos cada vez mais altos.\"",
+      "answer": 0,
+      "why": "Está no gráfico. Qualquer pessoa pode conferir."
+    },
+    {
+      "q": "\"Neste ativo, comprar o recuo à média de 20 deu resultado positivo em 200 casos.\"",
+      "answer": 1,
+      "why": "Tem regra, tem conta e pode ser refeita. Ainda precisa valer fora da amostra."
+    },
+    {
+      "q": "\"O preço vai a 80, o gráfico já mostrou.\"",
+      "answer": 2,
+      "why": "Nenhum gráfico mostra o futuro."
+    },
+    {
+      "q": "\"Rompimentos com volume alto continuam mais vezes.\"",
+      "answer": 1,
+      "why": "É plausível e depende do mercado. Conte no seu."
+    },
+    {
+      "q": "\"Este padrão tem 90% de acerto.\"",
+      "answer": 2,
+      "why": "Sem ativo, período, regra e número de casos, não quer dizer nada."
+    }
+  ]
+}

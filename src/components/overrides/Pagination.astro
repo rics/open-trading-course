@@ -1,0 +1,31 @@
+---
+import { hasPage, lessons, lessonUrl } from '../../lib/course';
+import { toLocale, ui } from '../../i18n/ui';
+const { entry, locale: raw } = Astro.locals.starlightRoute;
+const locale = toLocale(raw);
+const t = ui(locale);
+const i = lessons.findIndex((l) => l.id === entry.data.lesson);
+const links = i < 0 ? [] : ([['prev', lessons[i - 1]], ['next', lessons[i + 1]]] as const).filter(([, l]) => l);
+---
+{links.length > 0 && (
+	<nav aria-label={`${t.prev} / ${t.next}`} class="print:hidden">
+		{links.map(([rel, l]) => {
+			const live = hasPage(locale, l.id);
+			const Tag = live ? 'a' : 'div';
+			return (
+				<Tag class={rel} {...(live ? { href: lessonUrl(locale, l.id), rel } : {})}>
+					<small>{t[rel]}{!live && ` (${t.soon})`}</small>
+					<span>{l.id} {l.title[locale]}</span>
+				</Tag>
+			);
+		})}
+	</nav>
+)}
+<style>
+	nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 1rem; margin-top: 2.5rem; }
+	nav > * { padding: 1rem 1.2rem; border: 1.5px solid var(--otc-rule); border-radius: var(--otc-radius); text-decoration: none; line-height: 1.35; color: var(--otc-muted); }
+	nav > a { color: var(--otc-ink); font-weight: 600; }
+	nav > a:hover { border-color: var(--otc-accent); }
+	.next { text-align: end; }
+	small { display: block; margin-bottom: 0.25rem; font-weight: 400; color: var(--otc-muted); }
+</style>

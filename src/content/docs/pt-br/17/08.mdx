@@ -1,0 +1,64 @@
+---
+title: "Futuros perpétuos: o que são"
+lesson: "17.08"
+question: "O que é um futuro perpétuo?"
+description: "Um contrato sobre a cripto que nunca vence e permite alavancagem. É o produto mais negociado e o que mais liquida iniciantes."
+level: essential
+minutes: 5
+tags: ["cripto", "derivativos"]
+synonyms: ["perpétuo", "perpetual futures", "perp", "contrato perpétuo"]
+prerequisites: ["17.07"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**É um contrato que acompanha o preço de uma cripto e não tem data para acabar.** Você deixa uma garantia e controla um valor maior. Não recebe a moeda em nenhum momento.
+
+<LessonChart scene="perp-and-spot" />
+
+## Como ele fica perto do preço real
+
+Um futuro comum vence, e nesse dia o preço dele encontra o da moeda. O perpétuo não vence. No lugar disso, um lado paga ao outro, algumas vezes por dia. É o **funding**, tema da próxima aula.
+
+## Os preços na tela
+
+| Preço | Para que serve |
+| --- | --- |
+| Último | O do último negócio naquela exchange |
+| Índice | A média do spot em várias exchanges |
+| **De marcação** (*mark*) | O que decide a sua liquidação |
+
+Confira qual deles aciona o seu stop. Se for o "último", um pavio daquela exchange pode executá-lo.
+
+## Margem isolada e cruzada
+
+- **Isolada:** só a garantia daquela posição está em risco.
+- **Cruzada:** toda a conta de futuros garante todas as posições. Uma perda pode levar o resto.
+
+Muitas plataformas vêm com a cruzada ligada.
+
+## No Brasil
+
+Oferecer derivativos de cripto a brasileiros exige autorização da CVM. Na data desta aula, a licença do Banco Central não cobre isso. O caminho regulado é o **futuro de bitcoin da B3**, código BIT: cada contrato representa 0,01 bitcoin, vence na última sexta-feira do mês e é liquidado em dinheiro.
+
+Este curso explica o perpétuo para você reconhecer o risco, e não para recomendar o uso.
+
+<Mistake>
+Abrir um perpétuo achando que comprou bitcoin. Você tem um contrato com a exchange, e ele pode ser fechado sem perguntar.
+</Mistake>
+
+<Exercise>
+O contrato BIT representa 0,01 bitcoin. Com o bitcoin a R$ 270.000, quanto vale um contrato? Se cair 5%, quanto você perde comprado em um?
+
+<Fragment slot="answer">
+R$ 2.700 por contrato. A queda de 5% custa R$ 135.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [CVM limita exchanges: licença do BC não cobre ações tokenizadas](https://www.spacemoney.com.br/investimentos/criptomoedas/cvm-limita-exchanges-licenca-bc-acoes-tokenizadas/) (SpaceMoney, julho de 2026): derivativos de cripto exigem autorização da CVM.
+- [Futuro de Bitcoin em Reais](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/criptoativos/futuro-de-bitcoin-em-reais.htm) (B3): código, tamanho e vencimento.
+</Sources>

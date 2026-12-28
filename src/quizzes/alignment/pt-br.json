@@ -1,0 +1,36 @@
+{
+  "title": "O que os dois gráficos permitem?",
+  "ask": "O maior dá a direção, e o menor, o momento.",
+  "options": [
+    "Procurar compra",
+    "Procurar venda",
+    "Esperar"
+  ],
+  "items": [
+    {
+      "q": "Maior em alta. Menor caiu até um suporte e acaba de fazer um fundo mais alto.",
+      "answer": 0,
+      "why": "O recuo acabou, e o menor voltou a concordar com o maior."
+    },
+    {
+      "q": "Maior em alta. Menor caindo, longe de qualquer suporte.",
+      "answer": 2,
+      "why": "O recuo ainda está de pé. A direção é de alta, mas não há momento."
+    },
+    {
+      "q": "Maior lateral, com o preço no meio do range. Menor em alta.",
+      "answer": 2,
+      "why": "Sem direção no maior, o menor só vai de uma borda à outra."
+    },
+    {
+      "q": "Maior em baixa. Menor subiu até a resistência e perdeu o último fundo.",
+      "answer": 1,
+      "why": "O repique terminou na região certa, e os dois apontam para baixo."
+    },
+    {
+      "q": "Maior em alta, esticado. Menor subindo há 20 candles sem recuo.",
+      "answer": 2,
+      "why": "Os dois concordam, mas o stop ficaria longe. Espere um recuo."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+---
+title: "Classic mistakes of mini contract beginners"
+lesson: "18.34"
+question: "What are the most common mistakes of mini contract beginners?"
+description: "An account too small, too many contracts, too many trades. See the list and how to fix each one."
+level: essential
+minutes: 5
+tags: ["futures", "mistakes"]
+synonyms: ["mini index mistakes", "beginner", "day trading"]
+prerequisites: ["18.31", "18.32"]
+reviewed: 2026-12-28
+sourceHash: "9b51149955cc"
+---
+
+import { LessonChart, Mistake, Checklist, Exercise } from '@lesson';
+
+**Almost all come from the same root: using margin to decide size.** The contract is cheap to enter, and that hides the risk.
+
+<LessonChart scene="mini-account-days" />
+
+## The list
+
+| Mistake | What to do |
+| --- | --- |
+| Starting with R$500 | Simulator until the account can take 1 contract at 1% |
+| "6 contracts fit" | Calculate from the stop (lesson 18.31) |
+| Trading all day | A two-hour window |
+| A fixed stop in points | ATR and level (lesson 18.29) |
+| Switching WIN for WDO without redoing the math | A point is worth 50 times more |
+| Averaging down | One entry, one stop (lesson 11.08) |
+| No daily limit | A lock on the platform |
+| Holding a day trade until tomorrow | Close on time |
+| Forgetting tax | A monthly record |
+| Copying a live room | You get the price later |
+
+## The slower path, which works better
+
+1. Two months of simulator, with costs and a single rule.
+2. Three months with **1 contract**, even if the account allows more.
+3. Only increase with 100 recorded trades and a positive result after costs.
+
+And remember the research: those who persisted for more than 300 sessions, in general, lost. If the numbers are bad after six months, stopping is a good decision.
+
+<Checklist title="Before opening the platform tomorrow" pending="{n} still missing." done="You solved what breaks most mini contract accounts." items={["I know my number of contracts for today's stop", "The daily limit is set", "I marked the levels and the calendar", "I know when I will stop", "The stop goes together with the entry"]} />
+
+<Mistake>
+Blaming the broker, the robots or a "rigged market". Sometimes there is a real problem, but your spreadsheet usually explains almost everything.
+</Mistake>
+
+<Exercise>
+Choose three mistakes from the list that you have made or would be tempted to make. For each one, write a rule that stops it before it happens.
+
+<Fragment slot="answer">
+A good rule does not depend on willpower. Example: instead of "I will stop after three losses", "the platform locks at R$150".
+</Fragment>
+</Exercise>

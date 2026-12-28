@@ -1,0 +1,56 @@
+---
+title: "Correlação WDO x dólar à vista e DXY"
+lesson: "18.17"
+question: "Olhar o DXY ajuda a operar o mini-dólar?"
+description: "Ajuda a saber se o movimento é do mundo ou do Brasil. Não serve como sinal de entrada, porque a relação falha."
+level: essential
+minutes: 5
+tags: ["futuros", "mini-dólar"]
+synonyms: ["DXY", "PTAX", "dólar à vista", "correlação"]
+prerequisites: ["18.03", "16.16"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Ajuda a responder uma pergunta: o dólar está subindo no mundo, ou só aqui?** Se é no mundo, o movimento costuma ter mais fôlego. Se é só aqui, procure a notícia de Brasília.
+
+<LessonChart scene="wdo-and-dxy" />
+
+## Quatro referências
+
+| O que olhar | O que mostra |
+| --- | --- |
+| **Dólar à vista** | O preço das trocas entre bancos. Anda colado no futuro, que reage primeiro |
+| **DXY** | O dólar contra euro, iene e outras quatro moedas (aula 16.16) |
+| **Moedas parecidas** | Peso mexicano, rand sul-africano. Mostram o humor com países emergentes |
+| **DI** | Juros daqui (aula 18.18) |
+
+O peso mexicano, muitas vezes, diz mais sobre o real do que o DXY, que não tem nenhuma moeda de país emergente.
+
+## A PTAX
+
+É a taxa média calculada pelo Banco Central em consultas aos bancos ao longo da manhã e do começo da tarde. No **último dia útil do mês**, ela define o acerto de muitos contratos. Quem tem posição grande tenta puxar o preço para o seu lado, e o WDO pode ficar estranho nesses horários.
+
+## Como medir em vez de achar
+
+Correlação muda. Em um mês o WDO anda com o DXY, em outro não. Antes de usar como filtro, faça a conta com os seus dados (aula 11.10) e veja se a regra melhora de fato.
+
+<Mistake>
+Comprar WDO porque o DXY subiu há dez minutos. Quem precisava reagir já reagiu.
+</Mistake>
+
+<Exercise>
+O DXY está parado, o peso mexicano também, e o WDO sobe 1,2%. De onde vem o movimento, e que cuidado isso pede?
+
+<Fragment slot="answer">
+Do Brasil: fala de autoridade, contas públicas ou uma saída grande. Esses movimentos podem voltar tão rápido quanto vieram, se a notícia mudar.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Futuro míni de dólar comercial](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3).
+- [Manual de Apreçamento: Futuros](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3).
+</Sources>

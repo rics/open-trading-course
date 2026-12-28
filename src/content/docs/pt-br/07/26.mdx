@@ -1,0 +1,51 @@
+---
+title: "Ichimoku: visão geral das partes"
+lesson: "07.26"
+question: "Como ler o Ichimoku sem se perder?"
+description: "São cinco linhas, mas três perguntas resolvem: o preço está acima da nuvem? As linhas concordam? A nuvem é grossa?"
+level: essential
+minutes: 5
+tags: ["indicadores", "tendência"]
+synonyms: ["Ichimoku Kinko Hyo", "nuvem", "kumo", "tenkan", "kijun"]
+prerequisites: ["07.08"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**O Ichimoku junta em um só desenho direção, ritmo e regiões de suporte.** Parece complicado, e quase tudo é "meio da faixa" em períodos diferentes. Foi criado pelo jornalista japonês **Goichi Hosoda** e publicado nos anos 1960.
+
+## As partes principais
+
+<IndicatorLab kind="ichimoku" />
+
+| Linha | O que é |
+| --- | --- |
+| **Tenkan** | Meio entre máxima e mínima de 9 candles |
+| **Kijun** | O mesmo, com 26 |
+| **Senkou A** | Média de Tenkan e Kijun, desenhada 26 candles à frente |
+| **Senkou B** | Meio de 52 candles, também à frente |
+| **Chikou** | O fechamento, desenhado 26 candles atrás |
+
+A **nuvem** (kumo) é o espaço entre A e B.
+
+## Três perguntas
+
+1. **Onde está o preço?** Acima da nuvem, contexto de alta. Abaixo, de baixa. Dentro, espere.
+2. **Tenkan está acima de Kijun?** É parecido com um cruzamento de médias.
+3. **A nuvem é grossa?** Quanto mais grossa, maior foi a faixa de preços ali, e mais difícil costuma ser atravessá-la.
+
+## Limites
+
+A nuvem à frente **não é previsão**: é uma conta antiga desenhada mais à direita. E 9, 26 e 52 vêm da semana de seis dias de bolsa do Japão da época.
+
+<Mistake>
+Usar as cinco linhas como cinco confirmações. Todas saem das mesmas máximas e mínimas.
+</Mistake>
+
+<Exercise>
+Sorteie até o preço ficar dentro da nuvem. O que Tenkan e Kijun fazem nesse trecho?
+
+<Fragment slot="answer">
+Em geral, cruzam-se com frequência. Dentro da nuvem, o mercado está sem lado, e os outros sinais perdem valor.
+</Fragment>
+</Exercise>

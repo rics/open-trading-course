@@ -1,0 +1,26 @@
+{
+  "title": "Sinal, gatilho ou confirmação?",
+  "ask": "Uma pessoa opera a mesma regra da animação. Classifique cada momento.",
+  "options": [
+    "Sinal",
+    "Gatilho",
+    "Confirmação"
+  ],
+  "items": [
+    {
+      "q": "Aparece uma pin bar no suporte.",
+      "answer": 0,
+      "why": "Avisa que algo pode acontecer. Nenhuma ordem foi executada."
+    },
+    {
+      "q": "O preço passa um tick acima da máxima da pin bar, e a ordem é executada.",
+      "answer": 1,
+      "why": "É o evento exato que coloca você na operação."
+    },
+    {
+      "q": "O candle seguinte fecha longe do suporte.",
+      "answer": 2,
+      "why": "Reforça a leitura depois da entrada."
+    }
+  ]
+}

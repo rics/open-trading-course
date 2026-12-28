@@ -1,0 +1,11 @@
+{
+  "title": "A purchase that wins and then loses",
+  "alt.main": "Buy at 20.8. Price rises to 23.0 and then falls to 19.8, below the entry.",
+  "entry": "buy 20.8",
+  "gain": "+2.2",
+  "loss": "−1.0",
+  "s1": "<strong>Before the entry, you have nothing at stake.</strong> This is called being flat, or out.",
+  "s2": "<strong>Buy at 20.8. Now you are long.</strong> You gain if price rises and lose if it falls.",
+  "s3": "<strong>Price rises to 23.0.</strong> The gain is 2.2 per unit, but it only becomes real when you sell.",
+  "s4": "<strong>Those who did not sell saw the gain turn into a loss.</strong> At 19.8, the position loses 1.0 per unit."
+}

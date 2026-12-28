@@ -1,0 +1,56 @@
+---
+title: "How to use Fibonacci without drawing all over the chart"
+lesson: "07.31"
+question: "Are Fibonacci levels special?"
+description: "Test them on thousands of random pullbacks and see what a study of the Dow found. Then, three rules of use."
+level: essential
+minutes: 5
+tags: ["fibonacci", "critical thinking"]
+synonyms: ["does Fibonacci work", "Fibonacci criticism"]
+prerequisites: ["07.30"]
+sourceHash: "50095a20d0fa"
+---
+
+import { FibLab, Mistake, Exercise, Sources } from '@lesson';
+
+**There is no good evidence that price respects 38.2% or 61.8% more than other numbers.** Fibonacci works as a common ruler. The mistake is filling the chart until some line hits.
+
+## The test
+
+<FibLab />
+
+If the numbers were special, there would be peaks. In random prices there **are none**, as expected. The question is whether the real market is different.
+
+## What was found in the real market
+
+Roy Batchelor and Richard Ramyar studied turning points in the **Dow Jones index** and looked for proportions that appeared more than chance. A few looked special, but no more than you would expect when testing so many. The conclusion went against the "magic numbers".
+
+## Why it seems to work
+
+- The lines cover much of the path. With six levels, price is almost always near one.
+- We remember the exact touch and forget the others.
+- Many people look at the same lines, which may create some reaction.
+
+## Three rules for using it well
+
+1. **One leg only**, the most recent and clear.
+2. **Three lines at most:** 38.2%, 50% and 61.8%.
+3. **Never alone.** The line only counts if there is a chart level in the same place.
+
+<Mistake>
+Drawing Fibonacci on five legs and calling the place where lines meet a confluence. With thirty lines, they always meet somewhere.
+</Mistake>
+
+<Exercise>
+Draw again five times and compare the two numbers in the result. Did Fibonacci always win?
+
+<Fragment slot="answer">
+No. The two percentages stay close and trade places. That is what you see when nothing is special.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Magic numbers in the Dow](https://openaccess.city.ac.uk/id/eprint/16276/) (Batchelor and Ramyar, City University London).
+</Sources>

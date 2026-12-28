@@ -1,0 +1,14 @@
+{
+  "title": "O custo do mês no mini-índice",
+  "ask": "Vinte dias de pregão. Some as taxas e o slippage de cada ida e volta.",
+  "trades": "Operações por dia",
+  "contracts": "Contratos",
+  "fee": "Taxas por contrato, ida e volta",
+  "slip": "Slippage, em pontos",
+  "target": "Alvo médio, em pontos",
+  "targetBar": "Alvo de um contrato",
+  "eachBar": "Custo de um contrato",
+  "light": "<strong>Cada operação custa {each} por contrato, ou {share} do alvo. No mês, {month}.</strong>",
+  "heavy": "<strong>Cada operação custa {each} por contrato, ou {share} do alvo. No mês, {month}.</strong> Alvo maior ou menos operações reduzem esse peso.",
+  "note": "R$ 0,50 é a tarifa aproximada da B3 em dezembro de 2026, sem corretagem. Confira a sua nota."
+}

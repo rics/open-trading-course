@@ -1,0 +1,22 @@
+{
+  "title": "An ascending triangle: three endings",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "A top near 56 and higher and higher lows. A candle closes above the top, at 56.8. Buy at 57.1, stop at 55.0 and target at 60.8, which is reached.",
+  "alt.bad": "A top near 56 and higher and higher lows. A candle closes above the top, at 56.8. Buy at 57.1. Price turns back and hits the stop at 55.0.",
+  "alt.skip": "Price stays squeezed until almost the tip of the triangle and then leaves through the bottom, without strength.",
+  "entry": "buy 57.1",
+  "stop": "stop 55.0",
+  "target": "target 60.8",
+  "top": "top",
+  "s1": "<strong>Context.</strong> A flat top, touched three times, and higher and higher lows.",
+  "s2": "<strong>Signal.</strong> A candle closes above the top, still far from the tip of the triangle.",
+  "s3": "<strong>Trigger.</strong> The next candle passes the high of the signal.",
+  "s4": "<strong>Stop below the signal candle, target from the height of the triangle.</strong> Risk of 2.1 and gain of 3.7, or 1.8R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.8R, minus costs.",
+  "b5": "<strong>Price returns into the triangle and hits the stop.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>The same triangle.</strong>",
+  "k2": "<strong>Price gets near the tip without breaking out.</strong> The room is gone, and the contest has cooled. The setup has expired.",
+  "k3": "<strong>It leaves through the bottom, without strength.</strong> Near the tip, either side says little."
+}

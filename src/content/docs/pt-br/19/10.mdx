@@ -1,0 +1,70 @@
+---
+title: "Operações no exterior, inclusive Forex: Lei 14.754/2023, câmbio e remessas"
+lesson: "19.10"
+question: "Como o Brasil tributa Forex e investimentos em corretora estrangeira?"
+description: "15% sobre o resultado do ano, em reais, sem isenção mensal. O câmbio entra na conta, e as perdas passam para os anos seguintes."
+level: specialization
+minutes: 6
+tags: ["tributação", "exterior", "Forex"]
+synonyms: ["Lei 14.754", "imposto forex", "IOF remessa exterior", "imposto corretora estrangeira", "offshore"]
+prerequisites: ["19.02", "16.01"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**O ganho no exterior paga 15%, uma vez por ano, na declaração, e sem isenção.** Vale para ações, ETFs, Forex e cripto em corretora de fora, desde 2024.
+
+<CalcLab kind="abroad" />
+
+## Como a conta funciona
+
+- **Em reais.** O custo é convertido pela cotação do Banco Central na data da compra. O valor recebido, pela da data da venda. Se o dólar subiu, há ganho mesmo com o ativo parado.
+- **Quando encerra.** Posição aberta não paga. Paga o que foi vendido, resgatado ou recebido no ano.
+- **Tudo somado.** Ganhos e perdas de várias corretoras de fora se compensam. O que sobrar de perda passa para os anos seguintes.
+- **Separado do Brasil.** Perda lá fora não abate ganho na B3, nem o contrário.
+- **Imposto pago lá** pode ser descontado, se houver acordo ou reciprocidade com o país.
+
+O dinheiro parado em conta que não rende é uma exceção: a variação do dólar nesse saldo continua isenta.
+
+## Forex
+
+A Receita trata Forex dentro dessa mesma regra. A antiga isenção de vendas de até R$ 35 mil **acabou em 2024**.
+
+Pagar imposto não torna a corretora confiável. A CVM alerta que nenhuma corretora de Forex tem autorização para captar clientes no Brasil (aula 16.01). O imposto é devido mesmo assim.
+
+## Mandar o dinheiro
+
+O **IOF** incide na remessa. Em dezembro de 2026:
+
+| Finalidade | IOF |
+| --- | --- |
+| Investimento no exterior | 1,1% |
+| Conta sua no exterior, para outros usos | 3,5% |
+| Cartão internacional | 3,5% |
+
+Essas alíquotas vêm de um decreto que ainda estava em discussão no STF. Confira no dia. A finalidade fica registrada no contrato de câmbio, e ela precisa ser **verdadeira**.
+
+O custo total é o IOF mais a diferença entre a cotação cobrada e a do mercado. Peça o **VET**, o Valor Efetivo Total, antes de confirmar.
+
+<Mistake>
+Calcular o ganho em dólar e converter no fim. Quem comprou com o dólar a R$ 5,00 e vendeu com ele a R$ 5,60 tem um ganho em reais que não aparece no extrato da corretora.
+</Mistake>
+
+<Exercise>
+Você aplicou US$ 2.000 com o dólar a R$ 5,50 e perdeu 5% em dólar. Resgatou com o dólar a R$ 6,00. Há imposto?
+
+<Fragment slot="answer">
+O custo foi de R$ 11.000. Você recebeu US$ 1.900, ou R$ 11.400. O ganho em reais é de R$ 400, e 15% são R$ 60, se não houver perdas para abater.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Perguntas e respostas sobre a Lei 14.754/2023, perguntas 16 a 23 e 45](https://www.gov.br/fazenda/pt-br/acesso-a-informacao/perguntas-frequentes/tributacao-offshore/perguntas-e-respostas-offshores-in-rfb-2-180-22-05-24.pdf) (Ministério da Fazenda).
+- [Perguntas e Respostas IRPF 2026, perguntas 473, 653 e 680](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Tabela do IOF 2026](https://www.barbieriadvogados.com/iof/) (Barbieri Advogados).
+- [IOF em 2026: cartão, espécie e remessa](https://ouviram.com.br/economia/iof-2026-aliquotas-cartao-internacional-remessa-cambio) (Ouviram).
+- [Alerta sobre Forex](https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/alertas/alerta_cvm_forex_2024.pdf/@@download/file) (CVM).
+</Sources>

@@ -1,0 +1,10 @@
+{
+  "title": "O preço pula por cima do stop",
+  "alt.main": "O preço fecha em 52,4 e abre no dia seguinte em 49,6. Um stop em 51 executa perto de 49,6.",
+  "stop": "stop 51,0",
+  "gap": "sem negócios",
+  "s1": "<strong>O dia fecha em 52,4.</strong> Há um stop em 51,0, e tudo parece protegido.",
+  "s2": "<strong>No dia seguinte, o primeiro negócio sai a 49,6.</strong> Ninguém negociou nos preços do meio.",
+  "s3": "<strong>O stop dispara, mas executa perto de 49,6.</strong> Não havia comprador em 51,0.",
+  "s4": "<strong>A perda ficou 1,4 maior por unidade.</strong> O stop funcionou. O preço é que não passou por ele."
+}

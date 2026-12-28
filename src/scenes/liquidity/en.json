@@ -1,0 +1,18 @@
+{
+  "bidHead": "want to buy",
+  "askHead": "want to sell",
+  "title": "The same purchase of 500 units in two assets",
+  "tab.deep": "High liquidity",
+  "tab.thin": "Low liquidity",
+  "alt.deep": "Large offers at every price. A purchase of 500 is filled entirely at 10.02.",
+  "alt.thin": "Small offers. The same purchase of 500 uses up three prices, from 10.02 to 10.04.",
+  "n1": "an order to buy 500 arrives",
+  "dn": "all at 10.02",
+  "tn": "average price: 10.033",
+  "d1": "<strong>There are many people at each price.</strong> Hundreds of units on each side.",
+  "d2": "<strong>An order to buy 500 arrives.</strong> The first price alone can handle it.",
+  "d3": "<strong>Price barely notices.</strong> There are still 300 units at 10.02.",
+  "t1": "<strong>Here there are few people.</strong> The quantities are much smaller.",
+  "t2": "<strong>The same order of 500 arrives.</strong> The first price has 100, the second 150 and the third 250.",
+  "t3": "<strong>The order uses up all three prices.</strong> The buyer paid more and pushed the market too."
+}

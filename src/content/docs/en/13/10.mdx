@@ -1,0 +1,52 @@
+---
+title: "Costs and slippage in the backtest"
+lesson: "13.10"
+question: "Does my test include what I would really pay?"
+description: "Costs and slippage can turn a winning rule into a losing one. Learn to measure them in R and subtract them from the test."
+level: essential
+minutes: 4
+tags: ["testing", "costs"]
+synonyms: ["transaction costs", "slippage", "realistic backtest", "custos no teste"]
+prerequisites: ["01.19", "13.05"]
+sourceHash: "39a1406dabff"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A test without costs answers a question that does not exist: how much the rule would make for free.** Subtract from each trade what you would really pay.
+
+## The effect on 60 trades
+
+<LessonChart scene="costs-on-backtest" />
+
+## Calculate your cost in R
+
+> Cost in R = total cost of the trade ÷ risk of the trade
+
+1. Add commission, exchange fees and spread, on **entry and exit**.
+2. Add average slippage. With no records yet, use at least **one tick on each side** for market and stop orders.
+3. Divide by the money at risk.
+
+Example: costs of 4 and slippage of 2, with 40 at risk: 6 ÷ 40 = **0.15R**.
+
+## Why tight stops suffer more
+
+The cost in money hardly changes, but the risk does. With a stop half the size and the same quantity, the cost in R doubles. That is why scalping is so sensitive (lesson 10.01).
+
+## Other details that inflate a test
+
+- **A limit order that price only touched.** Count it as not filled, unless price went through it.
+- **A stop with a gap.** Use the opening price, not the stop price.
+- **Stop and target in the same candle.** Without knowing the order, count the stop.
+
+<Mistake>
+Adding costs only at the end, with an "approximate" value for the total. Subtracting them from each trade also changes the win rate and the largest fall.
+</Mistake>
+
+<Exercise>
+A rule makes +0.10R per trade without costs. The risk is 50, and the total cost is 6. Is it worth trading?
+
+<Fragment slot="answer">
+The cost is 6 ÷ 50 = 0.12R. The result becomes −0.02R. As it is, no. A wider stop with fewer trades, or lower costs, could change the math.
+</Fragment>
+</Exercise>

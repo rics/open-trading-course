@@ -1,0 +1,60 @@
+---
+title: "ETFs: operar uma cesta de ativos"
+lesson: "15.10"
+question: "Dá para operar a bolsa inteira com um código só?"
+description: "Sim, com um ETF, um fundo que segue um índice e é negociado como ação. Veja o que comparar antes de escolher um."
+level: essential
+minutes: 5
+tags: ["ações", "ETF"]
+synonyms: ["ETF", "fundo de índice", "BOVA11"]
+prerequisites: ["15.09"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Sim, com um ETF.** É um fundo que segue um índice e tem cotas negociadas na bolsa, como uma ação. Uma cota já traz um pedaço de todas as empresas da cesta.
+
+<LessonChart scene="etf-fees" />
+
+## O que comparar
+
+1. **O que ele segue.** Ações brasileiras, dos Estados Unidos, renda fixa, ouro. O nome nem sempre deixa claro.
+2. **A taxa** por ano. Ela é descontada do valor da cota, sem aparecer no extrato.
+3. **A liquidez.** Um ETF pouco negociado tem spread largo, mesmo com ações líquidas dentro.
+4. **A aderência**: o quanto ele acompanha o índice, depois de custos.
+5. **Os dividendos.** Alguns reinvestem dentro do fundo, e outros distribuem.
+
+## Para o trader
+
+- O risco de uma empresa só fica diluído. Um resultado ruim não derruba 20% da cesta.
+- O risco do mercado inteiro continua. Em uma crise, a cesta cai.
+- Setups de tendência e de suporte funcionam do mesmo jeito que em uma ação. O gráfico costuma ter menos saltos.
+
+## O preço e o valor
+
+A cota tem um valor justo, a soma do que há dentro dela. O preço na tela pode ficar um pouco acima ou abaixo. Em ETFs de ações estrangeiras isso é comum, porque a bolsa de lá pode estar fechada.
+
+## Alavancados e inversos
+
+Alguns ETFs, comuns nos Estados Unidos, prometem duas ou três vezes a variação do **dia**, ou o contrário dela. O efeito se acumula de um jeito que surpreende: em um mercado que vai e volta, eles perdem valor mesmo com o índice parado. Não são feitos para segurar por semanas.
+
+Na B3, a venda de cotas de ETF de ações não tem a isenção mensal que vale para ações (aula 19.04).
+
+<Mistake>
+Escolher só pela taxa. Um ETF com taxa de 0,1% e spread de 1% custa mais caro para quem opera do que um de 0,3% com spread de 0,05%.
+</Mistake>
+
+<Exercise>
+Um índice cai 10% em um dia e sobe 11,1% no seguinte, voltando ao começo. Quanto faz um ETF de duas vezes a variação diária?
+
+<Fragment slot="answer">
+Cai 20% e sobe 22,2%: 0,80 × 1,222 = 0,978. Perdeu 2,2% com o índice no mesmo lugar.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [ETF: tudo o que você precisa saber antes de investir](https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/etfs/etf-tudo-o-que-voce-precisa-saber-antes-de-investir/) (B3).
+</Sources>

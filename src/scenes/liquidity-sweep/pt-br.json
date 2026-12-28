@@ -1,0 +1,15 @@
+{
+  "title": "Varreu ou rompeu?",
+  "tab.sweep": "Varredura",
+  "tab.break": "Rompimento",
+  "alt.sweep": "O preço passa de 55 até 56, fecha em 54,4 e cai a 50,2.",
+  "alt.break": "O preço passa de 55, fecha em 55,8 e segue até 58.",
+  "high": "topos anteriores",
+  "sweep": "passou e voltou",
+  "stop": "stop",
+  "a1": "<strong>Topos em 55, com ordens esperando acima.</strong>",
+  "a2": "<strong>O preço vai a 56 e fecha de volta em 54,4.</strong> As ordens foram executadas, e não apareceu quem continuasse a compra.",
+  "a3": "<strong>A queda vem depois.</strong> Uma venda aqui teria stop acima do pavio. Nem toda varredura termina assim.",
+  "b1": "<strong>Mesmo começo, outro fechamento: 55,8.</strong>",
+  "b2": "<strong>O preço ficou acima e seguiu.</strong> Durante o candle, era impossível separar os dois casos."
+}

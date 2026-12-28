@@ -1,0 +1,52 @@
+---
+/** Six 90% ranges: most people discover theirs are too narrow. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('calibration-lab', toLocale(Astro.locals.starlightRoute.locale));
+/** General facts that do not go out of date. */
+const answers = [8849, 206, 1756, 118, 1687, 1792];
+---
+<calibration-lab class="figure tool not-content" data-text={JSON.stringify(t)} data-answers={answers.join(' ')}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<form>
+		{answers.map((_, i) => <fieldset>
+			<legend>{t[`q${i + 1}`]}</legend>
+			<input type="number" required placeholder={t.from} aria-label={t.from} /><input type="number" required placeholder={t.to} aria-label={t.to} />
+			<p role="status" />
+		</fieldset>)}
+		<button class="action">{t.check}</button>
+	</form>
+	<p class="verdict" role="status">{t.hint}</p>
+</calibration-lab>
+<script>
+	class CalibrationLab extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const answers = this.dataset.answers!.split(' ').map(Number);
+			this.querySelector('form')!.addEventListener('submit', (event) => {
+				event.preventDefault();
+				let hits = 0;
+				this.querySelectorAll('fieldset').forEach((row, i) => {
+					const ends = [...row.querySelectorAll('input')].map((e) => e.valueAsNumber);
+					const inside = Math.min(...ends) <= answers[i] && answers[i] <= Math.max(...ends);
+					if (inside) hits++;
+					row.className = inside ? 'in' : 'out';
+					// Years are written without a thousands separator.
+					const year = [2, 4, 5].includes(i);
+					row.querySelector('p')!.textContent = (inside ? t.inside : t.outside).replace('{a}', year ? String(answers[i]) : answers[i].toLocaleString(document.documentElement.lang));
+				});
+				this.querySelector('.verdict')!.innerHTML = (hits >= 5 ? t.good : t.narrow).replace('{n}', String(hits));
+			});
+		}
+	}
+	customElements.define('calibration-lab', CalibrationLab);
+</script>
+<style>
+	fieldset { margin: 0.9rem 0 0; padding: 0.9rem 0 0; border: 0; border-top: 1px solid var(--otc-rule); }
+	legend { float: left; width: 100%; padding: 0; margin-bottom: 0.5rem; color: var(--otc-ink); font-weight: 600; line-height: 1.45; }
+	input { clear: both; width: 7.5rem; margin-inline-end: 0.6rem; padding: 0.5rem 0.7rem; border: 1.5px solid var(--otc-rule); border-radius: 8px; background: var(--otc-paper); color: var(--otc-ink); font: inherit; font-variant-numeric: tabular-nums; }
+	fieldset p { margin: 0.4rem 0 0; font-weight: 600; }
+	.in p { color: var(--otc-up); }
+	.out p { color: var(--otc-down); }
+</style>

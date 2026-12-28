@@ -1,0 +1,14 @@
+{
+  "title": "Corpo dentro do corpo, ou candle dentro do candle",
+  "tab.harami": "Harami",
+  "tab.inside": "Inside bar",
+  "alt.harami": "Um candle grande de baixa e um pequeno de alta com o corpo dentro do corpo anterior. O pavio superior passa da máxima do primeiro.",
+  "alt.inside": "O segundo candle fica inteiro dentro do primeiro, pavios incluídos.",
+  "body": "corpo anterior",
+  "mh": "máxima",
+  "ml": "mínima",
+  "h1": "<strong>O corpo pequeno cabe no corpo grande. É um harami.</strong> O pavio dele passa da máxima do primeiro, então não é inside bar.",
+  "h2": "<strong>A queda perdeu força, e o preço subiu.</strong> Com outro candle seguinte, poderia ter continuado.",
+  "i1": "<strong>Agora o candle inteiro cabe dentro do anterior.</strong> É um inside bar. Como abre no fechamento do primeiro, o corpo está na borda.",
+  "i2": "<strong>As linhas do candle-mãe servem de gatilho.</strong> O harami não tem uma regra tão direta."
+}

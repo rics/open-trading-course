@@ -1,0 +1,12 @@
+{
+  "title": "How far away liquidation is",
+  "ask": "Long bitcoin at 50,000. Choose the leverage and how far price moves on an ordinary day.",
+  "lever": "Leverage",
+  "day": "Move of an ordinary day",
+  "roomBar": "Fall that liquidates you",
+  "dayBar": "Move of an ordinary day",
+  "inside": "<strong>A {room} fall liquidates the position, at {price}. An ordinary day already goes past that.</strong> You can be right about the week and lose everything in the first hour.",
+  "near": "<strong>A {room} fall liquidates the position, at {price}.</strong> That is {days} ordinary days in a row against you.",
+  "far": "<strong>A {room} fall liquidates the position, at {price}.</strong> The stop should come out long before that.",
+  "note": "A simplified calculation, with a 0.5% maintenance margin and no fees. Each exchange has its own table."
+}

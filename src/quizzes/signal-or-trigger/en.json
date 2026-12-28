@@ -1,0 +1,26 @@
+{
+  "title": "Signal, trigger or confirmation?",
+  "ask": "A person trades the same rule as the animation. Classify each moment.",
+  "options": [
+    "Signal",
+    "Trigger",
+    "Confirmation"
+  ],
+  "items": [
+    {
+      "q": "A pin bar appears at support.",
+      "answer": 0,
+      "why": "It warns that something may happen. No order has been filled."
+    },
+    {
+      "q": "Price goes one tick above the pin bar's high, and the order is filled.",
+      "answer": 1,
+      "why": "It is the exact event that puts you in the trade."
+    },
+    {
+      "q": "The next candle closes far from support.",
+      "answer": 2,
+      "why": "It strengthens the reading after the entry."
+    }
+  ]
+}

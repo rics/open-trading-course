@@ -1,0 +1,51 @@
+---
+title: "Estocástico"
+lesson: "07.21"
+question: "O que o estocástico mede?"
+description: "Onde o fechamento está dentro da faixa recente. Perto de 100, fecha nas máximas. É rápido e barulhento."
+level: essential
+minutes: 3
+tags: ["indicadores", "momentum"]
+synonyms: ["stochastic oscillator", "%K", "%D", "George Lane"]
+prerequisites: ["07.19"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**O estocástico diz em que altura da faixa recente o preço fechou.** 100 é o topo dos últimos 14 candles, 0 é o fundo. Foi difundido por **George Lane** a partir dos anos 1950.
+
+## Conte os extremos
+
+<IndicatorLab kind="stochastic" />
+
+## A conta
+
+> %K = (fechamento − mínima do período) ÷ (máxima − mínima) × 100
+
+O **%D** é a média de 3 do %K. A versão mais usada, a "lenta", já suaviza o %K, como no exercício.
+
+## RSI ou estocástico?
+
+| | RSI | Estocástico |
+| --- | --- | --- |
+| **Mede** | Tamanho das altas contra o das quedas | Posição na faixa |
+| **Velocidade** | Mais calmo | Mais nervoso |
+| **Extremos** | 30 e 70 | 20 e 80 |
+
+Escolha **um**. Eles concordam quase sempre, e a concordância não acrescenta nada.
+
+## Onde ajuda
+
+Em um **range** já definido, sair da zona de 20 com o preço na borda de baixo é um gatilho razoável. Em tendência, ele passa o tempo todo colado em 80 ou em 20.
+
+<Mistake>
+Operar cada cruzamento de %K e %D. São dezenas por semana, e a maior parte acontece no meio da faixa.
+</Mistake>
+
+<Exercise>
+Máxima do período 60, mínima 50, fechamento 58. Quanto vale o %K?
+
+<Fragment slot="answer">
+(58 − 50) ÷ 10 × 100 = 80.
+</Fragment>
+</Exercise>

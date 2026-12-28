@@ -1,0 +1,52 @@
+---
+title: "Mean reversion"
+lesson: "10.16"
+question: "What is mean reversion?"
+description: "The idea that prices far from the center come back. It works sideways, and many small wins can hide a huge loss."
+level: essential
+minutes: 4
+tags: ["styles", "mean reversion"]
+synonyms: ["mean reversion", "reversion to the mean"]
+prerequisites: ["04.15", "07.14"]
+sourceHash: "9046839ecb36"
+---
+
+import { RuleLab, Mistake, Exercise } from '@lesson';
+
+**Mean reversion is buying below the usual and selling above it, expecting price to return to the center.** It needs a market that has a center.
+
+## Follow the rule in three markets
+
+<RuleLab rule="reversion" />
+
+Sideways, it is right most of the time. In a trend, the average moves too, and price "returns" to it much farther from your entry.
+
+## Is countertrend the same thing?
+
+They are relatives. The difference is the context:
+
+| | Mean reversion | Countertrend |
+| --- | --- | --- |
+| **Market** | Sideways, with a center | Trending |
+| **Bet** | The balance continues | The move went too far |
+| **Frequency** | High | Low |
+
+## Common tools
+
+Bollinger Bands, RSI, VWAP, the edges of a range. They all measure distance. None says whether there is a center.
+
+## The profile of the results
+
+Many small gains, a few large losses. The account rises smoothly for months and gives everything back in a week, when the sideways phase ends. **The stop is what separates a style from a trap.**
+
+<Mistake>
+Removing the stop because "it always comes back". It almost always does, and the exception is the one that breaks the account.
+</Mistake>
+
+<Exercise>
+You won 18 of the last 20 trades, with 0.3R each. The two losses were 1R. Are you doing well?
+
+<Fragment slot="answer">
+18 × 0.3 − 2 = +3.4R. Positive, but a single loss of 4R erases everything. Look at the largest possible loss, not the win rate.
+</Fragment>
+</Exercise>

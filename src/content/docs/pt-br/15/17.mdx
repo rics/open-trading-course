@@ -1,0 +1,59 @@
+---
+title: "Venda a descoberto em ações: aluguel de papel"
+lesson: "15.17"
+question: "Como ganhar com a queda de uma ação?"
+description: "Alugando a ação de alguém, vendendo e recomprando depois. Entenda o aluguel, os custos e por que a perda não tem limite."
+level: essential
+minutes: 5
+tags: ["ações", "venda a descoberto", "B3"]
+synonyms: ["venda a descoberto", "short selling", "aluguel de ações", "BTC", "short squeeze"]
+prerequisites: ["01.08", "15.13"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Você aluga a ação de alguém, vende e recompra depois para devolver.** Se o preço cair, fica com a diferença. Se subir, paga a diferença, e não há limite para isso.
+
+<CalcLab kind="short" />
+
+## O caminho completo
+
+1. Você aluga as ações e deixa uma **garantia** na bolsa.
+2. Vende no mercado e recebe o valor, que fica bloqueado.
+3. Recompra e devolve, com a **taxa de aluguel**, cobrada por dia.
+
+No day trade, a venda e a compra se compensam no mesmo dia, e o aluguel não é necessário. Se você não recomprar até o fim do pregão, vai precisar dele.
+
+## O que pode dar errado
+
+- **A taxa muda.** Cada contrato tem a sua, livre, combinada entre as partes. Em ações muito procuradas para venda, ela passa de 50% ao ano.
+- **Dividendos saem do seu bolso.** Eles são devolvidos ao dono.
+- **O dono pode pedir de volta**, em contratos que permitem isso. Pela B3, você tem 2 dias úteis se o pedido vier antes das 9h30, e 3 se vier depois.
+- **Pode não haver ação para alugar.** Aí a corretora recompra por você.
+- **Short squeeze.** Uma alta força os vendidos a recomprar, e as recompras aumentam a alta.
+
+## Por que o risco não é igual ao da compra
+
+Na compra, o pior caso é a ação ir a zero. Na venda, uma ação de R$ 50 pode ir a 100, a 200. Um salto de 40% contra você passa por cima do stop.
+
+Por isso, quem vende a descoberto costuma usar posição menor, evitar véspera de resultado e fugir de ações pequenas.
+
+<Mistake>
+Vender uma ação pequena depois de uma alta de 80% porque "não faz sentido". É nelas que o aluguel é mais caro e os saltos, maiores.
+</Mistake>
+
+<Exercise>
+Você vende 200 ações a R$ 30 e recompra a R$ 28 depois de 20 dias. O aluguel custou R$ 25, e a empresa pagou R$ 0,60 por ação. Qual foi o resultado?
+
+<Fragment slot="answer">
+Ganho de preço de R$ 400, menos R$ 25 de aluguel e R$ 120 de dividendo: R$ 255, sem contar corretagem e emolumentos.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Empréstimo de ativos: perguntas frequentes](https://www.b3.com.br/pt_br/produtos-e-servicos/emprestimo-de-ativos/renda-variavel/perguntas-frequentes/) (B3): taxas, proventos e prazos de devolução.
+- [Empréstimo de ações](https://www.gov.br/investidor/pt-br/investir/como-investir/como-funciona-a-bolsa/btc-emprestimo-de-acoes) (Portal do Investidor, CVM): garantias e contraparte.
+</Sources>

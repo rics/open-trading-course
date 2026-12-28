@@ -1,0 +1,19 @@
+{
+  "title": "O que a ordem stop faz",
+  "tab.protect": "Para sair",
+  "tab.enter": "Para entrar",
+  "alt.protect": "Compra em 40, stop em 39. O preço cai, aciona o stop e continua até 37,2.",
+  "alt.enter": "O preço bate várias vezes em 40. Uma compra stop é acionada quando ele passa desse nível.",
+  "entry": "compra 40,0",
+  "stop": "stop 39,0",
+  "saved": "perda evitada",
+  "level": "40,0",
+  "buystop": "compra stop",
+  "a1": "<strong>Compra a 40,0.</strong> Se a ideia estiver errada, onde você sai?",
+  "a2": "<strong>Uma ordem stop fica guardada em 39,0.</strong> Ela só vira ordem de venda se o preço chegar lá.",
+  "a3": "<strong>O preço toca 39,0, e a venda é disparada.</strong> A perda fica perto do valor planejado.",
+  "a4": "<strong>O preço continuou até 37,2.</strong> O stop não evitou a perda. Ele impediu que ela crescesse.",
+  "b1": "<strong>O preço não consegue passar de 40,0.</strong> Você só quer comprar se ele passar.",
+  "b2": "<strong>A compra stop dispara acima de 40,0.</strong> Ela compra mais caro que o preço atual, de propósito.",
+  "b3": "<strong>Desta vez, o movimento seguiu.</strong> Muitas vezes ele volta, e por isso a entrada também precisa de um stop de saída."
+}

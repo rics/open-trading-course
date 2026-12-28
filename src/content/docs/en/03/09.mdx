@@ -1,0 +1,49 @@
+---
+title: "Volume bars"
+lesson: "03.09"
+question: "What changes on a volume-based chart?"
+description: "Each bar closes after the same quantity has traded. Large orders come to count for more than small ones."
+level: essential
+minutes: 4
+tags: ["charts", "volume"]
+synonyms: ["volume bar chart", "constant volume bars"]
+prerequisites: ["03.08"]
+sourceHash: "9f94a22d0920"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**With volume bars, each bar closes when a fixed quantity has traded**, such as 1,000 contracts. It does not matter whether that took ten orders or a thousand.
+
+Do not confuse them with the **volume histogram** below an ordinary chart. That one measures the volume of each candle (Module 8).
+
+## Change the quantity
+
+<ChartTypeLab type="volume" />
+
+## Against the tick chart
+
+A tick chart counts **trades**. Volume bars count **quantity**. If an order of 500 contracts comes in at once:
+
+- on the tick chart, it is one trade;
+- on 1,000-contract volume bars, it is half a bar.
+
+## When it helps
+
+Because every bar has the same volume, compare their **height**. A tall bar means price traveled far on that quantity: there were few people on the other side. A short bar means someone held it.
+
+## Where it fails
+
+In spot forex, there is no single volume for the whole market. What you see is only your broker's.
+
+<Mistake>
+Using the same value all year. Normal volume changes, and in futures it falls near expiry. Review it every month or at every contract roll.
+</Mistake>
+
+<Exercise>
+On 1,000-contract bars, three in a row were very short right on a support. What does that suggest?
+
+<Fragment slot="answer">
+That 3,000 contracts traded without price giving way: someone bought what was being sold. It is a clue, and the support can still fall.
+</Fragment>
+</Exercise>

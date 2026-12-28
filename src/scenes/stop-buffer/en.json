@@ -1,0 +1,13 @@
+{
+  "title": "The tight stop and the stop with slack",
+  "alt.main": "The stop at 69.7, right at the wick, is hit by a move to 69.5. The stop at 69.2, with slack, is not.",
+  "zone": "support",
+  "entry": "buy 71.5",
+  "tight": "tight stop 69.7",
+  "buffer": "stop with slack 69.2",
+  "s1": "<strong>A rejection at support, and the buy fills at 71.5.</strong> The low of the signal was 69.7.",
+  "s2": "<strong>The obvious stop is exactly at the low: 69.7.</strong> It is where many people put theirs.",
+  "s3": "<strong>Another test drops to 69.5 and comes back.</strong> It went 0.2 past the previous wick and took out those who were right there.",
+  "s4": "<strong>With slack of half an average candle, the stop goes to 69.2.</strong> The same test does not reach it.",
+  "s5": "<strong>The area held.</strong> The slack cost 0.5 more risk per unit, and the position became a little smaller."
+}

@@ -1,0 +1,21 @@
+{
+  "title": "The same drawing, four horizons",
+  "tab.scalp": "Scalping",
+  "tab.day": "Day trading",
+  "tab.swing": "Swing",
+  "tab.position": "Position",
+  "alt.scalp": "A 1-minute chart, with a risk of 15 cents.",
+  "alt.day": "A 5-minute chart, with a risk of 60 cents.",
+  "alt.swing": "A daily chart, with a risk of 1.70.",
+  "alt.position": "A weekly chart, with a risk of 4.50.",
+  "risk": "risk",
+  "reward": "target",
+  "scalp1": "<strong>1 minute.</strong> Each candle lasts a minute. The whole chart fits in half an hour.",
+  "scalp2": "<strong>A risk of 0.15 and a target of 0.60.</strong> Eight minutes in the trade.",
+  "day1": "<strong>5 minutes.</strong> The chart shows a morning.",
+  "day2": "<strong>A risk of 0.60 and a target of 2.</strong> One hour in the trade.",
+  "swing1": "<strong>Daily.</strong> That is almost two months of candles.",
+  "swing2": "<strong>A risk of 1.70 and a target of 5.50.</strong> A little over two weeks.",
+  "position1": "<strong>Weekly.</strong> That is more than six months.",
+  "position2": "<strong>A risk of 4.50 and a target of 22.</strong> Three months of waiting."
+}

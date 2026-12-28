@@ -1,0 +1,13 @@
+{
+  "title": "Quanto um scalp precisa acertar",
+  "ask": "Escolha o alvo, o stop e o custo. As barras mostram o acerto que só empata.",
+  "target": "Alvo, em pontos",
+  "stop": "Stop, em pontos",
+  "fee": "Taxas, ida e volta",
+  "slip": "Slippage, em pontos",
+  "freeBar": "Acerto sem custos",
+  "realBar": "Acerto com custos",
+  "verdict": "<strong>O custo vale {cost} pontos. Você precisa acertar {real} só para empatar.</strong> São {extra} a mais do que no papel.",
+  "hard": "<strong>O custo vale {cost} pontos. Você precisa acertar {real} só para empatar.</strong> Poucos métodos passam disso por muito tempo.",
+  "note": "Conta simplificada, por contrato de WIN."
+}

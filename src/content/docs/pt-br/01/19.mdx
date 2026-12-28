@@ -1,0 +1,58 @@
+---
+title: "Custos de operar: corretagem, emolumentos, spread e slippage"
+lesson: "01.19"
+question: "Quanto custa cada operação, contando tudo?"
+description: "Corretagem e taxas aparecem na nota. Spread e slippage, não. Veja como somar tudo e o que isso faz com uma vantagem pequena."
+level: essential
+minutes: 5
+tags: ["custos", "execução"]
+synonyms: ["emolumentos", "taxas da B3", "trading fees", "custo operacional", "corretagem zero"]
+prerequisites: ["01.03", "01.15"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, CostLab, Mistake, Exercise, Sources } from '@lesson';
+
+**O custo de operar é a soma do que aparece na nota e do que está escondido no preço.** Uma corretora com taxa zero ainda tem spread e slippage.
+
+## A conta completa
+
+<LessonChart scene="trade-costs" />
+
+## O que entra na soma
+
+| Custo | Quem recebe | Onde aparece |
+| --- | --- | --- |
+| Corretagem | Corretora | Na nota |
+| Emolumentos e taxas | Bolsa | Na nota |
+| Spread | Quem está do outro lado | Embutido no preço |
+| Slippage | Quem está do outro lado | Embutido no preço |
+| Custo de manter a posição | Corretora ou mercado | Swap, aluguel ou funding, se durar dias |
+
+**Um exemplo real:** em dezembro de 2026, a B3 cobra de quem opera até R$ 3 milhões por mês 0,0300% sobre o valor negociado em operações comuns com ações. No day trade, a primeira faixa é de 0,0230%. A cobrança acontece na compra e na venda. Um day trade de R$ 10.000 paga cerca de R$ 4,60 de taxas, sem contar corretagem, spread e slippage.
+
+Os impostos vêm depois, sobre o resultado. Eles são o tema do Módulo 19.
+
+## O efeito em muitas operações
+
+<CostLab />
+
+Coloque o custo acima do resultado médio e aumente o número de operações: a perda cresce. Quem opera muito precisa de uma vantagem maior só para empatar.
+
+<Mistake>
+Escolher a corretora só pela corretagem. Um spread maior em cada operação pode custar bem mais do que a taxa que você deixou de pagar.
+</Mistake>
+
+<Exercise>
+Uma regra ganha em média R$ 12 por operação, antes dos custos. O custo total é R$ 9, e você faz 80 operações por mês. Quanto sobra? E se o custo subir para R$ 13?
+
+<Fragment slot="answer">
+Com custo de R$ 9, sobram R$ 3 × 80 = R$ 240. Com R$ 13, a mesma regra perde R$ 80 no mês. Uma diferença de R$ 4 por operação mudou o sinal do resultado.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultada em 28 de dezembro de 2026. As tarifas mudam, por isso confira antes de fazer a sua conta:
+
+- [Tarifas de ações e fundos de investimento, mercado à vista](https://www.b3.com.br/pt_br/produtos-e-servicos/tarifas/listados-a-vista-e-derivativos/renda-variavel/tarifas-de-acoes-e-fundos-de-investimento/a-vista/) (B3): percentuais por faixa de volume, operações regulares e day trade.
+</Sources>

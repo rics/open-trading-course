@@ -1,0 +1,51 @@
+{
+  "title": "Asset or derivative?",
+  "ask": "Ask: does it exist on its own, or does its price depend on something else?",
+  "items": [
+    {
+      "q": "A share of company X",
+      "options": [
+        "Asset",
+        "Derivative"
+      ],
+      "answer": 0,
+      "why": "You own a part of the company."
+    },
+    {
+      "q": "An index future expiring in March",
+      "options": [
+        "Asset",
+        "Derivative"
+      ],
+      "answer": 1,
+      "why": "It is a contract that depends on the index and has an end date."
+    },
+    {
+      "q": "Bitcoin bought and kept",
+      "options": [
+        "Asset",
+        "Derivative"
+      ],
+      "answer": 0,
+      "why": "You have the coin. A perpetual contract on it would be a derivative."
+    },
+    {
+      "q": "The right to buy a stock at 40 until March",
+      "options": [
+        "Asset",
+        "Derivative"
+      ],
+      "answer": 1,
+      "why": "It is an option. Its value comes from the stock's price and the time left."
+    },
+    {
+      "q": "A gold CFD",
+      "options": [
+        "Asset",
+        "Derivative"
+      ],
+      "answer": 1,
+      "why": "You do not have gold. You have an agreement with the broker about the price difference."
+    }
+  ]
+}

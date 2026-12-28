@@ -1,0 +1,16 @@
+{
+  "title": "How did the trade do?",
+  "ask": "Choose the side and move the exit price.",
+  "long": "Long (bought)",
+  "short": "Short (sold)",
+  "exit": "Exit price",
+  "in": "entry 50.0",
+  "win": "<strong>Gain of {r}.</strong> {why}",
+  "loss": "<strong>Loss of {r}.</strong> {why}",
+  "flat": "<strong>Break even.</strong> Entry and exit at the same price. In practice, costs would leave a loss.",
+  "longup": "Bought at 50.0 and sold higher.",
+  "longdown": "Bought at 50.0 and sold lower.",
+  "shortup": "Sold at 50.0 and bought back higher.",
+  "shortdown": "Sold at 50.0 and bought back lower.",
+  "note": "Example with 100 units and entry at 50.0, without costs."
+}

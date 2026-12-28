@@ -1,0 +1,57 @@
+---
+title: "Robôs no Profit: visão geral e riscos"
+lesson: "18.33"
+question: "Vale a pena usar um robô no Profit?"
+description: "Ele executa regras sem emoção, e também executa regras ruins sem emoção. Entenda o que dá para automatizar e os riscos."
+level: essential
+minutes: 5
+tags: ["futuros", "robôs", "Brasil"]
+synonyms: ["robô", "Profit", "NTSL", "automação"]
+prerequisites: ["13.19", "18.22"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Vale para executar uma regra que você já testou e entende. Para ganhar com a regra de outra pessoa, quase nunca.** O robô não pensa: ele repete.
+
+<LessonChart scene="robot-after-launch" />
+
+## Como funciona
+
+No Profit, as regras são escritas em uma linguagem chamada **NTSL**, em um módulo de automação que costuma ser pago à parte. Em outras plataformas, a linguagem muda. O computador, ou um servidor alugado, precisa ficar ligado durante o pregão.
+
+## O que automatizar primeiro
+
+Nem todo robô precisa decidir entradas. Os mais úteis para começar:
+
+1. Enviar stop e alvo junto com a sua entrada.
+2. Fechar tudo em um horário.
+3. Bloquear novas ordens depois do limite do dia.
+4. Avisar quando o preço chega a um nível.
+
+## Os riscos
+
+| Risco | Proteção |
+| --- | --- |
+| Regra ajustada ao passado | Teste fora da amostra (aula 13.11) |
+| Preços do teste otimistas | Inclua slippage de 2 ou 3 ticks |
+| Queda de energia ou internet | Stop na bolsa, e não no robô |
+| Erro que envia ordens sem parar | Limite de contratos na corretora |
+| Contrato trocado na rolagem | Conferir todo mês |
+
+## Robôs à venda
+
+A maioria mostra só o teste, ou um mês bom. Peça a **nota de corretagem** de seis meses, com custos. Quem vende rendimento garantido está fora da lei (aula 13.20). E se ele ganhasse o que promete, por que venderia por R$ 97?
+
+<Mistake>
+Ligar um robô e ir trabalhar. Ele precisa de alguém para notar quando está fazendo besteira.
+</Mistake>
+
+<Exercise>
+Um robô ganha 60 pontos por operação no teste, sem slippage. Na prática, são 3 ticks de slippage por ida e volta e R$ 0,50 de taxas. Quanto sobra?
+
+<Fragment slot="answer">
+15 pontos de slippage e 2,5 de taxa: sobram 42,5 pontos, ou 71%. Se a média do teste fosse de 15 pontos, viraria perda.
+</Fragment>
+</Exercise>

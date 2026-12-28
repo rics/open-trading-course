@@ -1,0 +1,63 @@
+---
+title: "Automated backtest: what it is"
+lesson: "13.06"
+question: "What is an automated backtest?"
+description: "The computer applies the rule to years of data in seconds. It obeys what was written, including the mistakes."
+level: essential
+minutes: 4
+tags: ["testing", "backtest"]
+synonyms: ["automated backtest"]
+prerequisites: ["13.05"]
+sourceHash: "ee4ecc88adf9"
+---
+
+import { Quiz, Mistake, Exercise } from '@lesson';
+
+**In an automated backtest, you write the rule in code and the computer applies it to years of prices.** It does not tire and does not pick cases. It also does not warn you when your idea is wrong.
+
+## Can your rule be programmed?
+
+<Quiz set="codeable" />
+
+## What a rule in code looks like
+
+This is the 20-day breakout, in pseudocode:
+
+```text
+for each day:
+    top = highest high of the 20 previous days
+    if no position and close > top:
+        buy at the next day's open
+        stop = entry - 2 × ATR
+    if long and close < lowest low of 10 days:
+        sell at the next day's open
+```
+
+Notice **"next day"**. Without it, the test buys at a price that has already gone (lesson 13.09).
+
+## Manual or automated?
+
+| | Manual | Automated |
+| --- | --- | --- |
+| **Rules** | Allows some judgment | Only what has a measure |
+| **Speed** | 50 cases in an afternoon | Thousands a minute |
+| **Teaches chart reading** | Yes | No |
+| **Typical mistake** | Looking ahead | Fitting too much (lesson 13.07) |
+
+Do the manual one first. Then automate, if the rule allows it.
+
+## Where to do it
+
+Charting platforms often have a language of their own, and Python has free libraries. Check the quality of the data: dividends, splits and expiring contracts distort old prices.
+
+<Mistake>
+Trusting the final number without opening the trades. Check ten on the chart, one by one. That is where coding errors show up.
+</Mistake>
+
+<Exercise>
+Rewrite "buy the pullback" in a way a computer understands.
+
+<Fragment slot="answer">
+One example: a close above the 50 average, the day's low touching the 20 average, and the next day passing today's high.
+</Fragment>
+</Exercise>

@@ -1,0 +1,13 @@
+{
+  "title": "Choosing where to wait before price arrives",
+  "alt.main": "An impulse from 29.8 to 38.4, a pullback to the band from 33.7 to 34.8 and a new rise to 39.1.",
+  "from": "start: 29.8",
+  "to": "end: 38.4",
+  "zone": "previous high",
+  "half": "half of the impulse: 34.1",
+  "s1": "<strong>An impulse from 29.8 to 38.4.</strong> Buying up here means paying a lot, with the stop very far away.",
+  "s2": "<strong>Where could buyers return?</strong> The previous high, between 33.7 and 34.8, is a candidate.",
+  "s3": "<strong>Half of the impulse falls in the same place.</strong> Two different references point to the same band.",
+  "s4": "<strong>Price reaches the zone.</strong> Now you look for a signal. Before that, there was nothing to decide.",
+  "s5": "<strong>In this example, it held.</strong> If price had closed below 33.7, the idea would be dropped."
+}

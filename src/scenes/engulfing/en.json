@@ -1,0 +1,14 @@
+{
+  "title": "One body covers the other",
+  "tab.bull": "Bullish engulfing",
+  "tab.bear": "Bearish engulfing",
+  "alt.bull": "After a fall, a bullish candle from 44.4 to 45.9 covers the previous body, from 45.2 to 44.6.",
+  "alt.bear": "After a rise, a bearish candle from 48.0 to 46.5 covers the previous body, from 47.2 to 47.8.",
+  "cover": "covers the previous",
+  "a1": "<strong>Price has been falling.</strong> The last body goes from 45.2 to 44.6.",
+  "a2": "<strong>The next candle opens at 44.4 and closes at 45.9.</strong> Its covers the previous entirely.",
+  "a3": "<strong>In this example, price kept rising.</strong> The low of the engulfing candle, at 44.2, works as a reference for the stop.",
+  "b1": "<strong>Price has been rising.</strong> The last body goes from 47.2 to 47.8.",
+  "b2": "<strong>The next candle opens at 48.0 and closes at 46.5.</strong> It covers the previous body and goes beyond it.",
+  "b3": "<strong>In this example, price kept falling.</strong> The high of the engulfing candle, at 48.2, works as a reference for the stop."
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Os mesmos acertos e erros, duas condutas",
+  "alt.main": "Duas contas começam com 100 e têm os mesmos acertos e erros. A que arrisca sempre 1 fica perto de 100. A que dobra a aposta depois de cada perda zera em uma sequência de sete perdas.",
+  "x": "operações",
+  "fixed": "risco fixo",
+  "double": "dobra após perder",
+  "s1": "<strong>Esta conta arrisca sempre 1.</strong> Depois de sete perdas seguidas, ela ainda tem mais de 90% do dinheiro.",
+  "s2": "<strong>Esta dobra o valor depois de cada perda, para recuperar.</strong> Os acertos e os erros são os mesmos, mas a conta zera.",
+  "s3": "<strong>A diferença não está no mercado.</strong> Está em quem decide o tamanho do risco: uma regra ou a vontade de recuperar."
+}

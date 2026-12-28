@@ -1,0 +1,110 @@
+{
+  "title": "Onze perguntas sobre o Módulo 14",
+  "ask": "Cada resposta aponta a aula para rever.",
+  "items": [
+    {
+      "q": "O candle fechou do outro lado da faixa antes da sua ordem ser executada. O que é isso?",
+      "options": [
+        "Um stop",
+        "Uma invalidação",
+        "Um gatilho"
+      ],
+      "answer": 1,
+      "why": "A ideia perdeu o sentido antes da entrada, e a ordem é cancelada. (Aula 14.01)"
+    },
+    {
+      "q": "No rompimento com reteste, o candle da volta fechou dentro da faixa. O que fazer?",
+      "options": [
+        "Comprar mais barato",
+        "Não operar",
+        "Diminuir o stop"
+      ],
+      "answer": 1,
+      "why": "Sem fechar acima da faixa, não houve rejeição. (Aula 14.03)"
+    },
+    {
+      "q": "No pullback em suporte, por quanto tempo vale a ordem de entrada?",
+      "options": [
+        "Só para o candle seguinte",
+        "Até o fim do dia",
+        "Até ser executada"
+      ],
+      "answer": 0,
+      "why": "Se o gatilho não vem logo, a situação já é outra. (Aula 14.04)"
+    },
+    {
+      "q": "O alvo paga 1,1R, e o seu mínimo é 1,5R. O que fazer?",
+      "options": [
+        "Afastar o alvo",
+        "Aproximar o stop",
+        "Descartar"
+      ],
+      "answer": 2,
+      "why": "Os preços vêm do gráfico, e não da conta que você gostaria. (Aula 14.30)"
+    },
+    {
+      "q": "Um plano reprovado na lista teria dado lucro. O que isso prova?",
+      "options": [
+        "Que a lista é ruim",
+        "Quase nada, sozinho",
+        "Que você deveria ter entrado"
+      ],
+      "answer": 1,
+      "why": "Um caso é sorte. Avalie a lista por muitos descartes anotados. (Aula 14.30)"
+    },
+    {
+      "q": "O candle fura a resistência e fecha de volta dentro da faixa. No rompimento direto, isso é",
+      "options": [
+        "Um sinal",
+        "Nenhum sinal"
+      ],
+      "answer": 1,
+      "why": "O fechamento precisa ficar além da faixa. (Aula 14.02)"
+    },
+    {
+      "q": "A média está plana, e o preço a cruza toda hora. O pullback na média",
+      "options": [
+        "Vale igual",
+        "Não vale"
+      ],
+      "answer": 1,
+      "why": "Sem tendência, a média passa pelo meio do range. (Aula 14.05)"
+    },
+    {
+      "q": "Na reversão de Bollinger, o alvo na média paga cerca de 1R. Isso exige",
+      "options": [
+        "Acertar mais vezes",
+        "Um stop mais curto"
+      ],
+      "answer": 0,
+      "why": "Quem ganha pouco por acerto precisa acertar mais. (Aula 14.16)"
+    },
+    {
+      "q": "O que mais separa o gap que fecha do gap que continua?",
+      "options": [
+        "O tamanho do candle",
+        "A notícia e o que o preço faz logo depois da abertura"
+      ],
+      "answer": 1,
+      "why": "Gap com motivo novo e preço firme tende a pedir outra regra. (Aulas 14.22 e 14.23)"
+    },
+    {
+      "q": "Um scalp paga 3 ticks e arrisca 2, com 1 tick de custo. O risco/retorno real é",
+      "options": [
+        "1,5",
+        "Cerca de 0,7"
+      ],
+      "answer": 1,
+      "why": "O ganho cai para 2, e a perda sobe para 3. (Aula 14.25)"
+    },
+    {
+      "q": "A ação abre abaixo do seu stop. A saída acontece",
+      "options": [
+        "No preço do stop",
+        "Perto do preço de abertura"
+      ],
+      "answer": 1,
+      "why": "O stop não segura um gap. (Aula 14.27)"
+    }
+  ]
+}

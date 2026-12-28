@@ -1,0 +1,11 @@
+{
+  "title": "Half a point at a time",
+  "alt.main": "Mini dollar book, with prices every half point. A sell fills at 5,649.5, and price falls one tick.",
+  "bidHead": "want to buy",
+  "askHead": "want to sell",
+  "mine": "you sold 1 contract",
+  "one": "−1 tick: R$5.00",
+  "s1": "<strong>Price moves 0.5 point at a time.</strong> Each step is worth R$5 per contract.",
+  "s2": "<strong>You sell at market, at 5,649.5.</strong> Buying back would cost 5,650. The spread is worth R$5.",
+  "s3": "<strong>Price falls one tick, and you break even on paper.</strong> In WIN, the same step would be worth R$1."
+}

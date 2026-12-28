@@ -1,0 +1,86 @@
+{
+  "title": "Revisão do módulo de futuros",
+  "ask": "Oito perguntas, em ordem misturada.",
+  "items": [
+    {
+      "q": "Quanto valem 300 pontos em 2 WIN?",
+      "options": [
+        "R$ 60",
+        "R$ 120",
+        "R$ 600"
+      ],
+      "answer": 1,
+      "why": "300 × 0,20 × 2. (Aula 18.07)"
+    },
+    {
+      "q": "Quanto valem 8 pontos em 1 WDO?",
+      "options": [
+        "R$ 8",
+        "R$ 80",
+        "R$ 800"
+      ],
+      "answer": 1,
+      "why": "Cada ponto vale R$ 10. (Aula 18.08)"
+    },
+    {
+      "q": "A margem mínima do WIN é o máximo que você pode perder.",
+      "options": [
+        "Verdade",
+        "Falso",
+        "Só no day trade"
+      ],
+      "answer": 1,
+      "why": "É a garantia para abrir. A perda pode passar dela. (Aula 18.09)"
+    },
+    {
+      "q": "O que é WDOG27?",
+      "options": [
+        "Mini-dólar que vence no começo de fevereiro de 2027",
+        "Mini-dólar que vence no fim de fevereiro",
+        "Mini-índice de fevereiro"
+      ],
+      "answer": 0,
+      "why": "O dólar vence no primeiro dia útil do mês do código. (Aula 18.05)"
+    },
+    {
+      "q": "O gráfico contínuo sem ajuste salta 2.500 pontos no dia do vencimento. O que houve?",
+      "options": [
+        "Uma notícia boa",
+        "A troca de contrato",
+        "Um erro da B3"
+      ],
+      "answer": 1,
+      "why": "O próximo contrato embute mais juros. (Aula 18.06)"
+    },
+    {
+      "q": "Conta de R$ 6.000, risco de 1% e stop de 250 pontos no WIN. Quantos contratos?",
+      "options": [
+        "1",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "why": "R$ 60 ÷ R$ 50 = 1,2. Arredonde para baixo. (Aula 18.31)"
+    },
+    {
+      "q": "Quando Nova York abre às 11h30 de Brasília?",
+      "options": [
+        "O ano todo",
+        "De novembro a março",
+        "De março a novembro"
+      ],
+      "answer": 1,
+      "why": "Quando os Estados Unidos estão fora do horário de verão. (Aula 18.20)"
+    },
+    {
+      "q": "Alvo de 60 pontos, stop de 60 e custo de 12. Que acerto só empata?",
+      "options": [
+        "50%",
+        "60%",
+        "72%"
+      ],
+      "answer": 1,
+      "why": "(60 + 12) ÷ 120. (Aula 18.26)"
+    }
+  ]
+}

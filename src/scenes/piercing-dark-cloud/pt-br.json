@@ -1,0 +1,12 @@
+{
+  "title": "O segundo candle passa da metade do primeiro",
+  "tab.piercing": "Linha de perfuração",
+  "tab.cloud": "Nuvem negra",
+  "alt.piercing": "Depois de uma queda, um candle de baixa de 51,6 a 48,6. O seguinte abre em 47,6 e fecha em 50,6, acima da metade.",
+  "alt.cloud": "Depois de uma alta, um candle de 52,4 a 55,4. O seguinte abre em 56,4 e fecha em 53,4, abaixo da metade.",
+  "half": "metade do corpo",
+  "p1": "<strong>Abre abaixo da mínima e fecha acima da metade do corpo anterior.</strong> Quem vendeu na abertura já está perdendo.",
+  "p2": "<strong>Aqui, a queda terminou.</strong> Um fechamento abaixo da metade teria sido uma reação comum.",
+  "c1": "<strong>Abre acima da máxima e fecha abaixo da metade.</strong> É o mesmo padrão, de cabeça para baixo.",
+  "c2": "<strong>Aqui, a queda veio.</strong> O stop de uma venda ficaria acima de 56,8, longe da entrada."
+}

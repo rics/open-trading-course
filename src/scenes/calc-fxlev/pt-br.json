@@ -1,0 +1,15 @@
+{
+  "title": "Conta pequena, posição grande",
+  "ask": "EUR/USD a 1,10. Escolha o saldo, os lotes e o movimento contra você.",
+  "balance": "Saldo",
+  "lots": "Lotes",
+  "max": "Alavancagem oferecida (1:n)",
+  "move": "Movimento contra, em pips",
+  "balanceBar": "Seu dinheiro",
+  "exposureBar": "O que você controla",
+  "lossBar": "Perda",
+  "verdict": "<strong>Você controla {times} vezes o seu saldo, e perde {loss}, ou {pct} dele.</strong> Com {wipe} pips contra, o saldo acaba.",
+  "wiped": "<strong>O movimento leva {pct} do saldo. A conta zerou.</strong> Bastavam {wipe} pips.",
+  "refused": "<strong>A corretora pede {margin} de margem, e você não tem.</strong> Aumente a alavancagem oferecida e a ordem passa. O risco é o mesmo.",
+  "note": "Exemplo fictício. Na prática, a corretora encerra a posição antes de o saldo chegar a zero, e um salto pode ir além dele."
+}

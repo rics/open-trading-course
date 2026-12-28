@@ -1,0 +1,70 @@
+---
+title: "VWAP: pullback até a VWAP"
+lesson: "14.19"
+question: "Como entrar em um dia de alta quando o preço volta até a VWAP?"
+description: "Regra completa do pullback na VWAP para day trade: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "vwap", "day trade"]
+synonyms: ["VWAP pullback", "VWAP bounce", "VWAP hold"]
+prerequisites: ["07.12", "14.05"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup de day trade **compra o recuo até o preço médio do dia, quando o dia já mostrou direção**. A VWAP é referência para muitos participantes grandes, que medem suas execuções contra ela. Isso explica o interesse na região. Não garante que ela segure.
+
+Em dia de queda, inverta.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-vwap-pullback" />
+
+## Contexto em que vale
+
+1. **Já passou pelo menos meia hora de pregão.** Antes disso, a VWAP pula com qualquer negócio.
+2. **A VWAP está subindo**, e o preço ficou quase todo o tempo acima dela.
+3. **É o primeiro ou o segundo recuo** até ela no dia.
+
+## Gatilho de entrada
+
+1. Um candle toca a VWAP ou chega muito perto e fecha acima dela.
+2. Ordem stop de compra um tick acima da máxima dele, em 53,2, válida para o candle seguinte.
+
+## Stop
+
+Abaixo da mínima do sinal: 52,0, com risco de 1,2.
+
+## Alvo
+
+Antes da máxima do dia: 55,0. São 1,8 de ganho, ou 1,5R. No fim do pregão, a posição fecha de qualquer jeito.
+
+## Quando não operar
+
+- A VWAP está plana, e o preço a cruzou mais de três vezes.
+- Falta menos de uma hora para o fechamento. Não há tempo para o alvo.
+- É o terceiro ou quarto recuo.
+- Sai uma notícia nos próximos minutos.
+
+## E a VWAP de ontem?
+
+A VWAP recomeça todo dia. Um valor de ontem é outro indicador. Se você quiser começar de um evento, use a VWAP ancorada (aula 07.13) e teste como um setup separado.
+
+## Como testar
+
+1. Anote o horário de cada sinal e separe a manhã da tarde.
+2. Numere os recuos do dia. Compare o primeiro com os outros.
+3. Use custos reais de day trade: eles pesam mais em alvos curtos (aula 10.07).
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Comprar em qualquer toque na VWAP, o dia inteiro. No dia lateral, isso rende uma perda pequena atrás da outra.
+</Mistake>
+
+<Exercise>
+São 9h20, e o preço já voltou à VWAP e fechou acima dela. A regra aceita?
+
+<Fragment slot="answer">
+Não. Com vinte minutos de pregão, a VWAP ainda é calculada sobre poucos negócios, e o dia não mostrou direção. Falta o primeiro item do contexto.
+</Fragment>
+</Exercise>

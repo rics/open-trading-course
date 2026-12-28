@@ -1,0 +1,21 @@
+{
+  "fresh": "Sortear outro",
+  "note": "Negócios simulados por computador.",
+  "title.footprint": "Dentro de três candles",
+  "ask.footprint": "À esquerda, vendas agressivas. À direita, compras agressivas, em cada preço.",
+  "footprint": "<strong>Desequilíbrios de 3 para 1 na diagonal: {n}.</strong> Eles aparecem em negrito e em cor. O fundo dourado marca o preço mais negociado de cada candle.",
+  "title.delta": "O delta de cada candle",
+  "ask.delta": "Compras agressivas menos vendas agressivas.",
+  "delta": "<strong>Em {a} dos {n} candles, o delta apontou para um lado e o preço fechou para o outro.</strong> Isso é comum, e não é erro.",
+  "delta-none": "<strong>Desta vez, delta e preço apontaram para o mesmo lado em todos os {n} candles.</strong> Sorteie de novo: quase sempre algum se separa.",
+  "title.cvd": "Delta acumulado",
+  "ask.cvd": "A linha soma o delta de todos os candles.",
+  "cvd-same": "<strong>Preço: {m} pontos. Delta acumulado: {c}.</strong> Os dois foram para o mesmo lado, o caso mais comum.",
+  "cvd-apart": "<strong>Preço: {m} pontos. Delta acumulado: {c}.</strong> Eles se separaram. É uma divergência, e ela aparece até em um mercado sorteado.",
+  "title.profile": "Perfil de volume",
+  "ask.profile": "As barras mostram quanto foi negociado em cada preço, e não em cada hora.",
+  "profile": "<strong>POC em {p}. Área de valor de {l} a {h}, com {s} do volume.</strong> Sorteie de novo e procure perfis com duas barrigas.",
+  "title.tpo": "Um dia em letras",
+  "ask.tpo": "Cada letra é meia hora. Ela aparece em todos os preços visitados naquele período.",
+  "tpo": "<strong>POC em {p}. Área de valor de {l} a {h}.</strong> A barra azul marca a primeira hora (A e B), de {i} a {j}."
+}

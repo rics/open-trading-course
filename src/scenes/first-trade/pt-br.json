@@ -1,0 +1,12 @@
+{
+  "title": "Duas operações, do começo ao fim",
+  "alt.main": "Gráfico de candles. Uma compra em 50,4 é vendida em 53,8, com ganho. Uma segunda compra, em 54,3, é vendida em 51,4, com perda.",
+  "buy": "compra 50,4",
+  "sell": "venda 53,8",
+  "buy2": "compra 54,3",
+  "sell2": "venda 51,4",
+  "s1": "<strong>O preço se move o tempo todo.</strong> Cada candle resume um período de negociação.",
+  "s2": "<strong>A pessoa compra a 50,4.</strong> Ela tem um motivo e já sabe em que preço sai se estiver errada.",
+  "s3": "<strong>Ela vende a 53,8.</strong> A diferença, 3,4 por unidade, é o ganho antes dos custos.",
+  "s4": "<strong>A operação seguinte dá prejuízo.</strong> Comprou a 54,3 e vendeu a 51,4. Perder faz parte da atividade."
+}

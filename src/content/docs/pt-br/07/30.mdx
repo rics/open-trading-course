@@ -1,0 +1,50 @@
+---
+title: "Fibonacci: extensão e projeção"
+lesson: "07.30"
+question: "Como projetar um alvo com Fibonacci?"
+description: "Some o tamanho da perna anterior ao fim do recuo. Serve quando não há nível à frente, e é só uma estimativa."
+level: essential
+minutes: 4
+tags: ["fibonacci", "alvo"]
+synonyms: ["Fibonacci extension", "Fibonacci projection", "AB=CD", "measured move"]
+prerequisites: ["07.29"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A projeção usa o tamanho da perna anterior para estimar o da próxima.** É útil quando o preço está em máxima histórica e não existe nível à frente. Nos outros casos, o nível vem primeiro (aula 06.15).
+
+## Some a perna ao recuo
+
+<LessonChart scene="fib-extension" />
+
+## Duas contas com nomes parecidos
+
+| | Pontos usados | Conta em alta |
+| --- | --- | --- |
+| **Extensão** | Dois: início e fim da perna | Início + perna × 1,272 ou 1,618 |
+| **Projeção** | Três: a perna e o fim do recuo | Fim do recuo + perna × 1 ou 1,618 |
+
+As plataformas trocam os nomes. Confira quantos pontos a ferramenta pede.
+
+## A mais útil é a mais simples
+
+A projeção de **100%** diz: a segunda perna pode ter o tamanho da primeira. É a ideia do *measured move*, usada também nos padrões do Módulo 8. Não precisa de Fibonacci para existir.
+
+## Como usar
+
+- Como **alvo parcial**, ou para conferir se a operação tem espaço.
+- Desconte um pouco: coloque a ordem antes do número.
+- Se a projeção cai logo depois de uma resistência, vale a resistência.
+
+<Mistake>
+Escolher entre 127%, 138%, 161% e 200% depois de ver onde o preço parou. Com tantas opções, alguma sempre acerta.
+</Mistake>
+
+<Exercise>
+Perna de 20 a 26, recuo até 23. Quais são as projeções de 100% e 161,8%?
+
+<Fragment slot="answer">
+23 + 6 = 29, e 23 + 9,7 = 32,7.
+</Fragment>
+</Exercise>

@@ -1,0 +1,46 @@
+---
+title: "Strong candle (large body, small wicks)"
+lesson: "02.09"
+question: "How do you recognize a candle that shows one side in charge?"
+description: "A strong candle has a large body and small wicks. See why the place where it appears changes everything."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["marubozu", "momentum candle", "wide range bar", "candle de força"]
+prerequisites: ["02.06", "02.07"]
+sourceHash: "f3138532e3b7"
+---
+
+import { CandleLab, LessonChart, Mistake, Exercise } from '@lesson';
+
+**A strong candle is one with a large body and small wicks.** One side pushed price from start to finish and closed near the extreme.
+
+## How to recognize it
+
+1. The body takes up **70% or more** of the range.
+2. The close is **near the tip**: the high, if it is bullish, or the low, if it is bearish.
+3. It is **larger than its neighbors**.
+
+The 70% limit is a convention of this course, so that you always mark it the same way. Try it in the simulator:
+
+<CandleLab open={15} high={92} low={10} close={88} />
+
+## The place changes the reading
+
+<LessonChart scene="strong-candle" />
+
+## The practical problem
+
+A large candle leaves the stop far away. If it is 3 points tall, entering at the close with the stop on the other side risks 3 points. To keep the same risk in money, the position has to be smaller.
+
+<Mistake>
+Buying in the middle of the candle because it "is flying". Before the close, it can still give everything back and become just a wick.
+</Mistake>
+
+<Exercise>
+Open 70.0, high 73.2, low 69.8 and close 73.0. Is it a strong candle by the 70% rule?
+
+<Fragment slot="answer">
+The body is 3.0 and the range is 3.4. That is 88%, and the close is 0.2 from the high. By the rule, yes. You still have to compare it with the candles around it.
+</Fragment>
+</Exercise>

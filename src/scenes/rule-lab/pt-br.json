@@ -1,0 +1,21 @@
+{
+  "trending": "Tendência",
+  "sideways": "Lateral",
+  "random": "Sem direção",
+  "alt": "Gráfico com as entradas e saídas da regra.",
+  "fresh": "Outro gráfico",
+  "cost": "Custo de cada operação",
+  "market": "Muitos gráficos",
+  "wins": "Acerto",
+  "average": "Média",
+  "note": "Mercados simulados, com o comportamento de propósito mais claro que o real. No mercado de verdade, ninguém avisa em qual deles você está.",
+  "verdict": "<strong>Neste gráfico: {w} de {n} operações com ganho, resultado de {r} antes dos custos.</strong> O triângulo marca a entrada, e o círculo, a saída.",
+  "title.trend": "Seguir a tendência",
+  "ask.trend": "A regra entra quando o preço cruza a média de 20 e sai quando ele volta. Troque o mercado.",
+  "title.breakout": "Seguir o rompimento",
+  "ask.breakout": "A regra entra além do extremo de 20 candles e sai no extremo contrário de 10. Troque o mercado.",
+  "title.reversion": "Apostar na volta à média",
+  "ask.reversion": "A regra entra quando o preço se afasta 1,6 ATR da média e sai quando volta a ela. Troque o mercado.",
+  "title.counter": "Ir contra o movimento",
+  "ask.counter": "A regra espera um afastamento de 2,6 ATRs, entra contra ele e sai na média. Troque o mercado."
+}

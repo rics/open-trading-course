@@ -1,0 +1,14 @@
+{
+  "title": "A emenda entre dois contratos",
+  "tab.raw": "Sem ajuste",
+  "tab.adj": "Com ajuste",
+  "alt.raw": "O gráfico pula de 166,4 para 168,9 no dia da troca de contrato.",
+  "alt.adj": "O passado foi deslocado para cima, e a emenda some.",
+  "jump": "troca de contrato",
+  "hole": "falso gap",
+  "a1": "<strong>O contrato que vence, em milhares de pontos.</strong>",
+  "a2": "<strong>O gráfico passa a usar o próximo, que vale mais.</strong> Parece um gap de alta de 2.500 pontos. Ninguém ganhou isso.",
+  "a3": "<strong>Suportes antigos ficam no lugar errado.</strong> Agora veja a série ajustada.",
+  "b1": "<strong>Na série ajustada, a plataforma desloca o passado.</strong>",
+  "b2": "<strong>O desenho fica contínuo.</strong> Em troca, os preços antigos não são os que foram negociados de verdade."
+}

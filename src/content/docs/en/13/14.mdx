@@ -1,0 +1,52 @@
+---
+title: "Statistics that matter: expectancy, drawdown, profit factor"
+lesson: "13.14"
+question: "Which numbers in the journal really matter?"
+description: "Expectancy, profit factor, largest fall and worst streak. Paste your results and see all four."
+level: essential
+minutes: 5
+tags: ["statistics", "journal"]
+synonyms: ["expectancy", "profit factor", "max drawdown", "trading metrics"]
+prerequisites: ["05.09", "13.13"]
+sourceHash: "a378e026d1e5"
+---
+
+import { StatsLab, Mistake, Exercise } from '@lesson';
+
+**Four numbers sum up a rule: expectancy, profit factor, largest fall and worst streak.** The first two say whether it wins. The others say whether you can bear it.
+
+## Calculate yours
+
+<StatsLab />
+
+## What each one answers
+
+**Expectancy:** how much the rule makes, on average, per trade.
+
+> (win rate × average gain) − (loss rate × average loss)
+
+At +0.2R, a hundred trades add up to about +20R, on average. It must be positive **after costs**.
+
+**Profit factor:** the sum of gains divided by the sum of losses. Above 1, the rule wins. A very high value, such as 4 or 5, over few trades is usually luck or a testing error.
+
+**Largest fall:** how far the account fell from a peak, in R. Multiply it by your risk: −8R at 1% per trade is close to −8%. Expect a worse one in the future.
+
+**Worst streak:** how many losses came in a row. It is the test of your patience.
+
+## What says little on its own
+
+- **Win rate**, without the size of gains and losses.
+- **Profit in money**, without the risk used.
+- **The best day.** Remove your best trade from the list: does the rule still win?
+
+<Mistake>
+Comparing two rules by expectancy without looking at how often each one shows up. +0.5R twice a month makes less than +0.2R ten times.
+</Mistake>
+
+<Exercise>
+A rule had 60 trades: 24 gains averaging 1.8R and 36 losses averaging 1.0R. What are the expectancy and the profit factor?
+
+<Fragment slot="answer">
+Gains add up to 43.2R, and losses to 36R. The difference is 7.2R over 60 trades: +0.12R each. The profit factor is 43.2 ÷ 36 = 1.2.
+</Fragment>
+</Exercise>

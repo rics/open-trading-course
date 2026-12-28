@@ -1,0 +1,43 @@
+---
+title: "Take profit / ordem de saída no alvo"
+lesson: "01.13"
+question: "Como decidir onde realizar o lucro?"
+description: "A ordem no alvo é uma ordem limitada que encerra a operação com ganho. Veja o que ela resolve e o que ela custa."
+level: essential
+minutes: 4
+tags: ["ordens", "alvo"]
+synonyms: ["take profit", "realizar lucro", "ordem no alvo", "TP"]
+prerequisites: ["01.10", "01.11"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Take profit é a ordem que encerra a operação no alvo, com ganho.** Para quem está comprado, é uma venda limitada acima do preço de entrada. Para quem está vendido, uma compra limitada abaixo.
+
+## Um plano, três finais
+
+<LessonChart scene="target-order" />
+
+## Onde colocar
+
+1. Encontre a **próxima barreira** do gráfico: um topo, uma resistência.
+2. Coloque o alvo **um pouco antes** dela, porque o preço pode virar antes de tocar.
+3. Compare com o stop. Se o ganho possível não compensa o risco, a operação não vale.
+
+Não escolha o alvo pela quantia que você gostaria de ganhar. O mercado não sabe qual é.
+
+## Alvo e stop juntos
+
+O ideal é que as duas ordens estejam ligadas: quando uma executa, a outra é cancelada. Isso se chama OCO e é o tema da aula 01.14. Sem essa ligação, uma ordem esquecida pode abrir uma posição que você não queria.
+
+<Mistake>
+Afastar o alvo quando o preço chega perto, porque "vai mais". Se você quer seguir o movimento, isso precisa ser uma regra escrita antes, e não uma decisão no calor da hora.
+</Mistake>
+
+<Exercise>
+Compra a 18,00, stop em 17,40 e resistência em 19,30. Onde você colocaria o alvo, e qual seria a relação entre o ganho e o risco?
+
+<Fragment slot="answer">
+Um pouco antes da resistência, por exemplo em 19,20. O ganho seria de 1,20 para um risco de 0,60, ou seja, 2 para 1, antes dos custos.
+</Fragment>
+</Exercise>

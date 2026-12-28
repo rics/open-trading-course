@@ -1,0 +1,44 @@
+---
+title: "Bullish and bearish engulfing: one body covers the other"
+lesson: "02.19"
+question: "What happens when a candle covers the previous one?"
+description: "In an engulfing pattern, one body fully covers the body of the previous candle, in the opposite direction. See the rule and its limits."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["engulfing candle", "outside bar", "engolfo"]
+prerequisites: ["02.06", "02.08"]
+sourceHash: "eed18572cf05"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Engulfing is when the body of one candle fully covers the body of the previous one, in the opposite direction.** In a single period, one side undid what the other had done and went further.
+
+## Both sides
+
+<LessonChart scene="engulfing" />
+
+## The rule
+
+1. There is a move before it: a fall for the bullish pattern, a rise for the bearish one.
+2. The two candles have **opposite colors**.
+3. The second **body** covers the whole first body. Wicks are not part of the rule.
+
+In markets that almost never stop, the open is usually equal to the previous close. In that case, it is enough for the second body to start there and go past the other side.
+
+## What it does not guarantee
+
+The pattern shows a change of strength **in that period**. The larger move may go on. The larger the candle, the farther the stop and the worse the ratio of gain to risk.
+
+<Mistake>
+Accepting any engulfing pattern in the middle of a range. There, candles covering one another are routine and change nothing.
+</Mistake>
+
+<Exercise>
+Candle 1: open 91.0, close 90.2. Candle 2: open 90.3, close 91.4. Is it a bullish engulfing pattern by the rule?
+
+<Fragment slot="answer">
+No. The second body starts at 90.3, above the first close, at 90.2. A part is left uncovered. It looks similar, but a rule can only be tested if it does not accept "almost".
+</Fragment>
+</Exercise>

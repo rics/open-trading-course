@@ -1,0 +1,39 @@
+---
+title: "Corpo do candle"
+lesson: "02.06"
+question: "O que o tamanho do corpo revela?"
+description: "O corpo mostra quanto o preço andou entre a abertura e o fechamento. Compare com os vizinhos para medir o ritmo."
+level: essential
+minutes: 3
+tags: ["candles"]
+synonyms: ["real body", "corpo real", "tamanho do candle"]
+prerequisites: ["02.05"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O corpo é a distância entre a abertura e o fechamento.** Corpo grande: um lado levou o preço para longe e conseguiu mantê-lo ali. Corpo pequeno: o período terminou perto de onde começou.
+
+## Compare, não meça sozinho
+
+<LessonChart scene="candle-body" />
+
+## Como ler
+
+1. **Compare com os vizinhos.** "Grande" quer dizer maior que os últimos 10 candles, e não um número fixo.
+2. **Veja a sequência.** Corpos crescentes mostram aceleração. Corpos decrescentes, perda de ritmo.
+3. **Junte com o lugar.** Um corpo grande que sai de uma lateral diz uma coisa. No fim de uma alta longa, pode dizer outra.
+
+Perder ritmo não é virar. O preço pode descansar de lado e seguir na mesma direção.
+
+<Mistake>
+Vender porque os corpos diminuíram. A perda de ritmo é um aviso para prestar atenção. Falta saber onde o preço está e onde a ideia estaria errada.
+</Mistake>
+
+<Exercise>
+Um candle abriu a 52,0 e fechou a 50,8, com máxima de 52,3 e mínima de 50,5. Qual é o tamanho do corpo, e que parte da amplitude ele ocupa?
+
+<Fragment slot="answer">
+O corpo tem 1,2. A amplitude é 52,3 − 50,5 = 1,8. O corpo ocupa dois terços dela, e o candle é de baixa.
+</Fragment>
+</Exercise>

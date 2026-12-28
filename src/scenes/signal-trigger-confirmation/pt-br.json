@@ -1,0 +1,12 @@
+{
+  "title": "Uma entrada em câmera lenta",
+  "alt.main": "Candle de rejeição no suporte, ordem executada em 62,0 e fechamento em 63,3 no candle seguinte.",
+  "zone": "suporte",
+  "trigger": "gatilho 62,0",
+  "conf": "confirmação",
+  "s1": "<strong>Contexto: o preço voltou ao suporte.</strong> Ainda não há nada a fazer.",
+  "s2": "<strong>Sinal: um candle de rejeição.</strong> Ele diz \"prepare-se\". A máxima dele é 61,9.",
+  "s3": "<strong>Gatilho: o preço passa de 62,0.</strong> A ordem que esperava ali é executada. Agora você está comprado.",
+  "s4": "<strong>Confirmação: o candle seguinte fecha em 63,3.</strong> A leitura ganhou força, mas quem esperou por ela paga mais caro.",
+  "s5": "<strong>O preço chega a 65,4.</strong> Entrou a 62,0 ou a 63,3? As duas são válidas, desde que estejam escritas antes."
+}

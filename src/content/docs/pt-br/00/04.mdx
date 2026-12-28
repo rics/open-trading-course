@@ -1,0 +1,50 @@
+---
+title: "De onde vem o dinheiro de quem ganha"
+lesson: "00.04"
+question: "Quando alguém ganha com trading, de onde sai esse dinheiro?"
+description: "Em futuros, o ganho de um é a perda de outro, menos os custos. Em ações, há uma diferença importante."
+level: essential
+minutes: 4
+tags: ["fundamentos"]
+synonyms: ["jogo de soma zero", "soma negativa", "zero-sum game", "quem paga o ganho do trader"]
+prerequisites: ["00.02"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**No curto prazo, o dinheiro de quem ganha vem, em grande parte, de quem perde.** E uma fatia dele fica com quem cobra os custos.
+
+## Em contratos futuros
+
+<LessonChart scene="sum-of-the-table" />
+
+Isso se chama **soma zero** antes dos custos e **soma negativa** depois deles. Vale para mini-índice, mini-dólar e outros derivativos.
+
+## Em ações é diferente, com o tempo
+
+Uma empresa pode lucrar, crescer e pagar dividendos. Nesse caso, muitos acionistas podem ganhar juntos ao longo de anos, porque o valor veio do negócio.
+
+Em um *day trade*, quase nada disso acontece. Entre as 10h e as 11h, a empresa não mudou de tamanho. O ganho vem de alguém que comprou mais caro ou vendeu mais barato.
+
+## Quem está do outro lado
+
+- Fundos e empresas que se protegem de um risco e aceitam pagar por isso.
+- Investidores de longo prazo, que não se importam com alguns centavos.
+- Formadores de mercado, que ganham no spread.
+- Outros traders, muitos com mais dados, velocidade e experiência do que você.
+
+## A pergunta útil
+
+Antes de operar uma regra, tente responder: **por que alguém aceitaria, de forma repetida, ficar do outro lado desta operação?** Às vezes há uma boa resposta, como a pressa de quem precisa sair. Se não houver nenhuma, desconfie do resultado do teste.
+
+<Mistake>
+Pensar que "o mercado dá dinheiro para todos os disciplinados". Disciplina é necessária e não cria dinheiro. Em soma negativa, a média perde, por definição.
+</Mistake>
+
+<Exercise>
+Mil pessoas fazem 10 operações por dia em um contrato futuro, e cada operação custa 2. Quanto o grupo inteiro perde por dia, no mínimo?
+
+<Fragment slot="answer">
+São 10.000 operações × 2 = 20.000 por dia, se todos negociarem só entre si. Alguns vão ganhar, e as perdas dos outros vão cobrir esses ganhos e mais os 20.000.
+</Fragment>
+</Exercise>

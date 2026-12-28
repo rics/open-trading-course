@@ -1,0 +1,48 @@
+---
+title: "Liquidity sweep"
+lesson: "06.19"
+question: "How do I recognize a liquidity sweep?"
+description: "Price goes past an extreme, triggers the stops and closes back. Only the close separates this from a breakout."
+level: essential
+minutes: 5
+tags: ["price action", "liquidity"]
+synonyms: ["liquidity sweep", "stop hunt", "liquidity grab", "stop run"]
+prerequisites: ["06.18", "04.13"]
+sourceHash: "bdcd885376c7"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A sweep is when price goes past a well-known high or low, triggers the orders that were there and closes back.** It is a false breakout (lesson 04.13) with an explanation of why.
+
+## Compare the two endings
+
+<LessonChart scene="liquidity-sweep" />
+
+## What to look for
+
+1. An **obvious extreme**: equal highs, yesterday's high, the week's low.
+2. A **short passage**, of one or two candles.
+3. A **close back** on the inside.
+4. An opposite **follow-through** in the next candles. Without it, it was only a wick.
+
+## Uses
+
+- **To enter:** after the close back, with a stop past the wick, preferably in line with the larger trend.
+- **To protect yourself:** if you trade breakouts, waiting for the close avoids some of these entries.
+
+## About the "stop hunt"
+
+The name suggests someone looking for your order. The simplest account is that many orders were in the same place and were filled together. The effect on the chart is the same, and so is the plan: do not leave the stop in the obvious place.
+
+<Mistake>
+Calling every losing trade a sweep. If the stop was in the obvious place, with no room, the problem was the stop. If there was room, it was a normal loss.
+</Mistake>
+
+<Exercise>
+Price went past yesterday's low, 80, reached 79.2 and closed at 79.6. Was it a sweep?
+
+<Fragment slot="answer">
+Not yet. The close was on the outside. If the next candle closes above 80, the reading becomes valid.
+</Fragment>
+</Exercise>

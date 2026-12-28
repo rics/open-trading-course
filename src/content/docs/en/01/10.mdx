@@ -1,0 +1,47 @@
+---
+title: "Limit order"
+lesson: "01.10"
+question: "How do you choose the highest price you are willing to pay?"
+description: "A limit order only fills at the price you set or better. You control the price and accept that you may be left out."
+level: essential
+minutes: 4
+tags: ["orders", "execution"]
+synonyms: ["limit price", "resting order", "ordem limitada"]
+prerequisites: ["01.09"]
+sourceHash: "5bbcf93144da"
+---
+
+import { LessonChart, OrderLab, Mistake, Exercise } from '@lesson';
+
+**A limit order sets the worst price you accept.** A buy limit at 25.00 fills at 25.00 or less. A sell limit at 25.00 fills at 25.00 or more.
+
+## Price gets there, or it does not
+
+<LessonChart scene="limit-order" />
+
+## The trade-off
+
+| | Market | Limit |
+| --- | --- | --- |
+| You control | When you get in | How much you pay |
+| You give up | The price | The certainty of a fill |
+
+Even when price touches yours, the order may be left out or filled only in part. There is a queue: at the same price, those who came first are usually served first.
+
+## Try it
+
+<OrderLab type="limit" />
+
+Notice that a limit order **above** the best selling price fills right away, up to your limit. It works like a market order with a ceiling.
+
+<Mistake>
+Moving the limit order up every time price runs away. In the end, you chase the price and pay a lot, without ever having decided to.
+</Mistake>
+
+<Exercise>
+In the simulator, send 600 units with a highest price of 10.02. How many are filled? What happens to the rest?
+
+<Fragment slot="answer">
+300 are filled: 100 at 10.01 and 200 at 10.02. The other 300 wait in the queue at 10.02, and are filled only if someone accepts selling at that price.
+</Fragment>
+</Exercise>

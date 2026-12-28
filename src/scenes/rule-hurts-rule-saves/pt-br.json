@@ -1,0 +1,13 @@
+{
+  "title": "O mesmo stop em dois dias",
+  "tab.hurts": "O dia em que doeu",
+  "tab.saves": "O dia em que salvou",
+  "alt.hurts": "O stop em 71,2 é atingido por pouco, e o preço sobe a 78.",
+  "alt.saves": "O stop em 71,2 é atingido, e o preço cai a 64,2.",
+  "entry": "compra 73,2",
+  "stop": "stop 71,2",
+  "a1": "<strong>Compra a 73,2, com stop em 71,2.</strong> Este é o único momento em que você está calmo.",
+  "a2": "<strong>O stop é atingido: −1R.</strong> Neste ponto, os dois dias são iguais.",
+  "a3": "<strong>O preço vira e sobe a 78.</strong> É destes dias que a gente lembra, e eles tentam você a tirar o stop.",
+  "b3": "<strong>O preço cai até 64,2.</strong> Sem o stop, seriam −4,5R. Destes dias quase ninguém lembra, porque nada aconteceu."
+}

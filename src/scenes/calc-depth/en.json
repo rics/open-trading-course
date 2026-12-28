@@ -1,0 +1,12 @@
+{
+  "title": "The same order, in two books",
+  "ask": "Choose the market order and how much money rests within 1% of price in each pair.",
+  "order": "Your order",
+  "deep": "Depth of bitcoin",
+  "thin": "Depth of the small coin",
+  "deepBar": "Slippage in bitcoin",
+  "thinBar": "Slippage in the small coin",
+  "light": "<strong>The order costs {deep} in one and {thin} in the other.</strong> Both books can take this size.",
+  "heavy": "<strong>The order costs {deep} in one and {thin} in the other, or {pct}.</strong> And you will still need to get out.",
+  "note": "A made-up example. Cost grows in a straight line here; in practice, holes in the book make it worse."
+}

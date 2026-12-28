@@ -1,0 +1,74 @@
+---
+/** Two hundred traders with no edge, and what a feed shows of them. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('feed-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<feed-lab class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<ul />
+	<svg viewBox="0 0 700 210" role="img" aria-label={t.alt} hidden />
+	<div class="buttons"><button type="button" class="action">{t.all}</button><button type="button" class="action">{t.next}</button></div>
+	<p class="verdict" role="status" set:html={t.feed} />
+	<p class="fictional">{t.note}</p>
+</feed-lab>
+<script>
+	const [PEOPLE, TRADES, COST, SHOWN] = [200, 50, 0.05, 5];
+	class FeedLab extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const lang = document.documentElement.lang;
+			const r = (v: number) => `${v > 0 ? '+' : v < 0 ? '\u2212' : ''}${Math.abs(v).toLocaleString(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}R`;
+			const month = () => Array.from({ length: PEOPLE }, () => Array.from({ length: TRADES }, () => (Math.random() < 0.5 ? 1 : -1) - COST).reduce((a, b) => a + b, 0));
+			const first = month();
+			const second = month();
+			const top = first.map((_, i) => i).sort((a, b) => first[b] - first[a]).slice(0, SHOWN);
+			const list = this.querySelector('ul')!;
+			const feed = (after: boolean) => {
+				list.innerHTML = top.map((i) => `<li><span>${t.trader} ${i + 1}</span><b class="up">${r(first[i])}</b>${after ? `<b class="${second[i] < 0 ? 'down' : 'up'}"><small>${t.after}</small> ${r(second[i])}</b>` : `<small>${t.post}</small>`}</li>`).join('');
+			};
+			const average = (values: number[]) => values.reduce((a, b) => a + b, 0) / values.length;
+			const [all, next] = this.querySelectorAll<HTMLButtonElement>('.action');
+			const say = (text: string) => (this.querySelector('.verdict')!.innerHTML = text);
+			all.addEventListener('click', () => {
+				const svg = this.querySelector('svg')!;
+				const stacks = new Map<number, number>();
+				const x = (v: number) => 350 + v * 12.5;
+				const dots = first.map((v, i) => {
+					const at = Math.round(v / 2) * 2;
+					const height = stacks.get(at) ?? 0;
+					stacks.set(at, height + 1);
+					// Three narrow columns per value keep the tallest stack inside the drawing.
+					return `<circle class="${top.includes(i) ? 'top' : v < 0 ? 'down' : 'up'}" cx="${x(at) + ((height % 3) - 1) * 7.5}" cy="${172 - Math.floor(height / 3) * 10}" r="${top.includes(i) ? 4.5 : 3.4}"/>`;
+				});
+				svg.innerHTML = `<path d="M${x(0)} 20V182"/>${dots.join('')}${[-20, -10, 0, 10, 20].map((v) => `<text x="${x(v)}" y="204">${v > 0 ? '+' : v < 0 ? '\u2212' : ''}${Math.abs(v)}R</text>`).join('')}`;
+				svg.toggleAttribute('hidden', false);
+				say(t.everyone.replace('{a}', r(average(first))).replace('{l}', String(Math.round((first.filter((v) => v < 0).length / PEOPLE) * 100))));
+			});
+			next.addEventListener('click', () => {
+				feed(true);
+				say(t.later.replace('{a}', r(average(top.map((i) => first[i])))).replace('{b}', r(average(top.map((i) => second[i])))));
+			});
+			feed(false);
+		}
+	}
+	customElements.define('feed-lab', FeedLab);
+</script>
+<style>
+	ul { margin: 1rem 0 0; padding: 0; list-style: none; }
+	ul :global(li) { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 1rem; margin: 0; padding: 0.55rem 0; border-bottom: 1px solid var(--otc-rule); color: var(--otc-ink); font-variant-numeric: tabular-nums; }
+	ul :global(li span) { min-width: 6.5rem; }
+	ul :global(small) { color: var(--otc-muted); font-weight: 400; }
+	ul :global(.up) { color: var(--otc-up); }
+	ul :global(.down) { color: var(--otc-down); }
+	svg { display: block; width: 100%; margin-top: 1rem; }
+	svg[hidden] { display: none; }
+	svg :global(path) { stroke: var(--otc-muted); stroke-dasharray: 3 5; }
+	svg :global(.up) { fill: none; stroke: var(--otc-up); stroke-width: 1.5; }
+	svg :global(.down) { fill: var(--otc-down); }
+	svg :global(.top) { fill: var(--otc-entry); stroke: var(--otc-ink); stroke-width: 1.5; }
+	svg :global(text) { fill: var(--otc-muted); font-size: 15px; text-anchor: middle; }
+	@media (max-width: 40rem) { svg :global(text) { font-size: 22px; } }
+	.buttons { display: flex; flex-wrap: wrap; gap: 0 0.6rem; }
+</style>

@@ -1,0 +1,86 @@
+{
+  "title": "Futures module review",
+  "ask": "Eight questions, in mixed order.",
+  "items": [
+    {
+      "q": "How much are 300 points worth in 2 WIN?",
+      "options": [
+        "R$60",
+        "R$120",
+        "R$600"
+      ],
+      "answer": 1,
+      "why": "300 × 0.20 × 2. (Lesson 18.07)"
+    },
+    {
+      "q": "How much are 8 points worth in 1 WDO?",
+      "options": [
+        "R$8",
+        "R$80",
+        "R$800"
+      ],
+      "answer": 1,
+      "why": "Each point is worth R$10. (Lesson 18.08)"
+    },
+    {
+      "q": "The minimum margin of WIN is the most you can lose.",
+      "options": [
+        "True",
+        "False",
+        "Only in day trading"
+      ],
+      "answer": 1,
+      "why": "It is the collateral to open. The loss can exceed it. (Lesson 18.09)"
+    },
+    {
+      "q": "What is WDOG27?",
+      "options": [
+        "Mini dollar expiring at the start of February 2027",
+        "Mini dollar expiring at the end of February",
+        "Mini index of February"
+      ],
+      "answer": 0,
+      "why": "The dollar expires on the first business day of the month in the code. (Lesson 18.05)"
+    },
+    {
+      "q": "The continuous chart, not adjusted, jumps 2,500 points on expiry day. What happened?",
+      "options": [
+        "Good news",
+        "The contract changed",
+        "A B3 error"
+      ],
+      "answer": 1,
+      "why": "The next contract includes more interest. (Lesson 18.06)"
+    },
+    {
+      "q": "An R$6,000 account, 1% risk and a 250-point stop in WIN. How many contracts?",
+      "options": [
+        "1",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "why": "R$60 ÷ R$50 = 1.2. Round down. (Lesson 18.31)"
+    },
+    {
+      "q": "When does New York open at 11:30 in Brasília?",
+      "options": [
+        "All year",
+        "From November to March",
+        "From March to November"
+      ],
+      "answer": 1,
+      "why": "When the United States is off daylight saving time. (Lesson 18.20)"
+    },
+    {
+      "q": "A 60-point target, a 60-point stop and a cost of 12. What win rate only breaks even?",
+      "options": [
+        "50%",
+        "60%",
+        "72%"
+      ],
+      "answer": 1,
+      "why": "(60 + 12) ÷ 120. (Lesson 18.26)"
+    }
+  ]
+}

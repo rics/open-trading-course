@@ -1,0 +1,36 @@
+{
+  "title": "Which price counts?",
+  "ask": "The bid is 25.10 and the ask is 25.14.",
+  "items": [
+    {
+      "q": "You want to buy now, without waiting. What is the likely price?",
+      "options": [
+        "25.10",
+        "25.12",
+        "25.14"
+      ],
+      "answer": 2,
+      "why": "Buying in a hurry means paying the ask."
+    },
+    {
+      "q": "You bought at 25.14 and regretted it at once. What can you sell for?",
+      "options": [
+        "25.10",
+        "25.14",
+        "25.18"
+      ],
+      "answer": 0,
+      "why": "Selling in a hurry means receiving the bid."
+    },
+    {
+      "q": "How much did the regret cost per unit, leaving fees aside?",
+      "options": [
+        "0.02",
+        "0.04",
+        "Nothing"
+      ],
+      "answer": 1,
+      "why": "25.14 − 25.10 = 0.04. That is the whole spread."
+    }
+  ]
+}

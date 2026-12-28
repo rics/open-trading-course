@@ -1,0 +1,63 @@
+---
+title: "Carteira própria e custódia: suas chaves, sua responsabilidade"
+lesson: "17.06"
+question: "Vale a pena guardar as próprias criptos?"
+description: "Vale se você cuida bem de uma senha que ninguém recupera. Veja o que é autocustódia, os tipos de carteira e os erros que custam tudo."
+level: essential
+minutes: 5
+tags: ["cripto", "custódia", "segurança"]
+synonyms: ["autocustódia", "carteira fria", "hardware wallet", "seed phrase"]
+prerequisites: ["17.04"]
+reviewed: 2026-12-28
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+**Vale, se você cuida bem de uma senha que ninguém pode recuperar.** Na autocustódia, só você tem a chave. Isso tira o risco da exchange e coloca no lugar o risco de você errar.
+
+<Quiz set="seed-phrase" />
+
+## O que é, de fato, uma carteira
+
+A carteira não guarda moedas. Ela guarda a **chave** que move moedas na rede. As 12 ou 24 palavras são essa chave em forma de texto. Quem lê as palavras leva tudo, de qualquer lugar do mundo, sem volta.
+
+## Os tipos
+
+| Tipo | Exemplo | Para quê |
+| --- | --- | --- |
+| Quente (ligada à internet) | Aplicativo no celular | Valores pequenos, uso frequente |
+| Fria (desligada) | Aparelho próprio | Valores maiores, longo prazo |
+| Na exchange | Saldo na conta | Só o que está em operação |
+
+Mesmo um aparelho pode falhar. Em 2026, um defeito antigo em um modelo conhecido foi explorado e causou perdas de mais de 100 milhões de dólares. Compre do fabricante, e mantenha atualizado.
+
+## Passo a passo seguro
+
+1. Crie a carteira e anote as palavras **à mão**.
+2. Apague tudo e **recupere** com as palavras, antes de pôr dinheiro.
+3. Envie um valor pequeno. Confira a **rede**, além do endereço.
+4. Só então envie o resto.
+5. Deixe instruções para a sua família, sem as palavras no mesmo lugar.
+
+## No Brasil
+
+Enviar cripto da exchange para a sua carteira segue regras de câmbio desde 2026. A exchange pede identificação do dono da carteira e pode comunicar valores altos ao Coaf. Isso é normal. O que não é normal é alguém pedir as suas palavras.
+
+<Mistake>
+Pular o teste de recuperação. Muita gente descobre que anotou uma palavra errada só no dia em que o celular quebra.
+</Mistake>
+
+<Exercise>
+Você opera toda semana com R$ 1.000 e guarda R$ 500 em bitcoin para o futuro. Precisa de um aparelho próprio?
+
+<Fragment slot="answer">
+Provavelmente não ainda. O aparelho pode custar mais do que os R$ 500. Uma carteira no celular, com as palavras bem guardadas, já ensina o processo.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Hackers stole record $10 billion in 2026](https://forklog.com/en/hackers-stole-record-10-billion-in-cryptocurrency-in-2026/) (ForkLog, em inglês): falha em carteiras Coldcard.
+- [Regras de 2026 para carteiras próprias](https://vaultcapital.com.br/blog/o-brasil-vai-proibir-stablecoins-regras-de-2026-e-pl-4308) (Vault Capital, dezembro de 2026).
+</Sources>

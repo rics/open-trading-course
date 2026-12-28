@@ -1,0 +1,15 @@
+{
+  "title": "Can you build a plan?",
+  "ask": "Look for direction, place and room. If one is missing, the answer is no.",
+  "q": " ",
+  "opt.0": "You can build a plan",
+  "opt.1": "Better to stay out",
+  "alt.a": "An uptrend, with price at a support.",
+  "alt.b": "Overlapping candles, with no direction.",
+  "alt.c": "A defined range, with price at the bottom.",
+  "alt.d": "Price squeezed right below a resistance, with little room.",
+  "why.a": "There is a direction, a marked place and room up to the previous high. That allows a plan, and does not guarantee the result.",
+  "why.b": "There is neither direction nor place. Any entry would be a guess.",
+  "why.c": "The market is sideways, but the edges are clear. At the bottom of the range there is a place for the stop and room up to the top.",
+  "why.d": "Price is stuck to a resistance, with a support right below. There is no room on either side."
+}

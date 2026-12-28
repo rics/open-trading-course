@@ -1,0 +1,56 @@
+---
+title: "Spot: comprar e vender o ativo"
+lesson: "17.07"
+question: "O que é comprar cripto no spot?"
+description: "É comprar a moeda de verdade, com o dinheiro que você tem. Sem alavancagem, ninguém fecha a sua posição por você."
+level: essential
+minutes: 4
+tags: ["cripto", "custos"]
+synonyms: ["spot", "à vista", "maker", "taker"]
+prerequisites: ["17.04"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**É comprar a própria moeda, à vista, com o dinheiro que você tem.** Se o preço cair 50%, você tem metade do valor e a mesma quantidade de moedas. Não há liquidação, nem custo por noite.
+
+<CalcLab kind="spotfee" />
+
+## Por que começar por aqui
+
+| | Spot | Perpétuo |
+| --- | --- | --- |
+| O que você tem | A moeda | Um contrato |
+| Pior caso | Perder o que pôs | Perder tudo em minutos |
+| Alguém fecha por você | Não | Sim, a liquidação |
+| Custo de esperar | Zero | Funding (aula 17.09) |
+| Ganhar na queda | Não | Sim |
+| Oferta no Brasil | Sob regra do Banco Central | Exige aval da CVM |
+
+## Maker e taker
+
+- **Taker:** a sua ordem executa na hora e tira ofertas do livro. Paga a taxa maior.
+- **Maker:** a sua ordem limitada espera no livro. Paga menos, mas pode não executar.
+
+O botão "compra rápida" dos aplicativos costuma esconder um spread bem maior do que a taxa do livro. Procure a tela de negociação avançada.
+
+## O par importa
+
+BTC/BRL é cotado em real. BTC/USDT, em uma moeda atrelada ao dólar. No segundo, a sua conta em reais muda também com o câmbio. Olhe o volume dos dois antes de escolher.
+
+## Quantidade mínima
+
+Não é preciso comprar um bitcoin. Ele se divide em 100 milhões de partes, os satoshis, e as exchanges aceitam ordens de poucos reais.
+
+<Mistake>
+Comprar pelo botão rápido e só descobrir o custo na venda. Compare o preço que você pagou com o do livro no mesmo minuto.
+</Mistake>
+
+<Exercise>
+Um bitcoin está a R$ 270.000 no livro. O aplicativo mostra "R$ 275.400, sem taxa". Quanto custa essa compra, em porcentagem?
+
+<Fragment slot="answer">
+2%. A taxa está dentro do preço.
+</Fragment>
+</Exercise>

@@ -1,0 +1,12 @@
+{
+  "title": "What leverage does to the account",
+  "ask": "The account holds {c}. Change the leverage and how far price moves.",
+  "lev": "Leverage",
+  "move": "Price change",
+  "left": "balance",
+  "pos": "<strong>{r} in the account, or {p}.</strong> The position is worth {n}, and price moved {m}.",
+  "bust": "<strong>The account is gone.</strong> At {x} times, a fall of {b} already uses up all the money. The broker would close the position before that.",
+  "safe": "With this leverage, the account goes to zero if price falls {b}.",
+  "none": "Without leverage, the account only goes to zero if the asset loses all its value.",
+  "note": "Long position, without costs or forced closing by the broker."
+}

@@ -1,0 +1,47 @@
+---
+title: "Por que padrão de candle sozinho não é sinal"
+lesson: "02.28"
+question: "Um padrão de candle basta para entrar em uma operação?"
+description: "Não. A mesma forma aparece antes de altas e de quedas. Veja o que falta para um padrão virar uma decisão."
+level: essential
+minutes: 4
+tags: ["candles", "método"]
+synonyms: ["candlestick patterns", "padrões de candle funcionam", "sinal de entrada"]
+prerequisites: ["02.14", "02.19"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Não. Um padrão de candle descreve o que aconteceu em um ou dois períodos.** Sozinho, ele não diz onde você está, quanto pode perder nem até onde o preço pode ir.
+
+## Faça a conta
+
+<LessonChart scene="six-pin-bars" />
+
+## O que falta para virar decisão
+
+| Pergunta | O padrão responde? |
+| --- | --- |
+| O que acabou de acontecer? | Sim |
+| O preço está em uma região importante? | Não |
+| O movimento maior está a favor? | Não |
+| Onde a ideia estaria errada? | Em parte: dá uma referência para o stop |
+| O ganho possível compensa o risco? | Não |
+
+O candle entra no **fim** da análise, como gatilho. Antes dele vêm o contexto e o lugar.
+
+## Por que parece funcionar
+
+Livros e vídeos mostram os casos que deram certo. E a memória faz o mesmo: guarda a pin bar que pegou o fundo e esquece as dez que falharam. A saída é contar todos os casos, com a mesma regra, inclusive os ruins.
+
+<Mistake>
+Decorar dezenas de nomes de padrões. Quase todos contam a mesma coisa: quem empurrou, até onde, e se conseguiu manter.
+</Mistake>
+
+<Exercise>
+Escolha um gráfico e marque as dez últimas pin bars, sem pular nenhuma. Conte quantas vezes o preço estava mais alto três candles depois. O que você precisaria anotar a mais para o teste ser útil?
+
+<Fragment slot="answer">
+O lugar de cada uma (suporte, resistência ou meio do caminho), a direção do movimento maior e o tamanho do ganho e da perda. Dez casos também são poucos para concluir qualquer coisa. A aula 13.13 trata disso.
+</Fragment>
+</Exercise>

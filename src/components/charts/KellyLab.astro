@@ -1,0 +1,67 @@
+---
+/** Typical growth of an account for each fraction risked: the Kelly curve. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('kelly-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<kelly-lab class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg viewBox="0 0 700 300" role="img" aria-label={t.alt} />
+	<div class="grid">
+		<label class="field">{t.win}<output /><input type="range" min="30" max="70" step="5" value="45" /></label>
+		<label class="field">{t.pay}<output /><input type="range" min="0.5" max="3" step="0.25" value="1.5" /></label>
+		<label class="field">{t.risk}<output /><input type="range" min="0.5" max="40" step="0.5" value="2" /></label>
+	</div>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</kelly-lab>
+<script>
+	import { account, growth, kelly, luck, median } from '../../lib/risk';
+	class KellyLab extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const inputs = [...this.querySelectorAll('input')];
+			const lang = document.documentElement.lang;
+			const num = (v: number, d = 0) => v.toLocaleString(lang, { maximumFractionDigits: d });
+			const runs = Array.from({ length: 500 }, () => luck(100));
+			const show = () => {
+				const [win, pay, risk] = [inputs[0].valueAsNumber / 100, inputs[1].valueAsNumber, inputs[2].valueAsNumber / 100];
+				[`${num(win * 100)}%`, `${num(pay, 2)}R`, `${num(risk * 100, 1)}%`].forEach((v, i) => (this.querySelectorAll('output')[i].textContent = v));
+				const best = kelly(win, pay);
+				const points = Array.from({ length: 81 }, (_, i) => i / 200);
+				const values = points.map((f) => growth(win, pay, f, 100));
+				const top = Math.max(...values, 1.25) * 1.08;
+				const x = (f: number) => 10 + f * 1700;
+				const y = (v: number) => 262 - (v / top) * 235;
+				const line = (list: number[]) => `M${list.map((f) => `${x(f)} ${y(growth(win, pay, f, 100))}`).join('L')}`;
+				const at = growth(win, pay, risk, 100);
+				const mark = (f: number, label: string, row: number) => `<path class="mark" d="M${x(f)} 22V262"/><text x="${x(f) + 6}" y="${row}">${label}</text>`;
+				const zero = values.findIndex((v, i) => i > 0 && v < 1);
+				this.querySelector('svg')!.innerHTML = `${zero > 0 ? `<rect class="bad" x="${x(points[zero])}" width="${x(0.4) - x(points[zero])}" y="20" height="242"/>` : ''}<path class="base" d="M10 ${y(1)}H690"/>`
+					+ (best > 0 && best <= 0.4 ? mark(best, t.kelly, 224) + mark(best / 4, t.quarter, 252) : '')
+					+ `<path class="curve" d="${line(points)}"/><circle cx="${x(risk)}" cy="${y(at)}" r="8"/>`
+					+ [0, 10, 20, 30, 40].map((v) => `<text class="tick" x="${x(v / 100)}" y="288" text-anchor="${v === 0 ? 'start' : v === 40 ? 'end' : 'middle'}">${v}%</text>`).join('');
+				const fall = median(runs.map((l) => account(l, win, pay, risk).fall));
+				const text = best === 0 ? t.none : risk > best * 1.02 ? t.over : t.verdict;
+				this.querySelector('.verdict')!.innerHTML = text.replace('{k}', `${num(best * 100, 1)}%`).replace('{g}', `${num(at * 100)}%`).replace('{d}', `${num(fall * 100)}%`);
+			};
+			inputs.forEach((i) => i.addEventListener('input', show));
+			show();
+		}
+	}
+	customElements.define('kelly-lab', KellyLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 0.8rem; }
+	svg :global(path) { fill: none; }
+	svg :global(.curve) { stroke: var(--otc-entry); stroke-width: 3.5; }
+	svg :global(.mark) { stroke: var(--otc-level); stroke-width: 1.5; stroke-dasharray: 4 4; }
+	svg :global(.base) { stroke: var(--otc-muted); stroke-dasharray: 3 5; }
+	svg :global(.bad) { fill: var(--otc-down); opacity: 0.1; }
+	svg :global(circle) { fill: var(--otc-ink); stroke: var(--otc-paper); stroke-width: 2; }
+	svg :global(text) { fill: var(--otc-ink); font-size: 15px; }
+	svg :global(.tick) { fill: var(--otc-muted); }
+	.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0 2rem; }
+	@media (max-width: 40rem) { svg :global(text) { font-size: 24px; } }
+</style>

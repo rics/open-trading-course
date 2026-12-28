@@ -1,0 +1,125 @@
+{
+  "title": "Twelve questions on Module 7",
+  "ask": "Each answer points to the lesson to review.",
+  "items": [
+    {
+      "q": "What does an indicator do?",
+      "options": [
+        "Predicts the next candle",
+        "Summarizes past prices or volumes",
+        "Shows what the big players are buying"
+      ],
+      "answer": 1,
+      "why": "It is a calculation with data that already exists. (Lesson 07.02)"
+    },
+    {
+      "q": "RSI, stochastic and momentum are all oversold. How many pieces of evidence do you have?",
+      "options": [
+        "Three",
+        "One",
+        "None"
+      ],
+      "answer": 1,
+      "why": "They belong to the same family and use the same prices. (Lesson 07.04)"
+    },
+    {
+      "q": "The closes are 4, 6 and 8. The 3-period average is 6. The next close is 10. What is it now?",
+      "options": [
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "why": "(6 + 8 + 10) ÷ 3 = 8. The 4 left the math. (Lesson 07.06)"
+    },
+    {
+      "q": "What does a longer period do to the average?",
+      "options": [
+        "Smooths and delays it",
+        "Smooths it and makes it earlier",
+        "Only changes its color"
+      ],
+      "answer": 0,
+      "why": "All smoothness costs delay. (Lesson 07.06)"
+    },
+    {
+      "q": "Price is above the average, and the average is flat. The filter says:",
+      "options": [
+        "Buy",
+        "Sell",
+        "Nothing"
+      ],
+      "answer": 2,
+      "why": "Without slope, the filter does not apply. (Lesson 07.09)"
+    },
+    {
+      "q": "Volume doubled on a falling candle. What do you know?",
+      "options": [
+        "That price will rise",
+        "That many people traded there",
+        "That there were only sellers"
+      ],
+      "answer": 1,
+      "why": "Volume is participation. Every trade has both sides. (Lesson 07.10)"
+    },
+    {
+      "q": "The ATR rose from 1 to 2. What does it predict?",
+      "options": [
+        "A rise",
+        "A fall",
+        "Nothing about direction"
+      ],
+      "answer": 2,
+      "why": "It measures size, not direction. (Lesson 07.11)"
+    },
+    {
+      "q": "With twice the ATR and twice the stop, what do you do with the position?",
+      "options": [
+        "Cut it in half",
+        "Keep it",
+        "Double it"
+      ],
+      "answer": 0,
+      "why": "The risk in money stays the same. (Lesson 07.11)"
+    },
+    {
+      "q": "RSI above 70 in an uptrend shows",
+      "options": [
+        "Time to sell",
+        "Strength",
+        "An indicator error"
+      ],
+      "answer": 1,
+      "why": "In a trend, it stays at the extreme for a long time. (Lesson 07.19)"
+    },
+    {
+      "q": "What does ADX not tell you?",
+      "options": [
+        "Strength",
+        "Direction",
+        "Whether it is rising"
+      ],
+      "answer": 1,
+      "why": "The side comes from +DI and −DI. (Lesson 07.23)"
+    },
+    {
+      "q": "On random charts, do pullbacks stop more often at 61.8%?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "why": "The distribution has no peaks there. (Lesson 07.31)"
+    },
+    {
+      "q": "A sideways range after a fall is",
+      "options": [
+        "Always accumulation",
+        "Always a pause",
+        "Uncertain until the exit"
+      ],
+      "answer": 2,
+      "why": "The name only becomes clear afterwards. (Lesson 07.34)"
+    }
+  ]
+}

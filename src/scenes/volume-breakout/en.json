@@ -1,0 +1,14 @@
+{
+  "title": "Two breakouts, two volumes",
+  "tab.strong": "With volume",
+  "tab.weak": "Without volume",
+  "alt.strong": "A breakout with twice the volume of its neighbors. Price goes on.",
+  "alt.weak": "A breakout with below-average volume. Price comes back.",
+  "zone": "resistance",
+  "vol": "volume",
+  "s1": "<strong>The bars below count how much was traded in each candle.</strong> Price returns to the resistance.",
+  "a2": "<strong>The breakout comes with twice the volume.</strong> A lot of people traded at that price.",
+  "a3": "<strong>In this example, price went on.</strong> Volume showed participation, and did not guarantee the direction.",
+  "b2": "<strong>The breakout comes with less volume than the previous candles.</strong> Few people took part.",
+  "b3": "<strong>In this example, it came back.</strong> Volume grew on the way down, when more people showed up to sell."
+}

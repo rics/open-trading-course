@@ -1,0 +1,86 @@
+---
+/** Interactive simulator: win rate and payoff against five random runs of 100 trades. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { win?: number; pay?: number }
+const { win = 40, pay = 2 } = Astro.props;
+const t = stringsFor('expectancy-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<expectancy-lab class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg role="img" aria-label={t.alt}></svg>
+	<label class="field">{t.win}<output /><input name="win" type="range" min="10" max="90" step="5" value={win} /></label>
+	<label class="field">{t.pay}<output /><input name="pay" type="range" min="0.5" max="5" step="0.5" value={pay} /></label>
+	<p class="verdict" role="status" />
+	<button class="action" type="button">{t.again}</button>
+	<p class="fictional">{t.note}</p>
+</expectancy-lab>
+<script>
+	const TRADES = 100;
+	const RUNS = 5;
+	const NS = 'http://www.w3.org/2000/svg';
+	class ExpectancyLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const [win, pay] = [...this.querySelectorAll('input')];
+			const svg = this.querySelector('svg')!;
+			const lang = document.documentElement.lang;
+			const num = (v: number, d = 1) => v.toLocaleString(lang, { minimumFractionDigits: d, maximumFractionDigits: d }).replace('-', '\u2212');
+			const signed = (v: number, d: number) => `${v > 0 ? '+' : ''}${num(v, d)}R`;
+			let luck: number[][] = [];
+			// Same luck while the sliders move, so the change on screen comes from the numbers.
+			const shuffle = () => (luck = Array.from({ length: RUNS }, () => Array.from({ length: TRADES }, Math.random)));
+			const el = (name: string, attrs: Record<string, string | number>, text?: string) => {
+				const n = document.createElementNS(NS, name);
+				for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, String(v));
+				if (text) n.textContent = text;
+				svg.append(n);
+			};
+			const draw = () => {
+				const p = Number(win.value) / 100;
+				const g = Number(pay.value);
+				const e = p * g - (1 - p);
+				const outputs = this.querySelectorAll('output');
+				outputs[0].textContent = `${win.value}%`;
+				outputs[1].textContent = `${num(g)}R`;
+				const runs = luck.map((run) => run.reduce((acc, r) => [...acc, acc.at(-1)! + (r < p ? g : -1)], [0]));
+				const all = [...runs.flat(), e * TRADES];
+				const [lo, hi] = [Math.min(-10, ...all), Math.max(10, ...all)];
+				const W = Math.max(280, svg.clientWidth);
+				const H = 280;
+				const x = (i: number) => 4 + (i / TRADES) * (W - 56);
+				const y = (v: number) => 14 + ((hi - v) / (hi - lo)) * (H - 28);
+				svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+				svg.replaceChildren();
+				const step = [5, 10, 20, 50, 100, 200].find((s) => (hi - lo) / s <= 7) ?? 200;
+				for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) {
+					el('line', { x1: x(0), x2: x(TRADES), y1: y(v), y2: y(v), class: v === 0 ? 'zero' : 'rule' });
+					el('text', { x: W - 2, y: y(v) + 4, 'text-anchor': 'end' }, signed(v, 0).replace('+0R', '0R'));
+				}
+				runs.forEach((run) => el('polyline', { points: run.map((v, i) => `${x(i)},${y(v)}`).join(' '), class: run.at(-1)! >= 0 ? 'run up' : 'run down' }));
+				el('line', { x1: x(0), y1: y(0), x2: x(TRADES), y2: y(e * TRADES), class: 'expected' });
+				el('text', { x: x(TRADES) - 4, y: y(e * TRADES) + (e >= 0 ? -8 : 18), 'text-anchor': 'end', class: 'name' }, t.expected);
+				const flat = Math.abs(e) < 1e-9;
+				const main = (flat ? t.zero : e > 0 ? t.pos : t.neg).replace('{e}', signed(e, 2)).replace('{t}', signed(e * TRADES, 0));
+				this.querySelector('.verdict')!.innerHTML = `${main}<br>${t.even.replace('{b}', `${num(100 / (1 + g), 0)}%`)}`;
+			};
+			[win, pay].forEach((i) => i.addEventListener('input', draw));
+			this.querySelector('.action')!.addEventListener('click', () => { shuffle(); draw(); });
+			new ResizeObserver(draw).observe(svg);
+			shuffle();
+			draw();
+		}
+	}
+	customElements.define('expectancy-lab', ExpectancyLab);
+</script>
+<style is:global>
+	expectancy-lab svg { display: block; width: 100%; height: 280px; margin-top: 0.8rem; font-size: 12px; font-variant-numeric: tabular-nums; }
+	expectancy-lab text { fill: var(--otc-muted); }
+	expectancy-lab .rule { stroke: var(--otc-grid); }
+	expectancy-lab .run { fill: none; stroke-width: 1.8; }
+	expectancy-lab .run.up { stroke: var(--otc-up); }
+	expectancy-lab .run.down { stroke: var(--otc-down); stroke-dasharray: 5 3; }
+	expectancy-lab .expected { stroke: var(--otc-ink); stroke-width: 2.5; }
+	expectancy-lab text.name { fill: var(--otc-ink); font-weight: 700; paint-order: stroke; stroke: var(--otc-panel); stroke-width: 4px; }
+</style>

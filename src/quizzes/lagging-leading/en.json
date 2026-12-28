@@ -1,0 +1,36 @@
+{
+  "title": "Follower or oscillator?",
+  "ask": "Say which group each one belongs to.",
+  "options": [
+    "Follower",
+    "Oscillator",
+    "Both"
+  ],
+  "items": [
+    {
+      "q": "50-period moving average",
+      "answer": 0,
+      "why": "It follows price with a delay."
+    },
+    {
+      "q": "RSI",
+      "answer": 1,
+      "why": "It runs from 0 to 100 and measures pace."
+    },
+    {
+      "q": "Stochastic",
+      "answer": 1,
+      "why": "It shows where the close sits within the recent band."
+    },
+    {
+      "q": "Donchian channel",
+      "answer": 0,
+      "why": "It follows the highs and lows of the period."
+    },
+    {
+      "q": "MACD",
+      "answer": 2,
+      "why": "The line comes from averages and swings around zero. It belongs to both groups."
+    }
+  ]
+}

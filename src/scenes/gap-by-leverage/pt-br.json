@@ -1,0 +1,12 @@
+{
+  "title": "Perda da conta em um salto de 3%, em %",
+  "alt.main": "3% sem alavancagem, 9% com 3 vezes, 30% com 10 vezes e 60% com 20 vezes.",
+  "a": "1x",
+  "b": "3x",
+  "c": "10x",
+  "d": "20x",
+  "s1": "<strong>Posição do tamanho da conta: perda de 3%.</strong>",
+  "s2": "<strong>Três vezes a conta: 9%.</strong> Um dia ruim de verdade.",
+  "s3": "<strong>Dez vezes: 30%.</strong> O stop estava lá, e o preço pulou por cima.",
+  "s4": "<strong>Vinte vezes: 60%.</strong> Uma única noite, com o mesmo stop curto de sempre."
+}

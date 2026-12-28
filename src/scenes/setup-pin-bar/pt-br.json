@@ -1,0 +1,22 @@
+{
+  "title": "Pin bar no suporte e fora dele",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Suporte entre 50 e 50,8. Um pin bar entra na faixa e fecha em 51,5. Compra a 51,9, stop em 49,7 e alvo em 55,6, atingido.",
+  "alt.bad": "Suporte entre 50 e 50,8. Um pin bar entra na faixa e fecha em 51,5. Compra a 51,9. O preço volta e aciona o stop em 49,7.",
+  "alt.skip": "Um pin bar igual aparece em 54, longe do suporte. O preço continua caindo.",
+  "entry": "compra 51,9",
+  "stop": "stop 49,7",
+  "target": "alvo 55,6",
+  "zone": "suporte",
+  "s1": "<strong>Contexto.</strong> O suporte já segurou uma vez, e o preço está voltando até ele.",
+  "s2": "<strong>Sinal.</strong> O pin bar testa a faixa inteira e fecha bem acima dela. O pavio ocupa mais de dois terços do candle.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da máxima do pin bar.",
+  "s4": "<strong>Stop abaixo do pavio, alvo antes do último topo.</strong> Risco de 2,2 e ganho de 3,7, ou 1,7R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,7R, menos os custos.",
+  "b5": "<strong>O preço perde o pavio e aciona o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>O preço cai do topo</strong> e ainda está longe do suporte.",
+  "k2": "<strong>Um pin bar perfeito, no meio do caminho.</strong> A forma é a mesma. Não há nível nenhum ali.",
+  "k3": "<strong>O preço segue até o suporte.</strong> A forma sozinha não era um motivo para comprar."
+}

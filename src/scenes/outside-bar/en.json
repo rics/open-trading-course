@@ -1,0 +1,13 @@
+{
+  "title": "Going past both sides is not enough",
+  "tab.close": "Closes at the extreme",
+  "tab.middle": "Closes in the middle",
+  "alt.close": "A candle goes past the previous low and high and closes near its own high, at 56.4. Price rises next.",
+  "alt.middle": "A candle goes past both sides of the previous one and closes in the middle, at 54.5. Price stays still.",
+  "phigh": "previous high",
+  "plow": "previous low",
+  "s1": "<strong>The candle loses the previous low and closes above the high.</strong> Those who sold the downward break got trapped.",
+  "s2": "<strong>Closing at the extreme shows who won.</strong> In this example, the rise continued.",
+  "m1": "<strong>This one also goes past both sides, but closes in the middle.</strong> By definition, it is an outside bar just the same.",
+  "m2": "<strong>Nobody won, and price stays where it was.</strong> The close is what changes the reading."
+}

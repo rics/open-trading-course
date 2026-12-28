@@ -1,0 +1,15 @@
+{
+  "title": "Trace a linha você mesmo",
+  "ask": "Escolha dois fundos. A linha se estende até o último candle.",
+  "alt": "Gráfico em alta com três fundos ascendentes e uma queda no final.",
+  "first": "Primeiro ponto: candle",
+  "second": "Segundo ponto: candle",
+  "note": "Dados fictícios, criados para esta aula.",
+  "order": "<strong>O segundo ponto precisa vir depois do primeiro.</strong>",
+  "falling": "<strong>O segundo fundo é mais baixo.</strong> Não existe linha de alta aqui.",
+  "forced": "<strong>Linha forçada: {n} fechamentos ficaram abaixo dela, entre os dois pontos.</strong> Procure fundos que o preço respeitou.",
+  "loose": "<strong>Um dos pontos não é um fundo.</strong> É um candle no meio do caminho. Procure onde o preço virou.",
+  "draft": "<strong>Só {k} toques: é um rascunho.</strong> Quaisquer dois fundos formam uma linha.",
+  "tested": "<strong>{k} toques: o mercado respeitou esta linha.</strong> Agora ela vale como referência.",
+  "broken": "O candle {b} fechou abaixo dela."
+}

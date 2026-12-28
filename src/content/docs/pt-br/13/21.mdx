@@ -1,0 +1,55 @@
+---
+title: "Planilha de controle: o mínimo viável"
+lesson: "13.21"
+question: "Que planilha eu preciso de verdade?"
+description: "Oito colunas: data, setup, lado, entrada, stop, saída, se seguiu o plano e o resultado em R. Use esta e baixe uma cópia."
+level: essential
+minutes: 4
+tags: ["registro", "planilha"]
+synonyms: ["trading spreadsheet", "planilha de trade", "diário de trade"]
+prerequisites: ["13.03", "05.03"]
+---
+
+import { TradeSheet, Mistake, Exercise } from '@lesson';
+
+**A melhor planilha é a que você preenche em trinta segundos, todos os dias.** Oito colunas respondem quase tudo o que importa.
+
+## Use agora
+
+<TradeSheet />
+
+O arquivo CSV abre no Excel, no Google Planilhas e no LibreOffice.
+
+## Por que estas colunas
+
+| Coluna | Pergunta que ela responde |
+| --- | --- |
+| Setup | Qual regra ganha? |
+| Entrada, stop, saída | Quanto foi, em R? |
+| No plano? | O problema é a regra ou sou eu? |
+| Data | Há dias ou horários ruins? |
+
+## Fórmulas para a sua versão
+
+- **R na compra:** `(saída − entrada) ÷ (entrada − stop)`
+- **R na venda:** `(entrada − saída) ÷ (stop − entrada)`
+- **Expectativa:** a média da coluna R
+- **Acerto:** quantos R são positivos, dividido pelo total
+
+Quando tiver vinte linhas, copie a coluna R para a calculadora da aula 13.14.
+
+## O que acrescentar depois
+
+Uma coluna por vez, só se for usá-la na revisão da semana: custo em R, estado de espírito (aula 12.21), link do print.
+
+<Mistake>
+Começar com trinta colunas e gráficos coloridos. Em duas semanas, a planilha está linda e vazia.
+</Mistake>
+
+<Exercise>
+Coloque as suas últimas dez operações na planilha. Qual das duas somas é maior: no plano ou fora dele?
+
+<Fragment slot="answer">
+É a primeira resposta que o seu diário dá. Se "fora do plano" está negativo, você já sabe por onde começar.
+</Fragment>
+</Exercise>

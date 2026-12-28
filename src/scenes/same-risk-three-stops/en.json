@@ -1,0 +1,13 @@
+{
+  "title": "Three distances, the same risk of 100",
+  "alt.main": "With a 2-point stop, 50 units. With 4 points, 25 units. With 10 points, 10 units. The risk is always 100.",
+  "l1": "2-point stop",
+  "l2": "4-point stop",
+  "l3": "10-point stop",
+  "n1": "50 × 2 = 100",
+  "n2": "25 × 4 = 100",
+  "n3": "10 × 10 = 100",
+  "s1": "<strong>A stop 2 points away: 50 units fit.</strong> Each point is worth 1 per unit.",
+  "s2": "<strong>Twice the distance asks for half the position.</strong> 25 units, and the risk is still 100.",
+  "s3": "<strong>A stop 10 points away: 10 units.</strong> The distance changed five times, and the possible loss did not change at all."
+}

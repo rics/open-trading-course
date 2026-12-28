@@ -1,0 +1,15 @@
+{
+  "title": "The same rule, in samples of different sizes",
+  "ask": "Each dot is a person trading the same rule: 40% wins, gains of 2R, losses of 1R. The true average is +0.2R.",
+  "rows": [
+    "20 trades",
+    "50 trades",
+    "200 trades"
+  ],
+  "zero": "0R",
+  "true": "+0.2R",
+  "draw": "Draw another 40 people",
+  "alt": "Three bands of dots with the average result of 40 people. The larger the sample, the closer the dots are to the true average.",
+  "verdict": "<strong>With 20 trades, {a} of the 40 people are losing money.</strong> With 200, it is {c}. The rule is the same for everyone.",
+  "note": "A simulation with independent draws. The axis shows the average result per trade."
+}

@@ -1,0 +1,52 @@
+---
+title: "Risk/reward ratio"
+lesson: "05.06"
+question: "Does the possible gain make up for the risk?"
+description: "The risk/reward ratio compares the target with the stop. It only makes sense together with the win rate."
+level: essential
+minutes: 4
+tags: ["risk", "target"]
+synonyms: ["RR", "payoff ratio", "reward to risk", "risco retorno"]
+prerequisites: ["05.03", "00.06"]
+sourceHash: "1c49c568c87d"
+---
+
+import { LessonChart, ExpectancyLab, Mistake, Exercise } from '@lesson';
+
+**The risk/reward ratio compares how much you can gain with how much you can lose.** With a stop 1 away and a target 2 away, it is 2 to 1: two of gain for each one of risk.
+
+## The same entry, three targets
+
+<LessonChart scene="risk-reward" />
+
+## How often you need to win
+
+> Minimum win rate = 1 ÷ (1 + ratio)
+
+| Gain for each 1 of risk | Win rate to break even, before costs |
+| --- | --- |
+| 0.5 | 67% |
+| 1 | 50% |
+| 1.5 | 40% |
+| 2 | 33% |
+| 3 | 25% |
+
+<ExpectancyLab win={40} pay={2} />
+
+## There is no ideal ratio
+
+You will often hear "only enter at 3 to 1". But a distant target is hit less often. What counts is the combination of both numbers, measured in your own trades.
+
+The target must come from the chart: the next area where price may stop. Stretching the target until the math looks good does not change the market.
+
+<Mistake>
+Calculating the ratio with a target beyond the resistance. If there is an obstacle on the way, count only up to it.
+</Mistake>
+
+<Exercise>
+Entry at 48.0, stop at 47.2 and next resistance at 49.2. What is the ratio, and what is the minimum win rate before costs?
+
+<Fragment slot="answer">
+A risk of 0.8 and a gain of 1.2: 1.5 to 1. The minimum win rate is 1 ÷ 2.5 = 40%.
+</Fragment>
+</Exercise>

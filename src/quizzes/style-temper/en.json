@@ -1,0 +1,35 @@
+{
+  "title": "Which style bothers you more?",
+  "ask": "Say in which of the two each trait hurts more.",
+  "options": [
+    "Day trading",
+    "Swing trading"
+  ],
+  "items": [
+    {
+      "q": "\"I cannot stand waiting days to know whether I was right.\"",
+      "answer": 1,
+      "why": "In swing trading, waiting is most of the work."
+    },
+    {
+      "q": "\"I take long to decide and like to check everything.\"",
+      "answer": 0,
+      "why": "In day trading, a decision has seconds or minutes."
+    },
+    {
+      "q": "\"If I have an open position, I do not sleep.\"",
+      "answer": 1,
+      "why": "Swing trading goes through nights and weekends."
+    },
+    {
+      "q": "\"After a loss, I need time to feel normal again.\"",
+      "answer": 0,
+      "why": "In day trading, the next decision comes right after the loss."
+    },
+    {
+      "q": "\"I forget to follow boring routines.\"",
+      "answer": 0,
+      "why": "It hurts in both, but in day trading the routine is daily and the cost, immediate."
+    }
+  ]
+}

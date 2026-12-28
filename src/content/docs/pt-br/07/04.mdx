@@ -1,0 +1,42 @@
+---
+title: "Quantos indicadores são demais"
+lesson: "07.04"
+question: "Quantos indicadores devo usar?"
+description: "Um de cada família já basta. Mais do que isso repete informação e dificulta a decisão."
+level: essential
+minutes: 4
+tags: ["indicadores", "método"]
+synonyms: ["excesso de indicadores", "indicator overload", "redundância", "gráfico poluído"]
+prerequisites: ["07.02", "06.16"]
+---
+
+import { LessonChart, Exercise, Quiz, Mistake } from '@lesson';
+
+**Use no máximo um indicador para cada pergunta. Para a maioria das pessoas, isso dá um ou dois.** O problema não é a tela cheia. É achar que tem três provas quando tem uma.
+
+## Três nomes, uma informação
+
+<LessonChart scene="three-copies" />
+
+## As famílias
+
+| Família | Pergunta | Exemplos |
+| --- | --- | --- |
+| Tendência | Para onde vai a média? | Médias móveis, ADX |
+| Ritmo | O movimento acelera ou cansa? | RSI, estocástico, MACD |
+| Volatilidade | Quanto oscila? | ATR, bandas |
+| Participação | Houve muito negócio? | Volume |
+
+Escolha um por família, e só das famílias que a sua regra usa.
+
+## O teste da remoção
+
+Esconda um indicador por uma semana. Se nenhuma decisão mudou, ele era decoração. Faça isso com um de cada vez.
+
+<Exercise>
+<Quiz set="indicator-family" />
+</Exercise>
+
+<Mistake>
+Acrescentar um indicador depois de cada perda, para evitar aquele caso. No fim, a regra explica o passado inteiro e quase nunca dá entrada. Os livros de estatística chamam isso de sobreajuste, ou *overfitting*.
+</Mistake>

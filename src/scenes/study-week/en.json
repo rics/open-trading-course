@@ -1,0 +1,16 @@
+{
+  "title": "Three hours a week, well divided",
+  "alt.main": "Bars with study minutes per day of the week. Monday to Thursday, 30 minutes. Friday, zero. Saturday, 60. Sunday, zero.",
+  "d1": "Mon",
+  "d2": "Tue",
+  "d3": "Wed",
+  "d4": "Thu",
+  "d5": "Fri",
+  "d6": "Sat",
+  "d7": "Sun",
+  "s1": "<strong>Monday and Tuesday: learn.</strong> One or two lessons, with the exercise done.",
+  "s2": "<strong>Wednesday and Thursday: practice.</strong> The same topic on old charts, with the future hidden.",
+  "s3": "<strong>Friday and Sunday: nothing.</strong> The pause helps memory, and the routine survives into next month.",
+  "s4": "<strong>Saturday: review.</strong> Journal, exercises you got wrong and the topic for next week.",
+  "source": "Minutes per day. It is a suggestion, not a rule."
+}

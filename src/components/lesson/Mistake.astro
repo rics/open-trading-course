@@ -1,0 +1,5 @@
+---
+import { toLocale } from '../../i18n/ui';
+const title = { 'pt-br': 'O erro mais comum', en: 'The most common mistake' }[toLocale(Astro.locals.starlightRoute.locale)];
+---
+<section class="block mistake"><h2>{title}</h2><slot /></section>

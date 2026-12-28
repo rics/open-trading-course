@@ -1,0 +1,10 @@
+{
+  "title": "Encontre o suporte",
+  "alt": "Gráfico de candles que oscila entre 47 e 54. Três fundos ficam entre 46,9 e 47,4, e um fundo isolado fica em 49,8.",
+  "ask": "Mova a faixa até a região onde a queda parou mais vezes.",
+  "field": "Centro da faixa",
+  "v0": "Nenhum fundo dentro da faixa. Procure onde os pavios inferiores terminam.",
+  "v1": "Só um fundo dentro da faixa. É uma reação, mas ainda não mostra uma região que se repete.",
+  "v2": "Dois fundos dentro da faixa. Você está perto: ajuste um pouco para pegar mais um.",
+  "v3": "Três fundos na mesma faixa. Esta é a região de suporte deste gráfico. Note que os fundos não param no mesmo preço, e por isso usamos uma faixa."
+}

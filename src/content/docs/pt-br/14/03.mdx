@@ -1,0 +1,70 @@
+---
+title: "Rompimento com reteste"
+lesson: "14.03"
+question: "Como entrar em um rompimento sem comprar no pico?"
+description: "Regra completa do rompimento com reteste: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "rompimento"]
+synonyms: ["breakout and retest", "break and retest", "pullback de rompimento", "throwback"]
+prerequisites: ["04.12", "04.14", "05.03", "14.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **espera o preço romper um nível, voltar até ele e ser rejeitado** antes de entrar. Em troca, você perde os rompimentos que saem andando sem voltar.
+
+A regra descreve a compra. Para a venda, inverta tudo: rompimento do fundo, volta por baixo e stop acima da faixa.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="breakout-retest" />
+
+## Contexto em que vale
+
+1. **Um range ou uma resistência** com pelo menos dois toques, marcada antes.
+2. **Um fechamento acima da faixa inteira**, e não só um pavio.
+3. **Espaço até o próximo obstáculo** do gráfico maior, de pelo menos 1,5 vez o risco.
+
+## Gatilho de entrada
+
+1. Espere o preço voltar até a faixa em **no máximo dez candles**.
+2. Um candle precisa entrar nela e **fechar acima**. Esse é o sinal.
+3. Coloque uma ordem stop de compra um tick acima da máxima dele, válida só para o candle seguinte.
+
+## Stop
+
+Abaixo da faixa e da mínima do sinal, com folga. No exemplo, a entrada é 53,7 e o stop é 51,7: 2,0 de risco. Se o preço voltar para dentro do range, o rompimento falhou.
+
+## Alvo
+
+Uma referência é a **altura do range**, projetada a partir do rompimento. No exemplo, são cerca de 4 pontos acima de 52,8, com o alvo em 56,9. São 3,2 de ganho, ou 1,6R. Se houver uma resistência antes, o alvo fica antes dela.
+
+## Quando não operar
+
+- O candle do reteste **fecha dentro** da faixa ou abaixo dela.
+- O rompimento veio de uma notícia, e o spread está aberto.
+- O preço demorou mais de dez candles para voltar.
+- O range é tão estreito que a sua altura não paga 1,5R.
+- O gráfico maior está em queda, com resistência logo acima.
+
+## Como testar
+
+1. Defina em números: quantos toques, qual a folga do stop, quantos candles de espera.
+2. Registre **todos** os rompimentos, inclusive os que não voltaram. Eles mostram o preço de esperar.
+3. Compare, no mesmo período, com a entrada direta no rompimento.
+4. Junte pelo menos 100 casos, em R e com custos.
+
+Os valores desta aula são pontos de partida, e não números comprovados para todos os mercados.
+
+<Mistake>
+Colocar a ordem de compra direto na faixa, sem esperar a rejeição. Em um rompimento falso, o preço passa por ela sem parar, e você compra justamente os casos ruins.
+</Mistake>
+
+<Exercise>
+O preço rompeu e subiu sem voltar, chegando ao seu alvo. Você ficou de fora. A regra falhou?
+
+<Fragment slot="answer">
+Não. Ela troca alguns ganhos perdidos por menos rompimentos falsos. Só o teste diz se a troca compensa no seu mercado. Correr atrás do preço não faz parte dela.
+</Fragment>
+</Exercise>

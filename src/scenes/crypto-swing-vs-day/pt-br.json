@@ -1,0 +1,10 @@
+{
+  "title": "Custo do mês, em R",
+  "alt.main": "Day trade: 48 R de custo no mês. Swing: 0,6 R.",
+  "a": "day trade",
+  "b": "swing",
+  "source": "Exemplo fictício, com custo de 0,6% por operação. Day trade: 80 operações com stop de 1%. Swing: 6 operações com stop de 6%.",
+  "s1": "<strong>Oitenta operações no mês, com stop de 1%.</strong> Cada uma paga 0,6%, ou 0,6 R. São 48 R só de custo.",
+  "s2": "<strong>Seis operações, com stop de 6%.</strong> O mesmo 0,6% vira 0,1 R em cada uma, ou 0,6 R no mês.",
+  "s3": "<strong>O mercado é o mesmo para os dois.</strong> Muda quantas vezes você paga, e contra qual stop."
+}

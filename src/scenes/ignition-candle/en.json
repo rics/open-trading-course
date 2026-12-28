@@ -1,0 +1,13 @@
+{
+  "title": "A candle much larger than the others",
+  "tab.works": "Continued",
+  "tab.fails": "Failed",
+  "alt.works": "Nine small candles between 49.8 and 50.7. A large candle goes to 53.0, and price carries on to 55.3.",
+  "alt.fails": "The same base and the same large candle. This time, price gives everything back and loses the base.",
+  "base": "quiet base",
+  "go": "ignition",
+  "s1": "<strong>Price sits still, with small candles.</strong>",
+  "s2": "<strong>A candle five times larger leaves the base and closes at the extreme.</strong> Something changed.",
+  "s3": "<strong>Here, the move continued.</strong> The candle marked the beginning.",
+  "f3": "<strong>Here, it was just a scare.</strong> Price gave back the whole body. At the moment of the candle, both charts were identical."
+}

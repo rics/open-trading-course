@@ -1,0 +1,56 @@
+---
+title: "When a setup is truly broken"
+lesson: "13.17"
+question: "How do you know a setup stopped working?"
+description: "By a limit written beforehand, not by feeling. In a bad run, bad luck and breakage look the same."
+level: essential
+minutes: 4
+tags: ["testing", "setup"]
+synonyms: ["broken strategy", "broken setup"]
+prerequisites: ["11.03", "13.14"]
+sourceHash: "cc1caa64c142"
+---
+
+import { BrokenLab, Mistake, Exercise } from '@lesson';
+
+**A broken setup and an unlucky one look the same for months.** Try to tell them apart and check your score.
+
+## Can you tell the difference?
+
+<BrokenLab />
+
+If you ended up near half, there is nothing wrong with you. Forty trades really are not enough to know.
+
+## What helps you decide
+
+1. **Execution first.** Remove the trades outside the plan. Does the curve still fall?
+2. **The limit from testing.** Has the fall passed **1.5 times** the largest fall in the history?
+3. **The reason.** Has the explanation behind the rule stopped holding? Did the hours, costs, volatility or contract change?
+4. **Other assets.** Did the same rule get worse on all of them, or only on yours?
+
+## What to do while you do not know
+
+| Situation | Action |
+| --- | --- |
+| Within the worst case | Carry on the same |
+| Near the limit | Half the risk |
+| Past the limit | Stop with money, continue on demo |
+| The reason is gone | Close it, even with a profit |
+
+The third row matters: on demo, you find out whether it **returns** without paying to know.
+
+## Retire it on record
+
+Write the date, the reason and what would make you reopen the case. Without that, in six months you will rediscover the same setup.
+
+<Mistake>
+Declaring it broken on the fifth loss. You switch setups, catch the bad phase of the next, and repeat.
+</Mistake>
+
+<Exercise>
+The largest fall in testing was 9R. The current one is 11R, and all trades followed the plan. What does the table say?
+
+<Fragment slot="answer">
+It passed the worst case, but not 13.5R, which is 1.5 times. It is near the limit: half the risk, and look into the reason.
+</Fragment>
+</Exercise>

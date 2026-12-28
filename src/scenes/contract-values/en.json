@@ -1,0 +1,11 @@
+{
+  "title": "Value of one contract, in thousand reais",
+  "alt.main": "WIN 33.4; WDO 56.5; IND 167; DOL 282.5.",
+  "a": "WIN",
+  "b": "WDO",
+  "c": "IND",
+  "d": "DOL",
+  "source": "Calculated with the Ibovespa at 167,000 points and the dollar at R$5.65, close to the levels of 23 December 2026.",
+  "s1": "<strong>The minis: R$33,000 and R$56,000 per contract.</strong>",
+  "s2": "<strong>The full contracts are worth five times more.</strong> And they are traded in larger lots."
+}

@@ -1,0 +1,17 @@
+{
+  "title": "The same lows, marked two ways",
+  "tab.line": "With a line",
+  "tab.zone": "With a band",
+  "alt.line": "A line at 85.8 is crossed by two lows, at 85.1 and 85.5.",
+  "alt.zone": "A band from 85.1 to 86.2 contains the three lows.",
+  "line": "line at 85.8",
+  "over": "crossed by 0.7",
+  "over2": "crossed by 0.3",
+  "zone": "support from 85.1 to 86.2",
+  "a1": "<strong>The first low stops at 85.8.</strong> An exact line looks perfect.",
+  "a2": "<strong>The second one crosses the line by 0.7.</strong> Did it break? Price soon rises again.",
+  "a3": "<strong>The third crosses it by 0.3.</strong> Those who used the line with a tight stop got out twice, at the worst moment.",
+  "b1": "<strong>Start with one low.</strong> The mark is still a draft.",
+  "b2": "<strong>Widen it until it holds the lows and the nearby bodies.</strong> The band goes from 85.1 to 86.2.",
+  "b3": "<strong>The three lows fit.</strong> The question is no longer \"did it touch?\" but \"did the area hold?\"."
+}

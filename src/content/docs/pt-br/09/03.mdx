@@ -1,0 +1,46 @@
+---
+title: "Book de ofertas: o que ele esconde"
+lesson: "09.03"
+question: "O que o book não mostra?"
+description: "Stops, icebergs, ordens a mercado e intenções. Boa parte do que move o preço chega sem aviso."
+level: essential
+minutes: 4
+tags: ["fluxo", "book"]
+synonyms: ["hidden liquidity", "liquidez oculta"]
+prerequisites: ["09.02"]
+---
+
+import { Quiz, Mistake, Exercise } from '@lesson';
+
+**O book mostra só as ordens limitadas visíveis. O que move o preço de repente quase nunca estava lá.** Conheça os pontos cegos antes de confiar na tela.
+
+## Aparece ou não?
+
+<Quiz set="book-hides" />
+
+## Os quatro pontos cegos
+
+1. **Ordens a mercado.** Elas consomem a fila e não esperam nela.
+2. **Stops.** Muitos juntos, abaixo de um fundo, viram uma onda de ordens a mercado (aula 06.18).
+3. **Quantidade oculta.** Uma parte da ordem pode ficar fora da tela.
+4. **Outros lugares.** Em vários mercados, há negócios fora do book que você vê (aula 09.26).
+
+## Cancelar é normal
+
+A maior parte das ordens que entram em mercados eletrônicos é cancelada sem negociar. Robôs ajustam preços o tempo todo. Uma fila grande que some não prova má-fé. Prova que **fila não é compromisso**.
+
+## Como usar com isso em mente
+
+Trate cada número do book como "por enquanto". Só o que foi **negociado** é fato, e isso está na próxima tela.
+
+<Mistake>
+Pôr o stop logo atrás de uma fila grande, "protegido" por ela. Se a fila sair, não há nada ali.
+</Mistake>
+
+<Exercise>
+O preço cai rápido, e o book de compra parecia cheio. Dê duas explicações.
+
+<Fragment slot="answer">
+Ordens de compra foram retiradas quando a queda começou, ou stops de venda dispararam e consumiram as filas. As duas costumam acontecer juntas.
+</Fragment>
+</Exercise>

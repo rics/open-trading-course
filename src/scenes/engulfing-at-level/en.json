@@ -1,0 +1,15 @@
+{
+  "title": "The same pattern, in and out of place",
+  "tab.level": "At support",
+  "tab.middle": "In the middle",
+  "alt.level": "A rise, a pullback to support, a bullish engulfing and continuation.",
+  "alt.middle": "A sideways market with three bullish engulfings that lead nowhere.",
+  "zone": "support",
+  "in": "entry",
+  "out": "stop",
+  "a1": "<strong>The pullback reaches support with smaller and smaller candles.</strong>",
+  "a2": "<strong>A rising body covers the previous one.</strong> In a single candle, buyers undid the last fall.",
+  "a3": "<strong>Entry above the high, stop below the area.</strong> This time, it followed through.",
+  "b1": "<strong>Three bullish engulfings in the middle of a sideways market.</strong>",
+  "b2": "<strong>None led anywhere.</strong> The shape was the same. The place was missing."
+}

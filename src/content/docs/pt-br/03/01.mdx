@@ -1,0 +1,46 @@
+---
+title: "Escala linear x escala logarítmica"
+lesson: "03.01"
+question: "Quando usar escala logarítmica?"
+description: "Na escala linear, 10 reais ocupam sempre a mesma altura. Na logarítmica, 10% ocupam. Veja quando isso muda a leitura."
+level: essential
+minutes: 3
+tags: ["gráficos", "escala"]
+synonyms: ["escala log", "escala aritmética", "log scale"]
+prerequisites: ["02.02"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**Na escala linear, distâncias iguais são quantias iguais. Na logarítmica, são porcentagens iguais.** Quanto mais o preço mudou no período, mais a diferença aparece.
+
+## O mesmo ativo, duas escalas
+
+<ChartTypeLab type="log" />
+
+## Por que isso importa
+
+De 10 para 20, você dobra o dinheiro. De 100 para 110, ganha 10%. Na escala linear, os dois movimentos têm a mesma altura. Na logarítmica, o primeiro é sete vezes maior, porque o ganho também foi muito diferente.
+
+## Qual usar
+
+| Situação | Escala |
+| --- | --- |
+| Day trade e swing de poucas semanas | Linear. A diferença mal se vê |
+| Anos de história | Logarítmica |
+| Ativo que multiplicou ou perdeu quase tudo | Logarítmica |
+| Medir pontos ou reais até o stop | Linear |
+
+Uma **linha de tendência** longa pode ser rompida em uma escala e continuar intacta na outra. Escolha uma e não troque no meio da análise.
+
+<Mistake>
+Olhar décadas em escala linear e concluir que só agora o ativo ficou volátil. As quedas antigas podem ter sido maiores em porcentagem e quase não aparecem no desenho.
+</Mistake>
+
+<Exercise>
+Um ativo foi de 5 para 10 e depois de 50 para 60. Qual trecho parece maior em cada escala?
+
+<Fragment slot="answer">
+Na linear, o segundo: 10 contra 5. Na logarítmica, o primeiro: 100% contra 20%.
+</Fragment>
+</Exercise>

@@ -1,0 +1,30 @@
+{
+  "title": "Would you deposit here?",
+  "ask": "Judge each situation before sending money.",
+  "options": [
+    "Fine, keep checking",
+    "Warning sign"
+  ],
+  "items": [
+    {
+      "q": "The company number on the website appears in the regulator's register, with the same name and an active status.",
+      "answer": 0,
+      "why": "This is the first step, not the last. You still need to confirm that the website and contacts really belong to that company."
+    },
+    {
+      "q": "The account manager asks for a transfer to a private person's account, “to speed things up”.",
+      "answer": 1,
+      "why": "Money should go to an account in your name at the institution, through its official channels. A third party's account is a reason to stop."
+    },
+    {
+      "q": "The company says it is regulated in another country, so it does not need to be registered in yours.",
+      "answer": 1,
+      "why": "A foreign license does not automatically allow a company to offer services where you live. Ask your own regulator."
+    },
+    {
+      "q": "To withdraw, you must first pay a “release fee”.",
+      "answer": 1,
+      "why": "Charging you to return your own money is a classic scam pattern. Do not pay, and report it."
+    }
+  ]
+}

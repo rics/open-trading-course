@@ -1,0 +1,23 @@
+{
+  "title": "The same pin bar in three places",
+  "tab.support": "At support",
+  "tab.middle": "Mid-range",
+  "tab.resistance": "Under resistance",
+  "alt.support": "The pin bar appears at support, after a pullback in a rise, and price goes up.",
+  "alt.middle": "The pin bar appears in the middle of a range and price goes nowhere.",
+  "alt.resistance": "The pin bar appears just below a resistance and price falls.",
+  "support": "support",
+  "top": "top of the range",
+  "bottom": "bottom of the range",
+  "resistance": "resistance",
+  "pin": "pin bar",
+  "a1": "<strong>Price rises and pulls back to a support.</strong> There is a reason to pay attention here.",
+  "a2": "<strong>The pin bar shows rejection in the area.</strong> The stop is close, below the wick, and there is room up to the last high.",
+  "a3": "<strong>In this example, price rose.</strong> The candle confirmed an idea that already existed.",
+  "b1": "<strong>Price is in the middle of a range.</strong> No edge nearby.",
+  "b2": "<strong>The same candle, with the same measurements.</strong> There is no area to reject, and both edges are far away.",
+  "b3": "<strong>Price stayed where it was.</strong> The shape added nothing.",
+  "c1": "<strong>Price returns to a resistance that has already held twice.</strong> There is little room to rise.",
+  "c2": "<strong>The same candle again.</strong> It looks like a buy, but the target is less than one point away.",
+  "c3": "<strong>In this example, price fell.</strong> Even if it had risen, the possible gain did not make up for the risk."
+}

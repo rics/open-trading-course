@@ -1,0 +1,15 @@
+{
+  "title": "Triângulo descendente",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Piso em 53,6 com topos caindo, perda do piso e queda até 47,8.",
+  "alt.fail": "O mesmo desenho, seguido de alta até 60.",
+  "s1": "<strong>Piso parado, topos cada vez mais baixos.</strong> Os vendedores aceitam vender mais barato a cada reação.",
+  "s2": "<strong>Fechamento abaixo do piso: confirmado.</strong> Stop acima do último topo.",
+  "line": "piso",
+  "stop": "stop",
+  "target": "projeção",
+  "highs": "topos caindo",
+  "e.ok": "<strong>Encostou no piso por baixo e caiu a altura do padrão.</strong>",
+  "e.fail": "<strong>A queda não teve continuação, e o preço subiu por dentro do triângulo.</strong>"
+}

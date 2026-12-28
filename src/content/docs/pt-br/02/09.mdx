@@ -1,0 +1,45 @@
+---
+title: "Candle de força (corpo grande, pavio pequeno)"
+lesson: "02.09"
+question: "Como reconhecer um candle que mostra domínio de um lado?"
+description: "Candle de força tem corpo grande e pavios pequenos. Veja por que o lugar em que ele aparece muda tudo."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["marubozu", "candle de ignição", "barra de força", "momentum candle"]
+prerequisites: ["02.06", "02.07"]
+---
+
+import { CandleLab, LessonChart, Mistake, Exercise } from '@lesson';
+
+**Candle de força é o que tem corpo grande e pavios pequenos.** Um lado empurrou o preço do começo ao fim do período e fechou perto do extremo.
+
+## Como reconhecer
+
+1. O corpo ocupa **70% ou mais** da amplitude.
+2. O fechamento fica **perto da ponta**: da máxima, se for de alta, ou da mínima, se for de baixa.
+3. O tamanho é **maior que o dos vizinhos**.
+
+O limite de 70% é uma convenção deste curso, para você marcar sempre do mesmo jeito. Teste no simulador:
+
+<CandleLab open={15} high={92} low={10} close={88} />
+
+## O lugar muda a leitura
+
+<LessonChart scene="strong-candle" />
+
+## O problema prático
+
+Um candle grande deixa o stop longe. Se ele tem 3 pontos, entrar no fechamento com stop do outro lado arrisca 3 pontos. Para manter o mesmo risco em dinheiro, a posição precisa ser menor.
+
+<Mistake>
+Comprar no meio do candle porque ele "está voando". Antes do fechamento, ele ainda pode devolver tudo e virar só um pavio.
+</Mistake>
+
+<Exercise>
+Abertura 70,0, máxima 73,2, mínima 69,8 e fechamento 73,0. É um candle de força pela regra de 70%?
+
+<Fragment slot="answer">
+O corpo tem 3,0 e a amplitude, 3,4. São 88%, e o fechamento está a 0,2 da máxima. Pela regra, sim. Falta comparar com os candles vizinhos.
+</Fragment>
+</Exercise>

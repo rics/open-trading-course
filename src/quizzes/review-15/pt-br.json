@@ -1,0 +1,86 @@
+{
+  "title": "Oito perguntas sobre ações",
+  "ask": "Cada resposta aponta a aula para rever.",
+  "items": [
+    {
+      "q": "Uma ação de R$ 90 é mais cara do que uma de R$ 9?",
+      "options": [
+        "Sempre",
+        "Não dá para dizer só pelo preço",
+        "Só se as duas forem ON"
+      ],
+      "answer": 1,
+      "why": "O preço de um pedaço depende do número de pedaços. (Aula 15.01)"
+    },
+    {
+      "q": "O seu risco permite 37 ações. O que fazer?",
+      "options": [
+        "Arredondar para 100",
+        "Usar o fracionário",
+        "Não operar"
+      ],
+      "answer": 1,
+      "why": "O tamanho vem do stop, e o fracionário aceita de 1 a 99. (Aula 15.04)"
+    },
+    {
+      "q": "Você vendeu na B3 na segunda-feira, sem feriados. Quando pode sacar?",
+      "options": [
+        "Na segunda",
+        "Na terça",
+        "Na quarta"
+      ],
+      "answer": 2,
+      "why": "A liquidação é em D+2. (Aula 15.05)"
+    },
+    {
+      "q": "A ação fecha a 40 e paga 1,20 de dividendo. Sem outras notícias, ela abre perto de…",
+      "options": [
+        "41,20",
+        "40,00",
+        "38,80"
+      ],
+      "answer": 2,
+      "why": "O valor sai do preço na data ex. (Aula 15.06)"
+    },
+    {
+      "q": "O gráfico mostra uma queda de 75% em uma noite, e nenhuma notícia ruim. Primeira hipótese?",
+      "options": [
+        "Um desdobramento de 1 para 4",
+        "Um erro da corretora",
+        "Uma boa compra"
+      ],
+      "answer": 0,
+      "why": "Confira os eventos da empresa e ligue o ajuste de preços. (Aula 15.07)"
+    },
+    {
+      "q": "O resultado sai hoje à noite, e o seu stop está a 4%. Qual é a perda máxima?",
+      "options": [
+        "4%",
+        "8%",
+        "Não dá para saber"
+      ],
+      "answer": 2,
+      "why": "A abertura pode pular o stop. Só o tamanho protege. (Aula 15.14)"
+    },
+    {
+      "q": "Na venda a descoberto, a maior perda possível é…",
+      "options": [
+        "o valor vendido",
+        "a garantia",
+        "sem limite"
+      ],
+      "answer": 2,
+      "why": "O preço pode subir sem teto. (Aula 15.17)"
+    },
+    {
+      "q": "Risco permite 600 ações, limite por ação permite 225, volume permite 1.000. Quantas?",
+      "options": [
+        "225",
+        "600",
+        "1.000"
+      ],
+      "answer": 0,
+      "why": "Vale sempre o menor dos três. (Aula 15.20)"
+    }
+  ]
+}

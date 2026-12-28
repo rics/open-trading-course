@@ -1,0 +1,36 @@
+{
+  "title": "Seguidor ou oscilador?",
+  "ask": "Diga a que grupo cada um pertence.",
+  "options": [
+    "Seguidor",
+    "Oscilador",
+    "Os dois"
+  ],
+  "items": [
+    {
+      "q": "Média móvel de 50",
+      "answer": 0,
+      "why": "Segue o preço com atraso."
+    },
+    {
+      "q": "RSI",
+      "answer": 1,
+      "why": "Vai de 0 a 100 e mede ritmo."
+    },
+    {
+      "q": "Estocástico",
+      "answer": 1,
+      "why": "Mostra onde o fechamento está dentro da faixa recente."
+    },
+    {
+      "q": "Canal de Donchian",
+      "answer": 0,
+      "why": "Segue as máximas e mínimas do período."
+    },
+    {
+      "q": "MACD",
+      "answer": 2,
+      "why": "A linha nasce de médias e oscila em torno de zero. É dos dois grupos."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+---
+title: "Stop técnico em detalhe: distância, folga e estrutura"
+lesson: "06.14"
+question: "Quanta folga dar ao stop?"
+description: "O stop técnico tem três partes: a estrutura que ele protege, a folga e a distância final. Aprenda a definir cada uma."
+level: essential
+minutes: 5
+tags: ["risco", "stop"]
+synonyms: ["folga do stop", "stop buffer", "distância do stop", "stop hunt"]
+prerequisites: ["05.02", "05.05", "06.05"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Um stop técnico tem duas partes: a estrutura que invalida a ideia e uma folga além dela.** A soma dá a distância, e a distância define o tamanho da posição.
+
+## O que a folga evita
+
+<LessonChart scene="stop-buffer" />
+
+## 1. Estrutura
+
+Pergunte que ponto, se perdido, derruba a ideia:
+
+- **Rejeição em um nível:** o pavio do sinal e a borda da região, o que estiver mais longe.
+- **Tendência:** o último fundo, em uma compra.
+- **Rompimento:** o outro lado da região rompida.
+
+## 2. Folga
+
+Meça o candle médio dos últimos 14, sem contar os extremos. Uma folga entre **um quarto e a metade** dele cobre a maioria dos pavios comuns. O ATR faz essa conta por você (aula 07.11).
+
+Some o spread, se ele for relevante no seu ativo.
+
+## 3. Distância
+
+Entrada menos stop. Leve o número para a fórmula do tamanho da posição (aula 05.05). Se a distância pede um alvo que o gráfico não oferece, não há operação.
+
+## "O mercado foi buscar o meu stop"
+
+Stops no lugar mais óbvio, colados no pavio, são atingidos com frequência. Não é preciso imaginar perseguição: preços costumam testar extremos. A folga ajuda, e nenhuma folga resolve sempre.
+
+<Mistake>
+Aumentar a folga até o stop "nunca" ser atingido. O risco cresce, a relação com o alvo piora e uma única perda passa a custar várias operações.
+</Mistake>
+
+<Exercise>
+A mínima do sinal é 34,20, a borda do suporte é 34,00 e o candle médio mede 0,60. Onde ficaria o stop, com folga de metade?
+
+<Fragment slot="answer">
+A referência mais distante é 34,00. Com 0,30 de folga, o stop fica em 33,70.
+</Fragment>
+</Exercise>

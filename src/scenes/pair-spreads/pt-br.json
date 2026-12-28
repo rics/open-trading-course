@@ -1,0 +1,10 @@
+{
+  "title": "Quanto custa entrar e sair, em pips",
+  "alt.main": "Spread de 0,8 pip em um par principal, 2,2 em um cruzado e 28 em um exótico.",
+  "a": "principal",
+  "b": "cruzado",
+  "c": "exótico",
+  "s1": "<strong>Par principal: 0,8 pip.</strong> Muitos bancos disputam esse preço.",
+  "s2": "<strong>Par cruzado, sem o dólar: 2,2.</strong> Para o banco, são duas trocas em uma.",
+  "s3": "<strong>Par exótico: 28 pips.</strong> A primeira perda já vem na entrada."
+}

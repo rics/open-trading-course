@@ -1,0 +1,147 @@
+---
+/** The same random trades closed in three ways: fixed target, trailing stop and partial exit. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+type Mode = 'target' | 'trail' | 'partial';
+interface Props { mode: Mode }
+const { mode } = Astro.props;
+const t = stringsFor('exit-lab', toLocale(Astro.locals.starlightRoute.locale));
+const modes: Mode[] = ['target', 'trail', 'partial'];
+const [min, max, step, value] = { target: [0.5, 5, 0.5, 2], trail: [0.5, 3, 0.25, 1], partial: [25, 75, 25, 50] }[mode];
+---
+<exit-lab class="figure tool not-content" data-mode={mode} data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t[`${mode}Title`]}</p>
+	<p class="ask">{t.ask}</p>
+	<svg viewBox="0 0 700 260" role="img" aria-label={t.alt} />
+	<p class="result" role="status" />
+	<label class="field">{t[`${mode}Setting`]}<output /><input type="range" min={min} max={max} step={step} value={value} /></label>
+	<button type="button" class="action">{t.next}</button>
+	<table>
+		<thead><tr><th>{t.exit}</th><th>{t.wins}</th><th>{t.average}</th><th>{t.best}</th></tr></thead>
+		<tbody>{modes.map((m) => <tr class={m === mode ? 'chosen' : ''}><th scope="row">{t[m]}</th><td /><td /><td /></tr>)}</tbody>
+	</table>
+	<p class="verdict" set:html={t[`${mode}Verdict`]} />
+	<p class="fictional">{t.note}</p>
+</exit-lab>
+<script>
+	type Mode = 'target' | 'trail' | 'partial';
+	/** Result in multiples of the risk, the step at which the trade ended and the step of the partial exit. */
+	interface Exit { r: number; end: number; part?: number }
+	const [TRADES, STEPS, SIZE] = [1000, 1500, 0.1];
+	/** A price with no edge: every step up is as likely as a step down. Booking the real price at each exit keeps it fair. */
+	const path = () => {
+		const p = new Float32Array(STEPS);
+		for (let i = 1; i < STEPS; i++) p[i] = p[i - 1] + (Math.random() < 0.5 ? SIZE : -SIZE);
+		return p;
+	};
+	const until = (p: Float32Array, from: number, low: number, high: number) => {
+		let i = from;
+		while (i < STEPS - 1 && p[i] > low + 1e-3 && p[i] < high - 1e-3) i++;
+		return i;
+	};
+	const exits: Record<Mode, (p: Float32Array, value: number) => Exit> = {
+		target: (p, target) => {
+			const end = until(p, 1, -1, target);
+			return { r: p[end], end };
+		},
+		trail: (p, distance) => {
+			let [i, peak] = [1, 0];
+			while (i < STEPS - 1 && p[i] > Math.max(-1, peak - distance) + 1e-3) peak = Math.max(peak, p[i++]);
+			return { r: p[i], end: i };
+		},
+		partial: (p, share) => {
+			const part = until(p, 1, -1, 1);
+			if (p[part] < 0) return { r: p[part], end: part };
+			const end = until(p, part, 0, 3);
+			return { r: (p[part] * share + p[end] * (100 - share)) / 100, end, part };
+		},
+	};
+	class ExitLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const mode = this.dataset.mode as Mode;
+			const input = this.querySelector('input')!;
+			const values: Record<Mode, number> = { target: 2, trail: 1, partial: 50 };
+			const trades = Array.from({ length: TRADES }, path);
+			const lang = document.documentElement.lang;
+			const num = (v: number, digits = 1, sign = true) => `${Math.round(v * 100) < 0 ? '\u2212' : sign && Math.round(v * 100) > 0 ? '+' : ''}${Math.abs(v).toLocaleString(lang, { minimumFractionDigits: digits, maximumFractionDigits: digits })}R`;
+			let shown = 0;
+			const chart = () => {
+				const p = trades[shown];
+				const exit = exits[mode](p, values[mode]);
+				const span = Math.min(STEPS - 1, Math.round(exit.end * 1.35) + 10);
+				const seen = p.subarray(0, span + 1);
+				const [lo, hi] = [Math.min(-1.4, ...seen), Math.max(2.2, ...seen)];
+				const [x, y] = [(i: number) => (i / span) * 640, (v: number) => 12 + ((hi - v) / (hi - lo)) * 236];
+				const line = (from: number, to: number) => {
+					const every = Math.max(1, Math.floor(span / 320));
+					const points = [];
+					for (let i = from; i < to; i += every) points.push(`${x(i).toFixed(1)},${y(p[i]).toFixed(1)}`);
+					return [...points, `${x(to).toFixed(1)},${y(p[to]).toFixed(1)}`].join(' ');
+				};
+				const level = (v: number, name: string, label: string) => `<line class="${name}" x1="0" x2="640" y1="${y(v)}" y2="${y(v)}"/><text x="646" y="${y(v) + 5}">${label}</text>`;
+				let trail = '';
+				if (mode === 'trail') {
+					let peak = 0;
+					const points = [];
+					for (let i = 0; i <= exit.end; i++) {
+						const stop = Math.max(-1, peak - values.trail);
+						points.push(`${x(i).toFixed(1)},${y(stop).toFixed(1)}`);
+						peak = Math.max(peak, p[i]);
+					}
+					trail = `<polyline class="moving" points="${points.join(' ')}"/>`;
+				}
+				const dot = (i: number) => `<circle cx="${x(i)}" cy="${y(p[i])}" r="7"/>`;
+				this.querySelector('svg')!.innerHTML = [
+					level(0, 'entry', '0'),
+					level(-1, 'stop', '\u22121R'),
+					mode === 'target' ? level(values.target, 'goal', num(values.target, values.target % 1 ? 1 : 0)) : '',
+					mode === 'partial' ? level(1, 'goal', '+1R') + (hi >= 3 ? level(3, 'goal', '+3R') : '') : '',
+					trail,
+					`<polyline class="after" points="${line(exit.end, span)}"/><polyline class="path" points="${line(0, exit.end)}"/>`,
+					exit.part !== undefined ? dot(exit.part) : '',
+					dot(exit.end),
+				].join('');
+				this.querySelector('.result')!.innerHTML = t.result.replace('{r}', num(exit.r)).replace('{m}', num(Math.max(...p.subarray(0, exit.end + 1)), 1));
+			};
+			const update = () => {
+				values[mode] = Number(input.value);
+				this.querySelector('output')!.textContent = mode === 'partial' ? `${values.partial}%` : num(values[mode], values[mode] % 1 ? 2 : 0, false);
+				(['target', 'trail', 'partial'] as Mode[]).forEach((m, row) => {
+					const results = trades.map((p) => exits[m](p, values[m]).r);
+					const cells = this.querySelectorAll(`tbody tr:nth-child(${row + 1}) td`);
+					cells[0].textContent = `${Math.round((results.filter((r) => r > 0.05).length / TRADES) * 100)}%`;
+					cells[1].textContent = num(results.reduce((a, b) => a + b, 0) / TRADES, 2);
+					cells[2].textContent = num(Math.max(...results));
+				});
+				chart();
+			};
+			input.addEventListener('input', update);
+			this.querySelector('button')!.addEventListener('click', () => {
+				shown = (shown + 1) % TRADES;
+				chart();
+			});
+			update();
+		}
+	}
+	customElements.define('exit-lab', ExitLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; overflow: visible; }
+	svg :global(polyline), svg :global(line) { fill: none; stroke-width: 1.75; stroke-linejoin: round; }
+	svg :global(text) { fill: var(--otc-muted); font-size: 15px; }
+	svg :global(.path) { stroke: var(--otc-ink); stroke-width: 2.5; }
+	svg :global(.after) { stroke: var(--otc-muted); opacity: 0.5; }
+	svg :global(.entry) { stroke: var(--otc-entry); }
+	svg :global(.stop) { stroke: var(--otc-stop); }
+	svg :global(.goal) { stroke: var(--otc-target); }
+	svg :global(.moving) { stroke: var(--otc-stop); stroke-dasharray: 5 4; }
+	svg :global(circle) { fill: var(--otc-panel); stroke: var(--otc-ink); stroke-width: 3; }
+	.result { margin: 0.75rem 0; color: var(--otc-ink); }
+	table { width: 100%; margin: 1.25rem 0; border-collapse: collapse; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+	th, td { padding: 0.5rem 0.25rem; border-bottom: 1px solid var(--otc-rule); text-align: end; }
+	th:first-child { text-align: start; }
+	thead th { font-weight: 500; color: var(--otc-muted); }
+	tbody th { font-weight: 500; }
+	.chosen :is(th, td) { font-weight: 700; color: var(--otc-ink); }
+</style>

@@ -1,0 +1,57 @@
+---
+title: "Cripto para swing x cripto para day trade"
+lesson: "17.19"
+question: "Cripto combina mais com swing ou day trade?"
+description: "Para conta pequena no spot, swing. As taxas pesam muito em stops curtos, e o mercado não fecha para você descansar."
+level: essential
+minutes: 4
+tags: ["cripto", "swing trade", "day trade"]
+synonyms: ["swing cripto", "day trade cripto", "estilo"]
+prerequisites: ["10.01", "17.07"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Para quem começa no spot, com swing.** A taxa de uma exchange nacional é alta perto do alvo de um day trade, e o mercado aberto o dia todo cansa quem precisa olhar a tela.
+
+<LessonChart scene="crypto-swing-vs-day" />
+
+## Lado a lado
+
+| | Swing | Day trade |
+| --- | --- | --- |
+| Tempo por dia | 20 a 30 minutos | Horas |
+| Gráfico | Diário e 4 horas | 5 e 15 minutos |
+| Custo contra o stop | Pequeno | Pode passar da metade |
+| Precisa de alavancagem? | Não | Quase sempre, para valer a pena |
+| Dorme posicionado | Sim, com stop | Não |
+| Onde erra mais | Ficar em altcoin que derrete | Operar demais |
+
+## Se for swing
+
+1. Bitcoin e ether, no gráfico diário. O fechamento do candle é às 21h de Brasília: dá para decidir depois do jantar.
+2. Pullback em nível ou rompimento semanal, como nas aulas 14.27 e 14.28.
+3. Stop fora da faixa de um dia comum, com posição pequena.
+4. Olhe uma vez por dia. O stop trabalha no resto.
+
+## Se for day trade
+
+1. Uma janela fixa, de preferência no horário dos Estados Unidos, quando há mais ordens no livro.
+2. Só pares muito líquidos, com ordens limitadas para pagar menos taxa.
+3. Alvo de pelo menos **cinco vezes** o custo de ida e volta.
+4. Limite de operações por dia, escrito.
+
+No Brasil, day trade de contratos com alavancagem cai nas regras da CVM (aula 17.03). O imposto também muda conforme o produto (Módulo 19).
+
+<Mistake>
+Começar no day trade com alavancagem porque o swing "demora". A pressa custa taxa, funding e liquidação.
+</Mistake>
+
+<Exercise>
+O seu custo de ida e volta é de 0,6%. Qual o alvo mínimo para um day trade, pela regra das cinco vezes? O bitcoin anda isso em uma tarde?
+
+<Fragment slot="answer">
+3%. Em muitas tardes, não anda. É um bom motivo para trocar de estilo, e não para aumentar a mão.
+</Fragment>
+</Exercise>

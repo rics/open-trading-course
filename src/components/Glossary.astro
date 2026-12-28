@@ -1,0 +1,32 @@
+---
+import glossary from '../data/glossary.json';
+import { hasPage, lessonById, lessonUrl } from '../lib/course';
+import { toLocale, ui } from '../i18n/ui';
+const { locale: raw, lang } = Astro.locals.starlightRoute;
+const locale = toLocale(raw);
+const other = locale === 'en' ? 'pt-br' : 'en';
+const terms = [...glossary].sort((a, b) => a[locale].term.localeCompare(b[locale].term, lang));
+---
+<dl class="glossary not-content">
+	{terms.map((g) => (
+		<div id={g.id}>
+			<dt>{g[locale].term}{g[other].term !== g[locale].term && <i lang={other === 'en' ? 'en' : 'pt-BR'}>{g[other].term}</i>}</dt>
+			<dd>
+				{g[locale].definition}
+				<ul>{g.lessons.map((id) => {
+					const name = `${id} ${lessonById.get(id)!.title[locale]}`;
+					return <li>{hasPage(locale, id) ? <a href={lessonUrl(locale, id)}>{name}</a> : `${name} (${ui(locale).soon})`}</li>;
+				})}</ul>
+			</dd>
+		</div>
+	))}
+</dl>
+<style>
+	dl > div { display: grid; grid-template-columns: 13rem 1fr; gap: 1.5rem; padding-block: 1.1rem; border-top: 1px solid var(--otc-rule); }
+	dt { font-weight: 700; color: var(--otc-ink); }
+	i { display: block; font-weight: 400; color: var(--otc-muted); }
+	dd { margin: 0; }
+	a { color: var(--otc-accent); }
+	ul { margin: 0.35rem 0 0; padding: 0; list-style: none; font-size: 0.925rem; color: var(--otc-muted); }
+	@media (max-width: 40rem) { dl > div { grid-template-columns: 1fr; gap: 0.3rem; } }
+</style>

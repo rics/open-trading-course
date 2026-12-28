@@ -1,0 +1,11 @@
+{
+  "title": "The stretches that move price",
+  "alt.main": "An impulse from 70 to 78 in 8 candles, a pullback to 75 in 6 candles and another impulse from 75 to 83.5 in 8 candles.",
+  "i1": "impulse: +8 in 8 candles",
+  "c1": "pullback: −3 in 6",
+  "i2": "impulse: +8.5 in 8",
+  "s1": "<strong>Price covers 8 points in 8 candles.</strong> Most candles point the same way, with larger bodies.",
+  "s2": "<strong>Then it gives back 3 points in 6 candles.</strong> It covers less and takes almost as long.",
+  "s3": "<strong>Another impulse takes price to 83.5.</strong> It is the one that makes the new high.",
+  "s4": "<strong>Compare the stretches.</strong> While impulses are larger than pullbacks, the trend has strength."
+}

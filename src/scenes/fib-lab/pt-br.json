@@ -1,0 +1,9 @@
+{
+  "title": "Onde os recuos param em gráficos sorteados",
+  "ask": "Se os níveis de Fibonacci fossem especiais, haveria picos nas colunas destacadas.",
+  "alt": "Distribuição da profundidade dos recuos, com 38,2%, 50% e 61,8% destacados.",
+  "axis": "Quanto o recuo devolveu do movimento anterior",
+  "fresh": "Sortear de novo",
+  "note": "150 gráficos sorteados por computador a cada vez.",
+  "verdict": "<strong>{f}% dos {n} recuos pararam a até 2 pontos de um nível de Fibonacci.</strong> Perto de três números quaisquer (33%, 45% e 70%), foram {o}%."
+}

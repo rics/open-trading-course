@@ -1,0 +1,13 @@
+{
+  "title": "The same trade on the demo and on a real account",
+  "tab.demo": "Demo account",
+  "tab.real": "Real account",
+  "alt.demo": "Buy at 102 with a stop at 100. Price jumps to 98.6. On the demo, the exit is recorded at 100.",
+  "alt.real": "The same buy at 102 with a stop at 100. Price jumps to 98.6, and the real exit happens at 98.6.",
+  "entry": "buy 102",
+  "stop": "stop 100",
+  "s1": "<strong>Buy at 102, with a stop at 100.</strong> The planned risk is 2 points.",
+  "s2": "<strong>Price jumps from 100.9 to 98.6.</strong> Nobody traded at 100.",
+  "d3": "<strong>The demo records the exit at 100.</strong> Some simulators use the stop price even when no trade happened there. Loss: 1R.",
+  "r3": "<strong>The real exit happens at 98.6.</strong> The loss was 3.4 points, or 1.7R. This is called slippage."
+}

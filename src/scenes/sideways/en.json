@@ -1,0 +1,10 @@
+{
+  "title": "When nobody wins",
+  "alt.main": "Price swings between 60 and 64, with highs and lows at the same height.",
+  "top": "highs at the same height",
+  "bottom": "lows at the same height",
+  "mid": "in the middle, no edge",
+  "s1": "<strong>A rise and a fall of the same size.</strong> Price is back where it began.",
+  "s2": "<strong>Highs stop near 64 and lows near 60.5.</strong> There is no rising or falling sequence.",
+  "s3": "<strong>This is a sideways market.</strong> Near the edges there is a reference. In the middle, price can go either way."
+}

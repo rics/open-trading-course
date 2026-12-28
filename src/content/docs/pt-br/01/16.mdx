@@ -1,0 +1,43 @@
+---
+title: "Gap: quando o preço pula sem negociar no meio"
+lesson: "01.16"
+question: "O que acontece quando o preço abre longe do fechamento?"
+description: "Gap é um salto entre dois preços sem negócios no meio. Ele pode pular o seu stop e aumentar a perda."
+level: essential
+minutes: 4
+tags: ["mercado", "risco"]
+synonyms: ["gap de abertura", "gap", "salto de preço", "overnight"]
+prerequisites: ["01.11", "01.15"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Gap é um salto no preço: entre um negócio e o seguinte, ninguém negociou nos valores do meio.** No gráfico, aparece como um espaço vazio entre dois candles.
+
+## Quando o salto pega o seu stop
+
+<LessonChart scene="gap" />
+
+## Por que acontece
+
+Enquanto o mercado está fechado, notícias continuam saindo. Na abertura, compradores e vendedores já partem de outro preço. Resultados de empresas, decisões de juros e fins de semana são os casos comuns.
+
+Mercados que funcionam sem parar, como o de cripto, têm menos gaps, mas também dão saltos quando a liquidez some.
+
+## O que isso muda no risco
+
+- **O stop não protege contra gap.** Ele limita a perda só enquanto há negócios no caminho.
+- **Dormir com a posição** é uma decisão de risco, e não um detalhe. Quem fecha no mesmo dia evita o gap da noite.
+- **O tamanho da posição** é a única defesa que funciona no salto. Pergunte: se abrir 5% contra mim, a conta aguenta?
+
+<Mistake>
+Acreditar que "todo gap fecha" e segurar a perda esperando a volta. Alguns fecham no mesmo dia, outros levam anos, e outros nunca fecham.
+</Mistake>
+
+<Exercise>
+Você comprou 100 unidades a 52,0 com stop em 51,0. O mercado abriu a 49,6 e o stop executou nesse preço. Qual era a perda planejada, e qual foi a real?
+
+<Fragment slot="answer">
+A planejada era de 100. A real foi (52,0 − 49,6) × 100 = 240, ou 2,4 vezes o risco.
+</Fragment>
+</Exercise>

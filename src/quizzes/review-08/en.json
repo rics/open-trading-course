@@ -1,0 +1,106 @@
+{
+  "title": "Ten questions on Module 8",
+  "ask": "Answer without looking back at the lessons.",
+  "items": [
+    {
+      "q": "A pattern is confirmed when",
+      "options": [
+        "The drawing becomes clear",
+        "Price closes beyond the line",
+        "Volume falls"
+      ],
+      "answer": 1,
+      "why": "Before that, it is forming. (Lesson 08.02)"
+    },
+    {
+      "q": "Highs at 50 and 50.2, middle low at 46. What is the double top's projection?",
+      "options": [
+        "42",
+        "44",
+        "48"
+      ],
+      "answer": 0,
+      "why": "The height is about 4, from 46. (Lesson 08.03)"
+    },
+    {
+      "q": "In a head and shoulders, the sell idea fails when price passes",
+      "options": [
+        "The line",
+        "The right shoulder",
+        "The left shoulder"
+      ],
+      "answer": 1,
+      "why": "The stop goes beyond it. (Lesson 08.06)"
+    },
+    {
+      "q": "A fixed ceiling and higher and higher lows form",
+      "options": [
+        "An ascending triangle",
+        "A descending triangle",
+        "A rectangle"
+      ],
+      "answer": 0,
+      "why": "The pressure is to buy. (Lesson 08.08)"
+    },
+    {
+      "q": "Which way does a symmetrical triangle exit?",
+      "options": [
+        "Always with the trend",
+        "Upward",
+        "There is no way to know"
+      ],
+      "answer": 2,
+      "why": "The exit decides. (Lesson 08.10)"
+    },
+    {
+      "q": "What can a flag not do without?",
+      "options": [
+        "A strong pole",
+        "Rising volume in the channel",
+        "A gap"
+      ],
+      "answer": 0,
+      "why": "Without a pole, it is just a channel. (Lesson 08.11)"
+    },
+    {
+      "q": "In a rising wedge, each high",
+      "options": [
+        "Advances more",
+        "Advances less",
+        "Stays at the same height"
+      ],
+      "answer": 1,
+      "why": "The rise loses pace. (Lesson 08.13)"
+    },
+    {
+      "q": "When can you be sure a gap is an exhaustion gap?",
+      "options": [
+        "At the open",
+        "After it is closed",
+        "Never"
+      ],
+      "answer": 1,
+      "why": "In the moment, it is identical to a continuation gap. (Lesson 08.19)"
+    },
+    {
+      "q": "On random prices, doubling the pattern's target",
+      "options": [
+        "Doubles the average gain",
+        "Reduces hits and barely changes the average",
+        "Increases hits"
+      ],
+      "answer": 1,
+      "why": "A target creates no edge. (Lesson 08.21)"
+    },
+    {
+      "q": "A small double top on 5 minutes against a strong daily rise. The most likely outcome is",
+      "options": [
+        "The end of the rise",
+        "A pullback at most",
+        "A fall as large as the rise"
+      ],
+      "answer": 1,
+      "why": "The pattern is too small for the trend. (Lesson 08.23)"
+    }
+  ]
+}

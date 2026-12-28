@@ -1,0 +1,12 @@
+{
+  "title": "Arriscar 1% com stops diferentes",
+  "alt.main": "Posição de 500% da conta com stop de 0,2%, 125% com 0,8%, 20% com 5% e 7% com 15%.",
+  "a": "stop 0,2%",
+  "b": "stop 0,8%",
+  "c": "stop 5%",
+  "d": "stop 15%",
+  "s1": "<strong>Scalp, com stop de 0,2%.</strong> Para arriscar 1% da conta, a posição vale cinco vezes a conta. Só com alavancagem.",
+  "s2": "<strong>Day trade, com stop de 0,8%.</strong> A posição passa um pouco do tamanho da conta.",
+  "s3": "<strong>Swing, com stop de 5%.</strong> Usa um quinto da conta e sobra dinheiro para outras posições.",
+  "s4": "<strong>Position, com stop de 15%.</strong> A posição é pequena, e o risco é o mesmo: 1%."
+}

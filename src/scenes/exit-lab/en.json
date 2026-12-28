@@ -1,0 +1,23 @@
+{
+  "ask": "Each trade risks 1R. Price is random: it goes up or down with the same chance.",
+  "alt": "A random price path in multiples of the risk, with the exit point marked.",
+  "next": "Another trade",
+  "result": "<strong>Result: {r}.</strong> The best point was {m}.",
+  "exit": "1,000 trades",
+  "wins": "Won",
+  "average": "Average",
+  "best": "Largest",
+  "target": "Fixed target",
+  "trail": "Trailing stop",
+  "partial": "Partial",
+  "targetTitle": "Exiting at a fixed target",
+  "trailTitle": "Exiting with a stop that follows",
+  "partialTitle": "Taking part off and leaving the rest",
+  "targetSetting": "Target",
+  "trailSetting": "Stop distance",
+  "partialSetting": "Share sold at +1R",
+  "targetVerdict": "<strong>The average stays near zero at any target.</strong> The target changes how often you win and how much. It does not create an edge.",
+  "trailVerdict": "<strong>With trailing, most gains are small and a few are huge.</strong> With a price that has no trend, the average is still near zero.",
+  "partialVerdict": "<strong>A partial raises the win rate and cuts the largest gain.</strong> The average is still near zero. The comfort is real, the edge is not.",
+  "note": "Random price, without costs. With the partial, the rest exits at +3R or at the entry."
+}

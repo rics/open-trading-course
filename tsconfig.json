@@ -1,0 +1,6 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "**/*"],
+  "exclude": ["dist"],
+  "compilerOptions": { "paths": { "@lesson": ["./src/components/lesson/index.ts"], "@home": ["./src/components/home/index.ts"] } }
+}

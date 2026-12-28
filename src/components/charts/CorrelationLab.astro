@@ -1,0 +1,58 @@
+---
+/** Two assets, a correlation slider and the risk of holding both. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('correlation-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<correlation-lab class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<p class="legend"><span class="a">{t.a}</span><span class="b">{t.b}</span></p>
+	<svg viewBox="0 0 700 240" role="img" aria-label={t.alt}><path class="a" /><path class="b" /></svg>
+	<label class="field">{t.correlation}<output /><input type="range" min="-1" max="1" step="0.1" value="0.8" /></label>
+	<p class="axis">{t.axis}</p>
+	<p class="bar"><b /><strong /></p>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</correlation-lab>
+<script>
+	class CorrelationLab extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const input = this.querySelector('input')!;
+			const lang = document.documentElement.lang;
+			const num = (v: number, d: number) => v.toLocaleString(lang, { minimumFractionDigits: d, maximumFractionDigits: d }).replace('-', '\u2212');
+			const normal = () => Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random());
+			const [first, other] = [0, 1].map(() => Array.from({ length: 100 }, normal));
+			const show = () => {
+				const c = input.valueAsNumber;
+				const moves = [first, first.map((v, i) => c * v + Math.sqrt(1 - c * c) * other[i])];
+				const paths = moves.map((list) => list.reduce((p, v) => [...p, p.at(-1)! + v], [0]));
+				const all = paths.flat();
+				const [low, high] = [Math.min(...all), Math.max(...all)];
+				paths.forEach((p, k) => this.querySelectorAll('svg path')[k].setAttribute('d', `M${p.map((v, i) => `${i * 7} ${(230 - ((v - low) / (high - low)) * 220).toFixed(1)}`).join('L')}`));
+				this.querySelector('output')!.textContent = num(c, 1);
+				const risk = Math.sqrt(Math.max(0, 2 + 2 * c));
+				this.querySelector<HTMLElement>('.bar b')!.style.width = `${risk * 50}%`;
+				this.querySelector('.bar strong')!.textContent = `${num(risk, 1)}%`;
+				this.querySelector('.verdict')!.innerHTML = c >= 0.7 ? t.high : c >= 0.3 ? t.some : c > -0.3 ? t.none : t.inverse;
+			};
+			input.addEventListener('input', show);
+			show();
+		}
+	}
+	customElements.define('correlation-lab', CorrelationLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 0.5rem; }
+	svg path { fill: none; stroke-width: 2.5; stroke-linejoin: round; }
+	svg .a { stroke: var(--otc-entry); }
+	svg .b { stroke: var(--otc-level); }
+	.legend { display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; margin: 0.8rem 0 0; color: var(--otc-ink); }
+	.legend span::before { content: ''; display: inline-block; width: 1.4rem; height: 3px; margin-inline-end: 0.5rem; vertical-align: middle; background: var(--otc-entry); }
+	.legend .b::before { background: var(--otc-level); }
+	.axis { margin: 0.8rem 0 0.4rem; color: var(--otc-muted); }
+	.bar { position: relative; height: 2.2rem; margin: 0; border-radius: 4px; background: var(--otc-panel-2); overflow: hidden; }
+	.bar b { position: absolute; inset-block: 0; inset-inline-start: 0; background: var(--otc-down); opacity: 0.4; }
+	.bar strong { position: relative; display: block; padding: 0 0.7rem; line-height: 2.2rem; color: var(--otc-ink); }
+</style>

@@ -1,0 +1,14 @@
+{
+  "title": "Rounding bottom",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "A fall that slows, a base near 50, a gradual rise and then up to 65.",
+  "alt.fail": "The same drawing, followed by a fall to 53.",
+  "s1": "<strong>The fall loses pace, stops and turns little by little.</strong> No single candle marks the turn.",
+  "s2": "<strong>It closed above the point where it all began.</strong> It is the most used confirmation, and it comes late.",
+  "line": "rim",
+  "stop": "stop",
+  "base": "base",
+  "e.ok": "<strong>It went on.</strong> Whoever waited for confirmation entered ten points above the low.",
+  "e.fail": "<strong>It went back to the middle of the curve.</strong>"
+}

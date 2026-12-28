@@ -1,0 +1,12 @@
+{
+  "title": "New bitcoins per block",
+  "alt.main": "50 in 2009, 25 in 2012, 12.5 in 2016, 6.25 in 2020 and 3.125 in 2024.",
+  "a": "2009",
+  "b": "2012",
+  "c": "2016",
+  "d": "2020",
+  "e": "2024",
+  "source": "Kraken, halving history. The exact last two values are 6.25 and 3.125.",
+  "s1": "<strong>Every 210,000 blocks, close to four years, the reward halves.</strong>",
+  "s2": "<strong>Since April 2024, it is 3.125 per block.</strong> The next cut is expected in 2028."
+}

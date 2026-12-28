@@ -1,0 +1,47 @@
+---
+title: "Varredura de liquidez (liquidity sweep)"
+lesson: "06.19"
+question: "Como reconhecer uma varredura de liquidez?"
+description: "O preço passa de um extremo, executa os stops e fecha de volta. Só o fechamento separa isso de um rompimento."
+level: essential
+minutes: 5
+tags: ["price action", "liquidez"]
+synonyms: ["liquidity sweep", "stop hunt", "liquidity grab", "caça a stops"]
+prerequisites: ["06.18", "04.13"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Varredura é quando o preço passa de um topo ou fundo conhecido, aciona as ordens que estavam ali e fecha de volta.** É um rompimento falso (aula 04.13) com uma explicação para o motivo.
+
+## Compare os dois finais
+
+<LessonChart scene="liquidity-sweep" />
+
+## O que procurar
+
+1. Um **extremo evidente**: topos iguais, máxima de ontem, fundo da semana.
+2. Uma **passagem curta**, de um ou dois candles.
+3. Um **fechamento de volta** do lado de dentro.
+4. Uma **sequência** contrária nos candles seguintes. Sem ela, foi só um pavio.
+
+## Usos
+
+- **Para entrar:** depois do fechamento de volta, com stop além do pavio, de preferência a favor da tendência maior.
+- **Para se proteger:** se você opera rompimento, esperar o fechamento evita parte dessas entradas.
+
+## Sobre a "caça aos stops"
+
+O nome sugere alguém procurando a sua ordem. O mais simples é que muitas ordens estavam no mesmo lugar e foram executadas juntas. O efeito no gráfico é igual, e o plano também: não deixe o stop no lugar óbvio.
+
+<Mistake>
+Chamar de varredura toda operação perdida. Se o stop estava no lugar óbvio, sem folga, o problema foi o stop. Se havia folga, foi uma perda normal.
+</Mistake>
+
+<Exercise>
+O preço passou da mínima de ontem, 80, foi a 79,2 e fechou em 79,6. Foi varredura?
+
+<Fragment slot="answer">
+Ainda não. O fechamento ficou do lado de fora. Se o candle seguinte fechar acima de 80, a leitura passa a valer.
+</Fragment>
+</Exercise>

@@ -1,0 +1,52 @@
+---
+title: "Market Profile / TPO"
+lesson: "09.19"
+question: "What is Market Profile?"
+description: "Each letter is half an hour, stacked at the prices visited. It shows time at each price, not volume."
+level: essential
+minutes: 4
+tags: ["order flow", "auction"]
+synonyms: ["Market Profile", "TPO", "initial balance", "Steidlmayer"]
+prerequisites: ["09.17"]
+sourceHash: "e68631f7b65b"
+---
+
+import { FlowMap, Mistake, Exercise } from '@lesson';
+
+**Market Profile shows how much time the market spent at each price. Each letter is a half-hour period, called a TPO.** It was created by **Peter Steidlmayer** at the Chicago exchange, in the 1980s.
+
+## A day in letters
+
+<FlowMap kind="tpo" />
+
+## How to read it
+
+- **Long rows:** price returned there in several periods. It was accepted.
+- **Single letters at the tip:** it visited once and left. It was rejected.
+- **First hour** (*initial balance*): the band of A and B. Many compare the rest of the day with it.
+
+## Types of day
+
+| Day | Shape |
+| --- | --- |
+| **Balance** | A bulge in the middle, a wide initial band |
+| **Trend** | Thin and long, letters go in a line |
+| **Two balances** | Two bulges |
+
+You only know the type at the end. During the day, work with hypotheses.
+
+## TPO or volume profile?
+
+They are usually similar. TPO was born when volume by price was not available. Today, many prefer volume. TPO remains useful where volume is not reliable.
+
+<Mistake>
+Memorizing the types of day and trying to guess today's at ten in the morning. The point of the method is to follow, not to predict.
+</Mistake>
+
+<Exercise>
+In the profile above, compare the band of A and B with that of the whole day. Which way did the day grow?
+
+<Fragment slot="answer">
+It depends on the draw. If the following letters only went up, there was an extension upward, and the bulge moved there.
+</Fragment>
+</Exercise>

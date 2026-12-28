@@ -1,0 +1,47 @@
+---
+title: "Kagi"
+lesson: "03.11"
+question: "What do Kagi's thick and thin lines mean?"
+description: "The line thickens past the last high and thins below the last low. Time is left out."
+level: essential
+minutes: 3
+tags: ["charts", "trend"]
+synonyms: ["kagi chart", "yang line", "yin line"]
+prerequisites: ["04.02", "03.10"]
+sourceHash: "d56a2cf8795c"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**Kagi is a single line that changes direction after a minimum pullback and changes thickness when it passes the last high or low.** It was born in Japan in the late 19th century.
+
+## Change the reversal
+
+<ChartTypeLab type="kagi" />
+
+## Two rules
+
+1. **Direction.** The line follows price. It only turns when price comes back by at least the chosen amount, counted from the last extreme.
+2. **Thickness.** Past the previous high, it becomes **thick** (yang): buyers in control. Below the previous low, it becomes **thin** (yin): sellers in control.
+
+The horizontal lines only join one stretch to another. They do not measure time.
+
+## What it teaches
+
+Thickness is Module 4's definition of a trend, drawn: a higher high on one side, a lower low on the other. That makes Kagi a good exercise, even if you never trade from it.
+
+## Where it fails
+
+In a sideways market, the line thickens and thins in turn, and each change would be a losing trade.
+
+<Mistake>
+Taking a change of thickness as an automatic entry signal. It only says that a high or low was passed, which also happens in a false breakout (lesson 04.13).
+</Mistake>
+
+<Exercise>
+Reversal of 2. The line rises to 40, price falls to 38.5 and goes to 41. Did the line turn?
+
+<Fragment slot="answer">
+No. The pullback was 1.5, less than 2. The same line continues to 41.
+</Fragment>
+</Exercise>

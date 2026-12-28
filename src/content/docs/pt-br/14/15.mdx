@@ -1,0 +1,72 @@
+---
+title: "Donchian: rompimento de máxima/mínima de N períodos"
+lesson: "14.15"
+question: "Como funciona a regra de comprar máximas de 20 candles?"
+description: "Regra completa do rompimento de canal de Donchian: contexto, gatilho, stop, saída, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "tendência", "rompimento"]
+synonyms: ["canal de Donchian", "Donchian breakout", "turtle traders", "tartarugas"]
+prerequisites: ["07.16", "10.14", "14.02"]
+---
+
+import { LessonChart, RuleLab, Mistake, Exercise } from '@lesson';
+
+Este setup **compra toda máxima de 20 candles e só sai na mínima de 10**. Não há desenho nem opinião. A regra vem do canal criado por Richard Donchian e ficou famosa com os Turtles, o grupo treinado por Richard Dennis e William Eckhardt nos anos 1980.
+
+Na venda, inverta: mínima de 20 para entrar, máxima de 10 para sair.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-donchian" />
+
+## Contexto em que vale
+
+1. **Todos os rompimentos entram.** O sistema vive de poucos ganhos grandes, e ninguém sabe antes quais serão.
+2. **Vários mercados ao mesmo tempo**, pouco ligados entre si (aula 11.10). Em um só, a espera é longa demais.
+3. **Custo baixo** em relação ao tamanho do movimento. Por isso, o gráfico diário é o mais comum.
+
+## Gatilho de entrada
+
+1. Anote a maior máxima dos 20 candles anteriores, sem contar o atual.
+2. Coloque uma ordem stop de compra um tick acima dela, em 52,3.
+3. Atualize a ordem a cada candle.
+
+## Stop
+
+A 2 vezes o ATR da entrada (aula 07.11). Com ATR de 1,2, o stop fica em 49,9, com risco de 2,4. O tamanho da posição sai dessa distância.
+
+## Alvo
+
+Não há. A saída é a menor mínima dos 10 candles anteriores, que sobe junto com o preço. No exemplo, ela é atingida em 56,2: 3,9 de ganho, ou 1,6R.
+
+## Quando não operar
+
+- Você não consegue seguir a regra por dezenas de sinais. Pular alguns desfaz o sistema.
+- Só cabe um mercado na sua conta.
+- O contrato mínimo já arrisca mais do que o seu limite por operação.
+
+## Conte com muitas perdas
+
+Em mercado lateral, cada borda do range vira uma entrada perdedora. É comum que mais da metade das operações desse tipo de regra termine no prejuízo. O simulador mostra por que ela depende de tendências.
+
+<RuleLab rule="breakout" />
+
+## Como testar
+
+1. Rode a regra sem escolher sinais, em pelo menos cinco mercados.
+2. Veja quanto do lucro total vem das três maiores operações.
+3. Refaça a conta sem elas. Se sobra prejuízo, você já sabe o que acontece se pular uma.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Pular o sinal depois de quatro perdas seguidas. A operação que paga o ano costuma vir exatamente quando ninguém mais quer entrar.
+</Mistake>
+
+<Exercise>
+A regra teve 40 operações: 26 perdas de 1R, 12 ganhos de 1R e 2 ganhos de 11R. Qual é o total? E sem as duas maiores?
+
+<Fragment slot="answer">
+O total é 12 + 22 − 26 = +8R. Sem as duas maiores, vira −14R. O resultado inteiro dependeu de estar presente em duas operações.
+</Fragment>
+</Exercise>

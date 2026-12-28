@@ -1,0 +1,80 @@
+---
+title: Pullback em suporte/resistência
+lesson: "14.04"
+question: Como operar o recuo do preço até um nível, com entrada, stop e alvo definidos antes?
+description: "Regra completa do setup de pullback em suporte ou resistência: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 7
+tags: [setups, pullback, a favor da tendência, suporte e resistência]
+synonyms: [retração, correção até o nível, pullback to support, buy the dip, compra na retração]
+prerequisites: ["04.06", "04.08", "05.02", "05.03", "14.01"]
+---
+
+import { LessonChart, StopLab, Mistake, Exercise } from '@lesson';
+
+Este setup busca **entrar a favor da tendência depois de um recuo**, em uma região onde o preço já reagiu. A vantagem está no stop: o nível mostra com clareza onde a ideia deixa de fazer sentido.
+
+A regra abaixo descreve a compra em suporte. Para a venda em resistência, inverta tudo: tendência de baixa, rejeição no topo da faixa e stop acima dela.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="pullback-setup" />
+
+## Contexto em que vale
+
+Os três itens precisam estar presentes:
+
+1. **Tendência de alta** no gráfico que você opera, com topos e fundos ascendentes.
+2. **Um suporte marcado antes do recuo**, onde o preço já reagiu pelo menos uma vez.
+3. **Espaço até o próximo obstáculo**: a distância até o último topo precisa ser de pelo menos 1,5 vez o risco.
+
+## Gatilho de entrada
+
+1. Um candle entra na faixa de suporte e fecha acima dela, na metade superior da própria amplitude. Esse é o **candle de rejeição**.
+2. Coloque uma ordem stop de compra um tick acima da máxima dele.
+3. A ordem vale **só para o candle seguinte**. Se não for executada, cancele.
+
+## Stop
+
+O stop fica **abaixo do suporte e abaixo da mínima do candle de rejeição**, com uma pequena folga. Se o preço chegar lá, a região falhou e o motivo da operação acabou.
+
+No exemplo, a entrada é 102,6 e o stop é 100,1. O risco é de 2,5 pontos por unidade. O tamanho da posição sai desse número, nunca o contrário.
+
+## Alvo
+
+O alvo fica **pouco antes do último topo**, onde a venda pode reaparecer. No exemplo, 107,6: são 5 pontos de ganho para 2,5 de risco, ou 2R.
+
+Com alvo de 2R, o ponto de equilíbrio é acertar uma em cada três operações, antes dos custos. Isso é só aritmética, e não uma estimativa de quanto o setup acerta.
+
+## Quando não operar
+
+- A tendência é de baixa ou o preço está lateral.
+- O preço chega ao nível com candles grandes, sem sinal de rejeição.
+- O último topo está a menos de 1,5R da entrada.
+- O nível foi desenhado depois que o preço reagiu.
+- Uma notícia importante sai nos próximos minutos.
+
+## Como testar
+
+1. Escolha um ativo e um timeframe, e escreva a regra acima sem palavras vagas. Defina, por exemplo, o tamanho da folga do stop.
+2. Avance o gráfico candle a candle e registre **todas** as ocorrências, inclusive as que você não gostaria de operar.
+3. Anote o resultado de cada uma em R, já com custos e slippage.
+4. Junte pelo menos 100 ocorrências antes de tirar conclusões. Depois, repita em um período que você não usou.
+
+Os números desta aula, como 1,5R e um candle de validade, são pontos de partida para o teste. Não são valores comprovados para todos os mercados.
+
+<Mistake>
+Apertar o stop para dentro do suporte e melhorar a relação risco/retorno no papel. O preço costuma oscilar dentro da faixa antes de subir, e o stop curto é acionado em operações que teriam dado certo.
+</Mistake>
+
+<Exercise>
+Nesta operação, o preço ainda recua depois da entrada. Encontre o stop mais próximo que sobrevive ao recuo e compare com um stop bem distante.
+
+<StopLab />
+
+O que acontece com o tamanho da posição quando o stop se afasta?
+
+<Fragment slot="answer">
+O recuo vai até 100,8, então um stop em 100,7 sobrevive, mas sem nenhuma folga. Em 100,1, abaixo de toda a faixa, a operação paga 2R. Em 98, paga cerca de 1R. Com o risco fixo em R$ 100, quanto mais longe o stop, menor a posição: o prejuízo máximo planejado continua o mesmo.
+</Fragment>
+</Exercise>

@@ -1,0 +1,55 @@
+---
+/** Wason's 2-4-6 task: guess the rule by testing sequences. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('rule-guess', toLocale(Astro.locals.starlightRoute.locale));
+---
+<rule-guess class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<form>
+		{[t.first, t.second, t.third].map((label) => <input type="number" step="any" required aria-label={label} />)}
+		<button class="action">{t.test}</button>
+	</form>
+	<ol aria-live="polite"><li class="yes"><b>2, 4, 6</b> {t.yes}</li></ol>
+	<button type="button" class="action know">{t.know}</button>
+	<p class="verdict" role="status">{t.hint}</p>
+</rule-guess>
+<script>
+	class RuleGuess extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const inputs = [...this.querySelectorAll('input')];
+			const list = this.querySelector('ol')!;
+			const say = (text: string) => (this.querySelector('.verdict')!.innerHTML = text);
+			let [tests, refused] = [0, 0];
+			this.querySelector('form')!.addEventListener('submit', (event) => {
+				event.preventDefault();
+				const [a, b, c] = inputs.map((i) => i.valueAsNumber);
+				const fits = a < b && b < c;
+				tests++;
+				if (!fits) refused++;
+				const item = document.createElement('li');
+				item.className = fits ? 'yes' : 'no';
+				const numbers = document.createElement('b');
+				numbers.textContent = [a, b, c].map((v) => v.toLocaleString(document.documentElement.lang)).join(', ');
+				item.append(numbers, ` ${fits ? t.yes : t.no}`);
+				list.append(item);
+				inputs.forEach((i) => (i.value = ''));
+				inputs[0].focus();
+				say(t.hint);
+			});
+			this.querySelector('.know')!.addEventListener('click', () => {
+				say(`${t.rule} ${(tests === 0 ? t.none : refused ? t.broke : t.confirmed).replace('{n}', String(tests)).replace('{r}', String(refused))}`);
+			});
+		}
+	}
+	customElements.define('rule-guess', RuleGuess);
+</script>
+<style>
+	form { display: flex; flex-wrap: wrap; align-items: end; gap: 0.6rem; margin-top: 1rem; }
+	form input { width: 5.5rem; padding: 0.6rem 0.7rem; border: 1.5px solid var(--otc-rule); border-radius: 8px; background: var(--otc-paper); color: var(--otc-ink); font: inherit; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+	ol { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+	ol :global(li) { margin: 0; padding: 0.4rem 0.8rem; border: 1.5px solid var(--otc-up); border-radius: 8px; color: var(--otc-ink); }
+	ol :global(li.no) { border-color: var(--otc-down); border-style: dashed; }
+</style>

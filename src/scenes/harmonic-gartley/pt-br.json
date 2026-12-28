@@ -1,0 +1,12 @@
+{
+  "title": "Um Gartley de alta",
+  "alt.main": "O preço sobe de 50 a 60, recua a 53,8, sobe a 57,6, cai a 52,1 e sobe a 57.",
+  "A": "A",
+  "B": "B",
+  "C": "C",
+  "D": "D",
+  "stop": "stop, abaixo de X",
+  "s1": "<strong>Quatro pernas com proporções definidas.</strong> B devolve 61,8% de XA. C recupera parte de AB.",
+  "s2": "<strong>D fica em 78,6% de XA: é o ponto de compra.</strong> O stop vai abaixo do início, X.",
+  "s3": "<strong>Desta vez, reagiu.</strong> Repare: a entrada é um recuo profundo em uma alta, com stop no fundo anterior."
+}

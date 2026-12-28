@@ -1,0 +1,15 @@
+{
+  "title": "Calcule o tamanho da posição",
+  "ask": "Os quatro números de cima decidem o último.",
+  "account": "Conta",
+  "risk": "Risco por operação",
+  "stop": "Distância até o stop, em pontos",
+  "point": "Valor de 1 ponto por unidade",
+  "calc": "{a} × {r} = <strong>{m} em risco</strong>",
+  "unit": "{s} pontos × {p} = <strong>{u} de perda por unidade</strong>",
+  "ok": "<strong>Posição: {n}.</strong> Se o stop for atingido, a perda fica em {l}, antes de custos e slippage.",
+  "one": "1 unidade",
+  "many": "{n} unidades",
+  "zero": "<strong>Não dá para operar.</strong> Uma única unidade já perderia {u}, mais do que os {m} permitidos. Procure um stop menor que faça sentido no gráfico, um contrato menor, ou fique de fora.",
+  "note": "Arredonde sempre para baixo. Exemplo sem custos."
+}

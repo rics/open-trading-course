@@ -1,0 +1,35 @@
+{
+  "title": "Can this rule be followed?",
+  "ask": "A good rule lets someone else say whether you followed it.",
+  "options": [
+    "Clear",
+    "Vague"
+  ],
+  "items": [
+    {
+      "q": "\"I will be more patient.\"",
+      "answer": 1,
+      "why": "Nobody can check it. Say what you will do while you wait."
+    },
+    {
+      "q": "\"After two losses in a row, I close the platform for 30 minutes.\"",
+      "answer": 0,
+      "why": "It has a trigger, an action and a duration."
+    },
+    {
+      "q": "\"I never risk more than 0.5% per trade.\"",
+      "answer": 0,
+      "why": "It is a number. You followed it or you did not."
+    },
+    {
+      "q": "\"I only enter when I am certain.\"",
+      "answer": 1,
+      "why": "Certainty does not exist in trading. The rule is useless."
+    },
+    {
+      "q": "\"I do not trade from 10 minutes before to 10 minutes after rate decisions.\"",
+      "answer": 0,
+      "why": "The time is known, and checking is easy."
+    }
+  ]
+}

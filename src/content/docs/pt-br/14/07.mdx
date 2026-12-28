@@ -1,0 +1,67 @@
+---
+title: "Inside bar a favor da tendência"
+lesson: "14.07"
+question: "Como operar a pausa de um inside bar a favor da tendência?"
+description: "Regra completa do inside bar a favor da tendência: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "candles", "tendência"]
+synonyms: ["inside bar", "barra interna", "mother bar"]
+prerequisites: ["06.06", "06.25", "14.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **entra quando a tendência sai de uma pausa de um candle**. O stop fica curto, porque a pausa é pequena. É essa a vantagem, e também o ponto fraco.
+
+Na tendência de baixa, inverta: venda abaixo da mínima da barra-mãe.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-inside-bar" />
+
+## Contexto em que vale
+
+1. **Tendência clara**, com topos e fundos ascendentes.
+2. **A barra-mãe é um candle a favor**, maior do que a média dos últimos dez.
+3. **Sem obstáculo logo acima**, por pelo menos 2R.
+
+## Gatilho de entrada
+
+1. O candle inteiro, com pavios, cabe dentro do anterior.
+2. Ordem stop de compra um tick acima da máxima da **barra-mãe**, em 50,1.
+3. A ordem vale por dois candles. Se o preço perder a mínima do inside bar antes, cancele.
+
+## Stop
+
+Abaixo da mínima do inside bar: 48,9, com risco de 1,2. A alternativa é abaixo da barra-mãe, em 47,8. Ela aguenta mais oscilação, mas quase dobra o risco por unidade. Escolha uma e não troque no meio.
+
+## Alvo
+
+O preço está em máximas novas, sem um topo para mirar. Por isso, o alvo é um múltiplo fixo: 2R, em 52,5. Uma saída por trailing stop também serve (aula 06.29).
+
+## Quando não operar
+
+- O mercado está lateral. A pausa não tem o que continuar.
+- A tendência já fez muitas pernas, e o preço está longe da última correção.
+- A barra-mãe é enorme, causada por notícia.
+- O inside bar é tão pequeno que o stop cabe no spread e no ruído.
+
+## Como testar
+
+1. Defina se os pavios contam. Aqui, contam.
+2. Teste os dois stops, o do inside bar e o da barra-mãe, sobre os mesmos sinais.
+3. Separe os sinais a favor da tendência dos sinais em range.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Entrar na máxima do inside bar, e não na da barra-mãe, para ganhar alguns pontos. O preço ainda está dentro da pausa e pode ir para qualquer lado.
+</Mistake>
+
+<Exercise>
+A barra-mãe vai de 47,9 a 50,0. O inside bar vai de 49,1 a 49,9. Quanto a operação paga com o stop em 47,8 e o mesmo alvo em 52,5?
+
+<Fragment slot="answer">
+O risco passa a 2,3, e o ganho continua 2,4. O resultado possível cai de 2R para cerca de 1R. Com o stop maior, o alvo também precisa ser repensado.
+</Fragment>
+</Exercise>

@@ -1,0 +1,115 @@
+{
+  "title": "Onze perguntas sobre o Módulo 10",
+  "ask": "Cada resposta aponta a aula para rever.",
+  "items": [
+    {
+      "q": "Qual estilo sofre mais com os custos?",
+      "options": [
+        "Scalp",
+        "Swing trade",
+        "Position trade"
+      ],
+      "answer": 0,
+      "why": "O alvo é pequeno, e o custo leva uma parte grande dele. (Aula 10.01)"
+    },
+    {
+      "q": "O que define um day trade?",
+      "options": [
+        "Usar o gráfico de 5 minutos",
+        "Abrir e encerrar no mesmo dia",
+        "Fazer muitas operações"
+      ],
+      "answer": 1,
+      "why": "Nada fica aberto quando o mercado fecha. (Aula 10.02)"
+    },
+    {
+      "q": "O dia acabou, e a sua operação está perdendo. O plano era de day trade. E agora?",
+      "options": [
+        "Encerrar, como manda a regra",
+        "Virar swing trade",
+        "Dobrar para sair amanhã"
+      ],
+      "answer": 0,
+      "why": "Mudar de estilo para evitar uma perda tira o limite dela. (Aula 10.02)"
+    },
+    {
+      "q": "Que risco o swing trade tem e o day trade não tem?",
+      "options": [
+        "Slippage",
+        "Gap de um dia para o outro",
+        "Spread"
+      ],
+      "answer": 1,
+      "why": "O stop não protege contra uma abertura além dele. (Aula 10.03)"
+    },
+    {
+      "q": "No position trade, o preço faz topo e recua até o seu stop. O que aconteceu?",
+      "options": [
+        "Um erro: era para vender no topo",
+        "O custo normal de seguir a tendência",
+        "Uma violação da regra"
+      ],
+      "answer": 1,
+      "why": "Quem segue a tendência devolve uma parte no fim. (Aula 10.04)"
+    },
+    {
+      "q": "Você tem 20 minutos por noite. Que estilos cabem?",
+      "options": [
+        "Scalp e day trade",
+        "Swing e position trade",
+        "Todos"
+      ],
+      "answer": 1,
+      "why": "As decisões são feitas com o mercado fechado. (Aulas 10.06 e 10.12)"
+    },
+    {
+      "q": "Quantos setups para começar?",
+      "options": [
+        "Um",
+        "Três",
+        "Quantos aparecerem"
+      ],
+      "answer": 0,
+      "why": "Repetição ensina e dá números que dizem algo. (Aula 10.18)"
+    },
+    {
+      "q": "O day trade passou do stop, e você decide \"virar swing\". O que mudou?",
+      "options": [
+        "O risco, que ficou sem limite",
+        "Nada, é flexibilidade",
+        "O timeframe, só isso"
+      ],
+      "answer": 0,
+      "why": "O tamanho foi calculado para o stop antigo. (Aula 10.13)"
+    },
+    {
+      "q": "Uma regra de tendência acerta 30%. Ela pode dar lucro?",
+      "options": [
+        "Não",
+        "Sim, se os ganhos forem bem maiores que as perdas"
+      ],
+      "answer": 1,
+      "why": "Poucos ganhos grandes pagam as perdas pequenas. (Aula 10.14)"
+    },
+    {
+      "q": "Reversão à média costuma perder muito quando",
+      "options": [
+        "O mercado fica de lado",
+        "Começa uma tendência forte",
+        "O volume cai"
+      ],
+      "answer": 1,
+      "why": "O centro se move junto com o preço. (Aula 10.16)"
+    },
+    {
+      "q": "Para arriscar o mesmo 1%, qual stop pede a maior posição?",
+      "options": [
+        "O de 0,2%",
+        "O de 5%",
+        "O de 15%"
+      ],
+      "answer": 0,
+      "why": "Stop curto pede posição grande, em geral alavancada. (Aula 10.11)"
+    }
+  ]
+}

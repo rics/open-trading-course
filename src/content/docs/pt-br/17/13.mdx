@@ -1,0 +1,61 @@
+---
+title: "Volatilidade extrema e pavios longos"
+lesson: "17.13"
+question: "Por que os candles de cripto têm pavios tão longos?"
+description: "Porque o livro é raso em alguns momentos e há muita posição alavancada. Veja como isso afeta o stop e o tamanho."
+level: essential
+minutes: 5
+tags: ["cripto", "volatilidade", "stop"]
+synonyms: ["pavio", "wick", "volatilidade cripto", "flash crash"]
+prerequisites: ["17.10", "07.11"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Porque, em alguns minutos, faltam ordens do outro lado.** Uma venda grande ou uma série de liquidações atravessa o livro, o preço despenca e logo volta. Fica o pavio.
+
+<LessonChart scene="crypto-wick" />
+
+## O que fazer com o stop
+
+| Ideia | Resultado |
+| --- | --- |
+| Stop curto, posição grande | Sai em qualquer pavio |
+| Sem stop, "porque sempre volta" | Um dia não volta, e a conta acaba |
+| **Stop fora da zona comum, posição menor** | O mesmo risco em dinheiro, menos saídas à toa |
+
+Use o ATR (aula 07.11) para medir o que é comum naquela moeda. Um stop menor do que um ATR do seu tempo gráfico está dentro do ruído.
+
+## Stop limitado ou a mercado?
+
+- **A mercado:** você sai, mas pode ser longe.
+- **Limitado:** o preço é o que você pediu, mas pode não executar, e você fica dentro da queda.
+
+Para proteger a conta, prefira sair. O preço ruim é o custo do seguro.
+
+## Lendo o pavio
+
+Um pavio longo em um nível importante, com volume, é uma rejeição como em outros mercados (aula 02.07). Mas olhe a mesma moeda em outra exchange. Se o pavio só existe em uma, foi falta de liquidez, e não uma mensagem do mercado.
+
+## As ordens lá embaixo
+
+Em 10 de outubro de 2025, algumas moedas perderam mais de 40% por alguns minutos. Quem tinha ordem de compra antiga e esquecida foi executado. Alguns ganharam. Outros compraram uma moeda que nunca voltou.
+
+<Mistake>
+Marcar suporte no fundo de um pavio que só existiu em uma exchange. Use a região em que houve negócio de verdade.
+</Mistake>
+
+<Exercise>
+O ATR diário de uma moeda é de 6%. Você opera o gráfico diário com stop de 2%. O que tende a acontecer?
+
+<Fragment slot="answer">
+O stop está a um terço do movimento de um dia comum. A maioria das saídas será por ruído. Use um stop maior e uma posição três vezes menor.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [October 10 crypto crash explained](https://www.coingecko.com/learn/october-10-crypto-crash-explained) (CoinGecko, em inglês).
+</Sources>

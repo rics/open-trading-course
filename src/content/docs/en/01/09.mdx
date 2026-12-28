@@ -1,0 +1,46 @@
+---
+title: "Market order"
+lesson: "01.09"
+question: "When should you use a market order, and what do you give up?"
+description: "A market order fills right away at the available price. You secure the fill and give up control of the price."
+level: essential
+minutes: 3
+tags: ["orders", "execution"]
+synonyms: ["buy now", "instant execution", "ordem a mercado"]
+prerequisites: ["01.03", "01.04"]
+sourceHash: "e731163ab25c"
+---
+
+import { OrderLab, Mistake, Exercise } from '@lesson';
+
+**A market order says buy or sell now, at the best price available.** You choose the quantity. The price is set by whatever offers exist at that moment.
+
+## Try different quantities
+
+<OrderLab type="market" />
+
+Up to 100 units, everything fills at the best price. Beyond that, the order moves on to the next prices, and the average gets worse.
+
+## When it makes sense
+
+- **Leaving a position that must end now**, when staying is worse than losing a few cents.
+- **Very liquid assets**, with a small spread and a large quantity at each price.
+- **Small quantities** compared with what is for sale.
+
+## When to avoid it
+
+- Right after strong news or at the open, when offers vanish and return at another price.
+- In assets with little liquidity.
+- When your idea depends on an exact entry price.
+
+<Mistake>
+Entering at market for fear of missing the move. The fill is nearly certain, but the entry ends up far from the planned price, and the stop costs more.
+</Mistake>
+
+<Exercise>
+In the simulator, send 700 units at market. What was the average price? Now check it by hand.
+
+<Fragment slot="answer">
+100 × 10.01 + 200 × 10.02 + 200 × 10.03 + 200 × 10.04 = 7,019. Divided by 700, that is 10.027. It is 0.017 above the best price.
+</Fragment>
+</Exercise>

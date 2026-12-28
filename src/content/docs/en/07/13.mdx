@@ -1,0 +1,54 @@
+---
+title: "Anchored VWAP"
+lesson: "07.13"
+question: "Why anchor VWAP?"
+description: "You choose where the calculation begins: a low, a gap, an earnings report. And see whether those who entered there are winning."
+level: essential
+minutes: 4
+tags: ["indicators", "volume"]
+synonyms: ["anchored VWAP", "AVWAP"]
+prerequisites: ["07.12"]
+sourceHash: "ea035b658c76"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**Anchored VWAP begins at the candle you choose, instead of resetting every day.** It shows the average price of those who traded since that event.
+
+## Choose the anchor
+
+<IndicatorLab kind="anchored" />
+
+## Where to anchor
+
+At a moment **many people recognize**:
+
+- an important high or low;
+- a gap or an earnings release;
+- the start of the month or year;
+- a candle with very high volume.
+
+Its use became popular with the American trader Brian Shannon.
+
+## How to read it
+
+- **Price above:** those who entered since the event are in profit and tend to defend the position.
+- **Price below:** they are at a loss, and a return to the line may bring sales from people who want to exit at break-even.
+
+It is a supposition about people. The line shows the average, not who still holds a position.
+
+## The risk
+
+Whoever chooses the anchor can choose the one that matches the opinion they already have. Decide the criteria **beforehand** and use two at most.
+
+<Mistake>
+Moving the anchor until the line touches price. With freedom to choose, every VWAP becomes a support.
+</Mistake>
+
+<Exercise>
+In the exercise, move the anchor from candle 1 to 80. What happens to the line?
+
+<Fragment slot="answer">
+It gets closer to the current price, because fewer candles are in the calculation. Recent anchors are always close, and that does not make them important levels.
+</Fragment>
+</Exercise>

@@ -1,0 +1,48 @@
+---
+title: "Leverage: what it is"
+lesson: "01.17"
+question: "What changes when the position is larger than the account?"
+description: "Leverage means trading a value larger than your own money. It multiplies gains and losses and shortens the distance to zero."
+level: essential
+minutes: 4
+tags: ["risk", "leverage"]
+synonyms: ["leveraged", "multiplier", "10x", "alavancagem"]
+prerequisites: ["01.06", "01.16"]
+sourceHash: "3b70ea08901d"
+---
+
+import { LessonChart, LeverageLab, Mistake, Exercise } from '@lesson';
+
+**Leverage means holding a position larger than your own money.** With $1,000 and a position of $10,000, you are leveraged 10 times, and each 1% in price becomes 10% in the account.
+
+## The same fall, four accounts
+
+<LessonChart scene="leverage-effect" />
+
+## Move the numbers
+
+<LeverageLab />
+
+The math to remember:
+
+> Move that empties the account ≈ 100% ÷ leverage
+
+At 10 times, 10%. At 50 times, 2%, an ordinary swing in many assets.
+
+## Leverage is not the same as risk
+
+What defines risk is **how much you lose if the stop is hit**. A position leveraged 5 times with a stop 0.2% away risks 1% of the account. One without leverage and without a stop can lose far more.
+
+The problem is that leverage makes it easy to build a position that is too large, and gaps and slippage are multiplied too.
+
+<Mistake>
+Choosing the leverage first and the stop later. The right order is the opposite: stop, risk in money, position size. Leverage is only the result of that math.
+</Mistake>
+
+<Exercise>
+An account of $2,000 and a position of $16,000. What is the leverage? If price moves 2.5% against you, how much is left?
+
+<Fragment slot="answer">
+16,000 ÷ 2,000 = 8 times. The loss is 2.5% of 16,000 = $400, or 20% of the account. $1,600 is left.
+</Fragment>
+</Exercise>

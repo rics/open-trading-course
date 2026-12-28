@@ -1,0 +1,53 @@
+---
+title: "Valuation em uma aula: o que é e para que serve no swing"
+lesson: "15.16"
+question: "O que quer dizer que uma ação está cara ou barata?"
+description: "Que o preço está alto ou baixo em relação ao lucro da empresa. Entenda o P/L em uma aula e o uso limitado que ele tem no swing."
+level: essential
+minutes: 5
+tags: ["ações", "valuation"]
+synonyms: ["valuation", "P/L", "múltiplos", "price to earnings", "P/E"]
+prerequisites: ["15.15"]
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**Quer dizer que o preço está alto ou baixo em relação ao que a empresa ganha, e não em relação ao preço de ontem.** Valuation é a tentativa de estimar quanto uma empresa vale.
+
+<CalcLab kind="multiple" />
+
+## O P/L
+
+É o **preço dividido pelo lucro por ação**. Uma ação de R$ 40 com lucro de R$ 4 por ação tem P/L de 10: você paga dez anos do lucro de hoje.
+
+- P/L alto: o mercado espera crescimento, ou o lucro acabou de cair.
+- P/L baixo: o mercado espera pouco, ou vê um risco.
+
+Baixo não é o mesmo que barato. Uma empresa no pico de um ciclo mostra lucro enorme e P/L de 3 pouco antes de o lucro sumir.
+
+## Outros nomes que você vai encontrar
+
+- **P/VP:** preço dividido pelo patrimônio. Comum em bancos.
+- **EV/EBITDA:** valor da empresa com a dívida, dividido pela geração de caixa aproximada.
+- **Fluxo de caixa descontado:** soma o dinheiro que a empresa deve gerar no futuro, trazido para hoje. Mudar um pouco a taxa ou o crescimento muda muito o resultado.
+
+Todos comparam. Um múltiplo só faz sentido ao lado do histórico da empresa e de outras do mesmo setor.
+
+## Para o swing
+
+O múltiplo não diz quando comprar. Uma ação cara pode ficar mais cara por anos. Ele ajuda em duas perguntas:
+
+1. **Quanto pode cair em um susto?** Com P/L de 60, qualquer frustração derruba mais.
+2. **O que já está no preço?** Notícia boa em ação cara costuma render menos.
+
+<Mistake>
+Vender a descoberto só porque o P/L está em 80. O preço pode dobrar antes de alguém concordar com você.
+</Mistake>
+
+<Exercise>
+Uma ação tem lucro de R$ 2 e P/L de 25. No ano seguinte, o lucro sobe 20%, e o mercado passa a pagar 15 vezes. Qual é o novo preço?
+
+<Fragment slot="answer">
+De R$ 50 para 2,40 × 15 = R$ 36. O lucro cresceu 20%, e a ação caiu 28%.
+</Fragment>
+</Exercise>

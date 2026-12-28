@@ -1,0 +1,11 @@
+{
+  "title": "Resultado médio por estado, em R",
+  "alt.main": "Calmo +0,3R, entediado +0,1R, ansioso −0,4R e irritado −0,9R.",
+  "a": "calmo",
+  "b": "entediado",
+  "c": "ansioso",
+  "d": "irritado",
+  "s1": "<strong>Calmo: +0,3R por operação.</strong> É assim que a regra funciona de verdade.",
+  "s2": "<strong>Entediado: quase zero.</strong> A mesma regra, aplicada a sinais piores.",
+  "s3": "<strong>Ansioso e irritado: todo o prejuízo do mês mora aqui.</strong> Nenhum indicador mostraria isso."
+}

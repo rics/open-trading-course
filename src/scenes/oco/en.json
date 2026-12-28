@@ -1,0 +1,18 @@
+{
+  "title": "The target was hit. What about the stop?",
+  "tab.oco": "With OCO",
+  "tab.loose": "Loose orders",
+  "alt.oco": "A buy at 30, a stop at 28.8 and a target at 32.4. The target fills and the stop is cancelled. The fall that follows affects nothing.",
+  "alt.loose": "The same orders, not linked. The target fills, the stop stays active, fires during the fall and opens an unintended short, which starts to lose.",
+  "entry": "buy 30.0",
+  "stop": "stop 28.8",
+  "target": "target 32.4",
+  "done": "out",
+  "short": "short, and rising",
+  "s1": "<strong>A buy at 30, with stop and target already sent.</strong>",
+  "a2": "<strong>The target fills, and the stop is cancelled at once.</strong> One order cancels the other.",
+  "a3": "<strong>Price falls below the old stop, and nothing happens.</strong> You are out.",
+  "b2": "<strong>The target fills, but the stop is still in the market.</strong> Nobody told it that the trade is over.",
+  "b3": "<strong>During the fall, the stop fires and sells.</strong> Since you had nothing left, this opened a short position.",
+  "b4": "<strong>Price rises against a position you do not even know you have.</strong>"
+}

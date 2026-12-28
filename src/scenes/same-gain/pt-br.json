@@ -1,0 +1,13 @@
+{
+  "title": "O mesmo ganho de R$ 1.000, quatro impostos",
+  "alt.main": "Quatro barras com o imposto sobre um ganho de mil reais. Ações dentro do limite mensal: zero. Mini-índice em operação comum: 150 reais. Day trade: 200 reais. Aplicação no exterior: 150 reais.",
+  "a": "Ações",
+  "b": "WIN, swing",
+  "c": "Day trade",
+  "d": "Exterior",
+  "s1": "<strong>Ações, com vendas de até R$ 20 mil no mês: zero.</strong> É a única das quatro com isenção.",
+  "s2": "<strong>Mini-índice levado para o dia seguinte: 15%, ou R$ 150.</strong> A isenção é só de ações.",
+  "s3": "<strong>Day trade: 20%, ou R$ 200.</strong> Vale para ação, mini, opção ou ETF.",
+  "s4": "<strong>Aplicação em corretora no exterior: 15%, ou R$ 150.</strong> Mas a conta é feita uma vez por ano.",
+  "source": "Imposto em reais, pessoa física, sem prejuízos anteriores nem custos. Regras de dezembro de 2026."
+}

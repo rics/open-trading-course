@@ -1,0 +1,51 @@
+---
+title: "Reversão à média (mean reversion)"
+lesson: "10.16"
+question: "O que é reversão à média?"
+description: "A ideia de que preços muito afastados voltam. Funciona na lateral, e muitos acertos pequenos podem esconder uma perda enorme."
+level: essential
+minutes: 4
+tags: ["estilos", "reversão à média"]
+synonyms: ["mean reversion", "volta à média"]
+prerequisites: ["04.15", "07.14"]
+---
+
+import { RuleLab, Mistake, Exercise } from '@lesson';
+
+**Reversão à média é comprar abaixo do comum e vender acima, esperando que o preço volte ao centro.** Precisa de um mercado que tenha centro.
+
+## Siga a regra em três mercados
+
+<RuleLab rule="reversion" />
+
+Na lateral, acerta a maior parte das vezes. Na tendência, a média também anda, e o preço "volta" a ela muito mais longe da sua entrada.
+
+## Contratendência é a mesma coisa?
+
+São parentes. A diferença é o contexto:
+
+| | Reversão à média | Contratendência |
+| --- | --- | --- |
+| **Mercado** | Lateral, com centro | Em tendência |
+| **Aposta** | O equilíbrio continua | O movimento exagerou |
+| **Frequência** | Alta | Baixa |
+
+## Ferramentas comuns
+
+Bandas de Bollinger, RSI, VWAP, bordas de um range. Todas medem distância. Nenhuma diz se há um centro.
+
+## O perfil dos resultados
+
+Muitos ganhos pequenos, poucas perdas grandes. A conta sobe suave por meses e devolve tudo em uma semana, quando a lateral acaba. **O stop é o que separa um estilo de uma armadilha.**
+
+<Mistake>
+Tirar o stop porque "sempre volta". Volta quase sempre, e a exceção é a que quebra a conta.
+</Mistake>
+
+<Exercise>
+Você ganhou 18 das últimas 20 operações, com 0,3R cada. As duas perdas foram de 1R. Está indo bem?
+
+<Fragment slot="answer">
+18 × 0,3 − 2 = +3,4R. Positivo, mas uma única perda de 4R apaga tudo. Olhe a maior perda possível, e não o acerto.
+</Fragment>
+</Exercise>

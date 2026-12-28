@@ -1,0 +1,48 @@
+---
+title: "Outside bar: máxima e mínima além do candle anterior"
+lesson: "02.18"
+question: "O que é um outside bar e quando ele importa?"
+description: "Um candle que passa da máxima e da mínima do anterior. Só diz algo quando fecha perto de uma das pontas."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["outside bar", "candle externo", "OB"]
+prerequisites: ["02.17", "02.19"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Outside bar é um candle que faz máxima maior e mínima menor do que o anterior.** Ele é o oposto do inside bar: a amplitude cresceu, e os dois lados foram testados.
+
+## O fechamento decide a leitura
+
+<LessonChart scene="outside-bar" />
+
+## Outside bar e engolfo
+
+| | Compara | Exige cor diferente? |
+| --- | --- | --- |
+| **Outside bar** | Máximas e mínimas | Não |
+| **Engolfo** (aula 02.19) | Corpos | Sim |
+
+Um candle pode ser os dois ao mesmo tempo.
+
+## Por que ele prende gente
+
+Quem vende no rompimento da mínima e quem compra no da máxima podem entrar no mesmo candle. Um dos grupos errou. Quando ele sai, ajuda o movimento a continuar. É uma explicação plausível, e não algo que o gráfico prova.
+
+## Cuidado com o tamanho
+
+Um outside bar costuma ser grande. O stop do outro lado dele fica longe, e o alvo precisa compensar. Muitas vezes, a melhor decisão é esperar.
+
+<Mistake>
+Comprar assim que o candle passa da máxima anterior, sem esperar o fechamento. Ele pode devolver tudo e fechar no meio, como na segunda aba.
+</Mistake>
+
+<Exercise>
+Um outside bar tem máxima 82, mínima 78 e fechamento 78,4. Que lado venceu? Onde ficaria o stop de uma venda?
+
+<Fragment slot="answer">
+Os vendedores: o fechamento está a 10% da mínima. O stop ficaria acima de 82, a mais de 3,6 pontos. O alvo teria de estar bem longe para pagar esse risco.
+</Fragment>
+</Exercise>

@@ -1,0 +1,11 @@
+{
+  "title": "Where stop orders tend to wait",
+  "alt.main": "Equal highs at 55.3 and equal lows at 52.1.",
+  "highs": "equal highs",
+  "lows": "equal lows",
+  "buys": "sellers' stops",
+  "sells": "buyers' stops",
+  "s1": "<strong>Two highs at the same height, and two lows too.</strong> Everyone sees both lines.",
+  "s2": "<strong>Those who sold protect themselves above the highs.</strong> The stop of a sale is a buy order.",
+  "s3": "<strong>Those who bought protect themselves below the lows.</strong> Those stops are sell orders. The chart does not show how many: it is a reasonable supposition."
+}

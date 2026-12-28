@@ -1,0 +1,52 @@
+---
+title: "Gambler's fallacy: \"this time it has to work\""
+lesson: "12.10"
+question: "After five losses, will the next one work?"
+description: "Not because of the five. Each result has the same chance as before. The streak leaves no credit."
+level: essential
+minutes: 4
+tags: ["psychology", "bias"]
+synonyms: ["gambler's fallacy"]
+prerequisites: ["05.08", "11.06"]
+sourceHash: "9afaff29b7d2"
+---
+
+import { StreakLab, Mistake, Exercise } from '@lesson';
+
+**The gambler's fallacy is believing that a losing streak raises the chance of the next win.** The typical phrase is "this time it has to work". The coin has no memory.
+
+## See what comes next
+
+<StreakLab />
+
+Raise the streak to 7. It happens less often, and the next result stays close to half and half.
+
+## Where the confusion comes from
+
+Over **many** tosses, the proportion approaches 50%. People conclude that the coin "makes up for it". It does not: the five losses are simply diluted in thousands of results.
+
+## The opposite mistake
+
+Some believe the streak **continues**: "I am in a hot phase". With independent results, it is the same error with the sign flipped.
+
+## What about the real market?
+
+Results are not perfectly independent. A trend rule loses several times in a row in a sideways market. That is a reason to **look at the market**, never to raise the next bet.
+
+## What to do after a streak
+
+- The same size, or smaller.
+- The same entry criteria.
+- A break, if what you want is to "win it back" (lesson 12.05).
+
+<Mistake>
+Doubling because "six losses in a row is almost impossible". Before you started, it was rare. After five, the sixth has the same chance as the first.
+</Mistake>
+
+<Exercise>
+Your rule wins 45%. You have lost six in a row. What is the chance of the next one winning? And of losing three more?
+
+<Fragment slot="answer">
+45%, if nothing changed in the market. Three more losses: 0.55³, about 17%.
+</Fragment>
+</Exercise>

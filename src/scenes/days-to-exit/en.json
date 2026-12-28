@@ -1,0 +1,12 @@
+{
+  "title": "Sessions needed to exit without moving price",
+  "alt.main": "From 0.1 sessions to 50 sessions, depending on the size of the position.",
+  "a": "1% of volume",
+  "b": "10%",
+  "c": "100%",
+  "d": "500%",
+  "s1": "<strong>A position of 1% of one day's volume: less than an hour,</strong> trading a tenth of what goes by.",
+  "s2": "<strong>10% of daily volume: a whole session.</strong>",
+  "s3": "<strong>A position equal to one day's volume: ten sessions,</strong> with price doing as it pleases meanwhile.",
+  "s4": "<strong>Five times the volume: fifty sessions.</strong> It happens in small stocks and in thinly traded crypto."
+}

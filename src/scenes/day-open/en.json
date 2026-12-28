@@ -1,0 +1,13 @@
+{
+  "title": "The open as the day's dividing line",
+  "tab.trend": "Day with direction",
+  "tab.chop": "Day without direction",
+  "alt.trend": "Price opens at 53.8, returns to the open once and rises to 57.6.",
+  "alt.chop": "Price opens at 53.8 and crosses that level several times.",
+  "open": "day's open",
+  "a1": "<strong>The day opens at 53.8.</strong> Whoever bought there is at break-even.",
+  "a2": "<strong>Price returns to the open and does not lose it.</strong> The day's buyers are still winning.",
+  "a3": "<strong>And it spends the rest of the day above.</strong> You can only say so at the end.",
+  "b1": "<strong>The same open, another day.</strong> Price rises, comes back and crosses it.",
+  "b2": "<strong>It crossed several times.</strong> Nobody is in control. This is the kind of day when whoever insists loses on both sides."
+}

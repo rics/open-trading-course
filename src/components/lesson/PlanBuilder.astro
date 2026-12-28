@@ -1,0 +1,41 @@
+---
+/** A one-page trading plan to fill in and copy. Nothing is stored or sent. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('plan-builder', toLocale(Astro.locals.starlightRoute.locale)) as unknown as Record<string, string> & { fields: [string, string][] };
+---
+<plan-builder class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="fields">{t.fields.map(([label, example]) => <label>{label}<input type="text" placeholder={example} autocomplete="off" /></label>)}</div>
+	<button type="button" class="action">{t.copy}</button>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</plan-builder>
+<script>
+	class PlanBuilder extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const inputs = [...this.querySelectorAll('input')];
+			const button = this.querySelector('button')!;
+			const update = () => {
+				const left = inputs.filter((i) => !i.value.trim()).length;
+				this.querySelector('.verdict')!.innerHTML = left === 0 ? t.done : left === 1 ? t.last : t.pending.replace('{n}', left);
+				button.textContent = t.copy;
+			};
+			this.addEventListener('input', update);
+			button.addEventListener('click', async () => {
+				await navigator.clipboard.writeText([t.heading, ...inputs.map((i, k) => `${t.fields[k][0]}: ${i.value.trim() || '___'}`)].join('\n'));
+				button.textContent = t.copied;
+			});
+			update();
+		}
+	}
+	customElements.define('plan-builder', PlanBuilder);
+</script>
+<style>
+	.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.9rem 1.5rem; margin: 1rem 0; }
+	label { display: grid; gap: 0.3rem; font-weight: 600; color: var(--otc-ink); }
+	input { width: 100%; padding: 0.6rem 0.75rem; border: 1px solid var(--otc-rule); border-radius: var(--otc-radius); background: var(--otc-paper); color: var(--otc-ink); font: inherit; font-weight: 400; }
+	input::placeholder { color: var(--otc-muted); opacity: 0.8; }
+</style>

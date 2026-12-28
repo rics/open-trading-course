@@ -1,0 +1,61 @@
+---
+title: "Round lots and the odd-lot market"
+lesson: "15.04"
+question: "Can you buy fewer than 100 shares?"
+description: "Yes. In Brazil, quantities from 1 to 99 trade in a separate book. See how it works and what changes for a trader."
+level: essential
+minutes: 4
+tags: ["stocks", "B3"]
+synonyms: ["round lot", "odd lot", "fractional shares"]
+prerequisites: ["15.02", "05.05"]
+reviewed: 2026-12-28
+sourceHash: "e836824c29aa"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Yes. On B3, from 1 to 99 shares, you use the odd-lot market.** The round lot for stocks is usually 100, and smaller quantities trade in a separate book.
+
+<LessonChart scene="round-and-odd" />
+
+## How it works
+
+- In round lots, the code is the normal one, such as ABCD3. Orders are for 100, 200, 300.
+- In the odd-lot market, it gets an **F**: ABCD3F. Orders go from 1 to 99.
+- The shares are the same, with the same rights. Once you have 100, you can sell them as a round lot.
+
+Many brokers do the split for you: 130 shares become one order for 100 and another for 30.
+
+## What changes for the trader
+
+| | Round lot | Odd lot |
+| --- | --- | --- |
+| Spread | Smaller | Usually larger |
+| Quantity at each price | Larger | Smaller |
+| Fixed commission | Weighs less | Weighs a lot |
+| Exact size from risk | Harder in a small account | Easy |
+
+The last row matters most. If your risk allows 37 shares, the odd-lot market lets you buy 37. Rounding up to 100 would almost triple the risk.
+
+## In other countries
+
+In the United States, odd lots trade alongside round lots, and many brokers sell even fractions of a share. Some B3 products trade in lots of one unit, such as BDRs and most ETFs.
+
+<Mistake>
+Buying 100 shares because "that is the lot", risking two or three times the plan. Size comes from the stop, and odd lots exist for that.
+</Mistake>
+
+<Exercise>
+Your account allows $60 of risk per trade. The stop is $1.50 from the entry. How many shares, and in which market?
+
+<Fragment slot="answer">
+60 divided by 1.50 is 40 shares, as an odd lot. With 100, the risk would be $150.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [The odd-lot market](https://www.infomoney.com.br/guias/mercado-fracionario-de-acoes/) (InfoMoney, with explanations from B3, in Portuguese).
+- [Unsponsored level I BDRs](https://b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/brazilian-depositary-receipts-bdrs-nao-patrocinados-nivel-i.htm) (B3, in Portuguese): lot of one BDR.
+</Sources>

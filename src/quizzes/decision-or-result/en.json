@@ -1,0 +1,30 @@
+{
+  "title": "Good or bad execution?",
+  "ask": "Judge the decision, not the money.",
+  "options": [
+    "Good execution",
+    "Bad execution"
+  ],
+  "items": [
+    {
+      "q": "Followed the rule and lost 1R.",
+      "answer": 0,
+      "why": "A normal loss. The process was followed."
+    },
+    {
+      "q": "Removed the stop, price came back, and it closed at +2R.",
+      "answer": 1,
+      "why": "It made money and trained the habit that breaks accounts."
+    },
+    {
+      "q": "Did not enter because the target did not pay for the risk. Price rose a lot.",
+      "answer": 0,
+      "why": "The decision used the information available."
+    },
+    {
+      "q": "Left before the target out of fear, and price turned right after.",
+      "answer": 1,
+      "why": "It worked out this time. The rule was not followed, and the sample is contaminated."
+    }
+  ]
+}

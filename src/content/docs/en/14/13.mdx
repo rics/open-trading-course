@@ -1,0 +1,71 @@
+---
+title: "Head and shoulders: entering at the neckline"
+lesson: "14.13"
+question: "How do you trade the neckline breakout?"
+description: "Complete rule for head and shoulders: context, neckline trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "patterns", "reversal"]
+synonyms: ["head and shoulders", "neckline", "neckline break"]
+prerequisites: ["08.06", "14.12"]
+sourceHash: "1a7f8c1b8602"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **sells the close below the neckline**. Before that, three highs are just three highs.
+
+For the inverse pattern, flip everything.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-head-shoulders" />
+
+## Context where it applies
+
+1. **A rise beforehand**, with room to fall.
+2. **Three highs**, the middle one higher and the shoulders at similar heights.
+3. **A neckline** drawn through the two lows, before the breakout.
+
+## Entry trigger
+
+1. A candle closes below the neckline.
+2. Sell stop order one tick below its low, at 51.9, valid for the next candle.
+
+## Stop
+
+Above the signal candle: 54.3, with a risk of 2.4. A stop above the right shoulder, at 56.1, is safer against swings. But the risk becomes 4.2, and the trade pays close to 1R.
+
+## Target
+
+The **height from the head to the line**, 5.5 points, projected below 53. That gives 47.5. The gain is 4.4, or 1.8R.
+
+## When not to trade
+
+- Price pierces the line and closes above it.
+- The neckline is very steep, and the breakout already happens far from the lows.
+- There was no rise before the pattern.
+- The right shoulder went above the head or came very close to it.
+
+## The return to the line
+
+Sometimes price breaks the line and then comes back to test it from below. That entry has a smaller stop, but it does not always appear. It is the retest of lesson 14.03 applied to this pattern. Choose one of the two entries beforehand.
+
+## How to test it
+
+1. Define the maximum difference between the shoulders, for example a quarter of the pattern height.
+2. Ask someone else to mark the patterns on the same chart. If the lists are very different, the rule is vague.
+3. Record how many never broke the line.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Selling at the right shoulder "because the pattern is already visible". The line may hold and the rise continue, as in the third chart.
+</Mistake>
+
+<Exercise>
+The candle that broke the line fell from 54.0 straight to 50.0. The target is still 47.5. What do you do?
+
+<Fragment slot="answer">
+The entry would be near 49.8 with the stop at 54.3: 4.5 of risk for 2.3 of gain. It is not worth it. The option is to wait for a return to the line or let it go.
+</Fragment>
+</Exercise>

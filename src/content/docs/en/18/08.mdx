@@ -1,0 +1,66 @@
+---
+title: "Tick and point value in WDO"
+lesson: "18.08"
+question: "How much is one tick worth in the mini dollar?"
+description: "R$5.00 per contract: half a point of R$10. A few points are already a lot of money."
+level: essential
+minutes: 3
+tags: ["futures", "mini dollar"]
+synonyms: ["WDO tick", "point value", "points to money"]
+prerequisites: ["18.03"]
+reviewed: 2026-12-28
+sourceHash: "5e4c357172c3"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**One tick is half a point and is worth R$5.00 per contract.** One point is worth R$10. WDO seems to "move little", but each of its steps is worth five WIN steps.
+
+<LessonChart scene="wdo-ticks" />
+
+## Mental math
+
+**Multiply the points by 10.**
+
+| Points | 1 contract | 5 contracts |
+| --- | --- | --- |
+| 0.5 | R$5 | R$25 |
+| 2 | R$20 | R$100 |
+| 5 | R$50 | R$250 |
+| 10 | R$100 | R$500 |
+| 20 | R$200 | R$1,000 |
+
+## From the exchange rate to points
+
+The dollar went from R$5.650 to R$5.665. That is **15 points**: each thousandth of a real in the rate is one point in the contract. Result: R$150 per contract.
+
+## Comparing with WIN
+
+| The same R$50 risk per contract | Points |
+| --- | --- |
+| WIN | 250 |
+| WDO | 5 |
+
+The two can be equivalent on an ordinary day. Whoever looks only at the number of points finds one of them calm and the other nervous, and is wrong.
+
+## The weight of the spread
+
+One tick of spread costs R$5, plus fees. In a 3-point target, that is already close to a quarter of the gain. Short scalps in WDO suffer a lot from it.
+
+<Mistake>
+Setting a stop of "only 3 points" in WDO without looking at the ATR. It is R$30, but it is also six ticks, which price does for no reason at all.
+</Mistake>
+
+<Exercise>
+You sell 2 WDO at 5,662 and buy back at 5,655.5. What is the result, before fees?
+
+<Fragment slot="answer">
+6.5 points × R$10 × 2 = a gain of R$130.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Mini dollar futures](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3, in Portuguese).
+</Sources>

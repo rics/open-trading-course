@@ -1,0 +1,14 @@
+{
+  "title": "Three days long in WIN",
+  "ask": "Choose how much the settlement price changes each day.",
+  "d1": "Day 1, in points",
+  "d2": "Day 2, in points",
+  "d3": "Day 3, in points",
+  "contracts": "Contracts",
+  "b1": "Settlement on day 1",
+  "b2": "Settlement on day 2",
+  "b3": "Settlement on day 3",
+  "verdict": "<strong>In the end, {total}. At the worst moment, the account had to cover {worst}.</strong> Settlement moves cash, even with the position open.",
+  "smooth": "<strong>In the end, {total}, with nothing to cover along the way.</strong>",
+  "note": "A made-up example, before costs. R$0.20 per point."
+}

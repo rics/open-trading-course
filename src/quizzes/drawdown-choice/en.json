@@ -1,0 +1,36 @@
+{
+  "title": "Reduce, pause or carry on?",
+  "ask": "Each case gives the fall and its likely cause.",
+  "options": [
+    "Reduce",
+    "Pause",
+    "Carry on"
+  ],
+  "items": [
+    {
+      "q": "A 6% fall. Every trade followed the plan. The largest fall in testing was 9%.",
+      "answer": 2,
+      "why": "It is within what was expected, and execution is good. Changing now would be tampering with what works."
+    },
+    {
+      "q": "An 8% fall. Half the losses came from trades outside the plan.",
+      "answer": 1,
+      "why": "The problem is execution. Stop, understand it and return on demo."
+    },
+    {
+      "q": "An 11% fall. The plan was followed, but it passed the largest fall in testing.",
+      "answer": 0,
+      "why": "Cut the risk in half while you investigate whether the market changed."
+    },
+    {
+      "q": "A 3% fall in two days, and you slept badly because of it.",
+      "answer": 1,
+      "why": "Your mind no longer decides well. A few days off cost little."
+    },
+    {
+      "q": "A 15% fall, the limit you wrote in the plan.",
+      "answer": 1,
+      "why": "The limit was written for this day. Stop and review everything."
+    }
+  ]
+}

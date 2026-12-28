@@ -1,0 +1,11 @@
+{
+  "title": "What each one gains or loses at expiry",
+  "alt.main": "With the asset between 80 and 120: whoever bought the asset or the future at 100 goes from −20 to +20. Whoever bought an option for 4 loses at most 4. Whoever sold that option gains at most 4 and loses 16 if price goes to 120.",
+  "fut": "asset or future",
+  "call": "bought option",
+  "sold": "sold option",
+  "x": "price at expiry, from 80 to 120",
+  "s1": "<strong>Buying the asset or the future at 100.</strong> Each point up gains 1, and each point down loses 1.",
+  "s2": "<strong>Paying 4 for the right to buy at 100.</strong> The loss stops at 4. To gain, price has to go past 104.",
+  "s3": "<strong>Selling that right.</strong> The gain stops at 4, and the loss grows with the rise. It looks like easy income until the day it is not."
+}

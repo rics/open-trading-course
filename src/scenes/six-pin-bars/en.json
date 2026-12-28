@@ -1,0 +1,9 @@
+{
+  "title": "Six identical pin bars, ignoring the place",
+  "alt.main": "Thirty candles with six pin bars of the same shape. After three of them price rose, and after the other three it fell.",
+  "up": "rose",
+  "down": "fell",
+  "s1": "<strong>All six have the same shape.</strong> A long lower wick and a small body at the top.",
+  "s2": "<strong>Three candles later, half had risen and half had fallen.</strong> This example was built that way, but the question applies to any chart.",
+  "s3": "<strong>The shape was the same, and the result was not.</strong> What was missing was knowing where each one appeared."
+}

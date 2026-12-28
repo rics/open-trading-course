@@ -1,0 +1,73 @@
+---
+title: "Donchian: breakout of the N-period high/low"
+lesson: "14.15"
+question: "How does the rule of buying 20-candle highs work?"
+description: "Complete rule for the Donchian channel breakout: context, trigger, stop, exit, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "trend", "breakout"]
+synonyms: ["Donchian breakout", "channel breakout", "turtle traders", "turtle rules"]
+prerequisites: ["07.16", "10.14", "14.02"]
+sourceHash: "bf69dc9820b1"
+---
+
+import { LessonChart, RuleLab, Mistake, Exercise } from '@lesson';
+
+This setup **buys every 20-candle high and only leaves at the 10-candle low**. There is no drawing and no opinion. The rule comes from the channel created by Richard Donchian and became famous with the Turtles, the group trained by Richard Dennis and William Eckhardt in the 1980s.
+
+To sell, flip it: the 20-candle low to enter, the 10-candle high to leave.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-donchian" />
+
+## Context where it applies
+
+1. **Every breakout is taken.** The system lives on a few large wins, and nobody knows in advance which ones.
+2. **Several markets at once**, loosely related to each other (lesson 11.10). With only one, the wait is too long.
+3. **Low cost** relative to the size of the move. That is why the daily chart is the most common.
+
+## Entry trigger
+
+1. Note the highest high of the previous 20 candles, not counting the current one.
+2. Place a buy stop order one tick above it, at 52.3.
+3. Update the order on every candle.
+
+## Stop
+
+At 2 times the ATR from the entry (lesson 07.11). With an ATR of 1.2, the stop is at 49.9, with a risk of 2.4. The position size comes from that distance.
+
+## Target
+
+There is none. The exit is the lowest low of the previous 10 candles, which rises along with price. In the example, it is hit at 56.2: 3.9 of gain, or 1.6R.
+
+## When not to trade
+
+- You cannot follow the rule through dozens of signals. Skipping some breaks the system.
+- Only one market fits in your account.
+- The smallest contract already risks more than your limit per trade.
+
+## Expect many losses
+
+In a sideways market, each edge of the range becomes a losing entry. It is common for more than half of the trades of this kind of rule to end at a loss. The simulator shows why it depends on trends.
+
+<RuleLab rule="breakout" />
+
+## How to test it
+
+1. Run the rule without choosing signals, in at least five markets.
+2. See how much of the total profit comes from the three largest trades.
+3. Redo the math without them. If a loss is left, you already know what happens if you skip one.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Skipping the signal after four losses in a row. The trade that pays for the year often comes exactly when nobody wants to enter anymore.
+</Mistake>
+
+<Exercise>
+The rule had 40 trades: 26 losses of 1R, 12 wins of 1R and 2 wins of 11R. What is the total? And without the two largest?
+
+<Fragment slot="answer">
+The total is 12 + 22 − 26 = +8R. Without the two largest, it becomes −14R. The entire result depended on being present in two trades.
+</Fragment>
+</Exercise>

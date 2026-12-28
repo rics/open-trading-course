@@ -1,0 +1,45 @@
+---
+title: "Parabolic SAR"
+lesson: "07.27"
+question: "O Parabolic SAR serve de stop?"
+description: "Os pontos acompanham o preço e aceleram. Como trailing em tendência, ajuda. Como sistema completo, troca de lado demais."
+level: essential
+minutes: 3
+tags: ["indicadores", "saída"]
+synonyms: ["Parabolic SAR", "stop and reverse", "PSAR"]
+prerequisites: ["06.29", "07.11"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**O Parabolic SAR desenha pontos que seguem o preço e se aproximam cada vez mais rápido.** SAR quer dizer *stop and reverse*: parar e inverter. Quando o preço toca o ponto, ele passa para o outro lado. É de **J. Welles Wilder**, 1978.
+
+## Mude a aceleração
+
+<IndicatorLab kind="sar" />
+
+## Como funciona
+
+- Em alta, os pontos ficam **embaixo** e só sobem.
+- A cada máxima nova, a aceleração aumenta 0,02, até o limite de 0,20.
+- Por isso, um movimento que **para de fazer topos** acaba alcançado.
+
+## Usar como saída
+
+É onde ele serve melhor: um trailing stop com regra fixa, sem espaço para negociar consigo mesmo (aula 06.29). Entre por outro motivo e saia pelo ponto.
+
+## Usar como sistema
+
+A regra original fica **sempre posicionada**, comprada ou vendida. No exercício, veja quantas trocas acontecem em 90 candles. Cada uma paga custo. Em lateral, ele erra em série.
+
+<Mistake>
+Aumentar a aceleração para "proteger mais". Os pontos colam no preço, e você sai no primeiro recuo normal.
+</Mistake>
+
+<Exercise>
+Passe a aceleração de 0,02 para 0,08. O que muda no número de trocas?
+
+<Fragment slot="answer">
+Aumenta. O ponto chega antes ao preço, e recuos comuns viram inversões.
+</Fragment>
+</Exercise>

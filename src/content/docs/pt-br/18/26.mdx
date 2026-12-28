@@ -1,0 +1,62 @@
+---
+title: "Scalp no WIN: características e custos"
+lesson: "18.26"
+question: "Scalp no mini-índice dá certo?"
+description: "A conta é dura: com alvos curtos, o custo decide. Veja quanto é preciso acertar antes de pensar no gráfico."
+level: essential
+minutes: 5
+tags: ["futuros", "scalp", "custos"]
+synonyms: ["scalping", "scalp WIN", "operações curtas"]
+prerequisites: ["18.21"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Pode dar, mas a matemática está contra quem começa.** Com alvo de 75 pontos, o custo de uma ida e volta come perto de um sexto do ganho.
+
+<CalcLab kind="scalp" />
+
+## O que ele exige
+
+| Exigência | Por quê |
+| --- | --- |
+| Acerto alto e estável | O alvo é pequeno perto do custo |
+| Ordens limitadas | Cada tick a mercado custa R$ 1 por contrato |
+| Reação em segundos | O preço não espera você decidir |
+| Atenção total | Duas horas por dia já é muito |
+| Conexão e plataforma boas | Atraso vira slippage |
+
+Você disputa com programas que reagem em milésimos de segundo e pagam tarifas menores. Eles não erram o clique às 17h de sexta.
+
+## O erro escondido no resultado
+
+Muitos scalpers acertam 80% e perdem dinheiro. O alvo é de 50 pontos, e o stop, de 300 "porque quase nunca pega". Um stop apaga seis ganhos. Mude o stop na calculadora e veja.
+
+## Se quiser testar
+
+1. No simulador, com o custo **ligado**.
+2. Alvo de pelo menos 100 pontos, e stop não maior do que ele.
+3. Só na hora de mais volume.
+4. Máximo de 10 operações por dia.
+5. Cem operações antes de qualquer conclusão.
+
+Compare com o day trade direcional da próxima aula. Para a maioria, menos operações com alvo maior deixa mais espaço para errar.
+
+<Mistake>
+Achar que o scalp é mais seguro porque a exposição é curta. São mais entradas, mais custos e mais chances de perder a calma.
+</Mistake>
+
+<Exercise>
+Alvo de 50 pontos, stop de 50 e custo de 15 pontos no total. Que acerto empata?
+
+<Fragment slot="answer">
+(50 + 15) ÷ 100 = 65%. Sem custo, seriam 50%.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Tarifas de futuros de Ibovespa](https://www.b3.com.br/pt_br/produtos-e-servicos/tarifas/listados-a-vista-e-derivativos/renda-variavel/tarifas-de-ibovespa-e-indice-brasil-50/futuros-e-estruturadas/) (B3).
+</Sources>

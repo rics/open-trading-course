@@ -1,0 +1,13 @@
+{
+  "title": "Price turns, the average turns later",
+  "alt.main": "Price tops at 62 and the 9-period average only starts to fall four candles later. At the bottom, the delay is five candles.",
+  "avg": "9-period average",
+  "top": "top in price",
+  "low": "low in price",
+  "s1": "<strong>The blue line is the average of the last 9 closes.</strong> It rises because prices rose.",
+  "s2": "<strong>Price tops at 62.</strong> The average is still rising: the math includes older, cheaper candles.",
+  "s3": "<strong>Four candles later, the average starts to fall.</strong> Price is already at 58.",
+  "s4": "<strong>Price makes a low at 52.</strong> The average keeps falling.",
+  "s5": "<strong>Five candles later, it turns up.</strong> Price is already at 55.",
+  "s6": "<strong>The average was not wrong.</strong> It answers another question: how did the last 9 candles go?"
+}

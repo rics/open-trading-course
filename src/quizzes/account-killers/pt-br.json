@@ -1,0 +1,26 @@
+{
+  "title": "Qual é o erro?",
+  "ask": "Leia o que cada pessoa pensou e escolha o erro.",
+  "options": [
+    "Operar sem stop",
+    "Aumentar a posição perdendo",
+    "Tentar recuperar"
+  ],
+  "items": [
+    {
+      "q": "\"Caiu bastante. Vou comprar mais e melhorar o meu preço médio.\"",
+      "answer": 1,
+      "why": "A posição cresce justamente quando a ideia está dando errado."
+    },
+    {
+      "q": "\"Já passou do meu stop, mas vai voltar. Vou esperar.\"",
+      "answer": 0,
+      "why": "Sem o stop, a perda não tem mais limite."
+    },
+    {
+      "q": "\"Perdi três hoje. Vou entrar grande agora e recuperar tudo.\"",
+      "answer": 2,
+      "why": "A decisão responde à perda, e não ao gráfico."
+    }
+  ]
+}

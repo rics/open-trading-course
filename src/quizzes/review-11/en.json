@@ -1,0 +1,104 @@
+{
+  "title": "Ten questions on Module 11",
+  "ask": "Answer without looking back at the lessons.",
+  "items": [
+    {
+      "q": "A 60% win rate with a gain of 0.5R and a loss of 1R. The rule",
+      "options": [
+        "Wins",
+        "Loses",
+        "Breaks even"
+      ],
+      "answer": 1,
+      "why": "0.6 × 0.5 − 0.4 = −0.1R. (Lesson 11.01)"
+    },
+    {
+      "q": "What most reduces the chance of losing half the account?",
+      "options": [
+        "Risking less per trade",
+        "Trading more often",
+        "Raising the target"
+      ],
+      "answer": 0,
+      "why": "Risk per trade weighs more than anything. (Lesson 11.02)"
+    },
+    {
+      "q": "When the account is falling, the first question is",
+      "options": [
+        "How much until I recover?",
+        "Did I follow the plan?",
+        "Which new strategy should I test?"
+      ],
+      "answer": 1,
+      "why": "The answer separates bad luck from poor execution. (Lesson 11.03)"
+    },
+    {
+      "q": "A daily profit goal changes",
+      "options": [
+        "The edge of the rule",
+        "The number of trades you make"
+      ],
+      "answer": 1,
+      "why": "And it can remove good trades from the best days. (Lesson 11.04)"
+    },
+    {
+      "q": "Martingale breaks the account because",
+      "options": [
+        "A long losing streak eventually happens",
+        "The win rate is low",
+        "The broker forbids it"
+      ],
+      "answer": 0,
+      "why": "And doubling exhausts the account in seven losses. (Lesson 11.06)"
+    },
+    {
+      "q": "In a grid, the loss is usually found",
+      "options": [
+        "On the statement, already realized",
+        "In the open positions"
+      ],
+      "answer": 1,
+      "why": "Add both columns. (Lesson 11.07)"
+    },
+    {
+      "q": "Entering in parts is legitimate when",
+      "options": [
+        "The total size and the stop were set beforehand",
+        "Price fell a lot",
+        "The asset is good"
+      ],
+      "answer": 0,
+      "why": "Without that, it is averaging into a loss. (Lesson 11.08)"
+    },
+    {
+      "q": "When pyramiding, with each new buy",
+      "options": [
+        "The stop for everything rises",
+        "The stop stays where it was",
+        "The target shrinks"
+      ],
+      "answer": 0,
+      "why": "Total risk cannot grow. (Lesson 11.09)"
+    },
+    {
+      "q": "Long five banks with 1% each, the risk is",
+      "options": [
+        "1%",
+        "Close to 5%",
+        "Zero, thanks to diversification"
+      ],
+      "answer": 1,
+      "why": "They are almost the same bet. (Lesson 11.10)"
+    },
+    {
+      "q": "Price opens far below your stop. You leave",
+      "options": [
+        "At the stop price",
+        "At the first available price",
+        "You do not leave"
+      ],
+      "answer": 1,
+      "why": "The stop becomes a market order. (Lesson 11.12)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "What improved the rule? Result in R",
+  "alt.main": "Original 12R, stop only 18R, target only 9R and both together 14R.",
+  "a": "original",
+  "b": "stop only",
+  "c": "target only",
+  "d": "both",
+  "s1": "<strong>The original rule makes 12R in 100 trades.</strong>",
+  "s2": "<strong>Changing only the stop, 18R.</strong> A clear improvement.",
+  "s3": "<strong>Changing only the target, 9R.</strong> That change makes it worse.",
+  "s4": "<strong>Changing both at once, 14R.</strong> You would celebrate the extra 2R, without knowing you are carrying a bad change."
+}

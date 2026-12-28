@@ -1,0 +1,57 @@
+---
+title: "Kelly: what it is and why not to use the full number"
+lesson: "11.14"
+question: "What is the Kelly criterion?"
+description: "The formula for the risk that grows an account fastest in the long run. In practice it is too high, because you do not know your win rate."
+level: essential
+minutes: 5
+tags: ["risk", "kelly"]
+synonyms: ["kelly criterion", "kelly fraction"]
+prerequisites: ["11.01", "11.02"]
+reviewed: 2026-12-28
+sourceHash: "06a9141695bc"
+---
+
+import { KellyLab, Mistake, Exercise, Sources } from '@lesson';
+
+**The Kelly criterion says what fraction of the account to risk for it to grow as fast as possible in the long run.** It was published by John L. Kelly Jr. in 1956. It works better as a **ceiling** than as a recommendation.
+
+> Kelly = win rate − (loss rate ÷ average gain in R)
+
+With a 45% win rate and a gain of 1.5R: 0.45 − 0.55 ÷ 1.5 = 8.3%.
+
+## See the curve
+
+<KellyLab />
+
+Notice three things:
+
+1. **A quarter of Kelly** delivers a good part of the growth with a fraction of the fall.
+2. **Going past the top** increases the risk and lowers the result.
+3. **Near double**, the typical account no longer grows. Beyond that it shrinks, even with a winning rule.
+
+## Why not use the full number
+
+- You **estimate** the win rate. If you thought it was 45% and it was 42%, Kelly falls from 8.3% to 3.3%.
+- Real losses sometimes exceed 1R.
+- Falls of more than 50% are normal at full Kelly. Few people carry on.
+
+## Honest use
+
+Calculate Kelly with your **pessimistic** number. If your risk is more than a quarter of it, it is high. If Kelly gives zero, the rule has no edge, and the right size is zero.
+
+<Mistake>
+Using Kelly with 30 trades. The formula is exact, and what goes into it is a guess.
+</Mistake>
+
+<Exercise>
+A 40% win rate and a gain of 2R. What is Kelly? And a quarter? What changes if the true win rate is 34%?
+
+<Fragment slot="answer">
+0.40 − 0.60 ÷ 2 = 10%. A quarter: 2.5%. At 34%: 0.34 − 0.33 = 1%. Risking 2.5% would already be too much.
+</Fragment>
+</Exercise>
+
+<Sources>
+- [A New Interpretation of Information Rate, J. L. Kelly Jr., Bell System Technical Journal, 1956](https://doi.org/10.1002/j.1538-7305.1956.tb03809.x)
+</Sources>

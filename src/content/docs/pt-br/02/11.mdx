@@ -1,0 +1,49 @@
+---
+title: "Doji"
+lesson: "02.11"
+question: "O que um doji quer dizer?"
+description: "Que o candle abriu e fechou quase no mesmo preço. É um empate, e não uma virada. Veja os tipos e o que falta para virar sinal."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["doji", "dragonfly doji", "gravestone doji", "long-legged doji"]
+prerequisites: ["02.10"]
+---
+
+import { LessonChart, CandleLab, Mistake, Exercise } from '@lesson';
+
+**Doji é um candle que fecha quase onde abriu.** O corpo vira um traço. Nos termos deste curso, o corpo tem até **5% da amplitude**.
+
+## O mesmo empate, dois finais
+
+<LessonChart scene="doji-places" />
+
+## Os tipos
+
+| Nome | Pavios | O que aconteceu |
+| --- | --- | --- |
+| **Pernas longas** | Dos dois lados | O preço foi aos dois extremos e voltou |
+| **Libélula** (dragonfly) | Só embaixo | A queda foi desfeita |
+| **Lápide** (gravestone) | Só em cima | A alta foi desfeita |
+
+Os dois últimos são rejeições, e se leem como a pin bar da aula 02.14.
+
+<CandleLab open={50} high={90} low={12} close={51} />
+
+## O que ele diz
+
+Que, naquele período, ninguém venceu. Depois de um movimento forte, isso pode mostrar cansaço. No meio de um mercado lateral, é o normal, e não diz nada.
+
+Em ativos com pouco negócio, dojis aparecem só porque quase ninguém negociou.
+
+<Mistake>
+Vender porque "apareceu um doji no topo". O topo só tem esse nome depois que o preço cai. Espere um candle que confirme, em um lugar que você marcou antes.
+</Mistake>
+
+<Exercise>
+Abertura 31,20, máxima 32,00, mínima 30,40 e fechamento 31,24. É um doji neste curso?
+
+<Fragment slot="answer">
+O corpo é 0,04 e a amplitude é 1,60: 2,5%. É um doji de pernas longas, com pavios parecidos dos dois lados.
+</Fragment>
+</Exercise>

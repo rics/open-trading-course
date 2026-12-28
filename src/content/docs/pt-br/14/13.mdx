@@ -1,0 +1,70 @@
+---
+title: "Ombro-cabeça-ombro: entrada na linha de pescoço"
+lesson: "14.13"
+question: "Como operar o rompimento da linha de pescoço?"
+description: "Regra completa do ombro-cabeça-ombro: contexto, gatilho na linha de pescoço, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "padrões", "reversão"]
+synonyms: ["OCO", "head and shoulders", "neckline"]
+prerequisites: ["08.06", "14.12"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **vende o fechamento abaixo da linha de pescoço**. Antes disso, três topos são só três topos.
+
+No padrão invertido, inverta tudo. E cuidado com a sigla: OCO também é o nome de uma ordem (aula 01.14).
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-head-shoulders" />
+
+## Contexto em que vale
+
+1. **Uma alta antes**, com espaço para cair.
+2. **Três topos**, com o do meio mais alto e os ombros em alturas parecidas.
+3. **Linha de pescoço** traçada pelos dois fundos, antes do rompimento.
+
+## Gatilho de entrada
+
+1. Um candle fecha abaixo da linha de pescoço.
+2. Ordem stop de venda um tick abaixo da mínima dele, em 51,9, válida para o candle seguinte.
+
+## Stop
+
+Acima do candle de sinal: 54,3, com risco de 2,4. O stop acima do ombro direito, em 56,1, é mais seguro contra oscilações. Só que o risco vai para 4,2, e a operação paga perto de 1R.
+
+## Alvo
+
+A **altura da cabeça até a linha**, 5,5 pontos, projetada para baixo de 53. Dá 47,5. São 4,4 de ganho, ou 1,8R.
+
+## Quando não operar
+
+- O preço fura a linha e fecha acima dela.
+- A linha de pescoço é muito inclinada, e o rompimento já acontece longe da média dos fundos.
+- Não havia alta antes do padrão.
+- O ombro direito passou da altura da cabeça ou chegou muito perto dela.
+
+## A volta até a linha
+
+Às vezes, o preço rompe e depois volta para testar a linha por baixo. Essa entrada tem um stop menor, mas nem sempre aparece. É o reteste da aula 14.03 aplicado a este padrão. Escolha uma das duas entradas antes.
+
+## Como testar
+
+1. Defina a diferença máxima entre os ombros, por exemplo um quarto da altura do padrão.
+2. Peça a outra pessoa para marcar os padrões no mesmo gráfico. Se as listas forem muito diferentes, a regra está vaga.
+3. Registre quantos nunca romperam a linha.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Vender no ombro direito, "porque já dá para ver o padrão". A linha pode segurar, e a alta continua, como no terceiro gráfico.
+</Mistake>
+
+<Exercise>
+O candle que rompeu a linha caiu de 54,0 direto para 50,0. O alvo continua em 47,5. O que você faz?
+
+<Fragment slot="answer">
+A entrada ficaria perto de 49,8 com o stop em 54,3: 4,5 de risco para 2,3 de ganho. Não vale. A opção é esperar uma volta até a linha ou deixar passar.
+</Fragment>
+</Exercise>

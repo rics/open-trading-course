@@ -1,0 +1,67 @@
+---
+title: "B3, regular trades: rate, the stock exemption and what it does not cover"
+lesson: "19.04"
+question: When is the gain from selling stocks in Brazil exempt, and when does it pay 15%?
+description: "Overview of how Brazil taxes regular trades on B3: the 15% rate, the exemption for stock sales up to R$20,000 a month and what is left out."
+level: specialization
+minutes: 4
+tags: [taxes, B3, stocks, Brazil]
+synonyms: [swing trade tax, R$20k exemption, capital gains tax Brazil, DARF 6015, isenção de 20 mil]
+prerequisites: ["19.02", "19.03"]
+reviewed: 2026-12-28
+sourceHash: "1183678bc2f6"
+---
+
+import { LessonChart, TaxTool, Mistake, Exercise, Sources } from '@lesson';
+
+This lesson describes Brazilian rules for individuals who trade on B3, the Brazilian exchange. A **regular trade** is any trade that is not a day trade: you buy on one day and sell on another. The net gain pays **15%**. There is an exemption for stocks, and it depends on the **total sold in the month**.
+
+## The exemption in one picture
+
+<LessonChart scene="tax-limit" />
+
+The rule looks at the sum of your spot-market stock sales within the month, across all brokers. If the sum is **equal to or below R$20,000**, the gain is exempt. If it goes over, the tax applies to the month's whole gain, not only to the part above the limit.
+
+## What the exemption does not cover
+
+| Trade | Does the R$20,000 exemption apply? |
+| --- | --- |
+| Stocks on the spot market, regular trade | Yes |
+| Day trade | No. The rate is 20% (lesson 19.05) |
+| Stock ETF | No |
+| BDR (Brazilian certificate of a foreign stock) | No |
+| Options, forwards and futures | No. The law refers to spot-market stocks |
+
+## What happens when tax is due
+
+1. The net gain is worked out month by month.
+2. The broker withholds 0.005% of the sale value. It is an advance payment that can be deducted from the tax due.
+3. The rest is paid with a DARF, the federal tax payment slip, under code 6015, by the **last business day of the following month**.
+
+Costs, average price and earlier losses change this calculation. They are the subject of lesson 19.06.
+
+<Mistake>
+Looking at profit instead of the total sold. Someone who sells R$26,000 in stocks and gains R$500 has passed the limit. Someone who sells R$18,000 and gains R$3,000 has not.
+</Mistake>
+
+<Exercise>
+Find the point where the rule changes, then switch the asset to ETF.
+
+<TaxTool />
+
+Someone sold R$12,000 in stocks on the 5th and R$9,000 in other stocks on the 20th of the same month, all regular trades. Are they within the limit?
+
+<Fragment slot="answer">
+No. The month's sales add up to R$21,000, above R$20,000. It does not matter that each sale was below the limit on its own.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on December 28, 2026. All sources are in Portuguese:
+
+- [Law 11,033/2004, articles 2 and 3](https://www2.camara.leg.br/legin/fed/lei/2004/lei-11033-21-dezembro-2004-535177-normaatualizada-pl.pdf) (Chamber of Deputies): rates, withholding and exemption.
+- [Exemptions](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/isencoes) (Receita Federal, the tax authority): monthly limit, with day trades and index funds excluded.
+- [Calculating and paying the tax](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/calculo-e-pagamento-do-imposto) (Receita Federal): example with 15%, DARF 6015 and the deadline.
+- [Withholding](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/retencoes) (Receita Federal): 0.005% of the sale value.
+- [How to report BDRs in 2026](https://borainvestir.b3.com.br/noticias/imposto-de-renda/renda-variavel-imposto-de-renda/como-declarar-bdrs-no-imposto-de-renda-2026-veja-guia-completo-para-nao-cometer-erros/) (B3): no exemption for BDRs.
+</Sources>

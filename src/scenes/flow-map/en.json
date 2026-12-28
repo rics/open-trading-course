@@ -1,0 +1,21 @@
+{
+  "fresh": "Draw another",
+  "note": "Computer-simulated trades.",
+  "title.footprint": "Inside three candles",
+  "ask.footprint": "On the left, aggressive selling. On the right, aggressive buying, at each price.",
+  "footprint": "<strong>3-to-1 diagonal imbalances: {n}.</strong> They appear in bold and in color. The golden background marks the most traded price of each candle.",
+  "title.delta": "The delta of each candle",
+  "ask.delta": "Aggressive buying minus aggressive selling.",
+  "delta": "<strong>In {a} of the {n} candles, delta pointed one way and price closed the other.</strong> That is common, and not an error.",
+  "delta-none": "<strong>This time, delta and price pointed the same way in all {n} candles.</strong> Draw again: almost always, one of them separates.",
+  "title.cvd": "Cumulative delta",
+  "ask.cvd": "The line adds up the delta of every candle.",
+  "cvd-same": "<strong>Price: {m} points. Cumulative delta: {c}.</strong> Both went the same way, the most common case.",
+  "cvd-apart": "<strong>Price: {m} points. Cumulative delta: {c}.</strong> They separated. It is a divergence, and it appears even in a random market.",
+  "title.profile": "Volume profile",
+  "ask.profile": "The bars show how much traded at each price, not at each hour.",
+  "profile": "<strong>POC at {p}. Value area from {l} to {h}, with {s} of the volume.</strong> Draw again and look for profiles with two bulges.",
+  "title.tpo": "A day in letters",
+  "ask.tpo": "Each letter is half an hour. It appears at every price visited in that period.",
+  "tpo": "<strong>POC at {p}. Value area from {l} to {h}.</strong> The blue bar marks the first hour (A and B), from {i} to {j}."
+}

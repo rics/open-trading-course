@@ -1,0 +1,15 @@
+{
+  "title": "O que mexe no índice do dólar",
+  "ask": "Quanto o dólar subiu ou caiu contra cada moeda? O índice começa em 100.",
+  "euro": "Contra o euro (57,6%)",
+  "yen": "Contra o iene (13,6%)",
+  "pound": "Contra a libra (11,9%)",
+  "rest": "Contra as outras três (16,9%)",
+  "euroBar": "Peso do euro, em pontos",
+  "yenBar": "Peso do iene, em pontos",
+  "poundBar": "Peso da libra, em pontos",
+  "restBar": "Peso das outras, em pontos",
+  "verdict": "<strong>O DXY vai de 100 para {index}, ou {total}.</strong> O euro decide mais da metade.",
+  "against": "<strong>O DXY vai para {index}, no sentido contrário ao do euro.</strong> Foi preciso juntar todas as outras para isso.",
+  "note": "Variações fictícias, com os pesos oficiais. As outras três são dólar canadense, coroa sueca e franco suíço."
+}

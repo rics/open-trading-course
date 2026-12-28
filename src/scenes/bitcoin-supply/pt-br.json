@@ -1,0 +1,10 @@
+{
+  "title": "Quantos bitcoins existem, em milhões",
+  "alt.main": "A curva sobe depressa nos primeiros anos e se aproxima de 21 milhões.",
+  "x": "2009 a 2040",
+  "b": "bitcoins criados",
+  "cap": "limite: 21 milhões",
+  "source": "Calculado pela regra do Bitcoin: um bloco a cada dez minutos e recompensa que cai pela metade a cada 210 mil blocos.",
+  "s1": "<strong>Novos bitcoins são criados a cada bloco, em quantidade cada vez menor.</strong> A regra está no código.",
+  "s2": "<strong>A soma nunca passa de 21 milhões.</strong> Oferta limitada não garante preço: ele também depende de quem quer comprar."
+}

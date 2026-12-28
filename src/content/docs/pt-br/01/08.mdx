@@ -1,0 +1,51 @@
+---
+title: "Venda a descoberto: como funciona de verdade"
+lesson: "01.08"
+question: "Como é possível vender algo que eu não tenho?"
+description: "Você toma o ativo emprestado, vende e recompra depois. Veja o passo a passo, os custos e por que a perda não tem teto."
+level: essential
+minutes: 5
+tags: ["mercado", "venda"]
+synonyms: ["short selling", "short", "aluguel de ações", "vender a descoberto"]
+prerequisites: ["01.07"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Na venda a descoberto, você vende primeiro um ativo emprestado e compra depois para devolver.** O ganho é a diferença, se o preço cair.
+
+## O passo a passo, em ações
+
+1. Alguém que tem a ação a **empresta**, por meio da corretora, e recebe uma taxa.
+2. Você **vende** a ação emprestada a 40.
+3. O preço cai, e você **recompra** a 32.
+4. Você **devolve** a ação e fica com 8, menos os custos.
+
+No day trade, a corretora costuma cuidar do empréstimo sem que você veja. Quem mantém a venda por dias paga o aluguel por todo esse tempo.
+
+## Em contratos futuros é mais simples
+
+Não há empréstimo. Um contrato é um acordo, e basta entrar do lado vendedor. Por isso vender é tão comum em mini-índice e mini-dólar.
+
+## O risco não é igual ao da compra
+
+<LessonChart scene="short-outcomes" />
+
+## Riscos que a compra não tem
+
+- **A taxa do aluguel pode subir** enquanto você está posicionado.
+- **O dono pode pedir a ação de volta**, conforme as regras do contrato.
+- **Dividendos** pagos no período são devidos ao dono do papel.
+- **Short squeeze**: muitos vendidos tentam recomprar ao mesmo tempo, e a alta acelera.
+
+<Mistake>
+Vender porque "já subiu demais". Preço alto não é sinal de queda, e a perda de uma venda cresce enquanto a alta continua. A venda pede contexto, gatilho e stop, como qualquer operação.
+</Mistake>
+
+<Exercise>
+Você vendeu 100 ações a 40, com stop de compra em 42. Uma notícia sai à noite, e o papel abre a 50. Quanto você perde?
+
+<Fragment slot="answer">
+A recompra sai perto de 50: (50 − 40) × 100 = 1.000. O plano era perder 200. O gap prejudica vendidos e comprados, mas para cima ele não tem limite.
+</Fragment>
+</Exercise>

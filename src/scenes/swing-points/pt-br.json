@@ -1,0 +1,12 @@
+{
+  "title": "Quando um topo vira topo",
+  "alt.main": "O preço faz topos em 54,4 e 56,4 e fundos em 51,1 e 52,6. O último candle, em 55, ainda não pode ser chamado de topo.",
+  "high": "topo",
+  "low": "fundo",
+  "maybe": "ainda não dá para saber",
+  "s1": "<strong>O preço sobe até 54,4.</strong> É um topo? Neste momento, ninguém sabe.",
+  "s2": "<strong>Dois candles depois, nenhum passou de 54,4.</strong> Agora sim: é um topo, confirmado com atraso.",
+  "s3": "<strong>O mesmo vale para o fundo em 51,1.</strong> Dois candles antes e dois depois, todos com mínimas mais altas.",
+  "s4": "<strong>A regra continua.</strong> Mais um topo e mais um fundo, marcados do mesmo jeito.",
+  "s5": "<strong>O candle atual está alto, mas faltam os dois seguintes.</strong> O topo mais recente é sempre o mais incerto."
+}

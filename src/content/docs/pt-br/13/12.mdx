@@ -1,0 +1,53 @@
+---
+title: "Walk-forward: testar em janelas sucessivas"
+lesson: "13.12"
+question: "O que é walk-forward?"
+description: "Repetir várias vezes: ajustar em um trecho, usar no seguinte e avançar. O resultado junta só os trechos que a regra não tinha visto."
+level: essential
+minutes: 4
+tags: ["teste", "validação"]
+synonyms: ["walk-forward analysis"]
+prerequisites: ["13.11"]
+---
+
+import { OverfitLab, Mistake, Exercise } from '@lesson';
+
+**No walk-forward, você ajusta a regra em uma janela do passado, usa no trecho seguinte, avança e repete.** No fim, soma apenas os trechos novos. É um ensaio de como você viveria aquela regra.
+
+## Ande por cinco janelas
+
+<OverfitLab kind="walk" />
+
+Neste preço sorteado, o normal é a linha azul ficar em volta do zero. Com uma vantagem real, ela subiria, bem menos do que a linha cinza.
+
+## As partes
+
+| Janela | Ajuste | Uso |
+| --- | --- | --- |
+| 1 | jan. a dez. de 2023 | jan. a mar. de 2024 |
+| 2 | abr. de 2023 a mar. de 2024 | abr. a jun. de 2024 |
+| 3 | jul. de 2023 a jun. de 2024 | jul. a set. de 2024 |
+
+O trecho de uso costuma ter de um quinto a um quarto do trecho de ajuste.
+
+## O que observar
+
+- **A soma dos trechos novos** é positiva?
+- **Os parâmetros** escolhidos são parecidos entre as janelas? Se pulam de 10 para 80 e voltam para 15, a regra não achou nada estável.
+- **Quantos trechos** ganharam? Quatro de cinco diz mais do que um excelente e quatro ruins.
+
+## Precisa disso?
+
+Se a sua regra tem um ou dois parâmetros fixos e você não pretende ajustá-los, basta o período guardado da aula 13.11. O walk-forward é para quem **vai reajustar** de tempos em tempos.
+
+<Mistake>
+Repetir o walk-forward mudando o tamanho das janelas até ficar bonito. É o ajuste demais de novo, um andar acima.
+</Mistake>
+
+<Exercise>
+Em cinco janelas, a média curta escolhida foi 8, 10, 9, 10 e 8. Em outra regra, foi 5, 40, 12, 90 e 7. Qual parece mais confiável?
+
+<Fragment slot="answer">
+A primeira. A escolha estável sugere que existe algo ali, e não só ruído.
+</Fragment>
+</Exercise>

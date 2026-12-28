@@ -1,0 +1,9 @@
+{
+  "title": "Uma pergunta diferente: em que preço houve mais negócio?",
+  "alt.main": "O preço sobe de 50 a 53, passa muito tempo entre 51,6 e 53,6 e sobe até 57.",
+  "area": "onde mais se negociou",
+  "poc": "preço mais negociado",
+  "s1": "<strong>O candle diz quando e até onde o preço foi.</strong> Ele não diz quanto foi negociado em cada preço.",
+  "s2": "<strong>Os perfis respondem a isso.</strong> Aqui, a maior parte dos negócios ficou nesta faixa.",
+  "s3": "<strong>O preço mais negociado ganha um nome: POC.</strong> O Módulo 9 mostra como é calculado e onde a leitura falha."
+}

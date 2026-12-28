@@ -1,0 +1,10 @@
+{
+  "title": "Do topo ao fundo da conta",
+  "alt.main": "A conta sobe de 100 a 125, cai até 96 e só passa do topo anterior na 16ª semana.",
+  "acc": "saldo",
+  "peak": "topo: 125",
+  "x": "semanas",
+  "s1": "<strong>A conta sobe de 100 a 125 e depois cai a 96.</strong> O drawdown se mede do topo ao fundo: 29 de 125, ou 23%.",
+  "s2": "<strong>Repare no início.</strong> Comparada com os 100 do começo, a conta perdeu só 4%. O drawdown conta a história que você viveu, que é outra.",
+  "s3": "<strong>Só na semana 16 o topo é superado.</strong> Foram 11 semanas abaixo dele. O tempo também pesa."
+}

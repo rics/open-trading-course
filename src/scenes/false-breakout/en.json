@@ -1,0 +1,12 @@
+{
+  "title": "The breakout that did not hold",
+  "alt.main": "Price closes below support at 51.4, stays outside for two candles, comes back in and rises to 55.",
+  "zone": "support",
+  "out": "closed outside, at 50.8",
+  "back": "back inside",
+  "low": "tip of the false move, 50.0",
+  "s1": "<strong>The support has already held twice.</strong> Price returns for the third time.",
+  "s2": "<strong>It closes below, at 50.8.</strong> By the rule, it is a breakout. Those who were long get out, and others sell.",
+  "s3": "<strong>Two candles later, it closes inside the band again.</strong> Those who sold down there are trapped.",
+  "s4": "<strong>They buy back to get out, and price rises to 55.</strong> The tip at 50.0 becomes a clear stop reference for buyers."
+}

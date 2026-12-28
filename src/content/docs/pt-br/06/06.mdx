@@ -1,0 +1,49 @@
+---
+title: "Inside bar: como ler a pausa"
+lesson: "06.06"
+question: "O que um inside bar diz em cada lugar?"
+description: "Ele é uma pausa. Em um nível a favor da tendência, pode abrir uma entrada. No meio do range, não diz nada."
+level: essential
+minutes: 4
+tags: ["price action", "candles"]
+synonyms: ["inside bar strategy", "mother bar", "candle-mãe"]
+prerequisites: ["02.17", "06.03"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O inside bar é uma pausa: nenhum lado conseguiu passar do candle anterior.** Ele não aponta direção. Quem aponta é o lugar em que aparece e o lado por onde o preço sai.
+
+A forma está na aula 02.17. O candle anterior, maior, é chamado de **candle-mãe**.
+
+## A favor da tendência, em um nível
+
+<LessonChart scene="inside-bar-at-level" />
+
+## Três lugares, três leituras
+
+| Onde | Leitura |
+| --- | --- |
+| Recuo a favor da tendência, em um nível | Os vendedores do recuo pararam. É o caso mais útil |
+| Logo depois de um impulso forte | Descanso. A continuação é comum, e o stop fica longe |
+| Meio de um range | Nada. Candles dentro de candles são a regra ali |
+
+## Como usar
+
+1. **Entrada** além da máxima do candle-mãe, em uma compra.
+2. **Stop** além da mínima do candle-mãe, com folga.
+3. **Validade:** se o preço não sair em dois ou três candles, cancele.
+
+Usar a máxima do próprio inside bar dá entrada mais cedo e mais sinais falsos (aula 06.07).
+
+<Mistake>
+Colocar ordem dos dois lados e deixar o mercado escolher, sem olhar o contexto. Em lateralidade, as duas costumam ser acionadas, uma depois da outra.
+</Mistake>
+
+<Exercise>
+Candle-mãe: máxima 45, mínima 43. Inside bar: 44,5 e 43,6. A tendência é de alta e há suporte em 43. Onde ficam entrada e stop?
+
+<Fragment slot="answer">
+Entrada pouco acima de 45 e stop abaixo de 43 com folga, como 42,7. O risco seria perto de 2,3.
+</Fragment>
+</Exercise>

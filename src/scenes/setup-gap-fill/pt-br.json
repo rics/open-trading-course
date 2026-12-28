@@ -1,0 +1,22 @@
+{
+  "title": "Gap que fecha e gap que não fecha",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Fechamento de ontem em 51 e abertura de hoje em 54,5. O preço perde a mínima dos primeiros candles. Venda a 53,8, stop em 55,1 e alvo em 51,2, atingido.",
+  "alt.bad": "Fechamento de ontem em 51 e abertura de hoje em 54,5. O preço perde a mínima dos primeiros candles. Venda a 53,8. O preço volta e aciona o stop em 55,1.",
+  "alt.skip": "O mesmo gap, mas o preço sobe desde o primeiro candle e nunca volta.",
+  "entry": "venda 53,8",
+  "stop": "stop 55,1",
+  "target": "alvo 51,2",
+  "yc": "fechamento de ontem",
+  "s1": "<strong>Contexto.</strong> O preço abre longe do fechamento de ontem, sem notícia, e não consegue continuar subindo.",
+  "s2": "<strong>Sinal.</strong> Um candle fecha abaixo da mínima dos primeiros candles do dia.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da mínima do sinal. A venda acontece ali.",
+  "s4": "<strong>Stop acima da máxima do dia, alvo perto do fechamento de ontem.</strong> Risco de 1,3 e ganho de 2,6, ou 2R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +2R, menos os custos.",
+  "b5": "<strong>Os compradores voltam, fazem uma nova máxima e acionam o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>O dia de ontem terminou em 51.</strong> O de hoje vai abrir em 54,5.",
+  "k2": "<strong>O primeiro candle já sobe com força.</strong> Não há sinal de que o gap esteja sendo rejeitado.",
+  "k3": "<strong>O preço não volta.</strong> Nenhuma regra obriga um gap a fechar no mesmo dia."
+}

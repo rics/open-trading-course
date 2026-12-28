@@ -1,0 +1,17 @@
+{
+  "title": "Vendido em 100 ações, a 50",
+  "ask": "Escolha o preço de recompra e o que o aluguel custou.",
+  "exit": "Preço de recompra",
+  "fee": "Taxa do aluguel, ao ano",
+  "days": "Dias alugado",
+  "paid": "Dividendo pago no período, por ação",
+  "moveBar": "Variação do preço",
+  "rentBar": "Aluguel",
+  "owedBar": "Dividendo devolvido",
+  "totalBar": "Resultado",
+  "gain": "<strong>Resultado de {total}, ou {pct} do valor vendido.</strong> O preço caiu mais do que os custos.",
+  "loss": "<strong>Resultado de {total}, ou {pct} do valor vendido.</strong> Vendido, você perde quando o preço sobe.",
+  "costs": "<strong>O preço caiu, e o resultado é {total}.</strong> O aluguel e o dividendo passaram do ganho.",
+  "beyond": "<strong>Resultado de {total}: a perda já passou de tudo o que você vendeu.</strong> Na compra, isso não acontece. Na venda, não há limite.",
+  "note": "Exemplo fictício, sem corretagem nem emolumentos. A taxa de aluguel muda todo dia."
+}

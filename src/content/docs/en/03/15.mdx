@@ -1,0 +1,50 @@
+---
+title: "Footprint, Volume Profile and Market Profile: why they exist (details in Module 9)"
+lesson: "03.15"
+question: "What are Footprint, Volume Profile and Market Profile for?"
+description: "Three tools that look inside the candle. Know which question each one answers before paying for them."
+level: essential
+minutes: 4
+tags: ["charts", "volume", "order flow"]
+synonyms: ["footprint chart", "volume by price", "TPO", "POC"]
+prerequisites: ["03.09"]
+sourceHash: "c297f4461f03"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**All three show what happened at each price, not only in each period.** The candle does not tell you that. Here you see why they exist. The details are in Module 9.
+
+## The question they answer
+
+<LessonChart scene="volume-by-price" />
+
+## One line for each
+
+| Tool | Shows | Question |
+| --- | --- | --- |
+| **Volume Profile** | Quantity traded at each price | Where was there most interest? |
+| **Market Profile** | How long price spent at each level | Where did the market agree to stay? |
+| **Footprint** | Market buys and sells at each price, inside the candle | Who was aggressive, and where? |
+
+**Market Profile** was born at the Chicago exchange in the 1980s, with Peter Steidlmayer. "Market Profile" and "Footprint" are registered trademarks, so platforms use other names, such as "TPO" and "cluster".
+
+## Do you need them now?
+
+Probably not. They require detailed data, often paid for, and only help someone who already reads structure, support and context. **Do Modules 4 to 6 first.**
+
+## Their shared limit
+
+All of them show the past, only in more detail. More detail is not more certainty.
+
+<Mistake>
+Subscribing to an order flow platform in the first month, hoping to "see the big players". Without a method, they are just more numbers to interpret in a hurry.
+</Mistake>
+
+<Exercise>
+You want to know in which price band the asset traded most over the last month. Which of the three do you use?
+
+<Fragment slot="answer">
+Volume Profile. Market Profile would say where it spent the most time, which is often similar but not the same.
+</Fragment>
+</Exercise>

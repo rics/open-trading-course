@@ -1,0 +1,65 @@
+---
+title: "Triângulo: entrada no rompimento"
+lesson: "14.11"
+question: "Quando e onde entrar no rompimento de um triângulo?"
+description: "Regra completa da entrada no rompimento de um triângulo: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "padrões", "rompimento"]
+synonyms: ["triângulo ascendente", "ascending triangle breakout", "triangle breakout"]
+prerequisites: ["08.08", "08.10", "14.02"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **entra no fechamento fora do triângulo, enquanto ainda há espaço dentro dele**. O exemplo é um triângulo ascendente. No simétrico, a regra é igual, para o lado que romper primeiro.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-triangle" />
+
+## Contexto em que vale
+
+1. **Pelo menos dois toques em cada linha**, com as linhas traçadas antes do rompimento.
+2. **O preço está entre metade e três quartos** do caminho até a ponta.
+3. **A favor da tendência maior**, quando há uma.
+
+## Gatilho de entrada
+
+1. Um candle fecha além da linha.
+2. Ordem stop de compra um tick acima da máxima dele, em 57,1, válida para o candle seguinte.
+3. Só vale o primeiro rompimento. Se ele falhar, o triângulo acabou.
+
+## Stop
+
+Abaixo da mínima do candle de sinal: 55,0, com risco de 2,1. A outra opção é abaixo do último fundo do triângulo, perto de 54,0. O risco vai para 3,1, e o mesmo alvo passa a pagar 1,2R.
+
+## Alvo
+
+A **altura do triângulo** na parte mais larga: de 51,3 a 56,1, 4,8 pontos. Projetada do topo, dá 60,9. O alvo fica em 60,8: são 3,7 de ganho, ou 1,8R.
+
+## Quando não operar
+
+- O preço passou de três quartos do caminho até a ponta.
+- As linhas só se encaixam se você ignorar vários pavios.
+- O rompimento já veio de um candle que andou metade da altura do triângulo.
+- Há uma resistência do gráfico maior antes do alvo.
+
+## Como testar
+
+1. Desenhe as linhas com uma regra só, por fechamentos ou por pavios.
+2. Anote em que ponto do triângulo o rompimento aconteceu, em porcentagem.
+3. Registre os dois lados, inclusive os que romperam contra a tendência.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Decidir o lado antes do rompimento porque o triângulo é "de alta". O nome descreve a forma. Quem diz o lado é o preço.
+</Mistake>
+
+<Exercise>
+Um triângulo começa no candle 10, e a ponta fica no candle 50. O preço rompe no candle 44. A regra aceita?
+
+<Fragment slot="answer">
+Não. O caminho tem 40 candles, e três quartos dele terminam no candle 40. No 44, o preço já está apertado demais contra a ponta.
+</Fragment>
+</Exercise>

@@ -1,0 +1,48 @@
+---
+title: "Canais de Keltner"
+lesson: "07.15"
+question: "Em que Keltner é diferente de Bollinger?"
+description: "A largura vem do ATR, e não do desvio-padrão. As linhas ficam mais lisas e reagem menos a um candle só."
+level: essential
+minutes: 3
+tags: ["indicadores", "volatilidade"]
+synonyms: ["Keltner Channel", "canal de Keltner"]
+prerequisites: ["07.14"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**Os canais de Keltner ficam a uma distância de alguns ATRs de uma média exponencial.** Fazem o mesmo papel das bandas de Bollinger, com bordas mais regulares.
+
+## Mude a largura
+
+<IndicatorLab kind="keltner" />
+
+## Lado a lado
+
+| | Bollinger | Keltner |
+| --- | --- | --- |
+| **Centro** | SMA de 20 | EMA de 20 |
+| **Largura** | 2 desvios-padrão | 1,5 a 2 ATRs |
+| **Depois de um candle enorme** | Abre muito | Abre pouco |
+| **Bom para** | Ver mudança de volatilidade | Ver se o movimento é forte para os padrões do ativo |
+
+A versão original é de **Chester Keltner**, de 1960. A atual, com EMA e ATR, foi popularizada por **Linda Raschke**.
+
+## Usos
+
+- **Força:** vários fechamentos fora do canal mostram tendência.
+- **Recuo:** em alta, a volta à linha do meio é uma região para procurar sinal.
+- **Aperto duplo:** quando as bandas de Bollinger entram dentro do canal de Keltner, a volatilidade está muito baixa.
+
+<Mistake>
+Usar Bollinger e Keltner juntos como duas confirmações. Os dois medem volatilidade. Juntos, servem só para ver o aperto.
+</Mistake>
+
+<Exercise>
+EMA em 50, ATR de 1,2 e múltiplo de 2. Onde ficam as bordas?
+
+<Fragment slot="answer">
+Em 52,4 e 47,6.
+</Fragment>
+</Exercise>

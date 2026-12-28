@@ -1,0 +1,45 @@
+---
+title: "Timeframe: what it is"
+lesson: "02.03"
+question: "What changes when I switch the chart's timeframe?"
+description: "A timeframe is how long each candle represents. Switching it changes the detail, not the price."
+level: essential
+minutes: 3
+tags: ["chart", "timeframe"]
+synonyms: ["time interval", "M5", "H1", "daily chart", "tempo gráfico"]
+prerequisites: ["02.01"]
+sourceHash: "eb297eb80f89"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A timeframe is how much time each candle represents.** On the 5-minute chart, a new candle starts every 5 minutes. On the daily chart, one per day.
+
+## The same price, three zooms
+
+<LessonChart scene="timeframes" />
+
+Three 5-minute candles become one 15-minute candle. Twelve become one hourly candle. No price changed, only the way it is grouped.
+
+## What changes for you
+
+| Smaller timeframe | Larger timeframe |
+| --- | --- |
+| More signals, and more bad ones | Fewer signals, usually cleaner |
+| Tighter stops | Wider stops |
+| Costs weigh more on each trade | Costs weigh less |
+| You must be at the screen | You can look a few times a day |
+
+There is no best timeframe. There is the one that fits the time you have and the cost of the asset.
+
+<Mistake>
+Switching timeframes with a trade open until you find one that justifies staying. Choose beforehand: one to see the context and another to enter.
+</Mistake>
+
+<Exercise>
+How many 5-minute candles make up a 4-hour candle? And if you can only look at the market twice a day, what is the problem with trading the 5-minute chart?
+
+<Fragment slot="answer">
+4 hours are 240 minutes, or 48 candles. Looking twice a day, you would miss almost every entry and exit. A 4-hour or daily timeframe fits that routine better.
+</Fragment>
+</Exercise>

@@ -1,0 +1,179 @@
+---
+/** The same random trades drawn twice: as candles, and as another chart type with its setting. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+type Type = 'log' | 'line' | 'bars' | 'heikin' | 'renko' | 'range' | 'tick' | 'volume' | 'pnf' | 'kagi' | 'break' | 'equivolume';
+interface Props { type: Type }
+const { type } = Astro.props;
+const all = stringsFor('chart-type-lab', toLocale(Astro.locals.starlightRoute.locale));
+const t = { ...all, ...(all.types as unknown as Record<Type, Record<string, string>>)[type] };
+/** Slider of each type: least, most, step and first value. */
+const RANGES: Partial<Record<Type, number[]>> = { renko: [0.5, 3, 0.25, 1], range: [1, 4, 0.25, 2], tick: [5, 60, 5, 20], volume: [30, 300, 10, 100], pnf: [0.25, 1.5, 0.25, 0.5], kagi: [0.5, 4, 0.25, 1.5], break: [2, 5, 1, 3] };
+const range = RANGES[type];
+---
+<chart-type-lab class="figure tool not-content" data-type={type} data-verdict={t.verdict}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<p class="name">{type === 'log' ? t.linear : t.candles}</p>
+	<svg data-view="candles" role="img" aria-label={t.altCandles} />
+	<p class="name">{t.name}</p>
+	<svg data-view="other" role="img" aria-label={t.alt} />
+	{range && <label class="field">{t.setting}<output /><input type="range" min={range[0]} max={range[1]} step={range[2]} value={range[3]} /></label>}
+	<p class="verdict" role="status" />
+	<button type="button" class="action">{t.fresh}</button>
+	<p class="fictional">{t.note}</p>
+</chart-type-lab>
+<script>
+	import { heikinAshi, kagi, lineBreak, pointAndFigure, randomTicks, rangeBars, renko, tickBars, timeBars, volumeBars, type Bar, type Tick } from '../../lib/chartTypes';
+	const HEIGHT = 190;
+	const AXIS = 44;
+	interface Frame { width: number; lo: number; hi: number; y: (v: number) => number }
+	class ChartTypeLab extends HTMLElement {
+		#ticks: Tick[] = [];
+		connectedCallback() {
+			this.querySelector('input')?.addEventListener('input', () => this.#draw());
+			this.querySelector('button')!.addEventListener('click', () => this.#fresh());
+			let width = 0;
+			new ResizeObserver(() => {
+				if (this.clientWidth !== width) this.#draw();
+				width = this.clientWidth;
+			}).observe(this);
+			this.#fresh();
+		}
+		#fresh() {
+			this.#ticks = this.dataset.type === 'log' ? randomTicks(70, Math.random, 0.045) : randomTicks(60, Math.random);
+			this.#draw();
+		}
+		#format = (v: number, digits = v % 1 ? 1 : 0) => v.toLocaleString(document.documentElement.lang, { minimumFractionDigits: digits, maximumFractionDigits: digits });
+		#frame(lo: number, hi: number, log = false): Frame {
+			const width = this.querySelector('svg')!.clientWidth || 640;
+			const f = log ? Math.log : (v: number) => v;
+			return { width: width - AXIS, lo, hi, y: (v) => 8 + ((f(hi) - f(v)) / (f(hi) - f(lo))) * (HEIGHT - 16) };
+		}
+		#axis({ width, lo, hi, y }: Frame, log = false) {
+			const step = [0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].find((s) => (hi - lo) / s <= 5) ?? 1000;
+			const doubles = Array.from({ length: 8 }, (_, i) => 50 * 2 ** (i - 2));
+			const ticks = log ? doubles : Array.from({ length: 12 }, (_, i) => (Math.ceil(lo / step) + i) * step);
+			return ticks.filter((v) => v >= lo && v <= hi).map((v) => `<path class="grid" d="M0 ${y(v)}H${width}"/><text x="${width + 8}" y="${y(v) + 4}">${this.#format(v)}</text>`).join('');
+		}
+		#bars(bars: Bar[], f: Frame, kind: 'candle' | 'ohlc' | 'box' = 'candle', widths?: number[]) {
+			const total = widths?.reduce((a, b) => a + b, 0) ?? bars.length;
+			let x = 0;
+			return bars.map((k, i) => {
+				const slot = ((widths?.[i] ?? 1) / total) * f.width;
+				const [mid, half] = [x + slot / 2, kind === 'box' ? slot / 2 : slot * 0.34];
+				x += slot;
+				const [top, low] = kind === 'box' ? [k.h, k.l] : [Math.max(k.o, k.c), Math.min(k.o, k.c)];
+				const wicks = kind === 'box' ? '' : `M${mid} ${f.y(k.h)}V${f.y(top)}M${mid} ${f.y(low)}V${f.y(k.l)}`;
+				const body = kind === 'ohlc'
+					? `<path d="M${mid} ${f.y(k.h)}V${f.y(k.l)}M${mid - half} ${f.y(k.o)}H${mid}M${mid} ${f.y(k.c)}H${mid + half}"/>`
+					: `<path d="${wicks}"/><rect x="${mid - half}" y="${f.y(top)}" width="${half * 2}" height="${Math.max(1, f.y(low) - f.y(top))}"/>`;
+				return `<g class="${k.c >= k.o ? 'up' : 'down'}">${body}</g>`;
+			}).join('');
+		}
+		#kagi(points: number[], f: Frame) {
+			const slot = f.width / points.length;
+			let [thick, part] = [points[1] > points[0], ''];
+			const paths: string[] = [];
+			const flush = () => { if (part) paths.push(`<path class="${thick ? 'up thick' : 'down'}" d="${part}"/>`); };
+			part = `M${slot / 2} ${f.y(points[0])}`;
+			for (let i = 1; i < points.length; i++) {
+				const x = (i - 0.5) * slot;
+				const before = points[i - 2];
+				const [from, to] = [points[i - 1], points[i]];
+				const breaks = before !== undefined && ((to > from && to > before && !thick) || (to < from && to < before && thick));
+				if (breaks) {
+					part += `V${f.y(before)}`;
+					flush();
+					thick = !thick;
+					part = `M${x} ${f.y(before)}`;
+				}
+				part += `V${f.y(to)}`;
+				if (i < points.length - 1) part += `H${x + slot}`;
+			}
+			flush();
+			return paths.join('');
+		}
+		#pnf(columns: ReturnType<typeof pointAndFigure>, box: number, f: Frame) {
+			const slot = Math.min(f.width / columns.length, 22);
+			const r = Math.max(1.5, Math.min(slot, Math.abs(f.y(box) - f.y(0))) * 0.38);
+			return columns.map((k, i) => {
+				const x = (i + 0.5) * slot;
+				const boxes = Array.from({ length: k.to - k.from + 1 }, (_, j) => f.y((k.from + j) * box));
+				return k.up
+					? `<path class="up" d="${boxes.map((y) => `M${x - r} ${y - r}L${x + r} ${y + r}M${x + r} ${y - r}L${x - r} ${y + r}`).join('')}"/>`
+					: `<g class="down ring">${boxes.map((y) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>`;
+			}).join('');
+		}
+		#draw() {
+			const type = this.dataset.type!;
+			const candles = timeBars(this.#ticks);
+			const prices = this.#ticks.map((t) => t.p);
+			const closes = candles.map((k) => k.c);
+			const size = Number(this.querySelector('input')?.value ?? 0);
+			const f = this.#frame(Math.min(...prices) - 0.3, Math.max(...prices) + 0.3);
+			const log = this.#frame(f.lo, f.hi, true);
+			let count = candles.length;
+			const count1 = (list: Bar[], kind?: 'candle' | 'ohlc' | 'box', widths?: number[]) => {
+				count = list.length;
+				return this.#bars(list, f, kind, widths);
+			};
+			const line = () => {
+				const points = closes.map((c, i) => `${((i + 0.5) / closes.length) * f.width} ${f.y(c)}`).join('L');
+				return `<path class="area" d="M${points}V${HEIGHT}H${f.width / closes.length / 2}Z"/><path class="line" d="M${points}"/>`;
+			};
+			const draw: Record<string, () => string> = {
+				log: () => this.#bars(candles, log),
+				line,
+				bars: () => count1(candles, 'ohlc'),
+				heikin: () => count1(heikinAshi(candles)),
+				renko: () => count1(renko(prices, size)),
+				range: () => count1(rangeBars(this.#ticks, size)),
+				tick: () => count1(tickBars(this.#ticks, size)),
+				volume: () => count1(volumeBars(this.#ticks, size)),
+				break: () => count1(lineBreak(closes, size)),
+				equivolume: () => count1(candles, 'box', candles.map((k) => k.v!)),
+				kagi: () => {
+					const points = kagi(closes, size);
+					count = points.length - 1;
+					return this.#kagi(points, f);
+				},
+				pnf: () => {
+					const columns = pointAndFigure(prices, size);
+					count = columns.length;
+					return columns.length ? this.#pnf(columns, size, f) : '';
+				},
+			};
+			const show = (view: string, html: string) => (this.querySelector(`[data-view=${view}]`)!.innerHTML = html);
+			show('candles', this.#axis(f) + this.#bars(candles, f));
+			show('other', this.#axis(type === 'log' ? log : f, type === 'log') + draw[type]());
+			const output = this.querySelector('output');
+			if (output) output.textContent = this.#format(size, size % 1 ? 2 : 0);
+			const same = (list: Bar[]) => list.slice(1).filter((k, i) => k.c >= k.o === list[i].c >= list[i].o).length;
+			this.querySelector('.verdict')!.innerHTML = this.dataset.verdict!
+				.replace('{a}', String(candles.length))
+				.replace('{b}', String(count))
+				.replace('{s}', this.#format(size, size % 1 ? 2 : 0))
+				.replace('{x}', String(candles.length - 1 - same(candles)))
+				.replace('{h}', String(candles.length - 1 - same(heikinAshi(candles))))
+				.replace('{c}', this.#format(closes.at(-1)!, 1))
+				.replace('{hc}', this.#format(heikinAshi(candles).at(-1)!.c, 1))
+				.replace('{g}', this.#format(closes.at(-1)! / candles[0].o, 1));
+		}
+	}
+	customElements.define('chart-type-lab', ChartTypeLab);
+</script>
+<style>
+	.name { margin: 1rem 0 0.25rem; font-weight: 600; color: var(--otc-ink); }
+	svg { display: block; width: 100%; height: 190px; overflow: visible; }
+	svg :global(path), svg :global(rect), svg :global(circle) { fill: none; stroke-width: 1.4; }
+	svg :global(.grid) { stroke: var(--otc-rule); stroke-width: 1; }
+	svg :global(text) { fill: var(--otc-muted); font-size: 0.75rem; }
+	svg :global(.up) { stroke: var(--otc-up); }
+	svg :global(.down) { stroke: var(--otc-down); }
+	svg :global(.down rect) { fill: var(--otc-down); }
+	svg :global(.thick) { stroke-width: 3.5; }
+	svg :global(.line) { stroke: var(--otc-entry); stroke-width: 2.25; stroke-linejoin: round; }
+	svg :global(.area) { fill: var(--otc-entry); fill-opacity: 0.12; stroke: none; }
+	.field { margin-top: 1rem; }
+</style>

@@ -1,0 +1,19 @@
+{
+  "title": "Where the math works inside a range",
+  "tab.edge": "Near the bottom",
+  "tab.middle": "In the middle",
+  "alt.edge": "Entry at 44.8, near the bottom, with a risk of 1.4 and a possible gain of 2.4.",
+  "alt.middle": "Entry at 46, in the middle, with a risk of 2.6 and a possible gain of 1.2.",
+  "top": "top of the range",
+  "bottom": "bottom of the range",
+  "r1": "risk 1.4",
+  "g1": "gain 2.4",
+  "r2": "risk 2.6",
+  "g2": "gain 1.2",
+  "a1": "<strong>Price goes back and forth between 44 and 48.</strong> There are two clear edges.",
+  "a2": "<strong>The reaction at the bottom allows an entry at 44.8.</strong> The stop goes below the band, and the target before the top.",
+  "a3": "<strong>The possible gain is 1.7 times the risk.</strong> In this example, price got there.",
+  "b1": "<strong>The same range, with price in the middle.</strong> It could go either way.",
+  "b2": "<strong>Entering at 46 with the same stop and the same target.</strong> The risk is 2.6, and the gain 1.2.",
+  "b3": "<strong>You risk twice what you can gain.</strong> And in the middle, no area helps price react."
+}

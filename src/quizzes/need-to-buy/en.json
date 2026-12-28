@@ -1,0 +1,46 @@
+{
+  "title": "Do I need to pay for this to study?",
+  "ask": "Think of someone starting out, without trading real money.",
+  "items": [
+    {
+      "q": "A 3,000 course with \"lifetime access to the room\"",
+      "options": [
+        "Needed",
+        "Not needed",
+        "May help later"
+      ],
+      "answer": 1,
+      "why": "The basics are available for free, in this course and on regulators' sites."
+    },
+    {
+      "q": "Charts with data delayed by a few minutes",
+      "options": [
+        "Free is enough",
+        "Real time is a must",
+        "They are useless"
+      ],
+      "answer": 0,
+      "why": "For studying and testing on past data, the delay changes nothing."
+    },
+    {
+      "q": "A second monitor",
+      "options": [
+        "Needed",
+        "Not needed",
+        "Only if it is large"
+      ],
+      "answer": 1,
+      "why": "You will look at one chart at a time."
+    },
+    {
+      "q": "Real-time data, when practicing day trading on a demo",
+      "options": [
+        "Never worth it",
+        "May be worth it at that stage",
+        "Needed from day one"
+      ],
+      "answer": 1,
+      "why": "Many brokers offer it at no cost. Check the conditions before paying."
+    }
+  ]
+}

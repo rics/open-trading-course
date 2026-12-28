@@ -1,0 +1,22 @@
+---
+/** A list to tick, with a message that changes with the count. Nothing is stored or sent. */
+interface Props { title: string; items: string[]; /** Shown while something is missing. `{n}` is how many. */ pending: string; done: string }
+const { title, items, pending, done } = Astro.props;
+---
+<otc-checklist class="figure tool checklist not-content" data-pending={pending} data-done={done}>
+	<p class="figure-title">{title}</p>
+	{items.map((i) => <label><input type="checkbox" /><span>{i}</span></label>)}
+	<p class="verdict" role="status">{pending.replace('{n}', String(items.length))}</p>
+</otc-checklist>
+<script>
+	class OtcChecklist extends HTMLElement {
+		connectedCallback() {
+			const boxes = [...this.querySelectorAll('input')];
+			this.addEventListener('change', () => {
+				const left = boxes.filter((b) => !b.checked).length;
+				this.querySelector('.verdict')!.textContent = left ? this.dataset.pending!.replace('{n}', String(left)) : this.dataset.done!;
+			});
+		}
+	}
+	customElements.define('otc-checklist', OtcChecklist);
+</script>

@@ -1,0 +1,12 @@
+{
+  "title": "Um mini contrato de dólar",
+  "ask": "Escolha os contratos, o movimento em pontos e o dinheiro separado para a operação.",
+  "contracts": "Contratos",
+  "points": "Movimento, em pontos",
+  "money": "Dinheiro separado",
+  "moneyBar": "Dinheiro separado",
+  "resultBar": "Resultado",
+  "verdict": "<strong>Você controla {size} e o resultado é {result}, ou {pct} do dinheiro separado.</strong> Cada ponto vale R$ 10 por contrato.",
+  "wiped": "<strong>O resultado é {result}: mais do que você separou.</strong> Em futuros, a perda pode passar da garantia, e você deve a diferença.",
+  "note": "Movimento fictício, sem custos. Tamanho do contrato conforme a B3, em dezembro de 2026."
+}

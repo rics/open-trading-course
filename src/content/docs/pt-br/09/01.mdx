@@ -1,0 +1,51 @@
+---
+title: "O que é tape reading"
+lesson: "09.01"
+question: "O que é tape reading?"
+description: "É ler os negócios e as ordens enquanto acontecem. Veja o preço mudar porque uma fila acabou."
+level: essential
+minutes: 4
+tags: ["fluxo", "tape reading"]
+synonyms: ["order flow", "leitura de fluxo", "fita"]
+prerequisites: ["01.02", "06.02"]
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**Tape reading é a leitura das ordens e dos negócios no momento em que acontecem.** O gráfico mostra que o preço subiu. O fluxo mostra **quem teve pressa** e quanta quantidade estava no caminho.
+
+O nome vem do *ticker tape*, a fita de papel que imprimia os negócios da bolsa no século 19.
+
+## Veja o preço nascer
+
+<FlowLab />
+
+O preço não sobe porque "há mais compradores". Ele sobe quando a **fila de venda daquele preço acaba**.
+
+## As três telas
+
+| Tela | O que mostra | Aula |
+| --- | --- | --- |
+| **Book** | Ordens que esperam | 09.02 |
+| **Times & trades** | Negócios que já aconteceram | 09.04 |
+| **Footprint e delta** | O resumo dos dois por candle | 09.13 |
+
+## O que esperar
+
+- Serve para decisões de **segundos e minutos**.
+- Exige mercado com muita negociação e dados completos.
+- Quase tudo é ruído. O trabalho é achar poucos momentos que importam.
+
+É uma ferramenta de execução para quem já tem contexto (Módulos 4 a 6). Não substitui nenhum deles.
+
+<Mistake>
+Abrir o book antes de saber em que nível o preço está. Sem um lugar, os números correm e não dizem nada.
+</Mistake>
+
+<Exercise>
+Na simulação, os dois lados têm a mesma chance. Mesmo assim, o preço andou. Por quê?
+
+<Fragment slot="answer">
+Porque a sorte e o tamanho das filas criam sequências. Nem todo movimento tem alguém decidido por trás.
+</Fragment>
+</Exercise>

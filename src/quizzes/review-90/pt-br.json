@@ -1,0 +1,36 @@
+{
+  "title": "Noventa dias depois: o que fazer?",
+  "ask": "Cada caso traz três dados: execução, resultado e comparação com o teste.",
+  "options": [
+    "Continuar",
+    "Ajustar",
+    "Trocar ou parar"
+  ],
+  "items": [
+    {
+      "q": "92% dentro da regra. −3R em 45 operações. A maior queda está dentro do teste.",
+      "answer": 0,
+      "why": "Boa execução e queda normal. Faltam operações para julgar a regra."
+    },
+    {
+      "q": "58% dentro da regra. +11R.",
+      "answer": 1,
+      "why": "O lucro esconde o problema. O ajuste é na execução, e não no setup."
+    },
+    {
+      "q": "90% dentro da regra. Os custos reais são o dobro do teste, e o resultado é zero.",
+      "answer": 1,
+      "why": "Refaça o teste com o custo real, ou mude de ativo ou de horário."
+    },
+    {
+      "q": "95% dentro da regra. A queda é o dobro da pior do teste, em 110 operações.",
+      "answer": 2,
+      "why": "Execução boa, amostra razoável e queda fora do previsto. Pare com dinheiro e volte à demo."
+    },
+    {
+      "q": "Quebrou o limite do dia cinco vezes e usou o dinheiro do aluguel.",
+      "answer": 2,
+      "why": "Pare de operar. O problema não é de método."
+    }
+  ]
+}

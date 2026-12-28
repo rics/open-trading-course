@@ -1,0 +1,15 @@
+{
+  "title": "A mesma divergência, dois finais",
+  "tab.turned": "Virou",
+  "tab.kept": "Continuou",
+  "alt.turned": "Preço com topo mais alto, RSI com topo mais baixo e queda até 53.",
+  "alt.kept": "A mesma divergência, seguida de alta até 65.",
+  "rsi": "RSI de 14",
+  "price": "topos subindo",
+  "weak": "RSI menor",
+  "s1": "<strong>Primeiro topo, com o RSI bem alto.</strong> O movimento foi rápido.",
+  "s2": "<strong>Segundo topo: preço mais alto, RSI mais baixo.</strong> Subiu mais, com menos ritmo. É a divergência de baixa.",
+  "a3": "<strong>Desta vez, o preço caiu.</strong>",
+  "b1": "<strong>Mesmos topos, mesma divergência.</strong>",
+  "b2": "<strong>E o preço descansou e subiu mais 5 pontos.</strong> Em tendência forte, isso é comum."
+}

@@ -1,0 +1,14 @@
+{
+  "title": "A mesma compra, vista de longe",
+  "tab.small": "15 minutos",
+  "tab.large": "1 hora",
+  "alt.small": "Alta contínua de 53 a 61.",
+  "alt.large": "O preço subiu a 62, caiu a 53 e voltou a 61, logo abaixo do topo anterior.",
+  "buy": "parece ótimo",
+  "wall": "resistência",
+  "room": "risco maior",
+  "a1": "<strong>No gráfico menor, tudo sobe.</strong>",
+  "a2": "<strong>Topos e fundos ascendentes, candles fortes.</strong> Parece uma compra. Agora troque para o gráfico de 1 hora.",
+  "b1": "<strong>O preço está colado na resistência que já o derrubou uma vez.</strong> O gráfico menor não mostrava isso.",
+  "b2": "<strong>Sobra menos de 1 ponto até ela, com 3 de risco até o stop.</strong> A leitura do menor estava certa. O lugar é que era ruim."
+}

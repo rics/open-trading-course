@@ -1,0 +1,16 @@
+{
+  "title": "The same chart, with and without your entry",
+  "tab.holder": "Bought at 56",
+  "tab.free": "No position",
+  "alt.holder": "A fall from 56 to 48.80 with the line of the buy at 56.",
+  "alt.free": "The same fall, with the downtrend line.",
+  "in": "my buy",
+  "wait": "\"I only exit at zero\"",
+  "down": "lower highs",
+  "holder1": "<strong>You bought at 56.</strong> The blue line becomes the center of the chart.",
+  "holder2": "<strong>Price falls to 50.</strong> The question in your mind is: when will it return to 56?",
+  "holder3": "<strong>At 48.80, the plan became waiting.</strong> But 56 matters to one person: you.",
+  "free1": "<strong>With no position, it is just a high.</strong>",
+  "free2": "<strong>Lower highs and lower lows.</strong> An ordinary downtrend.",
+  "free3": "<strong>Would you buy here?</strong> Almost nobody would say yes. The answer holds for whoever is long."
+}

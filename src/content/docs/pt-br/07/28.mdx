@@ -1,0 +1,52 @@
+---
+title: "Pivot points"
+lesson: "07.28"
+question: "Para que servem os pivot points?"
+description: "Cinco níveis calculados com o dia anterior. Objetivos, e úteis porque muita gente vê os mesmos."
+level: essential
+minutes: 3
+tags: ["indicadores", "day trade"]
+synonyms: ["pivot points", "floor pivots", "R1", "S1", "pivô"]
+prerequisites: ["04.24"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**Pivot points são níveis calculados com a máxima, a mínima e o fechamento do dia anterior.** Ficam fixos o dia todo. Eram usados pelos operadores do pregão viva-voz, que precisavam de uma conta rápida.
+
+## Três sessões
+
+<IndicatorLab kind="pivots" />
+
+## A conta
+
+> P = (máxima + mínima + fechamento) ÷ 3
+
+| Nível | Fórmula |
+| --- | --- |
+| **R1** | 2 × P − mínima |
+| **S1** | 2 × P − máxima |
+| **R2** | P + (máxima − mínima) |
+| **S2** | P − (máxima − mínima) |
+
+Há outras versões, como Camarilla e Woodie, com contas diferentes. Se comparar com alguém, confirme se usam a mesma.
+
+## Como usar
+
+- **P** funciona como um divisor do dia, parecido com a abertura (aula 04.25).
+- **R1 e S1** servem como alvos ou regiões de atenção.
+- Ganham valor quando **coincidem** com um nível do gráfico. Sozinhos, são uma conta.
+
+"Pivô" também é usado no Brasil para um topo ou fundo do gráfico, como em "pivô de alta". São coisas diferentes.
+
+<Mistake>
+Comprar em S1 só porque é S1. Em dia de tendência de baixa, o preço atravessa S1 e S2 sem parar.
+</Mistake>
+
+<Exercise>
+Ontem: máxima 104, mínima 98, fechamento 101. Calcule P, R1 e S1.
+
+<Fragment slot="answer">
+P = 101. R1 = 202 − 98 = 104. S1 = 202 − 104 = 98.
+</Fragment>
+</Exercise>

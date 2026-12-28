@@ -1,0 +1,58 @@
+---
+title: "Carry trade em linguagem simples"
+lesson: "16.12"
+question: "O que é carry trade e por que ele às vezes explode?"
+description: "É tomar emprestado em uma moeda de juros baixos e aplicar em uma de juros altos. Rende devagar e perde depressa."
+level: essential
+minutes: 5
+tags: ["forex", "juros"]
+synonyms: ["carry trade", "diferencial de juros", "funding currency"]
+prerequisites: ["16.11"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**É tomar dinheiro em uma moeda de juros baixos e aplicar em uma de juros altos.** Quem faz isso ganha a diferença, desde que o câmbio não ande contra.
+
+<LessonChart scene="carry-crash" />
+
+## Um exemplo com números redondos
+
+Juros de 1% em uma moeda e de 11% em outra. Você toma na primeira e aplica na segunda: 10% ao ano.
+
+- Se o câmbio fica parado, você ganha 10%.
+- Se a segunda moeda cai 10%, você empata.
+- Se cai 25%, você perde 15%, e isso pode acontecer em poucas semanas.
+
+Com alavancagem de 5 vezes, o último caso leva 75% da conta.
+
+## Por que a queda é rápida
+
+Quando muita gente está na mesma operação, qualquer susto faz todos saírem juntos. A saída derruba a moeda, a queda aciona stops e chamadas de margem, e isso gera mais saídas.
+
+Foi o que aconteceu em **agosto de 2024**, com operações financiadas em iene. O BIS estimou essas posições em cerca de 250 bilhões de dólares. Os movimentos foram violentos, e o mercado se recuperou em dias. Quem estava alavancado não esteve lá para ver.
+
+## O real nessa história
+
+O Brasil costuma ter juros bem mais altos que os dos países ricos. Em dezembro de 2026, a Selic era de 13,75%, e a taxa dos Estados Unidos, de 4% a 4,25%. Isso atrai carry trade para o real, e ajuda a explicar por que o dólar pode disparar aqui em dias de medo lá fora.
+
+<Mistake>
+Ver doze meses de ganhos pequenos e constantes e concluir que o risco é baixo. O risco está no mês que ainda não aconteceu.
+</Mistake>
+
+<Exercise>
+Uma estratégia ganha 0,8% por mês durante 20 meses e perde 14% em um. Qual é o resultado aproximado, sem juros compostos?
+
+<Fragment slot="answer">
+20 × 0,8 = 16%, menos 14%, sobra 2% em 21 meses. O histórico de 20 meses não mostrava isso.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [The market turbulence and carry trade unwind of August 2024](https://www.bis.org/publ/bisbull90.htm) (BIS, em inglês).
+- [Decisão do Fed de 9 de dezembro de 2026](https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf) (Federal Reserve, em inglês).
+- [Copom mantém Selic em 13,75%](https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75) (O Tempo, 9 de dezembro de 2026).
+</Sources>

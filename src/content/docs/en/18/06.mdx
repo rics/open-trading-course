@@ -1,0 +1,57 @@
+---
+title: "Contract rollover"
+lesson: "18.06"
+question: "What is rolling over a futures contract?"
+description: "It is leaving the contract that expires and entering the next one. Their prices differ, and that creates a false gap on the chart."
+level: essential
+minutes: 5
+tags: ["futures"]
+synonyms: ["rollover", "adjusted series", "expiration"]
+prerequisites: ["18.05"]
+reviewed: 2026-12-28
+sourceHash: "93d1dfc1a310"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**It is closing the position in the expiring contract and opening the same one in the next.** Day traders do not roll anything: they simply move to the contract with more volume.
+
+<LessonChart scene="contract-rollover" />
+
+## Why the next one is worth more
+
+It includes the interest up to a more distant date. With Brazilian rates near 14% a year, two more months add close to 2% to the index, minus the dividends of the period. That is not a forecast of a rise.
+
+## If you carry a position
+
+1. Decide **before** the week of expiry.
+2. Sell the one that expires and buy the next, preferably at the same time. There is a rollover order that does both together.
+3. Redo the stop in the new contract: add the same difference.
+4. Count the cost of one more round trip.
+
+If you do nothing, the contract ends in cash on the date, and you are left without a position.
+
+## Chart series
+
+- **Not adjusted:** shows real prices and has false gaps.
+- **Adjusted:** the drawing is clean, and the numbers of the past are artificial. It is the best for averages, trend and backtests.
+
+To mark yesterday's high or the settlement price, use the **active contract**, not the series.
+
+<Mistake>
+Backtesting gaps on a series that is not adjusted. Your rule will "win" on gaps that never existed.
+</Mistake>
+
+<Exercise>
+You are long WING27 at 167,000, with a stop at 165,500. At rollover, WINJ27 is worth 2,400 points more. Where does the new stop go?
+
+<Fragment slot="answer">
+167,900. The distance to price stays the same.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Ibovespa futures and mini index](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3, in Portuguese).
+</Sources>

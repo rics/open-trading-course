@@ -1,0 +1,13 @@
+{
+  "title": "Antes da região ou depois dela",
+  "alt.main": "Com alvo em 24,8, antes da resistência, a operação ganha. Com alvo em 26,3, depois dela, o preço vira antes de chegar.",
+  "zone": "resistência",
+  "entry": "compra 21,5",
+  "stop": "stop 19,7",
+  "near": "alvo 24,8",
+  "far": "alvo 26,3",
+  "s1": "<strong>Compra a 21,5, com stop em 19,7.</strong> O próximo obstáculo é a resistência entre 25,0 e 25,7.",
+  "s2": "<strong>Um alvo em 26,3 daria 2,7R.</strong> É tentador, mas depende de vencer a região.",
+  "s3": "<strong>Um alvo em 24,8, um pouco antes, dá 1,8R.</strong> O preço chega lá.",
+  "s4": "<strong>O preço toca 25,2 e vira.</strong> Desta vez, o alvo distante não foi alcançado."
+}

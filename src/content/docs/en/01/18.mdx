@@ -1,0 +1,57 @@
+---
+title: "Margin: collateral, margin call and forced liquidation"
+lesson: "01.18"
+question: "What happens when the collateral runs out?"
+description: "Margin is the collateral for a leveraged position. If it becomes insufficient, the position can be closed against your will."
+level: essential
+minutes: 5
+tags: ["risk", "leverage", "margin"]
+synonyms: ["liquidation", "stop out", "collateral", "maintenance margin", "chamada de margem"]
+prerequisites: ["01.17"]
+reviewed: 2026-12-28
+sourceHash: "07413141a74c"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Margin is the money, or another accepted asset, held as collateral for a leveraged position.** It is not a cost, nor the value of the position: it is a deposit. If it is no longer enough, you can be taken out of the trade by force.
+
+## From balance to closing
+
+<LessonChart scene="margin-call" />
+
+## Three names to remember
+
+- **Initial margin.** What is required to open the position.
+- **Maintenance margin.** The minimum that must stay in the account.
+- **Margin call.** The request to deposit more when the balance falls below the minimum.
+
+If you do not deposit, or if there is no time, the broker closes the position. That is **forced liquidation**.
+
+## What may surprise you
+
+- **Notice is not guaranteed.** The SEC, in the United States, warns that a broker may be able to sell your securities without consulting you first.
+- **You can end up owing money.** In a gap, the position may be closed too late, and the loss can exceed the deposit. Some regions require negative balance protection for certain products. Others do not.
+- **The minimum changes.** On restless days, the requirement can go up while your position is open.
+- **In futures, settlement is daily.** Gains and losses enter or leave the account every day, and the money has to be there.
+
+<Mistake>
+Using margin as your stop and letting the broker close the position. When that happens, you have already lost almost everything, at the worst moment and often with an extra fee.
+</Mistake>
+
+<Exercise>
+An account of $1,000, a position of $10,000 and a required minimum balance of $500. What fall in price leads to closing? And which stop would risk only 1% of the account?
+
+<Fragment slot="answer">
+The account can lose $500, which is 5% of $10,000. To risk 1%, or $10, the stop would have to be 0.1% away, too close for most assets. The position is large for the account.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on December 28, 2026:
+
+- [Understanding Margin Accounts](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-29) (SEC, United States): selling without consulting you, and losing more than you invested.
+- [Measures on CFDs, 2018](https://www.esma.europa.eu/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options) (ESMA, European Union): leverage limits and negative balance protection.
+- [Futures contracts](https://www.b3.com.br/pt/para-voce/tipos-de-investimentos/renda-variavel/contratos-futuros) (B3, Brazil, in Portuguese): margin and daily settlement.
+- [Margin in day trading](https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/day-trade/o-que-e-margem-de-garantia-e-por-que-ela-e-importante-no-day-trade/) (B3, Brazil, in Portuguese): accepted assets and automatic closing.
+</Sources>

@@ -1,0 +1,16 @@
+{
+  "title": "Quatro degraus de risco",
+  "alt.main": "Risco por operação em cada etapa: demo, 0,1%, 0,2% e 0,5% da conta.",
+  "a": "demo",
+  "b": "etapa 1",
+  "c": "etapa 2",
+  "d": "etapa 3",
+  "na": "50 operações",
+  "nb": "30 operações",
+  "nc": "30 operações",
+  "nd": "plano normal",
+  "s1": "<strong>Demo: 50 operações com a regra seguida.</strong> O dinheiro não existe, e o registro já é completo.",
+  "s2": "<strong>Etapa 1: a menor quantidade possível, perto de 0,1%.</strong> O objetivo não é ganhar. É descobrir o que muda em você.",
+  "s3": "<strong>Etapa 2: 0,2%.</strong> Só depois de 30 operações com pelo menos 90% dentro da regra.",
+  "s4": "<strong>Etapa 3: 0,5%, o risco do plano.</strong> Se a disciplina cair ou o limite de queda chegar, você desce um degrau."
+}

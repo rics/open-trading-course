@@ -1,0 +1,59 @@
+---
+title: "Mini index (WIN): what it represents"
+lesson: "18.02"
+question: "What is the mini index (WIN)?"
+description: "A futures contract on the Ibovespa, worth R$0.20 per point. See its real value and why margin misleads."
+level: essential
+minutes: 4
+tags: ["futures", "mini index", "Brazil"]
+synonyms: ["WIN", "mini index", "Ibovespa futures"]
+prerequisites: ["18.01"]
+reviewed: 2026-12-28
+sourceHash: "4bbda141659c"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**It is a bet on the level of the Ibovespa, Brazil's main stock index, on a date, worth R$0.20 per point.** With the index near 167,000 points, each contract represents about **R$33,400** of stocks.
+
+<CalcLab kind="winpoint" />
+
+## Contract card
+
+| | WIN |
+| --- | --- |
+| Represents | Ibovespa × R$0.20 |
+| Minimum move | 5 points, or R$1.00 |
+| Expiries | Even months, on the Wednesday closest to the 15th |
+| Closing | In cash, with no delivery of stocks |
+| Minimum day trade margin | R$155 per contract |
+| Minimum lot | 1 contract |
+
+## What moves WIN
+
+The Ibovespa is a weighted average. A few companies, such as Vale, Itaú and Petrobras, make a good part of the move. Iron ore, oil, Brazilian interest rates and the mood in New York reach WIN through them.
+
+## Why so many people start with it
+
+It is cheap to enter, has a lot of volume and lets you sell just as easily. Those are the same reasons so many people lose fast. The FGV study that found **97%** losing among those who persisted for more than 300 sessions was done with the mini index (lesson 00.05).
+
+<Mistake>
+Comparing WIN to "betting R$155". A 0.5% move in the index, which happens almost every day, already exceeds that amount.
+</Mistake>
+
+<Exercise>
+The index is at 167,000 and falls 1%. How much does someone long 2 WIN lose?
+
+<Fragment slot="answer">
+1,670 points × R$0.20 × 2 = R$668.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Ibovespa futures and mini index](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3, in Portuguese).
+- [Minimum margin for mini contracts](https://b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/regras-e-parametros-de-negociacao/margem-minima-requerida-e-guia-educacional-para-minicontratos/) (B3, in Portuguese).
+- [Close of 23 December 2026](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/) (InfoMoney, in Portuguese).
+- [Day Trading for a Living?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3423101) (Chague, De-Losso e Giovannetti).
+</Sources>

@@ -1,0 +1,32 @@
+{
+  "title": "What is missing from this sentence?",
+  "ask": "Choose the question that changes the comparison most.",
+  "options": [
+    "How much was risked?",
+    "How large is the account?",
+    "How many trades in total?",
+    "Where does the income come from?"
+  ],
+  "items": [
+    {
+      "q": "\"He made 40% in a month.\"",
+      "answer": 0,
+      "why": "40% with half the account in each trade is a different story from 40% with 1%."
+    },
+    {
+      "q": "\"She made $9,000 today.\"",
+      "answer": 1,
+      "why": "On $3 million, that is 0.3%. On $10,000, it is an enormous risk."
+    },
+    {
+      "q": "\"I got the last seven right.\"",
+      "answer": 2,
+      "why": "Seven is too few to separate luck from method."
+    },
+    {
+      "q": "\"They have lived off trading for a year.\"",
+      "answer": 3,
+      "why": "Courses, mentoring and broker referrals pay bills too."
+    }
+  ]
+}

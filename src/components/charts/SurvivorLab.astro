@@ -1,0 +1,65 @@
+---
+/** Forty simulated companies: the average with and without the ones that disappeared. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('survivor-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<survivor-lab class="figure tool not-content" data-text={JSON.stringify(t)} data-view="today">
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="tabs"><button type="button" data-tab="today" aria-pressed="true">{t.today}</button><button type="button" data-tab="all" aria-pressed="false">{t.all}</button></div>
+	<svg viewBox="0 0 700 280" role="img" aria-label={t.alt} />
+	<button type="button" class="action">{t.again}</button>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</survivor-lab>
+<script>
+	const [COMPANIES, MONTHS, FLOOR] = [40, 120, 25];
+	const gauss = () => Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random());
+	class SurvivorLab extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const svg = this.querySelector('svg')!;
+			let companies: number[][] = [];
+			const make = () => {
+				companies = Array.from({ length: COMPANIES }, () => {
+					const path = [100];
+					while (path.length <= MONTHS && path.at(-1)! > FLOOR) path.push(path.at(-1)! * Math.exp(gauss() * 0.1 - 0.004));
+					return path;
+				});
+			};
+			const draw = () => {
+				const everyone = this.dataset.view === 'all';
+				const alive = companies.filter((c) => c.length > MONTHS);
+				const shown = everyone ? companies : alive;
+				const x = (i: number) => 5 + (i / MONTHS) * 690;
+				// A logarithmic scale, from 20 to 4,000, so that halving and doubling look alike.
+				const y = (v: number) => 270 - (Math.log(Math.min(4000, v) / 20) / Math.log(200)) * 260;
+				const line = (c: number[]) => `M${c.map((v, i) => `${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join('L')}`;
+				// Money left in a company that closed is lost.
+				const mean = Array.from({ length: MONTHS + 1 }, (_, i) => shown.reduce((sum, c) => sum + (c[i] ?? 0), 0) / shown.length);
+				svg.innerHTML = `<path class="base" d="M5 ${y(100)}H695"/>${shown.map((c) => `<path class="${c.length > MONTHS ? 'alive' : 'gone'}" d="${line(c)}"/>${c.length > MONTHS ? '' : `<text x="${x(c.length - 1)}" y="${y(c.at(-1)!) + 6}">×</text>`}`).join('')}<path class="mean" d="${line(mean)}"/>`;
+				const change = Math.round(mean.at(-1)! - 100);
+				this.querySelector('.verdict')!.innerHTML = t[everyone ? 'full' : 'biased'].replace('{m}', `${change > 0 ? '+' : change < 0 ? '\u2212' : ''}${Math.abs(change)}%`).replace('{n}', String(alive.length)).replace('{d}', String(COMPANIES - alive.length));
+			};
+			this.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) => b.addEventListener('click', () => {
+				this.dataset.view = b.dataset.tab;
+				this.querySelectorAll('[data-tab]').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+				draw();
+			}));
+			this.querySelector('.action')!.addEventListener('click', () => { make(); draw(); });
+			make();
+			draw();
+		}
+	}
+	customElements.define('survivor-lab', SurvivorLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; overflow: hidden; }
+	svg :global(path) { fill: none; stroke-width: 1.2; }
+	svg :global(.alive) { stroke: var(--otc-muted); opacity: 0.45; }
+	svg :global(.gone) { stroke: var(--otc-down); opacity: 0.6; }
+	svg :global(.mean) { stroke: var(--otc-entry); stroke-width: 4; stroke-linejoin: round; }
+	svg :global(.base) { stroke: var(--otc-muted); stroke-dasharray: 3 5; }
+	svg :global(text) { fill: var(--otc-down); font-size: 20px; font-weight: 700; text-anchor: middle; }
+</style>

@@ -1,0 +1,56 @@
+---
+title: "Breakout as a trading style"
+lesson: "10.17"
+question: "What is it like to trade only breakouts?"
+description: "Entering when price leaves a band. Many fail, and those that move have to pay the bill."
+level: essential
+minutes: 4
+tags: ["styles", "breakout"]
+synonyms: ["breakout trading"]
+prerequisites: ["04.12", "07.16"]
+sourceHash: "95bdb0e95c93"
+---
+
+import { RuleLab, Mistake, Exercise } from '@lesson';
+
+**The breakout style enters at the start of a move, when it may still be false.** It pays for that with many small losses and lives off those that continue.
+
+## Follow the rule in three markets
+
+<RuleLab rule="breakout" />
+
+Sideways, almost all fail. It is the price of being there when a trend is born.
+
+## Breakout or pullback?
+
+| | Breakout | Pullback with the trend |
+| --- | --- | --- |
+| **Entry** | A worse price, a moving market | A better price, a resting market |
+| **Loses when** | It is false | It does not pull back, or does too much |
+| **Slippage** | Larger: everyone enters together | Smaller: a limit order |
+
+## How to improve the odds
+
+1. A **clear and long** band before it, with falling volatility.
+2. In favor of the larger trend.
+3. Space to the next level.
+4. A time of day with volume.
+5. A quick exit if price goes back inside.
+
+None of these eliminates the false ones. Each removes a few.
+
+## Execution decides
+
+Price runs at a breakout. A stop order already in place usually does better than a hurried click. Count slippage in your test.
+
+<Mistake>
+Entering three candles later, with price far from the line, for fear of missing it. The stop becomes huge, and the first normal return takes you out.
+</Mistake>
+
+<Exercise>
+Last month, 9 of 12 breakouts failed, with an average loss of 0.8R. How much must the other three earn on average to break even?
+
+<Fragment slot="answer">
+9 × 0.8 = 7.2R. Divided by 3: 2.4R each.
+</Fragment>
+</Exercise>

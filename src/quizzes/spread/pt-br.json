@@ -1,0 +1,36 @@
+{
+  "title": "Qual preço vale?",
+  "ask": "O bid está em 25,10 e o ask em 25,14.",
+  "items": [
+    {
+      "q": "Você quer comprar agora, sem esperar. Qual é o preço provável?",
+      "options": [
+        "25,10",
+        "25,12",
+        "25,14"
+      ],
+      "answer": 2,
+      "why": "Quem compra com pressa paga o ask."
+    },
+    {
+      "q": "Você comprou a 25,14 e se arrependeu na hora. Por quanto consegue vender?",
+      "options": [
+        "25,10",
+        "25,14",
+        "25,18"
+      ],
+      "answer": 0,
+      "why": "Quem vende com pressa recebe o bid."
+    },
+    {
+      "q": "Quanto custou o arrependimento, por unidade, sem contar taxas?",
+      "options": [
+        "0,02",
+        "0,04",
+        "Nada"
+      ],
+      "answer": 1,
+      "why": "25,14 − 25,10 = 0,04. É o spread inteiro."
+    }
+  ]
+}

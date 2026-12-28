@@ -1,0 +1,30 @@
+{
+  "title": "Warning or normal?",
+  "ask": "Read each line as if it had just reached your phone.",
+  "options": [
+    "Warning",
+    "Normal"
+  ],
+  "items": [
+    {
+      "q": "“Fixed return of 5% a month from day trading.”",
+      "answer": 0,
+      "why": "Day trading has uncertain results. A fixed return and day trading do not fit in the same sentence."
+    },
+    {
+      "q": "“Spots close today. After that, only next year.”",
+      "answer": 0,
+      "why": "The rush is there so you will not check. A good decision is still good tomorrow."
+    },
+    {
+      "q": "“This strategy lost 58% of its trades in the test. See the rules and costs used.”",
+      "answer": 1,
+      "why": "Showing losses, rules and costs lets you check. It does not prove it works, but it is the honest way to present it."
+    },
+    {
+      "q": "“Refer three friends and earn a share of their returns.”",
+      "answer": 0,
+      "why": "Being paid to bring people in is the mark of a pyramid: money from newcomers pays those who were already there."
+    }
+  ]
+}

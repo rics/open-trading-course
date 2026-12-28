@@ -1,0 +1,15 @@
+{
+  "title": "Descending triangle",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "A floor at 53.6 with falling highs, a loss of the floor and a fall to 47.8.",
+  "alt.fail": "The same drawing, followed by a rise to 60.",
+  "s1": "<strong>A still floor, lower and lower highs.</strong> Sellers accept selling cheaper at each bounce.",
+  "s2": "<strong>A close below the floor: confirmed.</strong> Stop above the last high.",
+  "line": "floor",
+  "stop": "stop",
+  "target": "projection",
+  "highs": "falling highs",
+  "e.ok": "<strong>It touched the floor from below and fell the height of the pattern.</strong>",
+  "e.fail": "<strong>The fall had no follow-through, and price rose back through the triangle.</strong>"
+}

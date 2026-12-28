@@ -1,0 +1,11 @@
+{
+  "title": "Chance of a losing streak in 100 trades",
+  "alt.main": "With a 40% win rate, the chance of at least 5 losses in a row is 98%, of 7 is 69%, of 9 is 32% and of 11 is 13%.",
+  "k5": "5 or more",
+  "k7": "7 or more",
+  "k9": "9 or more",
+  "k11": "11 or more",
+  "s1": "<strong>For a rule that wins 40% of the time, five losses in a row are almost certain.</strong> The chance is 98%.",
+  "s2": "<strong>Seven in a row: 69%. Nine: 32%.</strong> It is not a sign that something broke.",
+  "s3": "<strong>Eleven in a row: 13%.</strong> Rare, but far from impossible. The risk has to allow for it."
+}

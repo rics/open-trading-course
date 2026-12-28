@@ -1,0 +1,61 @@
+---
+title: "CFD: what it is and the hidden risk"
+lesson: "16.03"
+question: "What do you buy when you trade a CFD?"
+description: "A contract with the broker, not the currency or the stock. If you win, the broker pays. Understand the conflict and the other risks."
+level: essential
+minutes: 5
+tags: ["forex", "CFD", "risk"]
+synonyms: ["CFD", "contract for difference", "dealing desk", "market maker broker"]
+prerequisites: ["16.02"]
+reviewed: 2026-12-28
+sourceHash: "c111542e431b"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**You buy a bet with the broker on the difference in price.** CFD stands for *contract for difference*. You never own the euro, the stock or the gold. You own a promise of payment from the company.
+
+<LessonChart scene="broker-quote" />
+
+## The hidden risk
+
+In futures, a clearing house guarantees both sides. In a CFD, the other side is the broker itself:
+
+- It can **pass on** your position to a bank and earn the spread.
+- Or it can **keep it**. Then what you lose is its profit.
+
+Many do both, depending on the client. This is allowed in several countries, as long as it is disclosed. But the incentive exists, and the broker sets the price, the spread and the execution.
+
+## Futures and CFDs, side by side
+
+| | Exchange-traded future | CFD |
+| --- | --- | --- |
+| Other side | Clearing house | Broker |
+| Price | A single, public one | The broker's |
+| Expiry | Has a date | Usually none |
+| Cost of holding | Built into the price | Swap per night |
+| If the broker fails | The position can be transferred | You become a creditor |
+
+## What regulators found
+
+The European authority analyzed the accounts of ordinary clients and found from **74% to 89% losing money**. Because of that, it limited leverage, forced brokers to publish their own number and banned bonuses. In the United States, CFDs cannot be offered to the public. In Brazil, there is no authorized offering.
+
+<Mistake>
+Believing in "zero spread" without asking where the broker's profit comes from. It comes from somewhere, and that may be your losses.
+</Mistake>
+
+<Exercise>
+You made $5,000 in CFDs, and the broker kept the other side. Whose money is it? What happens if a hundred clients win at the same time?
+
+<Fragment slot="answer">
+It is the broker's. If many win together, it can delay withdrawals, claim a breach of rules or go bankrupt. That is counterparty risk.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Measures on CFDs and binary options](https://www.esma.europa.eu/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options) (ESMA, 2018): 74% to 89% of accounts lose money.
+- [CFDs and Forex, Alert Series, 2024](https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/alertas/alerta_cvm_forex_2024.pdf/@@download/file) (CVM, in Portuguese).
+</Sources>

@@ -1,0 +1,18 @@
+{
+  "title": "O alvo foi atingido. E o stop?",
+  "tab.oco": "Com OCO",
+  "tab.loose": "Ordens soltas",
+  "alt.oco": "Compra a 30, stop em 28,8 e alvo em 32,4. O alvo executa e o stop é cancelado. A queda seguinte não afeta mais nada.",
+  "alt.loose": "As mesmas ordens, sem ligação. O alvo executa, o stop continua ativo, dispara na queda e abre uma venda sem querer, que passa a perder.",
+  "entry": "compra 30,0",
+  "stop": "stop 28,8",
+  "target": "alvo 32,4",
+  "done": "saída",
+  "short": "vendido, e subindo",
+  "s1": "<strong>Uma compra a 30, com stop e alvo já enviados.</strong>",
+  "a2": "<strong>O alvo executa, e o stop é cancelado na hora.</strong> Uma ordem cancela a outra.",
+  "a3": "<strong>O preço cai abaixo do stop antigo, e nada acontece.</strong> Você está fora.",
+  "b2": "<strong>O alvo executa, mas o stop continua no mercado.</strong> Ninguém avisou a ele que a operação acabou.",
+  "b3": "<strong>Na queda, o stop dispara e vende.</strong> Como você não tinha mais nada, isso abriu uma posição vendida.",
+  "b4": "<strong>O preço sobe contra uma posição que você nem sabe que tem.</strong>"
+}

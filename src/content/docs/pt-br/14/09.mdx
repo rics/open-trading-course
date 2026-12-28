@@ -1,0 +1,67 @@
+---
+title: "Engolfo em nível"
+lesson: "14.09"
+question: "Como operar um engolfo que aparece em um nível?"
+description: "Regra completa do engolfo em nível, com um exemplo de venda: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "candles", "suporte e resistência"]
+synonyms: ["engolfo de baixa", "bearish engulfing", "engulfing"]
+prerequisites: ["06.08", "14.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **vende quando um candle desfaz o anterior dentro de uma resistência**. O exemplo desta aula é uma venda. Para a compra em suporte, inverta tudo.
+
+No mercado à vista, vender primeiro exige alugar o ativo (aula 01.08). Em futuros, não.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-engulfing" />
+
+## Contexto em que vale
+
+1. **Uma resistência marcada antes**, com pelo menos uma reação.
+2. **Tendência de baixa ou range** no gráfico maior.
+3. **Pelo menos 1,5R** até o último fundo.
+
+## Gatilho de entrada
+
+1. O **corpo** do candle de baixa cobre todo o corpo do candle anterior.
+2. Um dos dois candles tocou a faixa, e o segundo fecha abaixo dela.
+3. Ordem stop de venda um tick abaixo da mínima do engolfo, em 59,0, válida para o candle seguinte.
+
+## Stop
+
+Acima da faixa e da máxima dos dois candles: 61,0. O risco é de 2,0.
+
+## Alvo
+
+Pouco antes do último fundo: 55,6. São 3,4 de ganho, ou 1,7R.
+
+## Quando não operar
+
+- O engolfo aparece no meio do caminho, sem nível.
+- O primeiro candle é minúsculo. Qualquer corpo o cobre.
+- O engolfo é tão grande que o preço já andou metade do caminho até o alvo.
+- O gráfico maior está em alta forte.
+
+## Como testar
+
+1. Defina o engolfo pelo corpo ou pela amplitude inteira, e não mude depois.
+2. Exija um tamanho mínimo, como o corpo ser maior do que a média dos últimos dez.
+3. Compare com vender em qualquer candle de baixa no mesmo nível. A diferença é o que o engolfo acrescenta.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Vender assim que o segundo candle começa a cair, antes de ele fechar. O corpo só existe no fechamento, e até lá o engolfo pode sumir.
+</Mistake>
+
+<Exercise>
+O engolfo fechou em 57,2, e o alvo continua em 55,6. A entrada seria em 57,0, com o mesmo stop. Vale a operação?
+
+<Fragment slot="answer">
+Não. O risco passa a 4,0, e o ganho cai para 1,4, cerca de 0,4R. O sinal pode até estar certo, mas chegou tarde.
+</Fragment>
+</Exercise>

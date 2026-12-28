@@ -1,0 +1,50 @@
+---
+title: "Grade / grid: como funciona e onde quebra"
+lesson: "11.07"
+question: "O que é operar em grade?"
+description: "Comprar a cada degrau de queda e vender cada lote um degrau acima. Rende na lateral e acumula perda na tendência."
+level: essential
+minutes: 4
+tags: ["risco", "grid"]
+synonyms: ["grid trading", "grade de ordens", "robô grid"]
+prerequisites: ["10.16", "11.06"]
+---
+
+import { AddLab, Mistake, Exercise } from '@lesson';
+
+**Uma grade espalha ordens em degraus: compra a cada tanto de queda e vende cada lote um degrau acima.** Não precisa prever a direção. Precisa que o preço fique dentro da faixa.
+
+## Aperte o play nos dois finais
+
+<AddLab mode="grid" />
+
+## O truque da curva
+
+A grade realiza cada ganho e **não realiza** as perdas. O extrato mostra dezenas de acertos, e o prejuízo mora na coluna "em aberto". Some as duas antes de acreditar em qualquer relatório.
+
+## Onde quebra
+
+- **Tendência.** O número de lotes cresce enquanto o preço cai.
+- **Margem.** Com alavancagem, a corretora encerra tudo no pior ponto.
+- **Custos.** Muitas operações com alvo pequeno (aula 10.07).
+
+## Se alguém quiser usar mesmo assim
+
+1. Defina o **preço que encerra tudo** antes de ligar.
+2. Calcule a perda com **todos** os lotes abertos nesse preço. Ela precisa caber no risco de uma operação.
+3. Sem alavancagem.
+4. Desligue antes de notícias grandes.
+
+Feita a conta do item 2, a maioria das grades fica pequena demais para interessar. É um bom sinal sobre o risco real delas.
+
+<Mistake>
+Acreditar no robô de grade que "ganha todo dia". Peça o resultado com as posições abertas incluídas.
+</Mistake>
+
+<Exercise>
+Uma grade compra 1 lote a cada 2 pontos, de 98 até 80. Se o preço chega a 80, quantos lotes comprou e qual é a perda em aberto?
+
+<Fragment slot="answer">
+Dez lotes (98, 96, …, 80). A média é 89, e a perda é 10 × 9 = 90 pontos.
+</Fragment>
+</Exercise>

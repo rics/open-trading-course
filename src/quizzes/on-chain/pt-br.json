@@ -1,0 +1,46 @@
+{
+  "title": "O que o registro mostra, e o que não mostra",
+  "ask": "Quatro leituras comuns. Qual é a mais cuidadosa?",
+  "items": [
+    {
+      "q": "\"Uma baleia mandou 5.000 bitcoins para uma exchange!\"",
+      "options": [
+        "Vai despencar",
+        "Pode ser venda, garantia ou troca de carteira",
+        "Vai subir"
+      ],
+      "answer": 1,
+      "why": "A blockchain mostra o movimento, e não a intenção. Pode até ser a própria exchange."
+    },
+    {
+      "q": "O número de endereços ativos dobrou no mês.",
+      "options": [
+        "O número de pessoas dobrou",
+        "Uma pessoa pode ter mil endereços",
+        "O preço vai dobrar"
+      ],
+      "answer": 1,
+      "why": "Endereço não é pessoa, e robôs criam milhares deles."
+    },
+    {
+      "q": "O saldo de bitcoin nas exchanges cai há seis meses.",
+      "options": [
+        "Contexto de longo prazo, não um gatilho",
+        "Sinal de compra hoje",
+        "Prova de alta"
+      ],
+      "answer": 0,
+      "why": "Pode indicar que as pessoas estão guardando. Também pode ser saída para fundos ou outras plataformas."
+    },
+    {
+      "q": "Um perfil vende \"alertas on-chain\" que antecipam o mercado.",
+      "options": [
+        "Assina",
+        "Pergunta o resultado de todos os alertas",
+        "Copia sem pagar"
+      ],
+      "answer": 1,
+      "why": "O registro é público. Quem vende deve mostrar também os alertas que erraram."
+    }
+  ]
+}

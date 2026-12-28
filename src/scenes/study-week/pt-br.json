@@ -1,0 +1,16 @@
+{
+  "title": "Três horas por semana, bem divididas",
+  "alt.main": "Barras com os minutos de estudo por dia da semana. De segunda a quinta, 30 minutos. Sexta, zero. Sábado, 60. Domingo, zero.",
+  "d1": "Seg",
+  "d2": "Ter",
+  "d3": "Qua",
+  "d4": "Qui",
+  "d5": "Sex",
+  "d6": "Sáb",
+  "d7": "Dom",
+  "s1": "<strong>Segunda e terça: aprender.</strong> Uma ou duas aulas, com o exercício feito.",
+  "s2": "<strong>Quarta e quinta: praticar.</strong> O mesmo assunto em gráficos antigos, com o futuro escondido.",
+  "s3": "<strong>Sexta e domingo: nada.</strong> A pausa ajuda a memória, e a rotina sobrevive ao mês seguinte.",
+  "s4": "<strong>Sábado: revisar.</strong> Diário, exercícios errados e o tema da próxima semana.",
+  "source": "Minutos por dia. É uma sugestão, e não uma regra."
+}

@@ -1,0 +1,62 @@
+---
+title: "Contract code and expiration"
+lesson: "18.05"
+question: "What do WING27 and WDOF27 mean?"
+description: "Product, month and year of expiry. Learn the table of letters and how to know which contract is active."
+level: essential
+minutes: 4
+tags: ["futures", "Brazil"]
+synonyms: ["contract code", "expiration", "WINFUT", "WDOFUT"]
+prerequisites: ["18.02"]
+reviewed: 2026-12-28
+sourceHash: "99a267023135"
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+**It is the address of the contract: product, month and year.** WIN + G + 27 is the mini index that expires in February 2027.
+
+<Quiz set="contract-code" />
+
+## The month letter
+
+| | | | |
+| --- | --- | --- | --- |
+| **F** January | **G** February | **H** March | **J** April |
+| **K** May | **M** June | **N** July | **Q** August |
+| **U** September | **V** October | **X** November | **Z** December |
+
+The table is the same on exchanges around the world.
+
+## When each one expires
+
+- **WIN and IND:** even months, on the Wednesday closest to the 15th. In 2027: 17 February, 14 April, 16 June, 18 August, 13 October and 15 December.
+- **WDO and DOL:** every month, on the **first business day**. The January contract ends in January, right at the start. In practice, the month in the code is the one after the month you are trading.
+
+## Which one to trade
+
+The one with more volume. In the index, the switch usually happens near expiry. In the dollar, in the last days of the month. The platform shows the volume of both, and that is what decides.
+
+## Codes that are not contracts
+
+WINFUT and WDOFUT, or similar names, are series the platform builds for the chart. Some also accept orders through them and send them to the active contract. Check on your statement which one was traded.
+
+<Mistake>
+Typing an old code and being surprised by the empty book. Or worse: sending a market order to it.
+</Mistake>
+
+<Exercise>
+Today is 28 December 2026. Which WDO contract expires first, and when? Which should gain volume in the next days?
+
+<Fragment slot="answer">
+WDOF27, on the first business day of January. The volume moves to WDOG27.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Ibovespa futures and mini index](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3, in Portuguese).
+- [Mini dollar futures](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3, in Portuguese).
+- [Mini index: 2026 and 2027 expiries](https://investidorinvest.com.br/trader/mini-indice) (InvestidorInvest, in Portuguese).
+</Sources>

@@ -1,0 +1,15 @@
+{
+  "title": "Send a buy order",
+  "ask": "Choose the type and the quantity. The bars show how much is for sale at each price.",
+  "market": "Market",
+  "limit": "Limit",
+  "qty": "Quantity",
+  "price": "Highest price",
+  "unit": "for sale",
+  "filled": "<strong>Filled {f} of {q}, at an average price of {p}.</strong>",
+  "slip": "That is {s} above the best price, {b}.",
+  "exact": "All of it was filled at the best price on the screen.",
+  "none": "<strong>Nothing was filled.</strong> Nobody is selling at {p} or less. The order waits in the queue.",
+  "rest": "The other {r} wait in the queue for someone willing to sell at {p}.",
+  "note": "A fictional, frozen order book. In the market, it changes all the time."
+}

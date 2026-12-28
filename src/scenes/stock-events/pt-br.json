@@ -1,0 +1,11 @@
+{
+  "title": "Seis semanas de uma ação",
+  "alt.main": "Uma ação calma salta para cima com um resultado e, semanas depois, abre em queda com uma notícia.",
+  "e1": "resultado",
+  "e2": "assembleia",
+  "e3": "notícia inesperada",
+  "s1": "<strong>Nos dias comuns, a ação anda cerca de 1% por dia.</strong> O ATR parece pequeno.",
+  "s2": "<strong>O resultado sai com o mercado fechado.</strong> A abertura seguinte salta 8%, oito dias comuns de uma vez.",
+  "s3": "<strong>A assembleia estava marcada, e nada aconteceu.</strong> Nem todo evento mexe no preço.",
+  "s4": "<strong>A notícia não estava em nenhum calendário.</strong> A ação abre 8% abaixo. Nenhum indicador avisou."
+}

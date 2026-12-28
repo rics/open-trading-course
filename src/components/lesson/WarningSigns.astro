@@ -1,0 +1,27 @@
+---
+/** Self-check on compulsive trading. Nothing is stored or sent. `help` is the relative link to the lesson on support. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { help: string }
+const { help } = Astro.props;
+const t = stringsFor('warning-signs', toLocale(Astro.locals.starlightRoute.locale)) as unknown as Record<string, string> & { items: string[] };
+---
+<warning-signs class="figure tool checklist not-content" data-none={t.none} data-few={t.few} data-many={t.many}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	{t.items.map((i) => <label><input type="checkbox" autocomplete="off" /><span>{i}</span></label>)}
+	<p class="verdict" role="status">{t.none}</p>
+	<p><a href={help}>{t.link}</a></p>
+	<p class="fictional">{t.note}</p>
+</warning-signs>
+<script>
+	class WarningSigns extends HTMLElement {
+		connectedCallback() {
+			this.addEventListener('change', () => {
+				const n = this.querySelectorAll('input:checked').length;
+				this.querySelector('.verdict')!.innerHTML = this.dataset[n === 0 ? 'none' : n < 3 ? 'few' : 'many']!;
+			});
+		}
+	}
+	customElements.define('warning-signs', WarningSigns);
+</script>

@@ -1,0 +1,12 @@
+{
+  "title": "What to practice on a demo account",
+  "alt.main": "A practice trade: buy at 31.4, stop at 30.2 and target at 34.2. Price rises to the target, and the trade is recorded.",
+  "entry": "buy 31.4",
+  "stop": "stop 30.2",
+  "target": "target 34.2",
+  "s1": "<strong>Read the chart without hurry.</strong> No money is at stake, so you can just watch.",
+  "s2": "<strong>Send the right order.</strong> Buy or sell, quantity, order type. Pressing the wrong button here costs nothing.",
+  "s3": "<strong>Place the stop and target on the platform.</strong> This has to become automatic before real money.",
+  "s4": "<strong>Let the trade follow the rule.</strong> No moving the stop and no leaving early.",
+  "s5": "<strong>Write it down.</strong> Entry, exit, reason and whether the rule was followed. This trade made +2.3R."
+}

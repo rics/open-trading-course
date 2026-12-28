@@ -1,0 +1,11 @@
+{
+  "title": "How the average moves",
+  "alt.main": "Averages of 5 and 15 candles over the same price. The 5 stays close, the 15 is smoother.",
+  "fast": "average of 5",
+  "slow": "average of 15",
+  "five": "5 closes",
+  "s1": "<strong>Add up the last 5 closes and divide by 5.</strong> That is the first point of the average.",
+  "s2": "<strong>Another candle closed?</strong> The oldest one leaves the math and the new one comes in. That is why it is \"moving\".",
+  "s3": "<strong>With 15 candles, the line gets smoother.</strong> Each new candle weighs only 1/15.",
+  "s4": "<strong>The fast one follows every swing, and the slow one shows the general path.</strong> Neither is better than the other."
+}

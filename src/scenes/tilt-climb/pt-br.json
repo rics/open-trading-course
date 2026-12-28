@@ -1,0 +1,11 @@
+{
+  "title": "Como o tilt sobe",
+  "alt.main": "A irritação sobe de 1 a 10 enquanto a clareza cai de 9 a 1.",
+  "x": "Minutos depois do gatilho",
+  "heat": "irritação",
+  "mind": "clareza",
+  "s1": "<strong>Começa pequeno.</strong> Uma perda boba, uma ordem errada, uma mensagem chata.",
+  "s2": "<strong>As linhas se cruzam em poucos minutos.</strong> Antes do cruzamento, você ainda consegue parar sozinho.",
+  "s3": "<strong>Depois dele, quem decide é a irritação.</strong> Você sabe que está errado e faz mesmo assim.",
+  "s4": "<strong>Por isso a trava precisa agir cedo,</strong> no nível 3 ou 4, e não no 9."
+}

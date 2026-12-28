@@ -1,0 +1,93 @@
+---
+/**
+ * A 24-hour strip with the business hours of Tokyo, London and New York, drawn on the reader's clock.
+ * `season` shows the three dates in which daylight saving time shifts the sessions.
+ */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { season?: boolean }
+const { season = false } = Astro.props;
+const locale = toLocale(Astro.locals.starlightRoute.locale);
+const t = stringsFor('session-lab', locale);
+const zones = [['America/Sao_Paulo', 'brasilia'], ['America/New_York', 'newyork'], ['Europe/London', 'london'], ['Asia/Tokyo', 'tokyo'], ['UTC', 'utc']];
+/** A Wednesday in each period of 2027. */
+const dates = ['2027-01-13', '2027-03-17', '2027-07-14'];
+---
+<session-lab class="figure tool not-content" data-text={JSON.stringify(t)} data-lang={locale}>
+	<p class="figure-title">{season ? t.seasonTitle : t.title}</p>
+	<p class="ask">{season ? t.seasonAsk : t.ask}</p>
+	<div class="tabs" role="group" aria-label={t.period} hidden={!season}>
+		{dates.map((d, i) => <button type="button" data-date={d} aria-pressed={String(i === 0)}>{t[`date.${i}`]}</button>)}
+	</div>
+	<label class="zone">{t.clock} <select>{zones.map(([z, id], i) => <option value={z} selected={i === (locale === 'pt-br' ? 0 : 1)}>{t[id]}</option>)}</select></label>
+	<div class="strip" aria-hidden="true">
+		{['tokyo', 'london', 'newyork'].map((id) => <div class="row" data-city={id}><span class="city">{t[id]}</span><span class="track" /></div>)}
+		<div class="row"><span class="city" /><span class="ruler">{[0, 6, 12, 18, 24].map((h) => <i style={`left:${(h / 24) * 100}%`}>{h}h</i>)}</span></div>
+		<span class="now" />
+	</div>
+	<label class="field"><span>{t.hour}</span><output /><input type="range" min="0" max="23.5" step="0.5" value="10" /></label>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</session-lab>
+<script>
+	/** Local business hours of each centre. */
+	const CITIES: Record<string, [zone: string, open: number, close: number]> = { tokyo: ['Asia/Tokyo', 9, 18], london: ['Europe/London', 8, 17], newyork: ['America/New_York', 8, 17] };
+	/** Hours that a zone is ahead of UTC on a date. */
+	const offset = (zone: string, date: string) => {
+		const noon = new Date(`${date}T12:00:00Z`);
+		const at = (z: string) => new Date(noon.toLocaleString('en-US', { timeZone: z })).getTime();
+		return (at(zone) - at('UTC')) / 3600000;
+	};
+	const wrap = (h: number) => ((h % 24) + 24) % 24;
+	class SessionLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const [zone, hour] = [this.querySelector('select')!, this.querySelector('input')!];
+			let date = this.querySelector<HTMLElement>('[data-date]')!.dataset.date!;
+			const clock = (h: number) => `${Math.floor(wrap(h))}:${wrap(h) % 1 ? '30' : '00'}`;
+			const draw = () => {
+				const now = Number(hour.value);
+				const open: string[] = [];
+				const times: Record<string, [number, number]> = {};
+				for (const [id, [z, a, b]] of Object.entries(CITIES)) {
+					const shift = offset(zone.value, date) - offset(z, date);
+					const [from, to] = [wrap(a + shift), wrap(a + shift) + b - a];
+					times[id] = [from, to];
+					const parts = to > 24 ? [[from, 24], [0, to - 24]] : [[from, to]];
+					if (parts.some(([x, y]) => now >= x && now < y)) open.push(id);
+					this.querySelector(`[data-city="${id}"] .track`)!.innerHTML = parts.map(([x, y]) => `<b style="left:${(x / 24) * 100}%;width:${((y - x) / 24) * 100}%"></b>`).join('');
+				}
+				this.style.setProperty('--now', String(now / 24));
+				this.querySelector('output')!.textContent = clock(now);
+				const overlap = [times.newyork[0], times.london[1]];
+				const key = open.includes('london') && open.includes('newyork') ? 'both' : open.length ? open.sort().join('-') : 'none';
+				this.querySelector('.verdict')!.innerHTML = `${t[`at.${key}`]} ${t.overlap.replace('{a}', clock(overlap[0])).replace('{b}', clock(overlap[1]))}`;
+			};
+			this.querySelectorAll<HTMLButtonElement>('[data-date]').forEach((b) => b.addEventListener('click', () => {
+				date = b.dataset.date!;
+				this.querySelectorAll('[data-date]').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+				draw();
+			}));
+			this.addEventListener('input', draw);
+			draw();
+		}
+	}
+	customElements.define('session-lab', SessionLab);
+</script>
+<style>
+	.tabs[hidden] { display: none; }
+	.zone { display: flex; align-items: center; gap: 0.6rem; margin: 1rem 0 0; }
+	select { padding: 0.35rem 0.5rem; border: 1px solid var(--otc-rule); border-radius: 0.4rem; background: var(--otc-paper); color: var(--otc-ink); font: inherit; }
+	.strip { --city: 6.5rem; position: relative; margin: 1.25rem 0 0.75rem; }
+	.row { display: grid; grid-template-columns: var(--city) 1fr; align-items: center; margin: 0 0 0.6rem; }
+	.city { color: var(--otc-ink); font-weight: 600; }
+	.track { position: relative; height: 1.7rem; border-radius: 0.3rem; background: var(--otc-rule); overflow: hidden; }
+	.track :global(b) { position: absolute; top: 0; bottom: 0; background: var(--otc-entry); transition: left 0.35s, width 0.35s; }
+	.ruler { position: relative; height: 1.2rem; color: var(--otc-muted); font-size: 0.85rem; }
+	.ruler i { position: absolute; font-style: normal; transform: translateX(-50%); }
+	.ruler i:first-child { transform: none; }
+	.ruler i:last-child { transform: translateX(-100%); }
+	.now { position: absolute; top: -0.3rem; bottom: 1.6rem; left: calc(var(--city) + (100% - var(--city)) * var(--now, 0)); width: 2px; background: var(--otc-level); }
+	@media (max-width: 40rem) { .strip { --city: 5.2rem; } }
+	@media (prefers-reduced-motion: reduce) { .track :global(b) { transition: none; } }
+</style>

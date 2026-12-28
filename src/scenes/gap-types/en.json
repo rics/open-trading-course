@@ -1,0 +1,11 @@
+{
+  "title": "Three gaps in the same rise",
+  "alt.main": "Price leaves a sideways range with a gap, rises, opens another gap, rises further and opens a third before falling.",
+  "b": "breakaway",
+  "c": "continuation",
+  "e": "exhaustion",
+  "s1": "<strong>Breakaway:</strong> the gap leaves a sideways range and is not closed.",
+  "s2": "<strong>Continuation:</strong> it appears midway, with the trend already under way.",
+  "s3": "<strong>Exhaustion?</strong> Another gap after a long move. In the moment, it is identical to the previous one.",
+  "s4": "<strong>The gap was closed right away.</strong> Only now can it be called exhaustion."
+}

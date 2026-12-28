@@ -1,0 +1,12 @@
+{
+  "title": "The same day, with and without a clock",
+  "tab.time": "By time",
+  "tab.price": "By price",
+  "alt.time": "Forty candles: a rise, a long quiet stretch near 56 and a fall to 49.",
+  "alt.price": "The same day in Renko bricks of 1: a rise and a fall, with almost no quiet stretch.",
+  "lunch": "quiet hours",
+  "t1": "<strong>In the morning, a lot of movement in 10 candles.</strong>",
+  "t2": "<strong>At lunch, 18 candles and almost nothing.</strong> The time chart gives them most of the screen.",
+  "t3": "<strong>In the afternoon, the fall of almost 7 points takes only 12 candles.</strong>",
+  "p1": "<strong>By price, lunch almost disappears.</strong> Only the rise and the fall remain. In exchange, you no longer know what time anything happened."
+}

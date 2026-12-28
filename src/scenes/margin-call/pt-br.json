@@ -1,0 +1,11 @@
+{
+  "title": "O saldo cruza a margem mínima",
+  "alt.main": "O saldo cai de 1.000 para 470, abaixo do mínimo de 500, e a posição é encerrada. Depois, o preço se recupera sem ela.",
+  "min": "mínimo exigido: 500",
+  "real": "encerrada",
+  "later": "sem você",
+  "x": "tempo",
+  "s1": "<strong>A posição perde, e o saldo da conta cai junto.</strong> O mínimo exigido para mantê-la é 500.",
+  "s2": "<strong>O saldo cruza o mínimo.</strong> A corretora pede mais dinheiro ou encerra a posição, às vezes sem avisar.",
+  "s3": "<strong>Depois, o preço voltou.</strong> Não fez diferença: a posição já não existia. Estar certo depois não devolve a perda."
+}

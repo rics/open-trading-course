@@ -1,0 +1,71 @@
+---
+title: "Scalp de fluxo: absorção em nível"
+lesson: "14.25"
+question: "Como transformar uma absorção em uma operação curta?"
+description: "Regra completa do scalp de absorção: contexto, gatilho, stop, alvo, custos, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "scalp", "fluxo"]
+synonyms: ["absorção", "absorption scalp", "tape reading", "delta"]
+prerequisites: ["09.07", "10.07", "14.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **compra quando muita venda agressiva bate em uma região e o preço não cai mais**. Alguém está comprando tudo o que vendem ali, com ordens passivas.
+
+Os preços do gráfico estão em ticks. Cada candle cobre poucos segundos. Você vê isso no book e no times & trades, ao vivo.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-absorption" />
+
+## Contexto em que vale
+
+1. **Uma região marcada no gráfico maior.** Absorção no meio do nada diz pouco.
+2. **Venda agressiva bem acima do normal** do horário.
+3. **Spread de um tick** e mercado líquido.
+
+## Gatilho de entrada
+
+1. A venda agressiva bate na mesma região por pelo menos três ondas.
+2. O preço não faz nova mínima, ou passa dela por um ou dois ticks e volta.
+3. A venda diminui, e o preço sobe acima da região. Compre ali, em 45,4.
+
+## Stop
+
+Abaixo da região defendida: 43,2, com risco de 2,2 ticks. Se ela for perdida, quem absorvia saiu, e a queda pode ser rápida.
+
+## Alvo
+
+Antes do último topo do gráfico curto: 48,7. São 3,3 ticks, ou 1,5R, **antes dos custos**.
+
+## Quando não operar
+
+- A região não estava marcada antes.
+- Falta pouco para uma notícia.
+- O custo de ida e volta passa de um terço do alvo.
+- Você está vendo só ordens paradas no book. Elas podem ser canceladas (aula 09.10).
+
+## O custo decide
+
+Se entrar e sair custa 1 tick, a operação do exemplo ganha 2,3 ticks quando acerta e perde 3,2 quando erra. O 1,5R do gráfico vira 0,7R na prática, e o ponto de equilíbrio sobe de 40% para 58% de acerto.
+
+## Como testar
+
+1. Dados de fluxo são caros e difíceis de testar no passado. Grave a sua tela.
+2. Marque as absorções **antes** de ver o desfecho e reveja depois.
+3. Anote também as que falharam. Elas parecem iguais até o último instante.
+4. Comece no simulador, com pelo menos 100 casos, e desconte um tick por operação.
+
+<Mistake>
+Chamar de absorção qualquer delta muito negativo. O que importa é a venda sem resultado. Se o preço cai junto, é só venda.
+</Mistake>
+
+<Exercise>
+Uma ordem enorme de compra aparece parada no book, em 44. Quase nada é negociado, e o preço está em 46. Isso é absorção?
+
+<Fragment slot="answer">
+Não. Absorção é negócio realizado. Essa ordem é só uma intenção, e pode sumir antes de o preço chegar.
+</Fragment>
+</Exercise>

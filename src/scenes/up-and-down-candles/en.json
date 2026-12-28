@@ -1,0 +1,15 @@
+{
+  "title": "What the color means",
+  "tab.basic": "The basics",
+  "tab.trap": "The catch",
+  "alt.basic": "A bullish candle from 20.0 to 21.2 and a bearish one from 21.2 to 20.4.",
+  "alt.trap": "The previous close was 21.9. The next candle opens at 19.6 and closes at 20.6: it is bullish, but below the previous close.",
+  "up": "closed above the open",
+  "down": "closed below",
+  "prev": "previous close 21.9",
+  "trap": "bullish candle",
+  "a1": "<strong>A bullish candle.</strong> It opened at 20.0 and closed at 21.2. In this course, the body is hollow.",
+  "a2": "<strong>A bearish candle.</strong> It opened at 21.2 and closed at 20.4. The body is solid.",
+  "b1": "<strong>Price closes at 21.9.</strong> Then the market closes, and bad news comes out.",
+  "b2": "<strong>The next candle is bullish, but the asset fell.</strong> It opened at 19.6 and closed at 20.6, still 1.3 below the previous close."
+}

@@ -1,0 +1,50 @@
+---
+title: "Doji"
+lesson: "02.11"
+question: "What does a doji mean?"
+description: "That the candle opened and closed at almost the same price. It is a tie, not a turn. See the types and what is missing for a signal."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["doji", "dragonfly doji", "gravestone doji", "long-legged doji"]
+prerequisites: ["02.10"]
+sourceHash: "e5add9115850"
+---
+
+import { LessonChart, CandleLab, Mistake, Exercise } from '@lesson';
+
+**A doji is a candle that closes almost where it opened.** The body becomes a dash. In this course's terms, the body is up to **5% of the range**.
+
+## The same tie, two endings
+
+<LessonChart scene="doji-places" />
+
+## The types
+
+| Name | Wicks | What happened |
+| --- | --- | --- |
+| **Long-legged** | On both sides | Price went to both extremes and came back |
+| **Dragonfly** | Only below | The fall was undone |
+| **Gravestone** | Only above | The rise was undone |
+
+The last two are rejections, and are read like the pin bar in lesson 02.14.
+
+<CandleLab open={50} high={90} low={12} close={51} />
+
+## What it says
+
+That nobody won during that period. After a strong move, this may show fatigue. In the middle of a sideways market, it is normal and says nothing.
+
+In assets with little trading, dojis appear simply because almost nobody traded.
+
+<Mistake>
+Selling because "a doji appeared at the top". The top only gets that name after price falls. Wait for a candle that confirms, at a place you marked beforehand.
+</Mistake>
+
+<Exercise>
+Open 31.20, high 32.00, low 30.40 and close 31.24. Is it a doji in this course?
+
+<Fragment slot="answer">
+The body is 0.04 and the range 1.60: 2.5%. It is a long-legged doji, with similar wicks on both sides.
+</Fragment>
+</Exercise>

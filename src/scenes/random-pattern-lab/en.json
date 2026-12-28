@@ -1,0 +1,11 @@
+{
+  "gapTitle": "Fair value gaps on a random chart",
+  "blockTitle": "Order blocks on a random chart",
+  "ask": "No institution traded here. The candles were drawn at random.",
+  "alt": "A random candlestick chart with the zones found highlighted.",
+  "fresh": "Draw another chart",
+  "note": "Computer-generated random candles. Dashed zone: price has not come back yet.",
+  "none": "<strong>No zones in this draw.</strong> Try another.",
+  "gap": "<strong>{n} gaps on this chart, and price came back to {k} of them.</strong> Over 300 random charts, {p}% were revisited within 20 candles.",
+  "block": "<strong>{n} order blocks on this chart, and price came back to {k} of them.</strong> Over 300 random charts, {p}% were revisited within 20 candles."
+}

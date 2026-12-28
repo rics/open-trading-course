@@ -1,0 +1,23 @@
+{
+  "title": "A double bottom: only after confirmation",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "Two lows near 50.5 and a high between them at 55.2. A candle closes above the line, at 56. Buy at 56.3, stop at 54.0 and target at 60.1, which is reached.",
+  "alt.bad": "Two lows near 50.5 and a high between them at 55.2. A candle closes above the line, at 56. Buy at 56.3. Price turns back and hits the stop at 54.0.",
+  "alt.skip": "Price touches the confirmation line, closes below it and breaks both lows.",
+  "entry": "buy 56.3",
+  "stop": "stop 54.0",
+  "target": "target 60.1",
+  "zone": "two lows",
+  "neck": "confirmation line",
+  "s1": "<strong>Context.</strong> After a fall, two lows in the same area and a high between them.",
+  "s2": "<strong>Signal.</strong> A candle closes above the middle high. Now the double bottom exists.",
+  "s3": "<strong>Trigger.</strong> The next candle passes the high of the signal.",
+  "s4": "<strong>Stop below the confirmation candle, target from the height of the pattern.</strong> Risk of 2.3 and gain of 3.8, or 1.7R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.7R, minus costs.",
+  "b5": "<strong>Price returns below the line and hits the stop.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>Two similar lows.</strong> It is still only a suspicion.",
+  "k2": "<strong>Price touches the line and closes below it.</strong> It did not confirm. There is no trade.",
+  "k3": "<strong>Both lows are broken.</strong> Whoever bought \"the second low\" traded a pattern that never existed."
+}

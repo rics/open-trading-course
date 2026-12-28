@@ -1,0 +1,49 @@
+---
+/** Interactive exercise: how the average result spreads in small samples of one fixed rule. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('sample-lab', toLocale(Astro.locals.starlightRoute.locale)) as unknown as Record<string, string> & { rows: string[] };
+---
+<sample-lab class="figure tool not-content" data-verdict={t.verdict}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg class="chart" viewBox="0 0 360 300" role="img" aria-label={t.alt}>
+		<line class="zero" y1="10" y2="272" /><line class="true" y1="10" y2="272" />
+		<text class="zero-label" y="292" text-anchor="middle">{t.zero}</text><text class="true-label" y="292" text-anchor="middle">{t.true}</text>
+		{t.rows.map((r, i) => <text x="4" y={i * 88 + 24}>{r}</text>)}
+		<g class="dots" />
+	</svg>
+	<button type="button" class="action">{t.draw}</button>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</sample-lab>
+<script>
+	class SampleLab extends HTMLElement {
+		connectedCallback() {
+			const x = (v: number) => 170 + (Math.max(-0.75, Math.min(0.95, v)) - 0.1) * 200;
+			for (const [name, v] of [['zero', 0], ['true', 0.2]] as const) {
+				this.querySelector(`.${name}`)!.setAttribute('x1', String(x(v)));
+				this.querySelector(`.${name}`)!.setAttribute('x2', String(x(v)));
+				this.querySelector(`.${name}-label`)!.setAttribute('x', String(x(v) + (name === 'zero' ? -14 : 18)));
+			}
+			const draw = () => {
+				const samples = [20, 50, 200].map((n) => Array.from({ length: 40 }, () => Array.from({ length: n }, (): number => (Math.random() < 0.4 ? 2 : -1)).reduce((a, b) => a + b, 0) / n));
+				this.querySelector('.dots')!.innerHTML = samples.map((s, row) => s.map((v, i) => `<circle class="${v < 0 ? 'down' : 'up'}" cx="${x(v).toFixed(1)}" cy="${row * 88 + 38 + ((i * 7) % 11) * 4}" r="4"/>`).join('')).join('');
+				const losing = samples.map((s) => s.filter((v) => v < 0).length);
+				this.querySelector('.verdict')!.innerHTML = this.dataset.verdict!.replace('{a}', String(losing[0])).replace('{c}', String(losing[2]));
+			};
+			this.querySelector('button')!.addEventListener('click', draw);
+			draw();
+		}
+	}
+	customElements.define('sample-lab', SampleLab);
+</script>
+<style>
+	svg { display: block; width: 100%; max-width: 34rem; margin: 1rem auto; }
+	line { stroke: var(--otc-muted); stroke-dasharray: 3 4; }
+	.true { stroke: var(--otc-entry); stroke-dasharray: none; stroke-width: 2; }
+	text { font-size: 12px !important; fill: var(--otc-muted) !important; }
+	.true-label { fill: var(--otc-entry) !important; }
+	svg :global(circle) { fill: none; stroke: var(--otc-up); stroke-width: 1.75; }
+	svg :global(circle.down) { fill: var(--otc-down); stroke: var(--otc-down); }
+</style>

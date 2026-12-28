@@ -1,0 +1,52 @@
+---
+title: "Risk of ruin: a first look"
+lesson: "00.08"
+question: "Can a good strategy break my account?"
+description: "Yes, if the risk per trade is large. See the same rule at five sizes of risk."
+level: essential
+minutes: 4
+tags: ["foundations", "risk"]
+synonyms: ["risk of ruin", "blowing up an account", "ruin"]
+prerequisites: ["00.06"]
+sourceHash: "d8e4a6989cc1"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Risk of ruin is the chance of losing so much that you can no longer continue.** It depends on the rule and, even more, on how much you risk on each trade.
+
+## The same rule, five sizes
+
+<LessonChart scene="ruin-by-risk" />
+
+## Why this happens
+
+Losing streaks show up with any rule. At 1% risk, ten losses in a row take about 10% of the account. At 10% risk, they take 65%.
+
+And the way back is harder than the fall. Someone who loses 50% needs to gain **100%** to return to the start.
+
+## What "ruin" means for you
+
+It does not have to be zero. It can be the point at which:
+
+- the balance no longer allows the smallest position in the market;
+- you can no longer follow the rule;
+- the loss starts to affect your life.
+
+Write that value down **before** you start. For many people, it is well above half of the account.
+
+## What if the rule loses on average?
+
+Then ruin is only a matter of time, at any size. Risking little makes the fall slower and gives you time to notice. The full math is in Module 11.
+
+<Mistake>
+Raising the risk "because the account is small". It is in a small account that a bad streak reaches the point of no return sooner.
+</Mistake>
+
+<Exercise>
+An account of 1,000 takes five losses in a row. How much is left at 2% risk per trade? And at 20%?
+
+<Fragment slot="answer">
+At 2%, about 904 is left. At 20%, about 328. In the first case, the person keeps trading the same rule. In the second, they need to triple what is left to get back to the start.
+</Fragment>
+</Exercise>

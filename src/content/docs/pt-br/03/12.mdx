@@ -1,0 +1,45 @@
+---
+title: "Three Line Break"
+lesson: "03.12"
+question: "Quando o Three Line Break muda de lado?"
+description: "Só quando o fechamento rompe as três últimas linhas. Veja a regra, o que ela filtra e quanto custa."
+level: essential
+minutes: 3
+tags: ["gráficos", "tendência"]
+synonyms: ["line break chart", "TLB", "três linhas"]
+prerequisites: ["03.06"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**O Three Line Break acrescenta uma linha a cada novo extremo de fechamento e só muda de lado quando o preço rompe as três últimas linhas.** O tempo e os pavios ficam de fora.
+
+## Mude o número de linhas
+
+<ChartTypeLab type="break" />
+
+## A regra
+
+1. Fechou acima da última linha de alta: desenhe **mais uma** de alta.
+2. Fechou no meio: **não desenhe nada**.
+3. Fechou abaixo do ponto mais baixo das três últimas linhas: desenhe a primeira de **queda**.
+
+## A diferença para o Renko
+
+No Renko, a distância para virar é fixa. Aqui, ela **se adapta**. Depois de linhas longas, é preciso andar muito. Depois de linhas curtas, pouco.
+
+## O custo do filtro
+
+Esperar três linhas evita muitas viradas falsas e devolve boa parte do ganho quando a virada é verdadeira. Com duas linhas, você reage antes e erra mais vezes. Não existe número que resolva os dois lados.
+
+<Mistake>
+Usar a linha de virada como stop sem medir a distância. Depois de três linhas longas, ela pode estar tão longe que a posição precisa ser bem menor (aula 05.05).
+</Mistake>
+
+<Exercise>
+As três últimas linhas de alta vão de 50 a 52, de 52 a 53 e de 53 a 56. Que fechamento vira o gráfico para queda?
+
+<Fragment slot="answer">
+Qualquer um abaixo de 50, o ponto mais baixo das três.
+</Fragment>
+</Exercise>

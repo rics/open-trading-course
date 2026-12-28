@@ -1,0 +1,30 @@
+{
+  "title": "Alerta ou normal?",
+  "ask": "Leia cada frase como se tivesse chegado no seu celular.",
+  "options": [
+    "Alerta",
+    "Normal"
+  ],
+  "items": [
+    {
+      "q": "“Rendimento fixo de 5% ao mês operando day trade.”",
+      "answer": 0,
+      "why": "Day trade tem resultado incerto. Rendimento fixo e day trade não cabem na mesma frase."
+    },
+    {
+      "q": "“As vagas fecham hoje. Depois, só no ano que vem.”",
+      "answer": 0,
+      "why": "A pressa serve para você não conferir. Uma boa decisão continua boa amanhã."
+    },
+    {
+      "q": "“Esta estratégia perdeu 58% das operações no teste. Veja as regras e os custos usados.”",
+      "answer": 1,
+      "why": "Mostrar perdas, regras e custos permite que você confira. Ainda não prova que funciona, mas é a forma honesta de apresentar."
+    },
+    {
+      "q": "“Indique três amigos e ganhe uma parte do rendimento deles.”",
+      "answer": 0,
+      "why": "Ganhar por trazer pessoas é a marca de uma pirâmide: o dinheiro de quem entra paga quem já estava."
+    }
+  ]
+}

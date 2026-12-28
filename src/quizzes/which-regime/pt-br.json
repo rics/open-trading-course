@@ -1,0 +1,42 @@
+{
+  "title": "Em que regime isto entra?",
+  "ask": "Pense em onde você operou e se fechou no mesmo dia.",
+  "options": [
+    "B3, operação comum",
+    "B3, day trade",
+    "Cripto no Brasil",
+    "Exterior"
+  ],
+  "items": [
+    {
+      "q": "Comprou WIN às 10h e vendeu às 11h.",
+      "answer": 1,
+      "why": "Abriu e fechou no mesmo dia, na bolsa."
+    },
+    {
+      "q": "Comprou uma ação na segunda e vendeu na quinta.",
+      "answer": 0,
+      "why": "Dias diferentes, na bolsa."
+    },
+    {
+      "q": "Comprou bitcoin e vendeu uma hora depois, em corretora estrangeira.",
+      "answer": 3,
+      "why": "O que decide é onde a corretora fica."
+    },
+    {
+      "q": "Comprou um ETF de bitcoin na B3 e vendeu no mês seguinte.",
+      "answer": 0,
+      "why": "O ETF é um ativo de bolsa. Não segue a regra de cripto."
+    },
+    {
+      "q": "Vendeu EUR/USD em uma corretora de fora e fechou no mesmo dia.",
+      "answer": 3,
+      "why": "Forex em corretora estrangeira é aplicação no exterior."
+    },
+    {
+      "q": "Vendeu ether em uma corretora brasileira.",
+      "answer": 2,
+      "why": "Ganho de capital, com limite mensal."
+    }
+  ]
+}

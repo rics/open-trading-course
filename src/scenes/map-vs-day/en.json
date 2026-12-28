@@ -1,0 +1,15 @@
+{
+  "title": "The morning map against what happened",
+  "alt.main": "Zones marked in the morning, a buy on the pullback, an exit at the target and a move on to 54.",
+  "top": "morning zone",
+  "low": "morning zone",
+  "entry1": "pullback",
+  "in": "buy 51.30",
+  "stop": "stop",
+  "out": "target 53",
+  "after": "reached 54",
+  "s1": "<strong>The zones were marked before the open.</strong> Price respected both. The map was good.",
+  "s2": "<strong>The buy was not on the map.</strong> The plan was to buy at the lower zone. Note it: an entry outside the plan.",
+  "s3": "<strong>An exit at the target, with 2.4R.</strong> It won. The execution score is still low.",
+  "s4": "<strong>Price continued to 54.</strong> Note that too, without regret: it is data about the size of the target."
+}

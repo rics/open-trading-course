@@ -1,0 +1,21 @@
+{
+  "title": "Practice the replay",
+  "ask": "Move forward one candle at a time. When your rule shows up, buy or sell. The stop goes past the extreme of the last 5 candles, and the target is at 2R.",
+  "next": "Next candle",
+  "buy": "Buy",
+  "sell": "Sell",
+  "fresh": "New chart",
+  "alt": "A candlestick chart that moves forward one candle at a time.",
+  "wait": "No open trade. What are you waiting to see?",
+  "open": "<strong>{side} at {e}.</strong> Stop at {s}, target at {t}. Now just move forward.",
+  "long": "Bought",
+  "short": "Sold",
+  "stop": "<strong>Stop hit: −1R.</strong> Note whether the entry followed your rule.",
+  "target": "<strong>Target hit: +2R.</strong> Note whether the entry followed your rule.",
+  "end": "<strong>The chart is over.</strong> The open trade was closed at {r}.",
+  "over": "<strong>The chart is over.</strong> Open another one to continue.",
+  "none": "No trades yet.",
+  "sum": "{n} trades, a total of {r}.",
+  "one": "1 trade, {r}.",
+  "note": "A computer-generated random chart: it trains the process and does not test a rule. If stop and target fall in the same candle, the stop counts."
+}
