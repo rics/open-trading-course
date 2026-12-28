@@ -1,0 +1,30 @@
+{
+  "title": "Fator novo ou repetido?",
+  "ask": "Você já tem uma tendência de alta e um suporte. Cada item abaixo acrescenta informação?",
+  "options": [
+    "Acrescenta",
+    "Repete"
+  ],
+  "items": [
+    {
+      "q": "O gráfico diário também está em alta.",
+      "answer": 0,
+      "why": "É outra escala, e responde a uma pergunta que o gráfico menor não responde."
+    },
+    {
+      "q": "Uma segunda linha, desenhada no mesmo suporte.",
+      "answer": 1,
+      "why": "É o mesmo nível, marcado de novo."
+    },
+    {
+      "q": "O volume caiu durante o recuo.",
+      "answer": 0,
+      "why": "O volume é uma informação que não está nos preços."
+    },
+    {
+      "q": "Três osciladores mostram \"sobrevendido\" ao mesmo tempo.",
+      "answer": 1,
+      "why": "Os três fazem contas parecidas com os mesmos preços. Contam como um."
+    }
+  ]
+}
