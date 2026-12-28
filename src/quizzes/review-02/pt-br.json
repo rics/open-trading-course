@@ -1,5 +1,5 @@
 {
-  "title": "Oito perguntas sobre o Módulo 2",
+  "title": "Doze perguntas sobre o Módulo 2",
   "ask": "Se errar mais de duas, releia as aulas indicadas antes de seguir.",
   "items": [
     {
@@ -81,6 +81,46 @@
       ],
       "answer": 0,
       "why": "Se não muda uma decisão, é enfeite. (Aula 03.17)"
+    },
+    {
+      "q": "Martelo e enforcado diferem em quê?",
+      "options": [
+        "Na cor do corpo",
+        "No movimento que veio antes",
+        "No tamanho do pavio"
+      ],
+      "answer": 1,
+      "why": "A forma é a mesma. O contexto dá o nome. (Aula 02.15)"
+    },
+    {
+      "q": "Máxima menor e mínima maior do que as do candle anterior. O que é?",
+      "options": [
+        "Outside bar",
+        "Inside bar",
+        "Engolfo"
+      ],
+      "answer": 1,
+      "why": "O candle inteiro cabe dentro do anterior. (Aula 02.17)"
+    },
+    {
+      "q": "Um candle enorme aparece saindo de uma base parada. O que combina mais?",
+      "options": [
+        "Ignição",
+        "Exaustão",
+        "Doji"
+      ],
+      "answer": 0,
+      "why": "No fim de um movimento longo, a mesma forma poderia ser exaustão. (Aulas 02.25 e 02.26)"
+    },
+    {
+      "q": "Corpos de alta encolhendo e pavios de cima crescendo. O que isso sugere?",
+      "options": [
+        "Que a queda começou",
+        "Que a alta está cansando",
+        "Que a alta vai acelerar"
+      ],
+      "answer": 1,
+      "why": "Cansar não é virar. Falta a estrutura mudar. (Aula 02.27)"
     }
   ]
 }

@@ -1275,5 +1275,103 @@
       "term": "Economic calendar",
       "definition": "A list of economic announcements with a set date and time."
     }
+  },
+  {
+    "id": "inside-bar",
+    "lessons": [
+      "02.17"
+    ],
+    "pt-br": {
+      "term": "Inside bar",
+      "definition": "Candle cuja máxima e mínima ficam dentro das do candle anterior."
+    },
+    "en": {
+      "term": "Inside bar",
+      "definition": "A candle whose high and low stay within those of the previous one."
+    }
+  },
+  {
+    "id": "outside-bar",
+    "lessons": [
+      "02.18"
+    ],
+    "pt-br": {
+      "term": "Outside bar",
+      "definition": "Candle com máxima maior e mínima menor do que o anterior."
+    },
+    "en": {
+      "term": "Outside bar",
+      "definition": "A candle with a higher high and a lower low than the previous one."
+    }
+  },
+  {
+    "id": "hammer",
+    "lessons": [
+      "02.15"
+    ],
+    "pt-br": {
+      "term": "Martelo",
+      "definition": "Candle de corpo pequeno em cima e pavio longo embaixo, depois de uma queda."
+    },
+    "en": {
+      "term": "Hammer",
+      "definition": "A candle with a small body on top and a long lower wick, after a fall."
+    }
+  },
+  {
+    "id": "shooting-star",
+    "lessons": [
+      "02.16"
+    ],
+    "pt-br": {
+      "term": "Shooting star (estrela cadente)",
+      "definition": "Candle de corpo pequeno embaixo e pavio longo em cima, depois de uma alta."
+    },
+    "en": {
+      "term": "Shooting star",
+      "definition": "A candle with a small body at the bottom and a long upper wick, after a rise."
+    }
+  },
+  {
+    "id": "marubozu",
+    "lessons": [
+      "02.12"
+    ],
+    "pt-br": {
+      "term": "Marubozu",
+      "definition": "Candle quase sem pavios, que abre em uma ponta e fecha na outra."
+    },
+    "en": {
+      "term": "Marubozu",
+      "definition": "A candle with almost no wicks, opening at one end and closing at the other."
+    }
+  },
+  {
+    "id": "ignition-candle",
+    "lessons": [
+      "02.25"
+    ],
+    "pt-br": {
+      "term": "Candle de ignição",
+      "definition": "Candle bem maior do que os anteriores, que sai de uma área parada."
+    },
+    "en": {
+      "term": "Ignition candle",
+      "definition": "A candle much larger than the previous ones, leaving a quiet area."
+    }
+  },
+  {
+    "id": "exhaustion-candle",
+    "lessons": [
+      "02.26"
+    ],
+    "pt-br": {
+      "term": "Candle de exaustão",
+      "definition": "Candle muito grande no fim de um movimento longo, sem continuação."
+    },
+    "en": {
+      "term": "Exhaustion candle",
+      "definition": "A very large candle at the end of a long move, without continuation."
+    }
   }
 ]

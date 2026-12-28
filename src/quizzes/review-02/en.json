@@ -1,5 +1,5 @@
 {
-  "title": "Eight questions on Module 2",
+  "title": "Twelve questions on Module 2",
   "ask": "If you miss more than two, reread the lessons shown before moving on.",
   "items": [
     {
@@ -81,6 +81,46 @@
       ],
       "answer": 0,
       "why": "If it does not change a decision, it is decoration. (Lesson 03.17)"
+    },
+    {
+      "q": "How do a hammer and a hanging man differ?",
+      "options": [
+        "In the color of the body",
+        "In the move that came before",
+        "In the size of the wick"
+      ],
+      "answer": 1,
+      "why": "The shape is the same. Context gives the name. (Lesson 02.15)"
+    },
+    {
+      "q": "A lower high and a higher low than the previous candle. What is it?",
+      "options": [
+        "Outside bar",
+        "Inside bar",
+        "Engulfing"
+      ],
+      "answer": 1,
+      "why": "The whole candle fits inside the previous one. (Lesson 02.17)"
+    },
+    {
+      "q": "A huge candle appears, leaving a quiet base. What fits best?",
+      "options": [
+        "Ignition",
+        "Exhaustion",
+        "Doji"
+      ],
+      "answer": 0,
+      "why": "At the end of a long move, the same shape could be exhaustion. (Lessons 02.25 and 02.26)"
+    },
+    {
+      "q": "Bullish bodies shrinking and upper wicks growing. What does it suggest?",
+      "options": [
+        "That the fall has begun",
+        "That the rise is tiring",
+        "That the rise will speed up"
+      ],
+      "answer": 1,
+      "why": "Tiring is not turning. The structure still has to change. (Lesson 02.27)"
     }
   ]
 }
