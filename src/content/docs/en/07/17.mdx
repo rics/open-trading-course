@@ -1,0 +1,49 @@
+---
+title: "Moving average envelopes"
+lesson: "07.17"
+question: "What are moving average envelopes for?"
+description: "Two lines at a fixed percentage from the average. Simple, and blind to volatility."
+level: essential
+minutes: 3
+tags: ["indicators", "volatility"]
+synonyms: ["moving average envelope", "percentage bands"]
+prerequisites: ["07.14"]
+sourceHash: "d12f177f09bc"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**Envelopes are lines at a fixed percentage above and below an average.** They show when price is far from it, with a ruler that does not change.
+
+## Find the percentage
+
+<IndicatorLab kind="envelope" />
+
+Notice that 2% can be narrow on one chart and wide on another. That is the flaw and also the usefulness.
+
+## Against the other bands
+
+| | Ruler |
+| --- | --- |
+| **Envelope** | Fixed: always the same percentage |
+| **Bollinger** | Changes with standard deviation |
+| **Keltner** | Changes with ATR |
+
+## When they still make sense
+
+- **Comparing eras.** If 5% was a lot last year and is common today, volatility has changed.
+- **A single asset, on the daily chart**, where you know what a large distance is.
+
+For the rest, a band that adapts usually serves better. Know envelopes to understand older material.
+
+<Mistake>
+Using the same percentage on different assets. A distance of 3% is rare in an index and routine in a cryptocurrency.
+</Mistake>
+
+<Exercise>
+In the exercise, find a distance that leaves 5 to 10 closes outside. Draw again. Does it still fit?
+
+<Fragment slot="answer">
+Often not. The volatility of the new chart is different, and the fixed ruler does not follow it.
+</Fragment>
+</Exercise>
