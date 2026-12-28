@@ -1,0 +1,47 @@
+---
+title: "Order book: what it hides"
+lesson: "09.03"
+question: "What does the order book not show?"
+description: "Stops, icebergs, market orders and intentions. Much of what moves price arrives without warning."
+level: essential
+minutes: 4
+tags: ["order flow", "book"]
+synonyms: ["hidden liquidity"]
+prerequisites: ["09.02"]
+sourceHash: "aa6f428ab3f8"
+---
+
+import { Quiz, Mistake, Exercise } from '@lesson';
+
+**The book only shows visible limit orders. What moves price suddenly was almost never there.** Know the blind spots before trusting the screen.
+
+## Shown or not?
+
+<Quiz set="book-hides" />
+
+## The four blind spots
+
+1. **Market orders.** They consume the queue and do not wait in it.
+2. **Stops.** Many together, below a low, become a wave of market orders (lesson 06.18).
+3. **Hidden quantity.** Part of an order may stay off screen.
+4. **Other places.** In several markets, there are trades outside the book you see (lesson 09.26).
+
+## Cancelling is normal
+
+Most orders entered in electronic markets are cancelled without trading. Robots adjust prices all the time. A large queue that vanishes does not prove bad faith. It proves that **a queue is not a commitment**.
+
+## How to use it with this in mind
+
+Treat every number in the book as "for now". Only what has been **traded** is a fact, and that is on the next screen.
+
+<Mistake>
+Placing the stop right behind a large queue, "protected" by it. If the queue leaves, there is nothing there.
+</Mistake>
+
+<Exercise>
+Price falls quickly, and the bid side looked full. Give two explanations.
+
+<Fragment slot="answer">
+Buy orders were withdrawn when the fall began, or sell stops triggered and consumed the queues. Both usually happen together.
+</Fragment>
+</Exercise>
