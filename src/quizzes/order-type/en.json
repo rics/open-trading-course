@@ -1,0 +1,31 @@
+{
+  "title": "Which order does the job?",
+  "ask": "Choose the type that fits each situation.",
+  "options": [
+    "Market",
+    "Limit",
+    "Stop"
+  ],
+  "items": [
+    {
+      "q": "Price is at 30. You want to buy if it falls to 28, and will not pay more.",
+      "answer": 1,
+      "why": "You set the worst acceptable price and wait."
+    },
+    {
+      "q": "You bought at 30 and want to get out automatically if price falls to 29.",
+      "answer": 2,
+      "why": "The order is held and triggers when price reaches it."
+    },
+    {
+      "q": "News changes everything, and you need to close the position now.",
+      "answer": 0,
+      "why": "The priority is getting filled, even without choosing the price."
+    },
+    {
+      "q": "Price is at 30. You only want to buy if it goes above 31.",
+      "answer": 2,
+      "why": "That is a buy stop. A buy limit at 31 would fill right away, because 30 is already better than 31."
+    }
+  ]
+}

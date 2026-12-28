@@ -1,0 +1,37 @@
+---
+title: "Ordem stop (stop loss)"
+lesson: "01.11"
+question: "Como sair de uma operação sem depender da coragem na hora?"
+description: "A ordem stop fica guardada e dispara quando o preço chega a um gatilho. Veja como ela limita a perda e o que ela não garante."
+level: essential
+minutes: 4
+tags: ["ordens", "risco"]
+synonyms: ["stop loss", "ordem stop", "stop de perda", "stop order", "buy stop"]
+prerequisites: ["01.10"]
+---
+
+import { LessonChart, Mistake, Exercise, Quiz } from '@lesson';
+
+**A ordem stop fica guardada e só dispara quando o preço chega a um valor que você definiu, o gatilho.** O uso mais importante é o **stop loss**: encerrar uma operação que deu errado.
+
+## Para sair e para entrar
+
+<LessonChart scene="stop-order" />
+
+## Por que enviar o stop junto com a entrada
+
+Antes de entrar, você pensa com calma. Depois, com o dinheiro perdendo, a cabeça procura motivos para esperar mais um pouco. A ordem já enviada não negocia com você.
+
+## O que o stop não garante
+
+O gatilho é um preço. A **execução** pode sair em outro, pior, se o mercado estiver rápido ou se abrir já além do stop. As aulas 01.15 e 01.16 mostram os dois casos.
+
+Confira também o tipo de stop da sua plataforma. Alguns, ao disparar, enviam uma ordem **limitada**. Se o preço passar direto pelo limite, ela não executa, e você continua na posição.
+
+<Mistake>
+Usar "stop mental", só na cabeça. Ele depende de você estar olhando, ter conexão e agir contra a própria vontade, tudo ao mesmo tempo.
+</Mistake>
+
+<Exercise>
+<Quiz set="order-type" />
+</Exercise>

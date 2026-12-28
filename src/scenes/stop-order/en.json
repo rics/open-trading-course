@@ -1,0 +1,19 @@
+{
+  "title": "What a stop order does",
+  "tab.protect": "To get out",
+  "tab.enter": "To get in",
+  "alt.protect": "Buy at 40, stop at 39. Price falls, triggers the stop and continues to 37.2.",
+  "alt.enter": "Price hits 40 several times. A buy stop is triggered when it passes that level.",
+  "entry": "buy 40.0",
+  "stop": "stop 39.0",
+  "saved": "loss avoided",
+  "level": "40.0",
+  "buystop": "buy stop",
+  "a1": "<strong>Buy at 40.0.</strong> If the idea is wrong, where do you get out?",
+  "a2": "<strong>A stop order is held at 39.0.</strong> It only becomes a sell order if price gets there.",
+  "a3": "<strong>Price touches 39.0, and the sale is triggered.</strong> The loss stays near the planned amount.",
+  "a4": "<strong>Price went on to 37.2.</strong> The stop did not avoid the loss. It kept it from growing.",
+  "b1": "<strong>Price cannot get past 40.0.</strong> You only want to buy if it does.",
+  "b2": "<strong>The buy stop triggers above 40.0.</strong> It buys at a higher price than the current one, on purpose.",
+  "b3": "<strong>This time, the move went on.</strong> Often it comes back, which is why the entry also needs an exit stop."
+}

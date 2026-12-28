@@ -1,0 +1,31 @@
+{
+  "title": "Que ordem resolve?",
+  "ask": "Escolha o tipo que combina com cada situação.",
+  "options": [
+    "A mercado",
+    "Limitada",
+    "Stop"
+  ],
+  "items": [
+    {
+      "q": "O preço está em 30. Você quer comprar se ele cair até 28, e não aceita pagar mais.",
+      "answer": 1,
+      "why": "Você define o pior preço aceitável e espera."
+    },
+    {
+      "q": "Você comprou a 30 e quer sair sozinho se o preço cair até 29.",
+      "answer": 2,
+      "why": "A ordem fica guardada e dispara quando o preço chega ao gatilho."
+    },
+    {
+      "q": "Uma notícia muda tudo, e você precisa fechar a posição agora.",
+      "answer": 0,
+      "why": "A prioridade é executar, mesmo sem escolher o preço."
+    },
+    {
+      "q": "O preço está em 30. Você só quer comprar se ele passar de 31.",
+      "answer": 2,
+      "why": "É uma compra stop. Uma compra limitada a 31 executaria na hora, porque 30 já é melhor que 31."
+    }
+  ]
+}
