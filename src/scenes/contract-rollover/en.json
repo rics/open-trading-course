@@ -1,0 +1,14 @@
+{
+  "title": "The seam between two contracts",
+  "tab.raw": "Not adjusted",
+  "tab.adj": "Adjusted",
+  "alt.raw": "The chart jumps from 166.4 to 168.9 on the day the contract changes.",
+  "alt.adj": "The past was shifted up, and the seam disappears.",
+  "jump": "contract change",
+  "hole": "false gap",
+  "a1": "<strong>The expiring contract, in thousands of points.</strong>",
+  "a2": "<strong>The chart starts using the next one, which is worth more.</strong> It looks like a 2,500-point gap up. Nobody made that money.",
+  "a3": "<strong>Old supports end up in the wrong place.</strong> Now look at the adjusted series.",
+  "b1": "<strong>In the adjusted series, the platform shifts the past.</strong>",
+  "b2": "<strong>The drawing is continuous.</strong> In exchange, the old prices are not the ones that really traded."
+}

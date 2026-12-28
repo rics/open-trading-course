@@ -1,0 +1,56 @@
+---
+title: "Rolagem de contrato"
+lesson: "18.06"
+question: "O que é rolar um contrato futuro?"
+description: "É sair do contrato que vence e entrar no próximo. O preço dos dois é diferente, e isso cria um falso gap no gráfico."
+level: essential
+minutes: 5
+tags: ["futuros"]
+synonyms: ["rolagem", "rollover", "ajuste de série", "vencimento"]
+prerequisites: ["18.05"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**É fechar a posição no contrato que vence e abrir a mesma no seguinte.** Quem faz day trade não rola nada: só passa a operar o contrato com mais volume.
+
+<LessonChart scene="contract-rollover" />
+
+## Por que o próximo vale mais
+
+Ele embute os juros até uma data mais distante. Com juros no Brasil perto de 14% ao ano, dois meses a mais somam perto de 2% no índice, menos os dividendos do período. Isso não é previsão de alta.
+
+## Se você carrega posição
+
+1. Decida **antes** da semana do vencimento.
+2. Venda o que vence e compre o próximo, de preferência na mesma hora. Existe uma operação de rolagem que faz os dois juntos.
+3. Refaça o stop no novo contrato: some a mesma diferença.
+4. Conte o custo de mais uma ida e volta.
+
+Se não fizer nada, o contrato acaba em dinheiro na data, e você fica sem posição.
+
+## Séries de gráfico
+
+- **Sem ajuste:** mostra preços reais e tem falsos gaps.
+- **Com ajuste:** o desenho é limpo, e os números do passado são artificiais. É a melhor para médias, tendência e backtest.
+
+Para marcar a máxima de ontem ou o ajuste, use o **contrato em vigor**, e não a série.
+
+<Mistake>
+Fazer backtest de gap em uma série sem ajuste. A sua regra vai "ganhar" em gaps que não existiram.
+</Mistake>
+
+<Exercise>
+Você está comprado em WING27 a 167.000, com stop em 165.500. Na rolagem, o WINJ27 vale 2.400 pontos a mais. Onde fica o novo stop?
+
+<Fragment slot="answer">
+167.900. A distância até o preço continua a mesma.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Futuro de Ibovespa e mini-índice](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3).
+</Sources>
