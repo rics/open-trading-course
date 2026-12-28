@@ -1,0 +1,49 @@
+---
+title: "Correlação: duas posições, um risco só"
+lesson: "11.10"
+question: "Duas posições são dois riscos?"
+description: "Só se elas se movem de forma independente. Duas ações do mesmo setor são quase a mesma aposta com o dobro do tamanho."
+level: essential
+minutes: 4
+tags: ["risco", "correlação"]
+synonyms: ["correlation", "correlação entre ativos", "diversificação"]
+prerequisites: ["05.01"]
+---
+
+import { CorrelationLab, Mistake, Exercise } from '@lesson';
+
+**Correlação mede quanto dois ativos andam juntos, de −1 a +1.** Perto de +1, duas posições de 1% são uma de 2%.
+
+## Mude a correlação
+
+<CorrelationLab />
+
+## Onde ela se esconde
+
+- **Mesmo setor:** dois bancos, duas petroleiras.
+- **Mesma moeda:** comprado em EUR/USD e em GBP/USD, você está vendido em dólar duas vezes.
+- **Mesmo fator:** ações de crescimento e cripto costumam cair juntas quando os juros sobem.
+- **Índice e suas maiores ações.**
+- **Sentido contrário também conta:** comprado em índice e vendido em dólar no Brasil costuma ser a mesma aposta.
+
+## Regras simples
+
+1. Some o risco das posições do mesmo grupo e trate como **uma**.
+2. Defina um **teto de risco aberto** no total. Um exemplo: 4%.
+3. Se dois setups iguais aparecem juntos, escolha o melhor, ou divida o tamanho.
+
+## Não confie demais no número
+
+A correlação do último ano não garante a da próxima semana. Em crises, quase tudo cai junto. É na hora em que a diversificação faz mais falta que ela costuma falhar.
+
+<Mistake>
+Abrir cinco posições de 1% em cinco bancos e dizer que está diversificado. É um risco de quase 5% em um setor.
+</Mistake>
+
+<Exercise>
+Você está comprado em duas ações de bancos (1% cada), em uma mineradora (1%) e em ouro (1%). Quantas ideias independentes são?
+
+<Fragment slot="answer">
+Perto de três: bancos (2%), mineradora e ouro. O risco maior está nos bancos, e uma notícia do setor atinge os dois.
+</Fragment>
+</Exercise>
