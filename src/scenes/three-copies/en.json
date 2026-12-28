@@ -1,0 +1,8 @@
+{
+  "title": "Three indicators, almost the same line",
+  "alt.main": "RSI, stochastic and momentum rise and fall together, following price.",
+  "osc": "RSI, stochastic and momentum",
+  "s1": "<strong>Three indicators with different names and formulas.</strong> They all use the same prices.",
+  "s2": "<strong>They rise together and turn together.</strong> When one \"confirms\" another, it is only repeating it.",
+  "s3": "<strong>Three warnings are worth one.</strong> Keep the one you understand best and delete the others."
+}

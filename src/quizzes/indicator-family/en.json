@@ -1,0 +1,36 @@
+{
+  "title": "Which question does it answer?",
+  "ask": "Indicators from the same family repeat the same information.",
+  "options": [
+    "Trend",
+    "Pace",
+    "Volatility"
+  ],
+  "items": [
+    {
+      "q": "50-period moving average",
+      "answer": 0,
+      "why": "It shows the average direction of the last 50 candles."
+    },
+    {
+      "q": "RSI",
+      "answer": 1,
+      "why": "It compares the strength of recent rises and falls."
+    },
+    {
+      "q": "ATR",
+      "answer": 2,
+      "why": "It measures how much price swings, in any direction."
+    },
+    {
+      "q": "Stochastic",
+      "answer": 1,
+      "why": "It shows where price is within its recent range. It is a cousin of the RSI."
+    },
+    {
+      "q": "Bollinger Bands, by their width",
+      "answer": 2,
+      "why": "The width grows when price swings more."
+    }
+  ]
+}

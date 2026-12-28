@@ -1,0 +1,8 @@
+{
+  "title": "Três indicadores, quase a mesma linha",
+  "alt.main": "RSI, estocástico e momentum sobem e descem juntos, seguindo o preço.",
+  "osc": "RSI, estocástico e momentum",
+  "s1": "<strong>Três indicadores com nomes e fórmulas diferentes.</strong> Todos usam os mesmos preços.",
+  "s2": "<strong>Eles sobem juntos e viram juntos.</strong> Quando um \"confirma\" o outro, só está repetindo.",
+  "s3": "<strong>Três avisos valem por um.</strong> Fique com o que você entende melhor e apague os outros."
+}
