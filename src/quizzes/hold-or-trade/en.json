@@ -1,0 +1,36 @@
+{
+  "title": "Is it a trade or an investment?",
+  "ask": "Look at the reason and at what would make the person exit.",
+  "options": [
+    "Trade",
+    "Investment",
+    "A trade gone wrong"
+  ],
+  "items": [
+    {
+      "q": "\"I buy every month, for years, and only look once a quarter.\"",
+      "answer": 1,
+      "why": "There is no stop or target. The plan is time."
+    },
+    {
+      "q": "\"I bought the breakout. I exit if it loses 28 or reaches 36.\"",
+      "answer": 0,
+      "why": "Entry, exit and horizon come from price."
+    },
+    {
+      "q": "\"It was a trade, but it fell 20%. Now it is long term.\"",
+      "answer": 2,
+      "why": "The reason changed after the loss. It is a trade without a stop under another name."
+    },
+    {
+      "q": "\"I like the company and will sell if its business worsens.\"",
+      "answer": 1,
+      "why": "The criterion is the company, not the chart."
+    },
+    {
+      "q": "\"I stay while the weekly trend is up.\"",
+      "answer": 0,
+      "why": "That is position trading: it takes long, but the exit is defined by price."
+    }
+  ]
+}

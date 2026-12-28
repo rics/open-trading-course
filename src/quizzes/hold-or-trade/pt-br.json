@@ -1,0 +1,36 @@
+{
+  "title": "É trade ou investimento?",
+  "ask": "Olhe para o motivo e para o que faria a pessoa sair.",
+  "options": [
+    "Trade",
+    "Investimento",
+    "Trade que deu errado"
+  ],
+  "items": [
+    {
+      "q": "\"Compro todo mês, há anos, e só olho uma vez por trimestre.\"",
+      "answer": 1,
+      "why": "Não há stop nem alvo. O plano é o tempo."
+    },
+    {
+      "q": "\"Comprei no rompimento. Saio se perder 28 ou se chegar a 36.\"",
+      "answer": 0,
+      "why": "Entrada, saída e prazo vêm do preço."
+    },
+    {
+      "q": "\"Era um trade, mas caiu 20%. Agora é para longo prazo.\"",
+      "answer": 2,
+      "why": "O motivo mudou depois da perda. É um trade sem stop com outro nome."
+    },
+    {
+      "q": "\"Gosto da empresa e vou vender se o negócio dela piorar.\"",
+      "answer": 1,
+      "why": "O critério é a empresa, e não o gráfico."
+    },
+    {
+      "q": "\"Fico enquanto a tendência semanal estiver de alta.\"",
+      "answer": 0,
+      "why": "É position trade: demora, mas a saída é definida pelo preço."
+    }
+  ]
+}
