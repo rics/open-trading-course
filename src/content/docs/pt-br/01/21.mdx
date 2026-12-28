@@ -1,0 +1,59 @@
+---
+title: "Leilão de abertura e de fechamento"
+lesson: "01.21"
+question: "O que acontece no leilão de abertura e no de fechamento?"
+description: "As ordens se acumulam, e um só preço sai para todos. Entenda como ele é escolhido e que ordem usar."
+level: essential
+minutes: 4
+tags: ["mercado", "ordens"]
+synonyms: ["opening auction", "closing auction", "call de fechamento", "preço teórico"]
+prerequisites: ["01.02", "01.20"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**No leilão, as ordens se juntam por alguns minutos e, no fim, todas executam ao mesmo tempo e ao mesmo preço.** Ele existe para começar e terminar o dia com um preço justo, e não com o da primeira ordem que chegar.
+
+## Como o preço é escolhido
+
+<LessonChart scene="auction-price" />
+
+O valor mostrado durante o leilão se chama **preço teórico**. Ele ainda não é um negócio: é uma prévia, que muda até o último segundo.
+
+## Os momentos
+
+- **Abertura:** define o primeiro preço, depois de uma noite de notícias. É daí que nascem os gaps.
+- **Fechamento:** define o preço de fechamento oficial, usado em índices, fundos e gráficos diários.
+- **No meio do dia:** a bolsa pode levar um ativo a leilão quando ele se move demais ou aparece uma ordem muito grande.
+
+## Regras que surpreendem
+
+Na B3, na data desta aula:
+
+- Ordens **a mercado no leilão** têm prioridade sobre as limitadas.
+- Perto do fim, uma mudança no preço teórico pode **prorrogar** o leilão. Depois de algumas prorrogações, ele termina em um momento sorteado.
+- Passada a fase inicial, ordens que participam do preço **não podem ser canceladas** à vontade.
+
+## Para quem está começando
+
+Deixe os leilões passarem. Se precisar participar, use ordem **limitada** com o pior preço que você aceita. O seu stop pode executar no preço do leilão, longe do gatilho.
+
+<Mistake>
+Ler o preço teórico às 9h50 como se fosse a abertura. Ordens grandes entram e mudam nos últimos segundos, e o valor final pode ser bem diferente.
+</Mistake>
+
+<Exercise>
+No gráfico da aula, você enviou uma ordem limitada de compra a 30,10. A que preço ela executa? E uma compra a 29,90?
+
+<Fragment slot="answer">
+A de 30,10 executa a 30,00, o preço único do leilão. A de 29,90 não executa, porque estava abaixo dele. Ela segue para o livro quando a negociação começa.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Regras de pré-abertura, pré-fechamento e fixing](https://www.b3.com.br/data/files/65/22/B2/BD/62CD9810746C7D98AC094EA8/202308%20-%20Regras%20de%20Pre-Abertura_%20Pre-fechamento_%20Fixing.pdf) (B3).
+- [Horários de negociação no mercado de ações](https://www.b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/horario-de-negociacao/acoes/) (B3).
+</Sources>

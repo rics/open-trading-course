@@ -1,0 +1,13 @@
+{
+  "title": "O leilão procura o preço que mais negocia",
+  "alt.main": "Quantidade que seria negociada em cada preço: 300 a 29,80; 500 a 29,90; 900 a 30,00; 500 a 30,10; 200 a 30,20.",
+  "a": "29,80",
+  "b": "29,90",
+  "c": "30,00",
+  "d": "30,10",
+  "e": "30,20",
+  "win": "preço",
+  "s1": "<strong>Antes de abrir, as ordens se acumulam sem negócio.</strong> Para cada preço, o sistema calcula quantas unidades trocariam de mãos.",
+  "s2": "<strong>A 30,00 seriam 900, o maior número.</strong> Esse é o preço teórico, e ele muda a cada nova ordem.",
+  "s3": "<strong>No fim do leilão, todos os negócios saem a 30,00.</strong> Quem aceitava pagar 30,20 também paga 30,00."
+}
