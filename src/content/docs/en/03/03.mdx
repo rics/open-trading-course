@@ -1,0 +1,46 @@
+---
+title: "Bar chart (OHLC)"
+lesson: "03.03"
+question: "How do I read a bar chart?"
+description: "The left dash is the open. The right dash is the close. The same information as a candle, with less ink."
+level: essential
+minutes: 3
+tags: ["charts"]
+synonyms: ["OHLC", "bar chart", "open high low close"]
+prerequisites: ["02.01"]
+sourceHash: "fb68d792cb10"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**A bar holds the same four prices as a candle: open, high, low and close.** That is where the name OHLC comes from.
+
+## From candles to bars
+
+<ChartTypeLab type="bars" />
+
+## How to read a bar
+
+1. The **vertical line** runs from the low to the high.
+2. The **dash on the left** is the open.
+3. The **dash on the right** is the close.
+
+If the right dash is above the left one, the period was bullish.
+
+## Why it is worth knowing
+
+Many older books and some current authors use bars. If you can read one, that material is open to you. Bars also take up less space, so they show more history on the same screen.
+
+There is also the **HLC** bar, without the left dash. It does not tell you the open.
+
+<Mistake>
+Thinking that bars are more "professional" than candles. The data are identical. Use whichever you read faster.
+</Mistake>
+
+<Exercise>
+A bar has its left dash at 41 and its right dash at 44, and runs from 40 to 45. What would the candle look like?
+
+<Fragment slot="answer">
+Bullish, with a body from 41 to 44, a lower wick to 40 and an upper wick to 45.
+</Fragment>
+</Exercise>

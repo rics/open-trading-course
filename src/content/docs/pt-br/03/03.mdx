@@ -1,0 +1,45 @@
+---
+title: "Gráfico de barras (OHLC)"
+lesson: "03.03"
+question: "Como ler um gráfico de barras?"
+description: "Traço da esquerda, abertura. Traço da direita, fechamento. As mesmas informações do candle, com menos tinta."
+level: essential
+minutes: 3
+tags: ["gráficos"]
+synonyms: ["OHLC", "bar chart", "barra", "open high low close"]
+prerequisites: ["02.01"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**Uma barra guarda os mesmos quatro preços de um candle: abertura, máxima, mínima e fechamento.** O nome OHLC vem das iniciais em inglês: open, high, low, close.
+
+## Dos candles para as barras
+
+<ChartTypeLab type="bars" />
+
+## Como ler uma barra
+
+1. A **linha vertical** vai da mínima à máxima.
+2. O **traço da esquerda** é a abertura.
+3. O **traço da direita** é o fechamento.
+
+Se o traço da direita está acima do da esquerda, o período foi de alta.
+
+## Para que saber isso
+
+Muitos livros antigos e alguns autores atuais usam barras. Quem sabe ler uma não perde esse material. As barras também ocupam menos espaço, e por isso mostram mais história na mesma tela.
+
+Existe ainda a barra **HLC**, sem o traço da esquerda. Ela não informa a abertura.
+
+<Mistake>
+Achar que barras são mais "profissionais" do que candles. Os dados são idênticos. Use o que você lê mais rápido.
+</Mistake>
+
+<Exercise>
+Uma barra tem o traço da esquerda em 41, o da direita em 44, e vai de 40 a 45. Como seria o candle?
+
+<Fragment slot="answer">
+De alta, com corpo de 41 a 44, pavio de baixo até 40 e pavio de cima até 45.
+</Fragment>
+</Exercise>
