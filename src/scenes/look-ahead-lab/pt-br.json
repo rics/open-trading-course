@@ -1,0 +1,11 @@
+{
+  "title": "Um erro de uma linha",
+  "ask": "A regra compra nos dias em que o candle é de alta. O preço é sorteado, sem padrão.",
+  "peek": "Com o fechamento de hoje",
+  "honest": "Com o fechamento de ontem",
+  "alt": "Resultado acumulado da regra em 250 dias.",
+  "again": "Outro ano",
+  "dream": "<strong>{r} em um ano, quase sem quedas.</strong> A regra compra na abertura de hoje porque o dia <em>vai fechar</em> em alta. Ela viu o futuro.",
+  "real": "<strong>{r} em um ano.</strong> Agora ela decide com o que existia na hora. A vantagem sumiu, porque nunca existiu.",
+  "note": "Preço sorteado no seu navegador, sem custos."
+}

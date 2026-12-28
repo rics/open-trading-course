@@ -1,0 +1,16 @@
+{
+  "title": "Quebrou, ou é só azar?",
+  "ask": "A regra ganhava. Nas últimas 40 operações, perde. Em metade dos casos ela perdeu a vantagem, e na outra metade é azar.",
+  "alt": "Resultado acumulado de 140 operações, com as últimas 40 em destaque.",
+  "last": "últimas 40",
+  "broken": "Quebrou",
+  "luck": "É azar",
+  "next": "Outro caso",
+  "hint": "Olhe a curva e escolha.",
+  "right": "Certo.",
+  "wrong": "Não desta vez.",
+  "was": "Esta tinha perdido a vantagem.",
+  "wasNot": "Esta continua com a mesma vantagem, e teve azar.",
+  "score": "Até agora: {r} de {p}.",
+  "note": "Regras simuladas: 42% de acerto com ganho de 2R. As que quebram passam a 27%."
+}

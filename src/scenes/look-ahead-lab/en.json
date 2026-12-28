@@ -1,0 +1,11 @@
+{
+  "title": "A one-line mistake",
+  "ask": "The rule buys on days when the candle rises. The price is random, with no pattern.",
+  "peek": "With today's close",
+  "honest": "With yesterday's close",
+  "alt": "Accumulated result of the rule over 250 days.",
+  "again": "Another year",
+  "dream": "<strong>{r} in a year, with almost no falls.</strong> The rule buys at today’s open because the day <em>will close</em> higher. It saw the future.",
+  "real": "<strong>{r} in a year.</strong> Now it decides with what existed at the time. The edge is gone, because it was never there.",
+  "note": "A price drawn at random in your browser, with no costs."
+}

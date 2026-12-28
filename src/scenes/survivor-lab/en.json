@@ -1,0 +1,11 @@
+{
+  "title": "Forty companies, ten years",
+  "ask": "Compare the average of those that exist today with the average of all of them.",
+  "today": "Those that exist today",
+  "all": "All, including those that closed",
+  "alt": "The price of each company and their average.",
+  "again": "Another forty",
+  "biased": "<strong>An average of {m} in ten years, with {n} companies.</strong> Pretty. What is missing is how many there were at the start.",
+  "full": "<strong>An average of {m} with all 40.</strong> Of the companies at the start, {d} closed. Whoever bought at the beginning did not know which.",
+  "note": "Simulated companies, on a logarithmic scale. A company that falls 75% leaves the exchange, and the money in it becomes zero."
+}

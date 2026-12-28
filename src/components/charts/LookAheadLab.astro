@@ -1,0 +1,53 @@
+---
+/** The same rule with and without a peek at the future, on a random price. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('look-ahead-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<look-ahead-lab class="figure tool not-content" data-view="peek" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="tabs"><button type="button" data-tab="peek" aria-pressed="true">{t.peek}</button><button type="button" data-tab="honest" aria-pressed="false">{t.honest}</button></div>
+	<svg viewBox="0 0 700 260" role="img" aria-label={t.alt} />
+	<button type="button" class="action">{t.again}</button>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</look-ahead-lab>
+<script>
+	import { changes, running } from '../../lib/overfit';
+	class LookAheadLab extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const svg = this.querySelector('svg')!;
+			let days = changes(250);
+			const draw = () => {
+				const peek = this.dataset.view === 'peek';
+				// Buy on the days whose close is above their open. Peeking uses the close of the same day.
+				const results = [true, false].map((ahead) => days.map((v, i) => ((ahead ? v : days[i - 1] ?? 0) > 0 ? v : 0)));
+				const lines = results.map(running);
+				const all = lines.flat();
+				const [low, high] = [Math.min(...all), Math.max(...all)];
+				const path = (l: number[]) => `M${l.map((v, i) => `${(5 + i * 2.76).toFixed(1)} ${(250 - ((v - low) / (high - low)) * 240).toFixed(1)}`).join('L')}`;
+				const shown = lines[peek ? 0 : 1];
+				svg.innerHTML = `<path class="base" d="M5 ${250 + (low / (high - low)) * 240}H695"/><path class="${peek ? 'peek' : 'honest'}" d="${path(shown)}"/>`;
+				const total = Math.round(shown.at(-1)!);
+				this.querySelector('.verdict')!.innerHTML = t[peek ? 'dream' : 'real'].replace('{r}', `${total > 0 ? '+' : total < 0 ? '\u2212' : ''}${Math.abs(total)}%`);
+			};
+			this.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) => b.addEventListener('click', () => {
+				this.dataset.view = b.dataset.tab;
+				this.querySelectorAll('[data-tab]').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+				draw();
+			}));
+			this.querySelector('.action')!.addEventListener('click', () => { days = changes(250); draw(); });
+			draw();
+		}
+	}
+	customElements.define('look-ahead-lab', LookAheadLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; }
+	svg :global(path) { fill: none; stroke-width: 3; stroke-linejoin: round; }
+	svg :global(.peek) { stroke: var(--otc-up); }
+	svg :global(.honest) { stroke: var(--otc-entry); }
+	svg :global(.base) { stroke: var(--otc-muted); stroke-width: 1; stroke-dasharray: 3 5; }
+</style>

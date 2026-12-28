@@ -1,0 +1,67 @@
+---
+/** Did the rule lose its edge, or is it only a bad run? */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('broken-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<broken-lab class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg viewBox="0 0 700 260" role="img" aria-label={t.alt} />
+	<div class="buttons"><button type="button" class="action" data-answer="broken">{t.broken}</button><button type="button" class="action" data-answer="luck">{t.luck}</button></div>
+	<p class="verdict" role="status">{t.hint}</p>
+	<button type="button" class="action next" hidden>{t.next}</button>
+	<p class="fictional">{t.note}</p>
+</broken-lab>
+<script>
+	import { running } from '../../lib/overfit';
+	const [BEFORE, AFTER] = [100, 40];
+	class BrokenLab extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const svg = this.querySelector('svg')!;
+			const next = this.querySelector<HTMLButtonElement>('.next')!;
+			const answers = [...this.querySelectorAll<HTMLButtonElement>('[data-answer]')];
+			const trades = (n: number, win: number) => Array.from({ length: n }, () => (Math.random() < win ? 2 : -1));
+			const total = (list: number[]) => list.reduce((a, b) => a + b, 0);
+			let [broken, right, played] = [false, 0, 0];
+			const start = () => {
+				broken = Math.random() < 0.5;
+				let [good, last] = [trades(BEFORE, 0.42), trades(AFTER, broken ? 0.27 : 0.42)];
+				// Both cases need to look bad in the end. Otherwise there is nothing to decide.
+				while (total(good) < 12) good = trades(BEFORE, 0.42);
+				while (total(last) > -4 || total(last) < -16) last = trades(AFTER, broken ? 0.27 : 0.42);
+				const line = running([...good, ...last]);
+				const [low, high] = [Math.min(...line), Math.max(...line)];
+				const x = (i: number) => 5 + (i / (BEFORE + AFTER)) * 690;
+				const y = (v: number) => 245 - ((v - low) / (high - low)) * 215;
+				const path = (from: number, to: number) => `M${line.slice(from, to + 1).map((v, i) => `${x(from + i).toFixed(1)} ${y(v).toFixed(1)}`).join('L')}`;
+				svg.innerHTML = `<rect x="${x(BEFORE)}" width="${695 - x(BEFORE)}" y="5" height="250"/><path class="base" d="M5 ${y(0)}H695"/><path class="before" d="${path(0, BEFORE)}"/><path class="after" d="${path(BEFORE, BEFORE + AFTER)}"/><text x="${x(BEFORE) + 8}" y="22">${t.last}</text>`;
+				answers.forEach((b) => (b.disabled = false));
+				next.hidden = true;
+			};
+			answers.forEach((b) => b.addEventListener('click', () => {
+				played++;
+				const hit = (b.dataset.answer === 'broken') === broken;
+				if (hit) right++;
+				answers.forEach((o) => (o.disabled = true));
+				next.hidden = false;
+				this.querySelector('.verdict')!.innerHTML = `<strong>${hit ? t.right : t.wrong}</strong> ${broken ? t.was : t.wasNot} ${t.score.replace('{r}', String(right)).replace('{p}', String(played))}`;
+			}));
+			next.addEventListener('click', () => { start(); this.querySelector('.verdict')!.textContent = t.hint; });
+			start();
+		}
+	}
+	customElements.define('broken-lab', BrokenLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; }
+	svg :global(rect) { fill: var(--otc-panel-2); }
+	svg :global(path) { fill: none; stroke-width: 2.5; stroke-linejoin: round; }
+	svg :global(.before) { stroke: var(--otc-entry); }
+	svg :global(.after) { stroke: var(--otc-down); }
+	svg :global(.base) { stroke: var(--otc-muted); stroke-width: 1; stroke-dasharray: 3 5; }
+	svg :global(text) { fill: var(--otc-muted); font-size: 15px; }
+	.buttons { display: flex; flex-wrap: wrap; gap: 0 0.6rem; }
+	button:disabled { opacity: 0.45; cursor: default; }
+</style>

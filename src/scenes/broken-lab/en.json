@@ -1,0 +1,16 @@
+{
+  "title": "Broken, or just bad luck?",
+  "ask": "The rule was winning. In the last 40 trades, it loses. In half the cases it lost its edge, and in the other half it is bad luck.",
+  "alt": "Accumulated result of 140 trades, with the last 40 highlighted.",
+  "last": "last 40",
+  "broken": "It broke",
+  "luck": "It is bad luck",
+  "next": "Another case",
+  "hint": "Look at the curve and choose.",
+  "right": "Right.",
+  "wrong": "Not this time.",
+  "was": "This one had lost its edge.",
+  "wasNot": "This one still has the same edge, and was unlucky.",
+  "score": "So far: {r} of {p}.",
+  "note": "Simulated rules: a 42% win rate with a 2R gain. Those that break drop to 27%."
+}
