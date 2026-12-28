@@ -1,0 +1,44 @@
+---
+title: "O que é um ativo, um contrato e um derivativo"
+lesson: "01.23"
+question: "Qual a diferença entre comprar uma ação e comprar um contrato?"
+description: "Um ativo é seu. Um contrato é um acordo com data para acabar. Entenda por que isso muda o risco."
+level: essential
+minutes: 4
+tags: ["mercado"]
+synonyms: ["derivative", "contrato futuro", "ativo-objeto", "underlying asset"]
+prerequisites: ["01.01", "01.17"]
+---
+
+import { Mistake, Exercise, Quiz } from '@lesson';
+
+**Um ativo é algo que você passa a ter. Um contrato é um acordo sobre algo. Um derivativo é um contrato cujo preço depende de outro ativo.**
+
+## Compare
+
+| | Ativo (ação, moeda) | Derivativo (futuro, opção) |
+| --- | --- | --- |
+| O que você tem | Uma parte da empresa, a moeda | Um acordo ou um direito |
+| Quanto paga no início | O valor inteiro | Uma garantia ou um prêmio |
+| Prazo | Nenhum | Tem vencimento, na maioria |
+| Pode perder mais do que colocou? | Não, na compra à vista | Sim, em alguns casos |
+
+## Uma comparação do dia a dia
+
+Comprar um apartamento é ter um **ativo**. Assinar hoje um acordo para comprá-lo em março, por um preço fixo, é ter um **contrato**. Se o preço dos imóveis subir, o seu acordo passa a valer mais, mesmo sem você ter o apartamento. Ele é um **derivativo** do imóvel.
+
+O ativo por trás do contrato se chama **ativo-objeto**.
+
+## Três consequências para quem opera
+
+1. **O contrato acaba.** Quem quer continuar precisa trocar pelo próximo, o que se chama rolagem.
+2. **O dinheiro exigido é menor do que o valor movimentado.** Isso é alavancagem (aula 01.17).
+3. **O preço do contrato não é idêntico ao do ativo.** Juros e tempo até o vencimento criam uma diferença.
+
+<Mistake>
+Comprar um contrato e "esperar voltar", como se faz com uma ação. O contrato pode vencer antes, e a margem precisa ser mantida todos os dias.
+</Mistake>
+
+<Exercise>
+<Quiz set="asset-or-derivative" />
+</Exercise>

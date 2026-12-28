@@ -1,0 +1,51 @@
+{
+  "title": "Ativo ou derivativo?",
+  "ask": "Pergunte: isso existe sozinho, ou o preço depende de outra coisa?",
+  "items": [
+    {
+      "q": "Uma ação da empresa X",
+      "options": [
+        "Ativo",
+        "Derivativo"
+      ],
+      "answer": 0,
+      "why": "Você é dono de uma parte da empresa."
+    },
+    {
+      "q": "Mini-índice com vencimento em fevereiro",
+      "options": [
+        "Ativo",
+        "Derivativo"
+      ],
+      "answer": 1,
+      "why": "É um contrato que depende do índice e tem data para acabar."
+    },
+    {
+      "q": "Bitcoin comprado e guardado",
+      "options": [
+        "Ativo",
+        "Derivativo"
+      ],
+      "answer": 0,
+      "why": "Você tem a moeda. Um contrato perpétuo sobre ela seria um derivativo."
+    },
+    {
+      "q": "O direito de comprar uma ação a 40 até março",
+      "options": [
+        "Ativo",
+        "Derivativo"
+      ],
+      "answer": 1,
+      "why": "É uma opção. O valor dela vem do preço da ação e do tempo que falta."
+    },
+    {
+      "q": "Um CFD de ouro",
+      "options": [
+        "Ativo",
+        "Derivativo"
+      ],
+      "answer": 1,
+      "why": "Você não tem ouro. Tem um acordo com a corretora sobre a diferença de preço."
+    }
+  ]
+}

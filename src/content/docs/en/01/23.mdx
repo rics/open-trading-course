@@ -1,0 +1,45 @@
+---
+title: "What an asset, a contract and a derivative are"
+lesson: "01.23"
+question: "What is the difference between buying a stock and buying a contract?"
+description: "An asset is yours. A contract is an agreement with an end date. Understand why that changes the risk."
+level: essential
+minutes: 4
+tags: ["market"]
+synonyms: ["derivative", "futures contract", "underlying asset"]
+prerequisites: ["01.01", "01.17"]
+sourceHash: "7d528c67e9a3"
+---
+
+import { Mistake, Exercise, Quiz } from '@lesson';
+
+**An asset is something you come to own. A contract is an agreement about something. A derivative is a contract whose price depends on another asset.**
+
+## Compare
+
+| | Asset (stock, currency) | Derivative (future, option) |
+| --- | --- | --- |
+| What you have | A part of the company, the currency | An agreement or a right |
+| What you pay at first | The full value | A deposit or a premium |
+| Time limit | None | Most have an expiry |
+| Can you lose more than you put in? | No, when buying with your own money | Yes, in some cases |
+
+## An everyday comparison
+
+Buying an apartment is having an **asset**. Signing an agreement today to buy it in March, at a fixed price, is having a **contract**. If property prices rise, your agreement becomes worth more, even though you do not have the apartment. It is a **derivative** of the property.
+
+The asset behind the contract is called the **underlying**.
+
+## Three consequences for traders
+
+1. **The contract ends.** To continue, you need to swap it for the next one, which is called rolling.
+2. **The money required is less than the value being moved.** That is leverage (lesson 01.17).
+3. **The contract's price is not identical to the asset's.** Interest and time to expiry create a difference.
+
+<Mistake>
+Buying a contract and "waiting for it to come back", as people do with a stock. The contract may expire first, and margin has to be kept up every day.
+</Mistake>
+
+<Exercise>
+<Quiz set="asset-or-derivative" />
+</Exercise>
