@@ -1,0 +1,56 @@
+---
+title: "Margem: garantia, chamada de margem e liquidação forçada"
+lesson: "01.18"
+question: "O que acontece quando a garantia acaba?"
+description: "Margem é a garantia de uma posição alavancada. Se ela fica insuficiente, a posição pode ser encerrada contra a sua vontade."
+level: essential
+minutes: 5
+tags: ["risco", "alavancagem", "margem"]
+synonyms: ["margin call", "chamada de margem", "liquidação forçada", "zeragem compulsória", "stop out"]
+prerequisites: ["01.17"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Margem é o dinheiro, ou outro ativo aceito, que fica bloqueado como garantia de uma posição alavancada.** Não é um custo nem o valor da posição: é uma caução. Se ela não basta mais, você pode ser tirado da operação à força.
+
+## Do saldo ao encerramento
+
+<LessonChart scene="margin-call" />
+
+## Três nomes para guardar
+
+- **Margem inicial.** O que se exige para abrir a posição.
+- **Margem de manutenção.** O mínimo que precisa continuar na conta.
+- **Chamada de margem.** O pedido para depositar mais, quando o saldo fica abaixo do mínimo.
+
+Se você não deposita, ou se não há tempo, a corretora encerra a posição. É a **liquidação forçada**, que no Brasil também se chama zeragem compulsória.
+
+## O que pode surpreender
+
+- **O aviso não é garantido.** A SEC, nos Estados Unidos, alerta que a corretora pode vender seus ativos sem consultar você antes.
+- **Você pode ficar devendo.** Em um gap, a posição pode ser encerrada tarde demais, e a perda passar do depósito. Algumas regiões exigem proteção contra saldo negativo em certos produtos. Outras, não.
+- **O mínimo muda.** Em dias agitados, a exigência pode subir com a posição aberta.
+- **Nos futuros, o ajuste é diário.** Ganhos e perdas entram ou saem da conta todo dia, e o dinheiro precisa estar lá.
+
+<Mistake>
+Usar a margem como stop, deixando a corretora encerrar. Quando isso acontece, você já perdeu quase tudo, no pior momento e, em geral, com taxa extra.
+</Mistake>
+
+<Exercise>
+Conta de R$ 1.000, posição de R$ 10.000 e saldo mínimo exigido de R$ 500. Qual queda no preço leva ao encerramento? E qual stop arriscaria só 1% da conta?
+
+<Fragment slot="answer">
+A conta pode perder R$ 500, que são 5% de R$ 10.000. Para arriscar 1%, ou R$ 10, o stop teria de ficar a 0,1%, perto demais para a maioria dos ativos. A posição é grande para a conta.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Contratos futuros](https://www.b3.com.br/pt/para-voce/tipos-de-investimentos/renda-variavel/contratos-futuros) (B3): margem de garantia e ajuste diário.
+- [Margem de garantia no day trade](https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/day-trade/o-que-e-margem-de-garantia-e-por-que-ela-e-importante-no-day-trade/) (B3): ativos aceitos e encerramento automático.
+- [Understanding Margin Accounts](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-29) (SEC, Estados Unidos): venda sem consulta prévia e perda maior do que o valor investido.
+- [Medidas sobre CFDs, 2018](https://www.esma.europa.eu/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options) (ESMA, União Europeia): limites de alavancagem e proteção contra saldo negativo.
+</Sources>
