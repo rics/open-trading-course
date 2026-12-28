@@ -1,0 +1,52 @@
+---
+title: "Partial exit: one part at the target, the rest running"
+lesson: "06.30"
+question: "Is it worth taking partial profits?"
+description: "Taking half on the way raises the win rate and lowers the average winner. See the math before adopting it."
+level: essential
+minutes: 5
+tags: ["price action", "exit"]
+synonyms: ["scaling out", "partial profit", "runner"]
+prerequisites: ["06.28", "06.29"]
+sourceHash: "e8a1c0df8c8e"
+---
+
+import { ExitLab, Mistake, Exercise } from '@lesson';
+
+**A partial is closing one part at the first target and letting the rest run.** It makes the trade easier to bear. It does not make it more profitable by itself.
+
+## Change the size of the partial
+
+<ExitLab mode="partial" />
+
+## The math
+
+An entry with a risk of 1R, half sold at +1R and the rest with a target at +3R:
+
+- **Both targets:** 0.5 × 1 + 0.5 × 3 = **2R**. Without the partial, it would be 3R.
+- **Only the first, and the rest exits at the entry:** **0.5R**.
+- **Stop before everything:** **−1R**. The loss stays whole.
+
+The last point is the one most often forgotten: you win with half a position and lose with a full one.
+
+## When it makes sense
+
+- If, without it, you **cannot** hold the rest to the target.
+- When there is a real intermediate level on the way.
+- When the position has at least two contracts or lots. With one, there is nothing to divide.
+
+## Rules to make it work
+
+Define beforehand: where, how much and what happens to the stop on the rest. Record the result **with and without** the partial in your journal.
+
+<Mistake>
+Moving the stop to the entry right after the partial out of habit. Many good trades return to the entry before moving. Take the stop to the structure when it allows.
+</Mistake>
+
+<Exercise>
+A risk of 200 dollars. You sell half at +1R, and the rest exits at the entry. How much did you gain? How many of these pay for a full stop?
+
+<Fragment slot="answer">
+100 dollars: half of 1R. It takes two to pay for a stop of 200, before costs.
+</Fragment>
+</Exercise>

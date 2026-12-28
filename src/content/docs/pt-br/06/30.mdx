@@ -1,0 +1,51 @@
+---
+title: "Saída parcial: uma parte no alvo, outra correndo"
+lesson: "06.30"
+question: "Vale a pena fazer parcial?"
+description: "Tirar metade no caminho aumenta o acerto e diminui o ganho médio dos acertos. Veja a conta antes de adotar."
+level: essential
+minutes: 5
+tags: ["price action", "saída"]
+synonyms: ["scaling out", "partial profit", "realização parcial", "runner"]
+prerequisites: ["06.28", "06.29"]
+---
+
+import { ExitLab, Mistake, Exercise } from '@lesson';
+
+**Parcial é fechar uma parte no primeiro alvo e deixar o resto correr.** Ela torna a operação mais fácil de suportar. Não a torna mais lucrativa por si só.
+
+## Mude o tamanho da parcial
+
+<ExitLab mode="partial" />
+
+## A conta
+
+Entrada com risco de 1R, metade vendida em +1R e o resto com alvo em +3R:
+
+- **Os dois alvos:** 0,5 × 1 + 0,5 × 3 = **2R**. Sem parcial, seriam 3R.
+- **Só o primeiro, e o resto sai na entrada:** **0,5R**.
+- **Stop antes de tudo:** **−1R**. A perda continua inteira.
+
+O último ponto é o que mais se esquece: você ganha com meia posição e perde com a posição cheia.
+
+## Quando faz sentido
+
+- Se, sem ela, você **não consegue** segurar o resto até o alvo.
+- Quando há um nível intermediário real no caminho.
+- Quando a posição tem pelo menos dois contratos ou lotes. Com um só, não há o que dividir.
+
+## Regras para funcionar
+
+Defina antes: onde, quanto e o que acontece com o stop do resto. Registre no diário o resultado **com e sem** parcial.
+
+<Mistake>
+Mover o stop para a entrada logo depois da parcial por hábito. Muitas operações boas voltam à entrada antes de andar. Leve o stop para a estrutura, quando ela permitir.
+</Mistake>
+
+<Exercise>
+Risco de 200 reais. Você vende metade em +1R, e o resto sai na entrada. Quanto ganhou? Quantas dessas pagam um stop cheio?
+
+<Fragment slot="answer">
+100 reais: metade de 1R. São necessárias duas para pagar um stop de 200, antes dos custos.
+</Fragment>
+</Exercise>
