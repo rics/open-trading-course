@@ -1,0 +1,62 @@
+---
+title: "Liquidity in stocks: choosing a tradable one"
+lesson: "15.12"
+question: "How do you know if a stock is tradable?"
+description: "Compare your order with the money traded per day and look at the spread. A two-minute test avoids the worst exits."
+level: essential
+minutes: 5
+tags: ["stocks", "liquidity"]
+synonyms: ["liquidity", "dollar volume", "liquid stock"]
+prerequisites: ["15.04", "00.10"]
+reviewed: 2026-12-28
+sourceHash: "94bf6b792fae"
+---
+
+import { CalcLab, LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Compare the size of your order with what the stock trades per day, and look at the spread.** If the order is too large, you can get in and cannot get out.
+
+<CalcLab kind="liquidity" />
+
+## The chart already warns you
+
+<LessonChart scene="thin-stock" />
+
+## A two-minute test
+
+1. **Average money traded** over the last 20 days: price times quantity. The number of shares alone misleads.
+2. **The spread now**, as a percentage of price. Half a percent is already expensive for short trades.
+3. **Quantity at the first prices** of the book, on both sides.
+4. **Trades per minute.** A single large trade can inflate the volume of a quiet day.
+5. **The worst recent day.** Liquidity disappears exactly when everyone wants out.
+
+## Limits to start with
+
+These are starting points, not rules:
+
+| Style | Your order | Spread |
+| --- | --- | --- |
+| Day trading | A small part of what is in the book | Up to 0.05% |
+| Swing | Up to 1% of the day's volume | Up to 0.2% |
+
+## Liquidity changes
+
+In the first half of 2026, 67.3% of the stocks on B3, the Brazilian exchange, traded in every session. In the others, there were days without a single trade. Redo your list every quarter.
+
+<Mistake>
+Choosing a penny stock because it "rises 20% in a day". Often the spread is 5%, and a handful of trades made the rise.
+</Mistake>
+
+<Exercise>
+A stock costs $1.20, with a bid of 1.18 and an ask of 1.22. How much does the spread cost, as a percentage, on a round trip?
+
+<Fragment slot="answer">
+$0.04 on $1.20, or 3.3%. The stock has to rise that much just for you to break even.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Never have so many stocks traded in every session of B3](https://borainvestir.b3.com.br/colunistas/einar-rivero/nunca-tantas-acoes-negociaram-em-todos-os-pregoes-da-b3/) (Einar Rivero, B3, 2026, in Portuguese).
+</Sources>

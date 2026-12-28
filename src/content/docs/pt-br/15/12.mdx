@@ -1,0 +1,61 @@
+---
+title: "Liquidez em ações: escolher papel operável"
+lesson: "15.12"
+question: "Como saber se uma ação dá para operar?"
+description: "Compare a sua ordem com o volume financeiro do dia e olhe o spread. Um teste de dois minutos evita as piores saídas."
+level: essential
+minutes: 5
+tags: ["ações", "liquidez"]
+synonyms: ["liquidez", "volume financeiro", "ação líquida", "liquidity"]
+prerequisites: ["15.04", "00.10"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Compare o tamanho da sua ordem com o que a ação negocia por dia, e olhe o spread.** Se a ordem é grande demais, você consegue entrar e não consegue sair.
+
+<CalcLab kind="liquidity" />
+
+## O gráfico já avisa
+
+<LessonChart scene="thin-stock" />
+
+## Um teste de dois minutos
+
+1. **Volume financeiro médio** dos últimos 20 dias: preço vezes quantidade. O número de ações sozinho engana.
+2. **Spread agora**, em porcentagem do preço. Meio por cento já é caro para operações curtas.
+3. **Quantidade nos primeiros preços** do livro, dos dois lados.
+4. **Negócios por minuto.** Um único negócio grande pode inflar o volume de um dia parado.
+5. **O pior dia recente.** A liquidez some justamente quando todos querem sair.
+
+## Limites para começar
+
+São pontos de partida, e não regras:
+
+| Estilo | Sua ordem | Spread |
+| --- | --- | --- |
+| Day trade | Uma parte pequena do que há no livro | Até 0,05% |
+| Swing | Até 1% do volume do dia | Até 0,2% |
+
+## A liquidez muda
+
+No primeiro semestre de 2026, 67,3% das ações da B3 foram negociadas em todos os pregões. Nas outras, houve dias sem nenhum negócio. Refaça a sua lista a cada trimestre.
+
+<Mistake>
+Escolher uma ação de centavos porque "sobe 20% em um dia". Muitas vezes, o spread é de 5%, e a alta foi feita por poucos negócios.
+</Mistake>
+
+<Exercise>
+Uma ação custa R$ 1,20 e tem compra a 1,18 e venda a 1,22. Quanto o spread custa, em porcentagem, em uma ida e volta?
+
+<Fragment slot="answer">
+R$ 0,04 sobre R$ 1,20, ou 3,3%. A ação precisa subir isso só para você empatar.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Nunca tantas ações negociaram em todos os pregões da B3](https://borainvestir.b3.com.br/colunistas/einar-rivero/nunca-tantas-acoes-negociaram-em-todos-os-pregoes-da-b3/) (Einar Rivero, B3, 2026).
+</Sources>
