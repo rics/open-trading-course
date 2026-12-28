@@ -2661,5 +2661,145 @@
       "term": "Squeeze",
       "definition": "A period when the bands become very narrow because price barely swings."
     }
+  },
+  {
+    "id": "odd-lot",
+    "lessons": [
+      "15.04"
+    ],
+    "pt-br": {
+      "term": "Mercado fracionário",
+      "definition": "Livro da B3 para ordens de 1 a 99 ações. O código da ação ganha um F no final."
+    },
+    "en": {
+      "term": "Odd lot",
+      "definition": "An order smaller than the standard lot, usually fewer than 100 shares."
+    }
+  },
+  {
+    "id": "settlement",
+    "lessons": [
+      "15.05"
+    ],
+    "pt-br": {
+      "term": "Liquidação",
+      "definition": "Momento em que o dinheiro e o ativo trocam de mão. Nas ações da B3, dois dias úteis depois do negócio (D+2)."
+    },
+    "en": {
+      "term": "Settlement",
+      "definition": "The moment when money and asset change hands. One business day after the trade in US stocks (T+1), two in Brazil."
+    }
+  },
+  {
+    "id": "dividend",
+    "lessons": [
+      "15.06"
+    ],
+    "pt-br": {
+      "term": "Dividendo",
+      "definition": "Parte do lucro que a empresa distribui aos sócios. O valor sai do preço da ação na data ex."
+    },
+    "en": {
+      "term": "Dividend",
+      "definition": "Part of the profit that a company distributes to its owners. The amount leaves the stock price on the ex-date."
+    }
+  },
+  {
+    "id": "stock-split",
+    "lessons": [
+      "15.07"
+    ],
+    "pt-br": {
+      "term": "Desdobramento",
+      "definition": "Aumento do número de ações com redução proporcional do preço. O total não muda. O contrário é o grupamento."
+    },
+    "en": {
+      "term": "Stock split",
+      "definition": "An increase in the number of shares with a proportional cut in price. The total does not change. The opposite is a reverse split."
+    }
+  },
+  {
+    "id": "ipo",
+    "lessons": [
+      "15.08"
+    ],
+    "pt-br": {
+      "term": "IPO",
+      "definition": "Oferta pública inicial: a primeira venda de ações de uma empresa ao público."
+    },
+    "en": {
+      "term": "IPO",
+      "definition": "Initial public offering: the first sale of a company’s shares to the public."
+    }
+  },
+  {
+    "id": "etf",
+    "lessons": [
+      "15.10"
+    ],
+    "pt-br": {
+      "term": "ETF",
+      "definition": "Fundo com cotas negociadas na bolsa que, em geral, segue um índice."
+    },
+    "en": {
+      "term": "ETF",
+      "definition": "Exchange-traded fund: a fund whose shares trade on an exchange and usually follow an index."
+    }
+  },
+  {
+    "id": "bdr",
+    "lessons": [
+      "15.11"
+    ],
+    "pt-br": {
+      "term": "BDR",
+      "definition": "Certificado negociado em reais na B3 que representa ações de uma empresa estrangeira."
+    },
+    "en": {
+      "term": "BDR",
+      "definition": "A certificate traded in reais on B3 that represents shares of a foreign company."
+    }
+  },
+  {
+    "id": "price-earnings",
+    "lessons": [
+      "15.16"
+    ],
+    "pt-br": {
+      "term": "P/L",
+      "definition": "Preço da ação dividido pelo lucro por ação. Mostra quantos anos do lucro atual o preço representa."
+    },
+    "en": {
+      "term": "P/E ratio",
+      "definition": "Stock price divided by profit per share. It shows how many years of current profit the price represents."
+    }
+  },
+  {
+    "id": "stock-lending",
+    "lessons": [
+      "15.17"
+    ],
+    "pt-br": {
+      "term": "Aluguel de ações",
+      "definition": "Empréstimo de ações, com taxa e garantia. Quem vende a descoberto precisa dele para ficar vendido de um dia para o outro."
+    },
+    "en": {
+      "term": "Stock lending",
+      "definition": "Borrowing shares for a fee, with collateral. Short sellers need it to stay short overnight."
+    }
+  },
+  {
+    "id": "short-squeeze",
+    "lessons": [
+      "15.17"
+    ],
+    "pt-br": {
+      "term": "Short squeeze",
+      "definition": "Alta forte alimentada por vendidos que são obrigados a recomprar."
+    },
+    "en": {
+      "term": "Short squeeze",
+      "definition": "A sharp rise fed by short sellers who are forced to buy back."
+    }
   }
 ]
