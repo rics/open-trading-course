@@ -1,0 +1,46 @@
+---
+title: "Cruzamento de médias"
+lesson: "07.08"
+question: "Comprar no cruzamento de médias dá certo?"
+description: "Funciona em tendências longas e apanha na lateral. Siga todos os cruzamentos em gráficos sorteados."
+level: essential
+minutes: 4
+tags: ["indicadores", "médias"]
+synonyms: ["golden cross", "death cross", "cruz dourada", "cruz da morte", "moving average crossover"]
+prerequisites: ["07.07"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**O cruzamento compra quando a média rápida passa acima da lenta e vende no contrário.** Pega as tendências longas com atraso e perde um pouco, muitas vezes, quando o mercado anda de lado.
+
+## Siga todos
+
+<IndicatorLab kind="cross" />
+
+Sorteie várias vezes. O resultado fica positivo em alguns gráficos e negativo em outros. Em preços sem direção, **a regra não cria ganho**. Ela depende de o mercado real ter tendências mais longas do que um sorteio.
+
+## Nomes que você vai ouvir
+
+- **Golden cross** (cruz dourada): a de 50 passa acima da de 200.
+- **Death cross** (cruz da morte): o contrário.
+
+Os nomes são dramáticos, o efeito nem tanto. Quando a de 50 cruza a de 200, o movimento já tem meses.
+
+## Usos razoáveis
+
+- **Filtro:** só comprar com a rápida acima da lenta.
+- **Saída:** deixar uma tendência correr até o cruzamento contrário.
+- Como entrada isolada, exige aceitar muitas perdas pequenas seguidas.
+
+<Mistake>
+Procurar o par de períodos perfeito no passado. Sempre existe um, e ele foi escolhido por ter funcionado ali (aula 13.07).
+</Mistake>
+
+<Exercise>
+Sorteie dez gráficos e anote o resultado de cada um. Quantos foram positivos? Qual foi a soma?
+
+<Fragment slot="answer">
+Varia. O comum é ficar perto da metade, com a soma puxada por um ou dois gráficos de movimento longo. É o retrato dessa regra.
+</Fragment>
+</Exercise>

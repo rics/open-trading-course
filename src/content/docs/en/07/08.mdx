@@ -1,0 +1,47 @@
+---
+title: "Moving average crossover"
+lesson: "07.08"
+question: "Does buying the moving average crossover work?"
+description: "It works in long trends and suffers in sideways markets. Follow every crossover on random charts."
+level: essential
+minutes: 4
+tags: ["indicators", "averages"]
+synonyms: ["golden cross", "death cross", "moving average crossover"]
+prerequisites: ["07.07"]
+sourceHash: "7d474faf8d9f"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**The crossover buys when the fast average goes above the slow one and sells on the opposite.** It catches long trends late and loses a little, many times, when the market moves sideways.
+
+## Follow them all
+
+<IndicatorLab kind="cross" />
+
+Draw several times. The result is positive on some charts and negative on others. With prices that have no direction, **the rule creates no gain**. It depends on the real market having longer trends than a random draw.
+
+## Names you will hear
+
+- **Golden cross**: the 50 goes above the 200.
+- **Death cross**: the opposite.
+
+The names are dramatic, the effect less so. By the time the 50 crosses the 200, the move is months old.
+
+## Reasonable uses
+
+- **Filter:** only buy with the fast one above the slow one.
+- **Exit:** let a trend run until the opposite crossover.
+- As a stand-alone entry, it requires accepting many small losses in a row.
+
+<Mistake>
+Looking for the perfect pair of periods in the past. There always is one, and it was chosen because it worked there (lesson 13.07).
+</Mistake>
+
+<Exercise>
+Draw ten charts and note the result of each. How many were positive? What was the sum?
+
+<Fragment slot="answer">
+It varies. Typically about half, with the sum driven by one or two charts with a long move. That is a portrait of this rule.
+</Fragment>
+</Exercise>
