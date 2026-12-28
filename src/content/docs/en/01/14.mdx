@@ -1,0 +1,48 @@
+---
+title: "OCO order: stop and target at the same time"
+lesson: "01.14"
+question: "How do I link my stop and my target?"
+description: "An OCO order cancels one when the other fills. Without it, a forgotten order can open a position by accident."
+level: essential
+minutes: 4
+tags: ["orders"]
+synonyms: ["one cancels the other", "OCO order", "bracket order"]
+prerequisites: ["01.11", "01.13"]
+sourceHash: "4c64dda03d0a"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**OCO means "one cancels the other": you send the stop and the target together and, when one fills, the other disappears.** It is the safest way to let a trade run on its own.
+
+## With and without the link
+
+<LessonChart scene="oco" />
+
+## How to use it
+
+1. Define entry, stop and target on paper.
+2. Look in the platform for **OCO** or **bracket**.
+3. Set the distances and check the **quantity** on both orders.
+4. After entering, see whether both appear in the list of open orders.
+
+Many platforms create the OCO along with the entry. That is ideal, because the protection is born with the position.
+
+## Points to watch
+
+- **Partial exits.** If the target fills only a part, the stop should shrink with it. Not every platform does this.
+- **Where the order lives.** On some, the OCO depends on your computer being on. Ask the broker whether it sits on the server.
+- **Closed it by hand?** Cancel what is left. Closing a position does not always remove the orders.
+- **Validity.** Day orders vanish when the session ends. For swing trades, send them again or use a longer validity.
+
+<Mistake>
+Ending the day without looking at the list of open orders. A forgotten order can fill tomorrow, with you away from the screen.
+</Mistake>
+
+<Exercise>
+You are long 2 contracts, with an OCO of 2 on the stop and 1 on the target. The target of 1 fills, and the platform does not adjust the stop. What happens if the stop fires?
+
+<Fragment slot="answer">
+It sells 2, but you only have 1. The result is a short position of 1 contract. After each partial exit, check the stop's quantity.
+</Fragment>
+</Exercise>

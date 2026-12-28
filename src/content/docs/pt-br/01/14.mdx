@@ -1,0 +1,47 @@
+---
+title: "Ordem OCO: stop e alvo ao mesmo tempo"
+lesson: "01.14"
+question: "Como deixar stop e alvo ligados um ao outro?"
+description: "A ordem OCO cancela uma quando a outra executa. Sem ela, uma ordem esquecida pode abrir uma posição sem querer."
+level: essential
+minutes: 4
+tags: ["ordens"]
+synonyms: ["one cancels the other", "OCO", "bracket order", "ordem casada"]
+prerequisites: ["01.11", "01.13"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**OCO quer dizer "uma cancela a outra": você envia stop e alvo juntos e, quando um executa, o outro some.** É a forma mais segura de deixar uma operação andando sozinha.
+
+## Com e sem a ligação
+
+<LessonChart scene="oco" />
+
+## Como usar
+
+1. Defina entrada, stop e alvo no papel.
+2. Procure na plataforma por **OCO**, **bracket** ou **estratégia**.
+3. Configure as distâncias e confira a **quantidade** nas duas ordens.
+4. Depois de entrar, veja se as duas aparecem na lista de ordens abertas.
+
+Muitas plataformas criam o OCO junto com a entrada. É o ideal, porque a proteção nasce com a posição.
+
+## Pontos de atenção
+
+- **Saída parcial.** Se o alvo executa só uma parte, o stop deveria diminuir junto. Nem toda plataforma faz isso.
+- **Onde a ordem fica.** Em algumas, o OCO depende do seu computador ligado. Pergunte à corretora se ele fica no servidor.
+- **Fechou na mão?** Cancele o que sobrou. Fechar a posição nem sempre apaga as ordens.
+- **Validade.** Ordens do dia somem no fim do pregão. No swing, reenvie ou use prazo maior.
+
+<Mistake>
+Terminar o dia sem olhar a lista de ordens abertas. Uma ordem esquecida pode executar amanhã, com você longe da tela.
+</Mistake>
+
+<Exercise>
+Você tem 2 contratos comprados, com OCO de 2 no stop e 1 no alvo. O alvo de 1 executa, e a plataforma não ajusta o stop. O que acontece se o stop disparar?
+
+<Fragment slot="answer">
+Ele vende 2, mas você só tem 1. O resultado é uma posição vendida de 1 contrato. Depois de cada parcial, confira a quantidade do stop.
+</Fragment>
+</Exercise>
