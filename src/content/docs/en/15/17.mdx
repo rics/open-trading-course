@@ -1,0 +1,61 @@
+---
+title: "Short selling stocks: borrowing shares"
+lesson: "15.17"
+question: "How do you profit from a falling stock?"
+description: "By borrowing a share from someone, selling it and buying it back later. Understand the fee, the costs and why the loss has no limit."
+level: essential
+minutes: 5
+tags: ["stocks", "short selling"]
+synonyms: ["short selling", "stock borrow", "securities lending", "short squeeze"]
+prerequisites: ["01.08", "15.13"]
+reviewed: 2026-12-28
+sourceHash: "b34f629a9904"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**You borrow a share from someone, sell it and buy it back later to return it.** If price falls, you keep the difference. If it rises, you pay the difference, and there is no limit to that.
+
+<CalcLab kind="short" />
+
+## The full path
+
+1. You borrow the shares and leave **collateral**.
+2. You sell in the market and receive the money, which stays locked.
+3. You buy back and return the shares, with the **borrowing fee**, charged per day.
+
+Rules for shorting within the same day vary by country. In Brazil, a sale and a purchase on the same day offset each other, and no borrowing is needed. In the United States, the broker must locate shares before you sell.
+
+## What can go wrong
+
+- **The fee changes.** In stocks that many people want to short, it can go above 50% a year.
+- **Dividends come out of your pocket.** They are paid back to the owner.
+- **The owner can recall the shares.** On B3, you have 2 business days if the request comes before 9:30, and 3 after that. Elsewhere, ask your broker.
+- **There may be no shares to borrow.** Then the broker buys back for you.
+- **Short squeeze.** A rise forces short sellers to buy back, and their buying adds to the rise.
+
+## Why the risk is not the same as buying
+
+When you buy, the worst case is the stock going to zero. When you sell short, a $50 stock can go to 100, to 200. A 40% jump against you goes past the stop.
+
+That is why short sellers usually take smaller positions, avoid the eve of earnings and stay away from small stocks.
+
+<Mistake>
+Shorting a small stock after an 80% rise because it "makes no sense". That is where borrowing is most expensive and jumps are largest.
+</Mistake>
+
+<Exercise>
+You short 200 shares at $30 and buy back at $28 after 20 days. Borrowing cost $25, and the company paid $0.60 per share. What was the result?
+
+<Fragment slot="answer">
+A price gain of $400, minus $25 of borrowing and $120 of dividends: $255, before commissions and fees.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Securities lending: frequently asked questions](https://www.b3.com.br/pt_br/produtos-e-servicos/emprestimo-de-ativos/renda-variavel/perguntas-frequentes/) (B3, in Portuguese): fees, dividends and return deadlines.
+- [Stock lending](https://www.gov.br/investidor/pt-br/investir/como-investir/como-funciona-a-bolsa/btc-emprestimo-de-acoes) (CVM investor portal, in Portuguese): collateral and counterparty.
+- [Key points about Regulation SHO](https://www.sec.gov/investor/pubs/regsho.htm) (SEC): the locate requirement.
+</Sources>
