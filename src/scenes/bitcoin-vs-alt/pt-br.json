@@ -1,0 +1,10 @@
+{
+  "title": "O mesmo ciclo, em duas moedas",
+  "alt.main": "O bitcoin vai de 100 a 170 e volta a 78. A moeda pequena vai a 345 e cai a 31.",
+  "x": "meses",
+  "b": "bitcoin",
+  "a": "moeda pequena",
+  "s1": "<strong>O bitcoin sobe 70% e depois termina 22% abaixo do começo.</strong>",
+  "s2": "<strong>A moeda pequena sobe 245%.</strong> Na alta, ela parece muito melhor.",
+  "s3": "<strong>E termina 69% abaixo do começo.</strong> Quem comprou no topo perdeu 91%."
+}
