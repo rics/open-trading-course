@@ -1,0 +1,17 @@
+{
+  "title": "Ombro-cabeça-ombro invertido",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Três fundos, o do meio mais baixo, rompimento em 56,3 e alta até 62,8.",
+  "alt.fail": "O mesmo desenho, seguido de queda até 48,8.",
+  "s1": "<strong>O terceiro fundo é mais alto que o do meio.</strong> Os vendedores não conseguiram um preço novo.",
+  "s2": "<strong>O fechamento acima da linha confirma.</strong> Stop abaixo do ombro direito.",
+  "line": "linha de pescoço",
+  "stop": "stop",
+  "target": "projeção",
+  "ls": "ombro",
+  "head": "cabeça",
+  "rs": "ombro",
+  "e.ok": "<strong>Testou a linha por cima e seguiu até perto da projeção.</strong>",
+  "e.fail": "<strong>Perdeu o ombro direito e depois a cabeça.</strong> A queda continuou."
+}

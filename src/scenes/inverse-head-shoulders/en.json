@@ -1,0 +1,17 @@
+{
+  "title": "Inverse head and shoulders",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "Three lows, the middle one lowest, a break of 56.3 and a rise to 62.8.",
+  "alt.fail": "The same drawing, followed by a fall to 48.8.",
+  "s1": "<strong>The third low is higher than the middle one.</strong> Sellers could not get a new price.",
+  "s2": "<strong>The close above the line confirms.</strong> Stop below the right shoulder.",
+  "line": "neckline",
+  "stop": "stop",
+  "target": "projection",
+  "ls": "shoulder",
+  "head": "head",
+  "rs": "shoulder",
+  "e.ok": "<strong>It tested the line from above and went close to the projection.</strong>",
+  "e.fail": "<strong>It lost the right shoulder and then the head.</strong> The fall went on."
+}
