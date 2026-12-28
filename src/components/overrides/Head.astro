@@ -1,0 +1,17 @@
+---
+/** Starlight's head plus the picture that networks show when someone shares a link. */
+import Default from '@astrojs/starlight/components/Head.astro';
+import { toLocale } from '../../i18n/ui';
+
+const locale = toLocale(Astro.locals.starlightRoute.locale);
+const image = new URL(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/share/${locale}.png`, Astro.site);
+const alt = {
+	'pt-br': 'Aprenda trading do zero, de graça. Gráfico de candles com um suporte que segura três vezes e depois é rompido.',
+	en: 'Learn trading from scratch, for free. Candlestick chart of a support that holds three times and then breaks.',
+}[locale];
+---
+<Default />
+<meta property="og:image" content={image} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={alt} />

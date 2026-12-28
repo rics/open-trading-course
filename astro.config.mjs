@@ -33,6 +33,7 @@ export default defineConfig({
 				'./src/styles/charts.css',
 			],
 			components: {
+				Head: o('Head'),
 				Sidebar: o('Sidebar'),
 				Search: o('Search'),
 				PageTitle: o('PageTitle'),
