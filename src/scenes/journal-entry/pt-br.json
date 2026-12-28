@@ -1,0 +1,11 @@
+{
+  "title": "A história completa de uma operação",
+  "alt.main": "Compra a 64,4, stop em 62,9, alvo em 66,8. A saída foi feita antes, a 64,7, e o preço chegou ao alvo dois candles depois.",
+  "entry": "compra 64,4",
+  "stop": "stop 62,9",
+  "target": "alvo 66,8",
+  "exit": "saí a 64,7, com medo",
+  "s1": "<strong>Antes: o plano.</strong> Compra a 64,4, stop em 62,9, alvo em 66,8. Motivo: rejeição no topo anterior.",
+  "s2": "<strong>Durante: o que eu fiz.</strong> Saí a 64,7, no segundo recuo. Resultado: +0,2R. Regra seguida: não.",
+  "s3": "<strong>Depois: o que teria acontecido.</strong> O alvo foi atingido, +1,6R. Sem essa linha, a operação pareceria só um pequeno ganho."
+}

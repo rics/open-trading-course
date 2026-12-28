@@ -1,0 +1,11 @@
+{
+  "title": "The full story of a trade",
+  "alt.main": "A buy at 64.4, a stop at 62.9, a target at 66.8. The exit came early, at 64.7, and price reached the target two candles later.",
+  "entry": "buy 64.4",
+  "stop": "stop 62.9",
+  "target": "target 66.8",
+  "exit": "I left at 64.7, afraid",
+  "s1": "<strong>Before: the plan.</strong> Buy at 64.4, stop at 62.9, target at 66.8. Reason: a rejection at the previous high.",
+  "s2": "<strong>During: what I did.</strong> I left at 64.7, on the second pullback. Result: +0.2R. Rule followed: no.",
+  "s3": "<strong>After: what would have happened.</strong> The target was hit, +1.6R. Without this line, the trade would look like just a small gain."
+}
