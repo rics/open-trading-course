@@ -1,0 +1,47 @@
+---
+title: "Stop em pontos x stop em dinheiro"
+lesson: "05.04"
+question: "Um stop mais longe significa mais risco?"
+description: "Não necessariamente. A distância vem do gráfico, e o risco em dinheiro vem de quanto você compra."
+level: essential
+minutes: 3
+tags: ["risco", "stop"]
+synonyms: ["stop em pontos", "stop financeiro", "stop em ticks", "dollar risk"]
+prerequisites: ["05.02", "05.03"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Stop em pontos é uma distância no gráfico. Stop em dinheiro é a perda que ela causa.** O que liga os dois é o tamanho da posição.
+
+> Perda = distância em pontos × valor do ponto × quantidade
+
+## O mesmo risco, três distâncias
+
+<LessonChart scene="same-risk-three-stops" />
+
+## A confusão mais cara
+
+"Uso sempre stop de 100 pontos" parece disciplina, mas ignora o gráfico e o ativo. Em um dia calmo, é longe demais. Em um dia agitado, fica dentro do ruído.
+
+A ordem certa é:
+
+1. O **gráfico** define a distância.
+2. A **conta** define o dinheiro em risco.
+3. A **divisão** define a quantidade.
+
+## Descubra o valor do ponto
+
+Cada ativo tem o seu. Em ações, um ponto de 1,00 vale 1,00 por ação. Em futuros, o contrato define um multiplicador. Em forex, depende do lote e do par. Procure na especificação do contrato antes de operar.
+
+<Mistake>
+Comparar stops de ativos diferentes pelos pontos. 50 pontos em um ativo podem custar menos que 5 em outro.
+</Mistake>
+
+<Exercise>
+Um contrato vale 0,20 por ponto. O stop técnico está a 300 pontos. Quanto se perde por contrato? Com 180 de risco, quantos contratos cabem?
+
+<Fragment slot="answer">
+300 × 0,20 = 60 por contrato. Com 180, cabem 3 contratos.
+</Fragment>
+</Exercise>
