@@ -1,0 +1,47 @@
+---
+title: "Absorption: when price does not move despite the aggression"
+lesson: "09.07"
+question: "What is absorption?"
+description: "One side attacks nonstop and price does not move, because someone passive refills the queue. It is effort without result."
+level: essential
+minutes: 4
+tags: ["order flow", "absorption"]
+synonyms: ["absorption", "effort vs result"]
+prerequisites: ["09.06", "07.34"]
+sourceHash: "7eca95d4faaa"
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**There is absorption when a lot of aggression happens at a price and it does not get past it.** Someone passive is on the other side, taking everything and refilling the order. It is Wyckoff's law of effort and result, seen up close.
+
+## Watch the wall
+
+<FlowLab scene="absorption" />
+
+## How to recognize it
+
+1. Price reaches a **level that already mattered**.
+2. The quantity traded there grows a lot.
+3. Price **does not advance**, despite the aggression.
+4. The other side starts attacking. This is the confirmation.
+
+## Why the fourth step is needed
+
+While the wall holds, there are two possible endings. It may win, as in the simulation, or **be consumed**. When a large wall ends, the next move is usually fast, because many people bet on it.
+
+## Where to put the stop
+
+Beyond the absorbed level. If price passes, the idea is over. It is one of the few readings in which the stop can be short, and that is why it attracts so much attention.
+
+<Mistake>
+Selling against the aggression at the first sign of a halt. Stopping for a few seconds happens all the time.
+</Mistake>
+
+<Exercise>
+At 200.50, 8,000 contracts traded in a minute, almost all aggressive buying, and price is at 200.45. What is missing for a sell?
+
+<Fragment slot="answer">
+Context and confirmation. Is it a resistance that already existed? Have sellers started attacking? Without that, the wall may still be broken.
+</Fragment>
+</Exercise>
