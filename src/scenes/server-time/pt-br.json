@@ -1,0 +1,10 @@
+{
+  "title": "As mesmas três semanas, em dois servidores",
+  "tab.ny": "Dia que fecha às 17h de Nova York",
+  "tab.gmt": "Dia que fecha à meia-noite de Londres",
+  "alt.ny": "Quinze candles, cinco por semana.",
+  "alt.gmt": "Dezoito candles, com um candle minúsculo em cada domingo.",
+  "sun": "domingo",
+  "a1": "<strong>Cinco candles por semana.</strong> É o corte mais usado, porque o dia do câmbio vira às 17h de Nova York.",
+  "b1": "<strong>Seis candles por semana.</strong> O domingo vira um dia de duas horas. Médias, ATR e padrões de candle dão outro resultado."
+}

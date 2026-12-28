@@ -1,0 +1,10 @@
+{
+  "title": "The same three weeks, on two servers",
+  "tab.ny": "Day closing at 17:00 New York",
+  "tab.gmt": "Day closing at midnight London",
+  "alt.ny": "Fifteen candles, five per week.",
+  "alt.gmt": "Eighteen candles, with a tiny candle every Sunday.",
+  "sun": "Sunday",
+  "a1": "<strong>Five candles a week.</strong> It is the most used cut, because the currency day turns at 17:00 in New York.",
+  "b1": "<strong>Six candles a week.</strong> Sunday becomes a two-hour day. Averages, ATR and candle patterns give another result."
+}
