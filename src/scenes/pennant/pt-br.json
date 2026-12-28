@@ -1,0 +1,16 @@
+{
+  "title": "Flâmula",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Alta rápida até 58, triângulo pequeno e nova alta até 64.",
+  "alt.fail": "O mesmo desenho, seguido de queda até 50,4.",
+  "s1": "<strong>Mastro e um triângulo pequeno.</strong> O preço descansa apertando, em poucos candles.",
+  "s2": "<strong>Fechou fora, na direção do mastro.</strong>",
+  "line": "saída",
+  "stop": "stop",
+  "target": "projeção",
+  "flag": "flâmula",
+  "pole": "mastro",
+  "e.ok": "<strong>Seguiu quase um mastro inteiro.</strong>",
+  "e.fail": "<strong>Voltou para dentro e perdeu o fundo da flâmula.</strong>"
+}
