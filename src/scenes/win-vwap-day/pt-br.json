@@ -1,0 +1,16 @@
+{
+  "title": "A VWAP em dois tipos de dia",
+  "tab.trend": "Dia de tendência",
+  "tab.range": "Dia sem direção",
+  "alt.trend": "O preço fica acima da VWAP o dia todo e volta para perto dela duas vezes antes de subir de novo.",
+  "alt.range": "O preço cruza a VWAP várias vezes, sem se afastar.",
+  "vwap": "VWAP",
+  "t1": "1ª volta",
+  "t2": "2ª volta",
+  "a1": "<strong>O preço abre e se afasta da VWAP.</strong> Quem comprou hoje está, em média, ganhando.",
+  "a2": "<strong>Ele volta para perto dela e segura.</strong>",
+  "a3": "<strong>Mais tarde, volta de novo, já mais longe da linha.</strong> Nem todo recuo chega lá.",
+  "a4": "<strong>Enquanto a inclinação é a mesma, o lado do dia é este.</strong>",
+  "b1": "<strong>Aqui, o preço cruza a linha a toda hora.</strong> Ela está quase reta.",
+  "b2": "<strong>Nenhum dos lados ganhou.</strong> O setup de tendência perde várias vezes seguidas em um dia assim."
+}
