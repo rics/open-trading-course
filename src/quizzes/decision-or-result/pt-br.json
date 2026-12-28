@@ -1,0 +1,30 @@
+{
+  "title": "Boa ou má execução?",
+  "ask": "Julgue a decisão, e não o dinheiro.",
+  "options": [
+    "Boa execução",
+    "Má execução"
+  ],
+  "items": [
+    {
+      "q": "Seguiu a regra e perdeu 1R.",
+      "answer": 0,
+      "why": "Uma perda normal. O processo foi cumprido."
+    },
+    {
+      "q": "Tirou o stop, o preço voltou e fechou com +2R.",
+      "answer": 1,
+      "why": "Ganhou dinheiro e treinou o hábito que quebra contas."
+    },
+    {
+      "q": "Não entrou porque o alvo não pagava o risco. O preço subiu muito.",
+      "answer": 0,
+      "why": "A decisão usou a informação disponível."
+    },
+    {
+      "q": "Saiu antes do alvo por medo, e o preço virou logo depois.",
+      "answer": 1,
+      "why": "Deu certo desta vez. A regra não foi seguida, e a amostra ficou contaminada."
+    }
+  ]
+}
