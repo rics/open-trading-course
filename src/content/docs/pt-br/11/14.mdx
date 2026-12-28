@@ -1,0 +1,56 @@
+---
+title: "Kelly: o que é e por que não usar o número cheio"
+lesson: "11.14"
+question: "O que é o critério de Kelly?"
+description: "A fórmula do risco que faz a conta crescer mais rápido no longo prazo. Na prática é alta demais, porque você não conhece o seu acerto."
+level: essential
+minutes: 5
+tags: ["risco", "kelly"]
+synonyms: ["kelly criterion", "fração de kelly"]
+prerequisites: ["11.01", "11.02"]
+reviewed: 2026-12-28
+---
+
+import { KellyLab, Mistake, Exercise, Sources } from '@lesson';
+
+**O critério de Kelly diz que fração da conta arriscar para ela crescer o mais rápido possível no longo prazo.** Foi publicado por John L. Kelly Jr., em 1956. Serve mais como **teto** do que como recomendação.
+
+> Kelly = acerto − (erro ÷ ganho médio em R)
+
+Com 45% de acerto e ganho de 1,5R: 0,45 − 0,55 ÷ 1,5 = 8,3%.
+
+## Veja a curva
+
+<KellyLab />
+
+Repare em três coisas:
+
+1. **Um quarto do Kelly** entrega boa parte do crescimento com uma fração da queda.
+2. **Passar do topo** aumenta o risco e diminui o resultado.
+3. **Perto do dobro**, a conta típica não cresce mais. Além disso, encolhe, mesmo com uma regra vencedora.
+
+## Por que não usar o número cheio
+
+- Você **estima** o acerto. Se achava 45% e era 42%, o Kelly cai de 8,3% para 3,3%.
+- As perdas reais às vezes passam de 1R.
+- Quedas de mais de 50% são normais no Kelly cheio. Pouca gente continua.
+
+## Uso honesto
+
+Calcule o Kelly com o seu número **pessimista**. Se o seu risco passa de um quarto dele, é alto. Se o Kelly dá zero, a regra não tem vantagem, e o tamanho certo é zero.
+
+<Mistake>
+Usar Kelly com 30 operações. A fórmula é exata, e o que entra nela é um chute.
+</Mistake>
+
+<Exercise>
+Acerto de 40% e ganho de 2R. Qual é o Kelly? E um quarto? O que muda se o acerto verdadeiro for 34%?
+
+<Fragment slot="answer">
+0,40 − 0,60 ÷ 2 = 10%. Um quarto: 2,5%. Com 34%: 0,34 − 0,33 = 1%. Arriscar 2,5% já seria demais.
+</Fragment>
+</Exercise>
+
+<Sources>
+- [A New Interpretation of Information Rate, J. L. Kelly Jr., Bell System Technical Journal, 1956](https://doi.org/10.1002/j.1538-7305.1956.tb03809.x)
+</Sources>
