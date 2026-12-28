@@ -1,0 +1,13 @@
+{
+  "title": "Chance of losing half the account in 200 trades",
+  "alt.main": "At 1% risk, close to 0%. At 2%, 0.1%. At 5%, 11%. At 10%, 44%. At 20%, 82%.",
+  "a": "1% risk",
+  "b": "2%",
+  "c": "5%",
+  "d": "10%",
+  "e": "20%",
+  "s1": "<strong>A rule that wins on average, at 1% or 2% risk.</strong> The chance of the account halving is almost zero.",
+  "s2": "<strong>At 5% per trade, it rises to 11%.</strong> One in nine people.",
+  "s3": "<strong>At 10% it is 44%. At 20%, 82%.</strong> The rule is the same, and it is a good one. The size of the bet is what breaks the account.",
+  "source": "A simulation of 8,000 accounts with a rule that wins 40%, with gains of 2R and losses of 1R, without costs."
+}
