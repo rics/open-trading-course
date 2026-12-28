@@ -1,0 +1,11 @@
+{
+  "title": "No histórico e ao vivo",
+  "alt.main": "As primeiras 40 operações do teste somam +5R. As 40 em demo somam −3,4R, sem passar do limite de −10R.",
+  "test": "teste no histórico",
+  "demo": "demo, ao vivo",
+  "lim": "limite: −10R",
+  "x": "operações",
+  "s1": "<strong>O teste no histórico mostrou +5R nas primeiras 40 operações.</strong>",
+  "s2": "<strong>Em demo, ao vivo, deu −3,4R.</strong> É normal ser pior: há custos, hesitação e um mercado diferente.",
+  "s3": "<strong>A pergunta não é se ficou igual.</strong> É se o resultado cabe no que o teste já tinha mostrado de ruim. O limite de −10R foi escrito antes, e não foi atingido."
+}

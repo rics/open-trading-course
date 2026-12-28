@@ -1,0 +1,54 @@
+---
+title: "Forward test em conta demo"
+lesson: "13.15"
+question: "O que falta depois do teste no histórico?"
+description: "Operar a mesma regra em demo, ao vivo, sem saber o que vem. Veja quanto tempo, o que medir e quando parar."
+level: essential
+minutes: 4
+tags: ["teste", "demo"]
+synonyms: ["forward test", "paper trading", "conta demo", "teste ao vivo"]
+prerequisites: ["13.05", "13.14", "00.12"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Forward test é seguir a regra testada em tempo real, em conta demo, sem mudar nada.** Ele responde a uma pergunta que o histórico não responde: *você* consegue executar isso?
+
+## Compare os dois
+
+<LessonChart scene="test-and-demo" />
+
+## Por que o resultado costuma piorar
+
+- No replay não há **pressa** nem notificações.
+- Ao vivo, você **perde sinais** por não estar olhando.
+- O período do teste pode ter sido **mais fácil**.
+- A regra pode ter sido ajustada demais ao passado.
+
+## Como fazer
+
+1. Copie a regra do teste **sem mudar uma vírgula**.
+2. Use em demo o **mesmo tamanho** que usaria com dinheiro real.
+3. Faça pelo menos **30 a 50 operações**, no seu horário real.
+4. Desconte custos e slippage à mão. A demo costuma executar melhor do que a realidade.
+5. Escreva antes o **limite para parar**. Uma referência é a maior queda do teste, com alguma folga.
+
+## Como julgar no fim
+
+| O que aconteceu | O que fazer |
+| --- | --- |
+| Seguiu a regra, resultado dentro do esperado | Passar para o tamanho mínimo real (aula 20.07) |
+| Seguiu a regra, passou do limite | Voltar ao teste e revisar |
+| Não seguiu a regra | Repetir. A regra ainda não foi testada |
+
+<Mistake>
+Operar em demo com 100 vezes o seu capital, "porque não é de verdade". Você treina decisões que nunca vai poder tomar.
+</Mistake>
+
+<Exercise>
+O teste no histórico teve maior queda de 7R. Na demo, depois de 20 operações, você está em −5R, seguindo tudo. Para?
+
+<Fragment slot="answer">
+Não. O teste já mostrou quedas piores, e vinte operações dizem pouco. Continue até a quantidade combinada ou até o limite que você escreveu.
+</Fragment>
+</Exercise>

@@ -1,0 +1,11 @@
+{
+  "title": "On past data and live",
+  "alt.main": "The first 40 trades of the test add up to +5R. The 40 on demo add up to −3.4R, without passing the −10R limit.",
+  "test": "past data",
+  "demo": "demo, live",
+  "lim": "limit: −10R",
+  "x": "trades",
+  "s1": "<strong>The test on past data showed +5R in the first 40 trades.</strong>",
+  "s2": "<strong>On demo, live, it came to −3.4R.</strong> Being worse is normal: there are costs, hesitation and a different market.",
+  "s3": "<strong>The question is not whether it matched.</strong> It is whether the result fits within the bad phases the test had already shown. The −10R limit was written beforehand, and was not hit."
+}
