@@ -1,0 +1,43 @@
+---
+title: "Pavio superior e pavio inferior"
+lesson: "02.07"
+question: "O que os pavios do candle mostram?"
+description: "Pavios são preços que o mercado visitou e abandonou no mesmo período. Veja como ler cada lado e onde a leitura falha."
+level: essential
+minutes: 3
+tags: ["candles"]
+synonyms: ["sombra", "shadow", "wick", "rabo do candle"]
+prerequisites: ["02.05", "02.06"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Pavio é a parte do período em que o preço foi a um lugar e não ficou.** O inferior mostra uma queda desfeita. O superior, uma alta desfeita.
+
+## Veja os dois
+
+<LessonChart scene="wicks" />
+
+## Como ler
+
+- **Pavio longo de um lado só**: houve rejeição daquele preço dentro do período.
+- **Pavios longos dos dois lados**: muita disputa, sem vencedor.
+- **Quase sem pavio**: um lado dominou do começo ao fim.
+
+O pavio também ajuda no stop. Colocar o stop logo além da ponta dá uma referência clara: se o preço voltar lá, a rejeição falhou.
+
+## Onde a leitura falha
+
+Em ativos com pouca liquidez, um único negócio fora do lugar cria um pavio enorme. Notícias fazem o mesmo. E plataformas diferentes podem mostrar pavios um pouco diferentes, porque recebem preços de fontes distintas.
+
+<Mistake>
+Comprar toda vez que aparece um pavio inferior longo. Em uma queda forte, vários deles aparecem no caminho, e o preço segue caindo.
+</Mistake>
+
+<Exercise>
+Abertura 30,0, máxima 30,4, mínima 28,0 e fechamento 30,2. Qual é o tamanho de cada pavio? Que história eles contam?
+
+<Fragment slot="answer">
+O superior tem 30,4 − 30,2 = 0,2. O inferior tem 30,0 − 28,0 = 2,0. O preço caiu bastante e voltou quase tudo antes do fechamento.
+</Fragment>
+</Exercise>

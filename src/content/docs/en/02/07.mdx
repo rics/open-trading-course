@@ -1,0 +1,44 @@
+---
+title: "Upper wick and lower wick"
+lesson: "02.07"
+question: "What do the wicks of a candle show?"
+description: "Wicks are prices the market visited and abandoned within the same period. See how to read each side and where the reading fails."
+level: essential
+minutes: 3
+tags: ["candles"]
+synonyms: ["shadow", "tail", "pavio", "sombra"]
+prerequisites: ["02.05", "02.06"]
+sourceHash: "cd8b4199035b"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A wick is the part of the period in which price went somewhere and did not stay.** The lower wick shows a fall that was undone. The upper wick, a rise that was undone.
+
+## See both
+
+<LessonChart scene="wicks" />
+
+## How to read them
+
+- **A long wick on one side only**: that price was rejected within the period.
+- **Long wicks on both sides**: a lot of dispute, with no winner.
+- **Almost no wick**: one side was in charge from start to finish.
+
+The wick also helps with the stop. Placing it just beyond the tip gives a clear reference: if price goes back there, the rejection failed.
+
+## Where the reading fails
+
+In assets with little liquidity, a single out-of-place trade creates a huge wick. News does the same. And different platforms may show slightly different wicks, because their prices come from different sources.
+
+<Mistake>
+Buying every time a long lower wick appears. In a strong fall, several of them show up along the way, and price keeps falling.
+</Mistake>
+
+<Exercise>
+Open 30.0, high 30.4, low 28.0 and close 30.2. How large is each wick? What story do they tell?
+
+<Fragment slot="answer">
+The upper wick is 30.4 − 30.2 = 0.2. The lower wick is 30.0 − 28.0 = 2.0. Price fell a lot and came back almost entirely before the close.
+</Fragment>
+</Exercise>
