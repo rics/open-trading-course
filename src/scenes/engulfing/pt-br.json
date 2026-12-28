@@ -1,0 +1,14 @@
+{
+  "title": "Um corpo cobre o outro",
+  "tab.bull": "Engolfo de alta",
+  "tab.bear": "Engolfo de baixa",
+  "alt.bull": "Depois de uma queda, um candle de alta de 44,4 a 45,9 cobre o corpo anterior, de 45,2 a 44,6.",
+  "alt.bear": "Depois de uma alta, um candle de baixa de 48,0 a 46,5 cobre o corpo anterior, de 47,2 a 47,8.",
+  "cover": "cobre o anterior",
+  "a1": "<strong>O preço vem caindo.</strong> O último corpo vai de 45,2 a 44,6.",
+  "a2": "<strong>O candle seguinte abre em 44,4 e fecha em 45,9.</strong> O corpo dele cobre o anterior por inteiro.",
+  "a3": "<strong>Neste exemplo, o preço seguiu subindo.</strong> A mínima do engolfo, em 44,2, serve de referência para o stop.",
+  "b1": "<strong>O preço vem subindo.</strong> O último corpo vai de 47,2 a 47,8.",
+  "b2": "<strong>O candle seguinte abre em 48,0 e fecha em 46,5.</strong> Ele cobre o corpo anterior e passa dele.",
+  "b3": "<strong>Neste exemplo, o preço seguiu caindo.</strong> A máxima do engolfo, em 48,2, serve de referência para o stop."
+}
