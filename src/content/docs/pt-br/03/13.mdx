@@ -1,0 +1,46 @@
+---
+title: "Equivolume"
+lesson: "03.13"
+question: "Como o Equivolume junta preço e volume?"
+description: "Cada caixa vai da mínima à máxima, e a largura mostra o volume. Leia esforço e resultado em um só desenho."
+level: essential
+minutes: 3
+tags: ["gráficos", "volume"]
+synonyms: ["equivolume", "Richard Arms", "caixa de volume"]
+prerequisites: ["03.09"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**No Equivolume, a altura da caixa é a amplitude do período e a largura é o volume.** O método é do americano **Richard W. Arms Jr.**
+
+## Compare com os candles
+
+<ChartTypeLab type="equivolume" />
+
+## Quatro formas de caixa
+
+| Forma | O que mostra |
+| --- | --- |
+| **Alta e estreita** | O preço andou muito com pouco volume |
+| **Alta e larga** | Andou muito, com muita participação |
+| **Baixa e larga** | Muito negócio, quase nenhum avanço |
+| **Baixa e estreita** | Pouco interesse dos dois lados |
+
+A terceira é a que mais ensina. Muito esforço com pouco resultado quer dizer que alguém está absorvendo as ordens do outro lado (Módulo 9).
+
+## O que falta
+
+A versão original **não mostra abertura nem fechamento**. Você não sabe se o período terminou no topo ou no fundo da caixa. Algumas plataformas resolvem isso com candles de largura variável, chamados de **candlevolume**.
+
+<Mistake>
+Ler uma caixa larga como "muita gente comprando". Todo negócio tem um comprador e um vendedor. A largura mostra quantidade, não lado.
+</Mistake>
+
+<Exercise>
+Em um rompimento de resistência, a caixa saiu alta e estreita. O que você anotaria?
+
+<Fragment slot="answer">
+Que o preço passou com pouca participação. Pode continuar, mas vale esperar o reteste antes de confiar (aula 04.14).
+</Fragment>
+</Exercise>

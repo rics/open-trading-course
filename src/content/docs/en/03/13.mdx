@@ -1,0 +1,47 @@
+---
+title: "Equivolume"
+lesson: "03.13"
+question: "How does Equivolume combine price and volume?"
+description: "Each box runs from low to high, and its width shows volume. Read effort and result in one drawing."
+level: essential
+minutes: 3
+tags: ["charts", "volume"]
+synonyms: ["equivolume", "Richard Arms", "volume box"]
+prerequisites: ["03.09"]
+sourceHash: "0d0a9d68e3f1"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**In Equivolume, the height of the box is the period's range and the width is the volume.** The method belongs to the American **Richard W. Arms Jr.**
+
+## Compare it with candles
+
+<ChartTypeLab type="equivolume" />
+
+## Four box shapes
+
+| Shape | What it shows |
+| --- | --- |
+| **Tall and narrow** | Price traveled far on little volume |
+| **Tall and wide** | It traveled far, with a lot of participation |
+| **Short and wide** | A lot of trading, almost no progress |
+| **Short and narrow** | Little interest on either side |
+
+The third one teaches the most. A lot of effort with little result means someone is absorbing the orders from the other side (Module 9).
+
+## What is missing
+
+The original version **shows neither open nor close**. You cannot tell whether the period ended at the top or the bottom of the box. Some platforms solve this with candles of varying width, called **candlevolume**.
+
+<Mistake>
+Reading a wide box as "many people buying". Every trade has a buyer and a seller. Width shows quantity, not side.
+</Mistake>
+
+<Exercise>
+On a resistance breakout, the box came out tall and narrow. What would you note?
+
+<Fragment slot="answer">
+That price went through with little participation. It may continue, but it is worth waiting for the retest before trusting it (lesson 04.14).
+</Fragment>
+</Exercise>
