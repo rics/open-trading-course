@@ -1,0 +1,76 @@
+---
+title: "Swing: buying at support on the daily chart"
+lesson: "14.27"
+question: "How do you trade a daily support and hold for days?"
+description: "Complete rule for swing trading at daily support: context, trigger, stop, target, gap risk, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "swing trading", "support and resistance"]
+synonyms: ["swing trade", "daily support", "buying support"]
+prerequisites: ["10.01", "14.04", "14.06"]
+sourceHash: "5376d86f4316"
+---
+
+import { LessonChart, SizeLab, Mistake, Exercise } from '@lesson';
+
+This setup takes the support buy to the daily chart. **The decision is made once a day, after the close**, and the trade lasts from a few days to a few weeks.
+
+You already know the entry rule. What changes is sleeping with the position.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-daily-support" />
+
+## Context where it applies
+
+1. **An uptrend or a range** on the weekly chart.
+2. **Daily support**, marked beforehand, with at least one clear reaction.
+3. **No company earnings** scheduled for the next few days.
+
+## Entry trigger
+
+1. The day enters the area and **closes above it**, in the upper half of its range.
+2. In the evening, prepare a buy stop order one cent above the high, at 34.8.
+3. The order is valid for the next session only.
+
+## Stop
+
+Below support and the wick: 32.5, with a risk of 2.3.
+
+**The stop does not protect against a gap.** In the second chart, the stock closes at 34.2 and opens at 31.8. The loss was 3.0, not 2.3. Account for that in the position size (lesson 01.16).
+
+## Target
+
+Before the last high: 38.8. That is 4.0 of gain, or 1.7R. If nothing has happened after fifteen sessions, review whether the reason still exists.
+
+## When not to trade
+
+- The weekly chart is falling.
+- The company reports earnings before the target is likely.
+- You already hold two positions in the same sector. They fall together (lesson 11.10).
+- The stock trades little, and the spread eats part of the target.
+
+## How much to buy
+
+With $10,000 and 1% risk, the limit is $100. Dividing by 2.3 gives 43 shares, close to $1,500 in position. With the gap in the example, the loss would be about $130. If that number worries you, use 0.5%. The calculator moves in steps of 0.25, so use 2.25.
+
+<SizeLab account="10000" risk="1" stop="2.25" />
+
+## How to test it
+
+1. Use daily data adjusted for dividends and splits.
+2. Include stocks that left the exchange, to avoid survivorship bias (lesson 13.08).
+3. Record losses at the opening price when there is a gap, not at the stop.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Watching the 5-minute chart during the day and moving the stop. The rule was made with daily candles. Between one close and the next, there is nothing to decide.
+</Mistake>
+
+<Exercise>
+The signal appeared today, and the company reports earnings the day after tomorrow. What do you do?
+
+<Fragment slot="answer">
+The rule discards it. After the report, price can jump either way, and the stop cannot hold a jump. If support survives, another signal will appear.
+</Fragment>
+</Exercise>

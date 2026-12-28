@@ -1,0 +1,22 @@
+{
+  "title": "Daily support: three endings",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "A rising daily chart. Price returns to support near 33.3 and closes at 34.5, with a long wick. Buy at 34.8, stop at 32.5 and target at 38.8, which is reached.",
+  "alt.bad": "A rising daily chart. Price returns to support near 33.3 and closes at 34.5, with a long wick. Buy at 34.8. Price turns back and hits the stop at 32.5.",
+  "alt.skip": "The same support, but within a fall. Price holds for one day and then breaks the area.",
+  "entry": "buy 34.8",
+  "stop": "stop 32.5",
+  "target": "target 38.8",
+  "zone": "daily support",
+  "s1": "<strong>Context.</strong> Each candle is one day. The daily chart is rising, and price returns to support.",
+  "s2": "<strong>Signal.</strong> The day tests the area and closes near its high.",
+  "s3": "<strong>Trigger.</strong> On the next day, price passes the high of the signal.",
+  "s4": "<strong>Stop below support, target before the last high.</strong> Risk of 2.3 and gain of 4.0, or 1.7R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.7R, minus costs.",
+  "b5": "<strong>The stock opens below the stop, at 31.8.</strong> The exit happens there, not at 32.5. The result is −1.3R, plus costs.",
+  "k1": "<strong>The daily chart is falling</strong>, with lower highs and lower lows.",
+  "k2": "<strong>The same signal shows up at support.</strong> The rule asks for an uptrend or a range. There is none here.",
+  "k3": "<strong>Support is broken.</strong> Against the fall, one good day was not enough."
+}
