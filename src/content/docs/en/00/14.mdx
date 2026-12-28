@@ -1,0 +1,54 @@
+---
+title: "What a trading platform is"
+lesson: "00.14"
+question: "What is the platform and what do I need to know in it?"
+description: "It is the software where you see prices and send orders. Practice in a simulator and learn the five controls that matter."
+level: essential
+minutes: 4
+tags: ["foundations", "platform"]
+synonyms: ["trading platform", "order ticket", "charting software", "home broker"]
+prerequisites: ["00.13"]
+sourceHash: "a53e30632c7b"
+---
+
+import { OrderLab, Mistake, Exercise } from '@lesson';
+
+**The platform is the software that shows prices and sends your orders to the broker.** It can be a website, an app or an installed program.
+
+## Try one
+
+The simulator below has the essentials: the sell offers, the order type and the quantity.
+
+<OrderLab />
+
+## The five controls that matter
+
+1. **Asset.** Check the full code. Futures contracts change code at every expiry.
+2. **Side.** Buy or sell.
+3. **Quantity.** Check the number before every order, not only the first.
+4. **Order type.** Market, limit or stop (Module 1).
+5. **Close everything.** Know where the button is that flattens the position and cancels the orders.
+
+## Types of platform
+
+- **The broker's website or app**: simple, good for swing trading.
+- **A trading platform**: faster, with orders sent from the chart, for day trading.
+- **A charting site**: great for studying. It does not always send orders.
+
+For this course, a free charting site is enough until Module 12.
+
+## Before using it with money
+
+On a demo, repeat until automatic: sending an order with a stop, moving the stop, cancelling an order and closing everything. Also write down the broker's **trading desk phone number**. Internet goes down, and that is how you get out of a position.
+
+<Mistake>
+Choosing a platform by its number of indicators. What counts is how easy it is to place the stop together with the entry, and how clearly the quantity is shown.
+</Mistake>
+
+<Exercise>
+Open a platform in demo mode and time yourself: how long does it take to close a position and cancel the open orders?
+
+<Fragment slot="answer">
+Repeat until it is under five seconds, without having to look for the button. It is boring practice that you want done before you need it.
+</Fragment>
+</Exercise>
