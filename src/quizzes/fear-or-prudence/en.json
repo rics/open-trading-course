@@ -1,0 +1,35 @@
+{
+  "title": "Fear or prudence?",
+  "ask": "Both tell you to wait. The difference is in the reason.",
+  "options": [
+    "Fear",
+    "Prudence"
+  ],
+  "items": [
+    {
+      "q": "\"The setup appeared, with everything in place. I will wait one more candle, just in case.\"",
+      "answer": 0,
+      "why": "The plan was already complete. The extra wait only worsens the price."
+    },
+    {
+      "q": "\"Inflation data comes out in five minutes. I am staying out.\"",
+      "answer": 1,
+      "why": "It is a rule written beforehand, and holds on any day."
+    },
+    {
+      "q": "\"It is at +0.4R. I will close before it comes back.\"",
+      "answer": 0,
+      "why": "Nothing changed on the chart. What changed is the discomfort of seeing the gain at risk."
+    },
+    {
+      "q": "\"I slept four hours. Demo only today.\"",
+      "answer": 1,
+      "why": "You know your condition and act on a rule."
+    },
+    {
+      "q": "\"After three losses, I will only enter when I am sure.\"",
+      "answer": 0,
+      "why": "Certainty does not exist. The rule is now a different one, and will never be met."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Medo ou prudência?",
+  "ask": "Os dois mandam esperar. A diferença está no motivo.",
+  "options": [
+    "Medo",
+    "Prudência"
+  ],
+  "items": [
+    {
+      "q": "\"O setup apareceu, com tudo no lugar. Vou esperar mais um candle, por garantia.\"",
+      "answer": 0,
+      "why": "O plano já estava completo. A espera extra só piora o preço."
+    },
+    {
+      "q": "\"Sai um dado de inflação em cinco minutos. Fico de fora.\"",
+      "answer": 1,
+      "why": "É uma regra escrita antes, e vale para qualquer dia."
+    },
+    {
+      "q": "\"Está em +0,4R. Vou fechar antes que volte.\"",
+      "answer": 0,
+      "why": "Nada mudou no gráfico. Mudou o desconforto de ver o ganho em risco."
+    },
+    {
+      "q": "\"Hoje dormi quatro horas. Só demo.\"",
+      "answer": 1,
+      "why": "Você conhece a sua condição e age de acordo com uma regra."
+    },
+    {
+      "q": "\"Depois de três perdas, só entro se tiver certeza.\"",
+      "answer": 0,
+      "why": "Certeza não existe. A regra agora é outra, e nunca vai ser cumprida."
+    }
+  ]
+}
