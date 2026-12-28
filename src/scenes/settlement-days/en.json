@@ -1,0 +1,11 @@
+{
+  "title": "Buy on Monday, settle on Wednesday",
+  "alt.main": "Four trading days. The purchase happens on the first, and settlement on the third.",
+  "d0": "purchase (T+0)",
+  "d1": "T+1",
+  "d2": "settlement (T+2)",
+  "s1": "<strong>Monday, T+0.</strong> The order is filled. The price is fixed, and gains and losses are already yours.",
+  "s2": "<strong>Tuesday, T+1.</strong> The clearing house checks who must deliver and who must pay.",
+  "s3": "<strong>Wednesday, T+2.</strong> The money leaves your account, and the shares enter your name.",
+  "s4": "<strong>Thursday.</strong> If you sell today, the money arrives on Monday. Only business days count."
+}

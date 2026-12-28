@@ -1,0 +1,62 @@
+---
+title: "Settlement: when the money and the shares change hands"
+lesson: "15.05"
+question: "When does the money from a sale reach your account?"
+description: "It depends on the country: one business day in the United States, two in Brazil. See what this changes for a trader."
+level: essential
+minutes: 4
+tags: ["stocks", "settlement"]
+synonyms: ["settlement", "T+2", "T+1", "settlement date"]
+prerequisites: ["15.02"]
+reviewed: 2026-12-28
+sourceHash: "44c03de85a4a"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**One or two business days after the trade, depending on the country.** The United States has used one day (T+1) since May 2024. In Brazil, it is two (T+2). The price is fixed when the order is filled, but the money and the shares only change hands later.
+
+<LessonChart scene="settlement-days" />
+
+## What already counts on the trade date
+
+- The price of your trade.
+- The gain or loss.
+- The right to a dividend, if you bought before the cut-off date (lesson 15.06).
+
+## What only happens at settlement
+
+- The debit or credit in the account.
+- The transfer of the shares.
+- The possibility of **withdrawing** the money from a sale.
+
+Most brokers let you use the proceeds of a sale to buy another stock the same day. Withdrawing is another matter. In US cash accounts, selling a stock bought with unsettled money can also break a rule. Ask your broker.
+
+## What this changes in practice
+
+1. **Plan your withdrawal.** Do you need the money on Friday? In a T+2 market, sell by Wednesday, with no holiday in between.
+2. **Do not buy without funds.** If the money is not there at settlement, the broker charges interest and may sell the position.
+3. **Day trades settle only the difference**, on the same schedule.
+
+## It keeps changing
+
+B3 is working with the market to move to T+1, planned for February 2028. Other products have their own schedule: futures settle on the next day (lesson 18.10).
+
+<Mistake>
+Selling stocks today to pay a bill that is due today. The money does not arrive in time.
+</Mistake>
+
+<Exercise>
+In a T+2 market, you sell on Thursday, and Friday is a holiday. When does the money arrive?
+
+<Fragment slot="answer">
+On Tuesday. Monday is the first business day, and Tuesday the second.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [T+1 settlement cycle](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/new-t1-settlement-cycle-what-investors-need-know-investor-bulletin) (SEC).
+- [B3 announces the project to reduce the settlement cycle to D+1](https://borainvestir.b3.com.br/noticias/mercado/b3-anuncia-projeto-para-reducao-do-ciclo-de-liquidacao-de-acoes-para-d1/) (B3, in Portuguese).
+</Sources>
