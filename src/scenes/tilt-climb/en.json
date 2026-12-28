@@ -1,0 +1,11 @@
+{
+  "title": "How tilt climbs",
+  "alt.main": "Irritation rises from 1 to 10 while clarity falls from 9 to 1.",
+  "x": "Minutes after the trigger",
+  "heat": "irritation",
+  "mind": "clarity",
+  "s1": "<strong>It starts small.</strong> A silly loss, a wrong order, an annoying message.",
+  "s2": "<strong>The lines cross within minutes.</strong> Before the crossing, you can still stop on your own.",
+  "s3": "<strong>After it, irritation decides.</strong> You know it is wrong and do it anyway.",
+  "s4": "<strong>That is why the lock must act early,</strong> at level 3 or 4, not at 9."
+}
