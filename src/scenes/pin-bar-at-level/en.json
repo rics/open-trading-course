@@ -1,0 +1,15 @@
+{
+  "title": "Rejection at a resistance",
+  "tab.held": "The area holds",
+  "tab.failed": "The area gives way",
+  "alt.held": "A pin bar at resistance, a sale at 44.5 and a fall to 40.9.",
+  "alt.failed": "The same pin bar and the same sale, but price rises and hits the stop at 46.8.",
+  "zone": "old support, now resistance",
+  "entry": "sell 44.5",
+  "stop": "stop 46.8",
+  "s1": "<strong>A downtrend, and price returns to the support it lost.</strong> It is a place marked beforehand.",
+  "s2": "<strong>The wick enters the area and the candle closes outside it.</strong> A wick of 1.3 and a body of 0.5: buyers could not hold on.",
+  "s3": "<strong>Price goes below the candle's low, and the sale is filled at 44.5.</strong> The stop goes above the wick, at 46.8.",
+  "h4": "<strong>This time, the fall went on to 40.9.</strong> The gain passed 1.5R.",
+  "f4": "<strong>This time, price comes back and passes 46.8.</strong> A loss of 1R. The candle was identical."
+}
