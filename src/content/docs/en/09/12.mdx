@@ -1,0 +1,51 @@
+---
+title: "DOM / price ladder"
+lesson: "09.12"
+question: "What is the DOM for?"
+description: "It is the book as a ladder, made for sending orders with one click. Join the queue and see when you get filled."
+level: essential
+minutes: 4
+tags: ["order flow", "execution"]
+synonyms: ["DOM", "depth of market", "price ladder", "superdom"]
+prerequisites: ["09.05"]
+sourceHash: "cc1f29eb9025"
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**The DOM is the book drawn as a ladder: prices stay still, and quantities move.** It serves to see the queues and send orders by clicking on a price.
+
+## Join the queue
+
+<FlowLab scene="queue" show="book" />
+
+## The queue matters
+
+At the same price, whoever arrived first is filled first, on most exchanges. So price can **touch** your order and not fill it. That changes two things:
+
+- Test results that assume a fill at the touch are too optimistic (lesson 13.10).
+- Changing the order's price makes you lose your place. Increasing its size usually does too.
+
+## Advantages and risks
+
+| Advantage | Risk |
+| --- | --- |
+| Speed | Clicking on the wrong price |
+| Seeing your place in the queue | Watching the ladder so much that you forget the chart |
+| Moving the stop by dragging | Moving the stop on impulse |
+
+## Before using it with money
+
+Train on the simulator until you make zero mistakes in 50 orders. Find out where the button that **closes everything** is. Turn on order confirmation in the first days, even if it is slower.
+
+<Mistake>
+Using one-click trading with the wrong size. Check the size at the start of the day and after every change of asset.
+</Mistake>
+
+<Exercise>
+You left a buy 2 prices below. Price touched it and rose, and the order was not filled. Is it the broker's error?
+
+<Fragment slot="answer">
+Probably not. Only the orders at the front of the queue traded. Yours was still waiting.
+</Fragment>
+</Exercise>
