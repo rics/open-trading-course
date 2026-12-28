@@ -1,0 +1,11 @@
+{
+  "title": "Os trechos que fazem o preço andar",
+  "alt.main": "Um impulso de 70 a 78 em 8 candles, um recuo a 75 em 6 candles e outro impulso de 75 a 83,5 em 8 candles.",
+  "i1": "impulso: +8 em 8 candles",
+  "c1": "recuo: −3 em 6",
+  "i2": "impulso: +8,5 em 8",
+  "s1": "<strong>O preço anda 8 pontos em 8 candles.</strong> A maioria dos candles aponta para o mesmo lado, com corpos maiores.",
+  "s2": "<strong>Depois, devolve 3 pontos em 6 candles.</strong> Anda menos e demora quase o mesmo.",
+  "s3": "<strong>Outro impulso leva o preço a 83,5.</strong> É ele que faz o novo topo.",
+  "s4": "<strong>Compare os trechos.</strong> Enquanto os impulsos são maiores que os recuos, a tendência tem força."
+}
