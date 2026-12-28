@@ -1,0 +1,61 @@
+---
+title: "Código do contrato e vencimento"
+lesson: "18.05"
+question: "O que quer dizer WING27 e WDOF27?"
+description: "Produto, mês e ano de vencimento. Aprenda a tabela de letras e como saber qual contrato está valendo."
+level: essential
+minutes: 4
+tags: ["futuros", "Brasil"]
+synonyms: ["código do contrato", "vencimento", "WINFUT", "WDOFUT"]
+prerequisites: ["18.02"]
+reviewed: 2026-12-28
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+**É o endereço do contrato: produto, mês e ano.** WIN + G + 27 é o mini-índice que vence em fevereiro de 2027.
+
+<Quiz set="contract-code" />
+
+## A letra do mês
+
+| | | | |
+| --- | --- | --- | --- |
+| **F** janeiro | **G** fevereiro | **H** março | **J** abril |
+| **K** maio | **M** junho | **N** julho | **Q** agosto |
+| **U** setembro | **V** outubro | **X** novembro | **Z** dezembro |
+
+A tabela é a mesma em bolsas do mundo todo.
+
+## Quando cada um vence
+
+- **WIN e IND:** meses pares, na quarta-feira mais próxima do dia 15. Em 2027: 17 de fevereiro, 14 de abril, 16 de junho, 18 de agosto, 13 de outubro e 15 de dezembro.
+- **WDO e DOL:** todos os meses, no **primeiro dia útil**. O contrato de janeiro acaba em janeiro, logo no começo. Na prática, o mês do código é o seguinte ao que você está negociando.
+
+## Qual negociar
+
+O que tem mais volume. No índice, a troca costuma acontecer perto do vencimento. No dólar, nos últimos dias do mês. A plataforma mostra o volume dos dois, e é isso que decide.
+
+## Códigos que não são contratos
+
+WINFUT e WDOFUT, ou nomes parecidos, são séries que a plataforma monta para o gráfico. Algumas também aceitam ordens por eles e enviam ao contrato em vigor. Confira na nota qual foi negociado.
+
+<Mistake>
+Digitar um código antigo e estranhar o livro vazio. Ou pior: enviar uma ordem a mercado nele.
+</Mistake>
+
+<Exercise>
+Hoje é 28 de dezembro de 2026. Qual contrato de WDO vence primeiro, e quando? Qual deve ganhar volume nos próximos dias?
+
+<Fragment slot="answer">
+O WDOF27, no primeiro dia útil de janeiro. O volume passa para o WDOG27.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Futuro de Ibovespa e mini-índice](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3).
+- [Futuro míni de dólar comercial](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3).
+- [Mini-índice: vencimentos de 2026 e 2027](https://investidorinvest.com.br/trader/mini-indice) (InvestidorInvest).
+</Sources>

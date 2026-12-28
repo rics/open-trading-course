@@ -1,0 +1,46 @@
+{
+  "title": "Leia o código",
+  "ask": "Duas ou três letras do produto, uma letra do mês e dois números do ano.",
+  "items": [
+    {
+      "q": "O que é WING27?",
+      "options": [
+        "Mini-índice de fevereiro de 2027",
+        "Mini-índice de julho de 2027",
+        "Mini-dólar de fevereiro de 2027"
+      ],
+      "answer": 0,
+      "why": "WIN é o mini-índice, G é fevereiro e 27 é o ano."
+    },
+    {
+      "q": "O que é WDOF27?",
+      "options": [
+        "Mini-dólar que vence no primeiro dia útil de janeiro de 2027",
+        "Mini-dólar que vence no fim de janeiro",
+        "Índice de janeiro"
+      ],
+      "answer": 0,
+      "why": "F é janeiro, e o dólar vence no **começo** do mês do código."
+    },
+    {
+      "q": "Qual destes códigos não existe?",
+      "options": [
+        "WINJ27",
+        "WINH27",
+        "WDOH27"
+      ],
+      "answer": 1,
+      "why": "H é março, e o índice só tem meses pares. O dólar tem todos."
+    },
+    {
+      "q": "Você quer ver um gráfico de três anos do mini-índice. O que usar?",
+      "options": [
+        "WING27",
+        "Uma série contínua, como WINFUT",
+        "Qualquer um"
+      ],
+      "answer": 1,
+      "why": "Um contrato só negocia bem por cerca de dois meses. A série contínua junta vários. O nome muda conforme a plataforma."
+    }
+  ]
+}
