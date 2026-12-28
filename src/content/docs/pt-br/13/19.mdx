@@ -1,0 +1,49 @@
+---
+title: "Robôs e automação: o que são e o que não fazem"
+lesson: "13.19"
+question: "Um robô pode operar por mim?"
+description: "Pode executar uma regra que você já tem. Não encontra vantagem sozinho, e precisa de limites e de alguém olhando."
+level: essential
+minutes: 4
+tags: ["automação", "robô"]
+synonyms: ["trading bot", "robô trader", "expert advisor"]
+prerequisites: ["13.06"]
+---
+
+import { Quiz, Checklist, Mistake, Exercise } from '@lesson';
+
+**Um robô de trading é um programa que envia ordens seguindo uma regra.** Ele é rápido e obediente. Não é inteligente a respeito do mercado, mesmo quando a propaganda diz o contrário.
+
+## O que ele resolve?
+
+<Quiz set="robot-can" />
+
+## Graus de automação
+
+1. **Alarme:** avisa quando a condição aparece. Você decide.
+2. **Ordem assistida:** calcula o tamanho e envia stop e alvo juntos.
+3. **Gestão automática:** você entra, ele cuida da saída.
+4. **Totalmente automático.**
+
+Os dois primeiros dão a maior parte do benefício com quase nenhum risco novo. Comece por eles.
+
+## Os riscos que ele traz
+
+- **Erro de código:** uma vírgula pode enviar dez vezes o tamanho.
+- **Queda de internet** ou do computador com posição aberta.
+- **Mudança no mercado** que ninguém percebe por semanas.
+- **Custos:** ele nunca se cansa de pagar corretagem.
+
+<Checklist title="Antes de ligar um robô com dinheiro" pending="Faltam {n}. Deixe na demo." done="Ligue com o menor tamanho e confira todo dia no primeiro mês." items={["A regra passou pelo período guardado","Rodou pelo menos um mês na demo","O stop fica na corretora, e não só no programa","Há um limite de perda por dia que desliga tudo","Eu sei zerar tudo pelo celular","Eu entendo cada linha da regra"]} />
+
+<Mistake>
+Ligar e esquecer. O robô não tira você do trabalho, só troca o trabalho: de clicar para conferir.
+</Mistake>
+
+<Exercise>
+Qual parte da sua operação de hoje você automatizaria primeiro, e por quê?
+
+<Fragment slot="answer">
+Para quase todo mundo, o cálculo do tamanho e o envio do stop junto com a entrada. São os passos mais mecânicos e os que mais custam quando falham.
+</Fragment>
+</Exercise>

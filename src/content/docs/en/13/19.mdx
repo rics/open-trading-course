@@ -1,0 +1,50 @@
+---
+title: "Robots and automation: what they are and what they do not do"
+lesson: "13.19"
+question: "Can a robot trade for me?"
+description: "It can execute a rule you already have. It does not find an edge on its own, and needs limits and someone watching."
+level: essential
+minutes: 4
+tags: ["automation", "robot"]
+synonyms: ["trading bot", "expert advisor", "algo trading"]
+prerequisites: ["13.06"]
+sourceHash: "aa70737fb1c6"
+---
+
+import { Quiz, Checklist, Mistake, Exercise } from '@lesson';
+
+**A trading robot is a program that sends orders following a rule.** It is fast and obedient. It is not intelligent about the market, even when the advertising says otherwise.
+
+## What does it solve?
+
+<Quiz set="robot-can" />
+
+## Degrees of automation
+
+1. **Alert:** it warns you when the condition appears. You decide.
+2. **Assisted order:** it calculates the size and sends stop and target together.
+3. **Automatic management:** you enter, it handles the exit.
+4. **Fully automatic.**
+
+The first two give most of the benefit with almost no new risk. Start with them.
+
+## The risks it brings
+
+- **Coding errors:** a misplaced decimal can send ten times the size.
+- **An internet** or computer failure with an open position.
+- **A change in the market** nobody notices for weeks.
+- **Costs:** it never tires of paying commission.
+
+<Checklist title="Before running a robot with money" pending="{n} to go. Leave it on demo." done="Run it at the smallest size and check it every day in the first month." items={["The rule passed the reserved period","It ran for at least a month on demo","The stop sits at the broker, not only in the program","There is a daily loss limit that shuts everything down","I know how to close everything from my phone","I understand every line of the rule"]} />
+
+<Mistake>
+Switching it on and forgetting it. The robot does not take the work away, it only changes it: from clicking to checking.
+</Mistake>
+
+<Exercise>
+Which part of your trading today would you automate first, and why?
+
+<Fragment slot="answer">
+For almost everyone, calculating the size and sending the stop with the entry. They are the most mechanical steps and the ones that cost most when they fail.
+</Fragment>
+</Exercise>
