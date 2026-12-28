@@ -1,0 +1,15 @@
+{
+  "title": "Rising wedge",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "Two rising lines getting closer, a loss of the lower line and a fall to 50.9.",
+  "alt.fail": "The same drawing, followed by a rise to 63.",
+  "s1": "<strong>Both lines rise, the lower one faster.</strong> Each high advances less than the previous one.",
+  "s2": "<strong>It lost the lower line and the last low.</strong> Stop above the last high.",
+  "line": "last low",
+  "stop": "stop",
+  "target": "start of the wedge",
+  "wedge": "wedge",
+  "e.ok": "<strong>It returned to the area where the wedge began.</strong>",
+  "e.fail": "<strong>The loss was short, and the rise went on.</strong> In a strong trend, that is common."
+}

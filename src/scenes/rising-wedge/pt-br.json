@@ -1,0 +1,15 @@
+{
+  "title": "Cunha ascendente",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Duas linhas subindo e se aproximando, perda da linha de baixo e queda até 50,9.",
+  "alt.fail": "O mesmo desenho, seguido de alta até 63.",
+  "s1": "<strong>As duas linhas sobem, a de baixo mais rápido.</strong> Cada topo avança menos que o anterior.",
+  "s2": "<strong>Perdeu a linha de baixo e o último fundo.</strong> Stop acima do último topo.",
+  "line": "último fundo",
+  "stop": "stop",
+  "target": "início da cunha",
+  "wedge": "cunha",
+  "e.ok": "<strong>Voltou à região em que a cunha começou.</strong>",
+  "e.fail": "<strong>A perda foi curta, e a alta continuou.</strong> Em tendência forte, isso é comum."
+}
