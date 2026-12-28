@@ -1,0 +1,15 @@
+{
+  "title": "Calculate the position size",
+  "ask": "The four numbers above decide the last one.",
+  "account": "Account",
+  "risk": "Risk per trade",
+  "stop": "Distance to the stop, in points",
+  "point": "Value of 1 point per unit",
+  "calc": "{a} × {r} = <strong>{m} at risk</strong>",
+  "unit": "{s} points × {p} = <strong>{u} lost per unit</strong>",
+  "ok": "<strong>Position: {n}.</strong> If the stop is hit, the loss is {l}, before costs and slippage.",
+  "one": "1 unit",
+  "many": "{n} units",
+  "zero": "<strong>You cannot take this trade.</strong> A single unit would already lose {u}, more than the {m} allowed. Look for a tighter stop that makes sense on the chart, a smaller contract, or stay out.",
+  "note": "Always round down. Example without costs."
+}

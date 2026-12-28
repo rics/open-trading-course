@@ -1,0 +1,50 @@
+---
+title: "Position size: the formula"
+lesson: "05.05"
+question: "How many units can I buy?"
+description: "The position size formula turns account, risk and stop into a single number. Practice in the simulator."
+level: essential
+minutes: 4
+tags: ["risk", "position size"]
+synonyms: ["position sizing", "lot size", "how many contracts", "tamanho de posição"]
+prerequisites: ["05.04"]
+sourceHash: "8d3e7e6e2a62"
+---
+
+import { SizeLab, Mistake, Exercise } from '@lesson';
+
+**Position size is what makes every loss at the stop cost the same.** It is a result, not a choice.
+
+> Quantity = (account × risk) ÷ (distance to the stop × value of the point)
+
+## Do the math
+
+<SizeLab />
+
+## Step by step
+
+1. **Money at risk**: an account of 10,000 × 1% = 100.
+2. **Loss per unit**: entry at 25.00 and stop at 23.00 is 2.00 per share.
+3. **Division**: 100 ÷ 2 = 50 shares.
+4. **Round down**. Always.
+5. **Check the total value**: 50 × 25.00 = 1,250. Does it fit in the account?
+
+## Include what it will cost
+
+Add costs and an average slippage to the loss per unit. If the stop costs 2.00 and you usually lose another 0.10 to fees and slippage, use 2.10.
+
+## When the result is less than 1
+
+The trade does not fit. You can look for a smaller contract, another asset or another setup with a tighter stop **on the chart**. What you cannot do is raise the risk to make it fit.
+
+<Mistake>
+Always using the same quantity. With 1 contract on everything, a wide stop can risk five times more than a tight one without your noticing.
+</Mistake>
+
+<Exercise>
+An account of 8,000, risk of 0.5%, entry at 64.00 and stop at 62.40, with a point worth 1. How many units? Check it in the simulator, with nearby values.
+
+<Fragment slot="answer">
+8,000 × 0.5% = 40 at risk. The loss per unit is 1.60. 40 ÷ 1.60 = 25 units.
+</Fragment>
+</Exercise>
