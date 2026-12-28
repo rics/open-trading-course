@@ -1,0 +1,50 @@
+---
+title: "\"Lagging\" and \"leading\" indicators: what the labels mean"
+lesson: "07.03"
+question: "Is there an indicator that anticipates price?"
+description: "No. \"Lagging\" ones follow the trend, and \"leading\" ones measure pace. Both use only the past."
+level: essential
+minutes: 4
+tags: ["indicators"]
+synonyms: ["leading indicator", "lagging indicator", "oscillator", "trend follower"]
+prerequisites: ["07.02", "07.04"]
+sourceHash: "e34b00445b42"
+---
+
+import { Quiz, Mistake, Exercise } from '@lesson';
+
+**No indicator knows the future. The labels describe the kind of mistake each one makes.** "Lagging" ones warn late. "Leading" ones warn too early, often for nothing.
+
+## What the names mean
+
+| | "Lagging" | "Leading" |
+| --- | --- | --- |
+| **Also called** | Trend follower | Oscillator |
+| **Question** | Where is it going? | Is it speeding up or tiring? |
+| **Good in** | Trends | Sideways markets |
+| **Bad in** | Sideways: it flips constantly | Trends: it stays "stretched" for weeks |
+| **Examples** | Averages, Donchian, SAR | RSI, stochastic, CCI |
+
+## Why an oscillator seems to predict
+
+It turns when the move **loses pace**. Since every turn begins with a loss of pace, it sometimes warns first. But most losses of pace end in continuation, and nobody remembers those warnings.
+
+## Classify
+
+<Quiz set="lagging-leading" />
+
+## How to choose
+
+First decide what kind of market you are in. Then take the tool made for it. Using the wrong one is the most common reason for "the indicator stopped working".
+
+<Mistake>
+Combining two oscillators to "confirm". They come from the same calculation, and their agreement is worth nothing (lesson 06.17).
+</Mistake>
+
+<Exercise>
+In a strong rise, RSI has been above 70 for two weeks. What does that say?
+
+<Fragment slot="answer">
+That the pace is strong. It is not a sell signal. In a trend, an oscillator stays at the extreme for a long time.
+</Fragment>
+</Exercise>
