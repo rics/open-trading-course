@@ -28,6 +28,6 @@ If you edit a Portuguese lesson, update the English one and stamp it again. An u
 - Do not copy from paid courses. Credit terms that belong to an author or school.
 - Laws, taxes, costs and contracts need sources, a `reviewed` date and a fresh check on official sites.
 - Chart data is fictional and labelled as such, unless a licence for real data has been checked.
-- The site stays `noindex` until the whole course is published (`LAUNCHED` in `src/lib/site.mjs`).
+- The site was launched on 2026-12-28 and is open to search engines (`LAUNCHED` in `src/lib/site.mjs`).
 
 The approved scope and production decisions are in `docs/plano-de-aulas.md`.

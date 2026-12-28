@@ -4,9 +4,11 @@ Arquivo de retomada. Quem abrir o projeto depois de uma pausa começa por aqui e
 
 ## Onde estamos
 
-**As 473 aulas estão prontas nos dois idiomas, com quiz e prática em todos os módulos. Falta a revisão do Módulo 19 por um contador e a publicação.**
+**As 473 aulas estão prontas nos dois idiomas, com quiz e prática em todos os módulos. O Rics escolheu lançar em 2026-12-28, já aberto aos buscadores, sem esperar a revisão do Módulo 19 por um contador.**
 
-**Próxima ação:** o Rics escolheu publicar só com o curso completo (2026-12-28). Falta ele confirmar se a revisão do contador vem antes ou depois de o site ir ao ar. Sem essa confirmação, não publicar, não mudar `LAUNCHED` e não juntar o PR 1.
+**Próxima ação:** conferir se o site está no ar em https://rics.github.io/open-trading-course/. A publicação é manual: Settings > Pages > Source: GitHub Actions (uma vez) e depois o workflow Deploy na branch `main`. A cada mudança publicada, rodar o Deploy de novo.
+
+**Pendente:** a revisão do Módulo 19 por um contador. As aulas têm aviso no topo.
 
 **Manutenção:** as aulas com data de revisão (módulos 15 a 19 e algumas dos demais) foram conferidas em 28 de dezembro de 2026. Rever no começo de cada ano, principalmente impostos, custos, horários e margens. As regras da declaração de 2027 ainda não tinham saído nessa data (aulas 19.03 e 19.12).
 
@@ -65,7 +67,8 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 - [x] Módulo 20 completo
 - [ ] Revisão do Módulo 19 por um contador
 - [x] Revisão final do site: todas as páginas abertas em tela de celular, links das fontes e referências entre aulas (28/12/2026)
-- [ ] Mudar `LAUNCHED` para `true`, publicar e divulgar
+- [x] `LAUNCHED` em `true`
+- [ ] Site no ar e divulgação
 
 ## Decisões
 
@@ -77,5 +80,6 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 | 2026-12-28 | Piloto aprovadas sem mudanças. Seguir com todo o projeto, sem esperar revisão de cada lote. |
 | 2026-12-28 | Site em Astro com Starlight. Repositório público durante a produção, fora dos buscadores (sugestão do Claude, sem objeção até aqui). |
 | 2026-12-28 | Publicar o site só quando o curso estiver completo. |
+| 2026-12-28 | Lançar já com buscadores. O Módulo 19 sai antes da revisão do contador, com o aviso no topo das aulas. |
 
 O escopo aprovado e as decisões anteriores estão em `docs/plano-de-aulas.md`.
