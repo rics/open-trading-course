@@ -1,0 +1,14 @@
+{
+  "title": "O que o feed mostra",
+  "ask": "São 200 traders fictícios jogando uma moeda, com custos. Estas são as cinco publicações do mês.",
+  "trader": "Trader",
+  "post": "\"Mais um mês no verde!\"",
+  "after": "mês seguinte",
+  "all": "Mostrar todos os 200",
+  "next": "Ver o mês seguinte",
+  "alt": "Resultado de cada um dos 200 traders no mês.",
+  "feed": "<strong>Cinco pessoas, cinco lucros.</strong> Parece que o método funciona.",
+  "everyone": "<strong>A média dos 200 é {a}, e {l}% perderam.</strong> Os cinco pontos em destaque são os do feed. Os outros não publicaram nada.",
+  "later": "<strong>No mês em que publicaram, a média deles foi {a}. No seguinte, {b}.</strong> Era sorte, e sorte não se repete por contrato.",
+  "note": "Pessoas e resultados fictícios. Cada uma faz 50 operações com 50% de acerto, ganho e perda de 1R e custo de 0,05R."
+}

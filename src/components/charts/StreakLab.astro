@@ -1,0 +1,66 @@
+---
+/** What comes after a losing streak when each result is independent. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('streak-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<streak-lab class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg viewBox="0 0 700 140" role="img" aria-label={t.alt} />
+	<button type="button" class="action">{t.draw}</button>
+	<label class="field">{t.streak}<output /><input type="range" min="1" max="7" step="1" value="4" /></label>
+	<div class="split"><b class="win" /><b class="loss" /></div>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</streak-lab>
+<script>
+	class StreakLab extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const input = this.querySelector('input')!;
+			const lang = document.documentElement.lang;
+			const num = (v: number) => v.toLocaleString(lang, { maximumFractionDigits: 0 });
+			let results: boolean[] = [];
+			const toss = () => (results = results.concat(Array.from({ length: 40000 }, () => Math.random() < 0.5)));
+			const show = () => {
+				const n = input.valueAsNumber;
+				this.querySelector('output')!.textContent = String(n);
+				let [run, cases, wins] = [0, 0, 0];
+				results.forEach((won) => {
+					if (run >= n) { cases++; if (won) wins++; }
+					run = won ? 0 : run + 1;
+				});
+				const last = results.slice(-100);
+				run = 0;
+				this.querySelector('svg')!.innerHTML = last.map((won, i) => {
+					const next = run >= n;
+					run = won ? 0 : run + 1;
+					const [x, y] = [14 + (i % 25) * 28, 18 + Math.floor(i / 25) * 34];
+					return `<rect class="${won ? 'win' : 'loss'}" x="${x - 9}" y="${won ? y - 12 : y}" width="18" height="12"/>${next ? `<rect class="next" x="${x - 13}" y="${y - 16}" width="26" height="32" rx="5"/>` : ''}`;
+				}).join('');
+				const share = Math.round((wins / cases) * 100);
+				const [win, loss] = this.querySelectorAll<HTMLElement>('.split b');
+				win.style.width = `${share}%`;
+				win.textContent = `${t.win} ${share}%`;
+				loss.textContent = `${t.loss} ${100 - share}%`;
+				this.querySelector('.verdict')!.innerHTML = t.verdict.replace('{c}', num(cases)).replace('{n}', String(n)).replace('{w}', `${share}%`);
+			};
+			input.addEventListener('input', show);
+			this.querySelector('.action')!.addEventListener('click', () => { toss(); show(); });
+			toss();
+			show();
+		}
+	}
+	customElements.define('streak-lab', StreakLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; }
+	svg :global(.win) { fill: var(--otc-up); }
+	svg :global(.loss) { fill: var(--otc-down); }
+	svg :global(.next) { fill: none; stroke: var(--otc-ink); stroke-width: 2; }
+	.split { display: flex; margin-top: 0.8rem; border-radius: 6px; overflow: hidden; }
+	.split b { padding: 0.5rem 0.7rem; white-space: nowrap; color: var(--otc-paper); font-weight: 600; }
+	.split .win { background: var(--otc-up); }
+	.split .loss { flex: 1; background: var(--otc-down); text-align: end; }
+</style>

@@ -1,0 +1,13 @@
+{
+  "title": "Click only on the setup",
+  "ask": "There are 24 signals in half a minute. Click on the upward triangle and do nothing on the other.",
+  "go": "setup: click",
+  "stay": "not one: wait",
+  "start": "Start",
+  "again": "Again",
+  "hint": "Use the mouse, your finger or the space bar.",
+  "running": "<strong>Go.</strong>",
+  "result": "<strong>Wrong clicks: {w}. Setups missed: {m}. Average time: {t} ms.</strong>",
+  "hasty": "Your finger learned to click and kept clicking. That is what happens after an hour at the screen.",
+  "calm": "You held your finger back. Repeat it at night, or after a full day, and compare."
+}

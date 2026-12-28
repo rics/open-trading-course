@@ -1,0 +1,14 @@
+{
+  "title": "What the feed shows",
+  "ask": "These are 200 fictional traders tossing a coin, with costs. These are the five posts of the month.",
+  "trader": "Trader",
+  "post": "\"Another month in the green!\"",
+  "after": "next month",
+  "all": "Show all 200",
+  "next": "See the next month",
+  "alt": "The result of each of the 200 traders in the month.",
+  "feed": "<strong>Five people, five profits.</strong> It looks as if the method works.",
+  "everyone": "<strong>The average of all 200 is {a}, and {l}% lost.</strong> The five highlighted dots are the ones in the feed. The others posted nothing.",
+  "later": "<strong>In the month they posted, their average was {a}. In the next, {b}.</strong> It was luck, and luck does not repeat on demand.",
+  "note": "Fictional people and results. Each makes 50 trades with a 50% win rate, 1R gains and losses and a cost of 0.05R."
+}

@@ -1,0 +1,75 @@
+---
+/** A go / no-go test: click on the setup, hold back on everything else. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('impulse-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<impulse-lab class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<p class="legend"><span><svg viewBox="0 0 40 40" aria-hidden="true"><path class="go" d="M20 5 36 34H4z" /></svg>{t.go}</span><span><svg viewBox="0 0 40 40" aria-hidden="true"><path class="stay" d="M20 35 36 6H4z" /></svg>{t.stay}</span></p>
+	<button type="button" class="pad"><span>{t.start}</span></button>
+	<p class="verdict" role="status">{t.hint}</p>
+</impulse-lab>
+<script>
+	const [SIGNALS, SHOWN, PAUSE] = [24, 650, 550];
+	class ImpulseLab extends HTMLElement {
+		#timer = 0;
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const pad = this.querySelector<HTMLButtonElement>('.pad')!;
+			const say = (text: string) => (this.querySelector('.verdict')!.innerHTML = text);
+			let running = false;
+			let signal: { go: boolean; at: number; hit: boolean } | null = null;
+			let [wrong, missed, times] = [0, 0, [] as number[]];
+			const end = () => {
+				running = false;
+				pad.innerHTML = `<span>${t.again}</span>`;
+				const speed = times.length ? Math.round(times.reduce((a, b) => a + b, 0) / times.length) : 0;
+				say(`${t.result.replace('{w}', String(wrong)).replace('{m}', String(missed)).replace('{t}', String(speed))} ${wrong > 1 ? t.hasty : t.calm}`);
+			};
+			const start = () => {
+				running = true;
+				[wrong, missed, times] = [0, 0, []];
+				// Three in four are the setup, so that clicking becomes a habit.
+				const order = Array.from({ length: SIGNALS }, (_, i) => i % 4 !== 0).sort(() => Math.random() - 0.5);
+				let i = 0;
+				const next = () => {
+					if (signal?.go && !signal.hit) missed++;
+					signal = null;
+					if (i === SIGNALS) return end();
+					pad.innerHTML = '';
+					this.#timer = window.setTimeout(() => {
+						const go = order[i++];
+						signal = { go, at: performance.now(), hit: false };
+						pad.innerHTML = `<svg viewBox="0 0 40 40" aria-hidden="true"><path class="${go ? 'go' : 'stay'}" d="${go ? 'M20 5 36 34H4z' : 'M20 35 36 6H4z'}"/></svg>`;
+						this.#timer = window.setTimeout(next, SHOWN);
+					}, PAUSE);
+				};
+				say(t.running);
+				next();
+			};
+			pad.addEventListener('pointerdown', (event) => event.preventDefault());
+			pad.addEventListener('click', () => {
+				if (!running) return start();
+				if (!signal || signal.hit) return;
+				signal.hit = true;
+				if (signal.go) times.push(performance.now() - signal.at);
+				else wrong++;
+				pad.firstElementChild?.classList.add(signal.go ? 'right' : 'wrong');
+			});
+		}
+		disconnectedCallback() { clearTimeout(this.#timer); }
+	}
+	customElements.define('impulse-lab', ImpulseLab);
+</script>
+<style>
+	.legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.6rem; margin: 0.8rem 0 0; color: var(--otc-ink); }
+	.legend svg { width: 1.5rem; height: 1.5rem; margin-inline-end: 0.5rem; vertical-align: middle; }
+	.pad { display: grid; place-items: center; width: 100%; height: 11rem; margin-top: 0.9rem; border: 2px solid var(--otc-rule); border-radius: var(--otc-radius); background: var(--otc-panel-2); color: var(--otc-ink); font: inherit; font-size: 1.15rem; font-weight: 600; cursor: pointer; touch-action: manipulation; }
+	.pad :global(svg) { width: 5.5rem; height: 5.5rem; padding: 0.4rem; border-radius: 50%; }
+	.pad :global(svg.right) { background: var(--otc-paper); }
+	.pad :global(svg.wrong) { outline: 4px solid var(--otc-down); }
+	impulse-lab :global(.go) { fill: var(--otc-up); }
+	impulse-lab :global(.stay) { fill: var(--otc-down); }
+</style>

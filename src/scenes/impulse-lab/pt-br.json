@@ -1,0 +1,13 @@
+{
+  "title": "Clique só no setup",
+  "ask": "São 24 sinais em meio minuto. Clique no triângulo para cima e não faça nada no outro.",
+  "go": "setup: clique",
+  "stay": "não é: espere",
+  "start": "Começar",
+  "again": "De novo",
+  "hint": "Use o mouse, o dedo ou a barra de espaço.",
+  "running": "<strong>Valendo.</strong>",
+  "result": "<strong>Cliques errados: {w}. Setups perdidos: {m}. Tempo médio: {t} ms.</strong>",
+  "hasty": "O dedo aprendeu a clicar e continuou clicando. É o que acontece depois de uma hora de tela.",
+  "calm": "Você segurou o dedo. Repita à noite, ou depois de um dia cheio, e compare."
+}

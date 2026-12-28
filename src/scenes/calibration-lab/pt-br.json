@@ -1,0 +1,18 @@
+{
+  "title": "Quanto você sabe do que não sabe?",
+  "ask": "Sem pesquisar, dê uma faixa em que você tem 90% de certeza de que a resposta está dentro. Pode ser bem larga.",
+  "q1": "Altura do monte Everest, em metros",
+  "q2": "Número de ossos de um adulto",
+  "q3": "Ano em que Mozart nasceu",
+  "q4": "Elementos na tabela periódica",
+  "q5": "Ano em que Newton publicou os Principia",
+  "q6": "Ano do acordo que deu origem à bolsa de Nova York",
+  "from": "de",
+  "to": "até",
+  "check": "Conferir",
+  "hint": "Com 90% de certeza em cada faixa, você deveria acertar cinco ou seis.",
+  "inside": "Dentro. A resposta é {a}.",
+  "outside": "Fora. A resposta é {a}.",
+  "good": "<strong>{n} de 6 dentro da faixa.</strong> A sua certeza combina com o que você sabe. É raro.",
+  "narrow": "<strong>{n} de 6 dentro da faixa.</strong> As suas faixas foram estreitas demais. É o resultado mais comum, e mostra que \"tenho 90% de certeza\" costuma valer bem menos."
+}

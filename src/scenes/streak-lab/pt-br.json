@@ -1,0 +1,11 @@
+{
+  "title": "E depois da sequência de perdas?",
+  "ask": "São moedas: metade ganha, metade perde. Escolha o tamanho da sequência e veja o que vem depois dela.",
+  "alt": "Últimos cem resultados, com os que vieram depois de uma sequência em destaque.",
+  "draw": "Jogar mais 40.000",
+  "streak": "Perdas seguidas",
+  "win": "ganhou",
+  "loss": "perdeu",
+  "verdict": "<strong>Aconteceu {c} vezes. Em {w} delas, o resultado seguinte foi ganho.</strong> A moeda não sabe que perdeu {n} vezes.",
+  "note": "Resultados sorteados no seu navegador. Os quadros marcam o que veio logo depois da sequência, nas últimas cem jogadas."
+}

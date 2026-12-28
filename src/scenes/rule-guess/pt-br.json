@@ -1,0 +1,16 @@
+{
+  "title": "Descubra a regra",
+  "ask": "A sequência 2, 4, 6 segue uma regra que eu escolhi. Teste outras e descubra qual é.",
+  "first": "Primeiro número",
+  "second": "Segundo número",
+  "third": "Terceiro número",
+  "test": "Testar",
+  "yes": "segue a regra",
+  "no": "não segue",
+  "know": "Já sei a regra",
+  "hint": "Teste quantas quiser. Quando tiver certeza, aperte o segundo botão.",
+  "rule": "<strong>A regra é: três números em ordem crescente.</strong>",
+  "none": "Você não testou nenhuma. Quase todo mundo pensa em \"de dois em dois\" e já acha que sabe.",
+  "confirmed": "Você fez {n} testes, e todos deram certo. Nenhum tentou derrubar a sua ideia, e por isso nenhum poderia mostrar que ela estava errada.",
+  "broke": "Você fez {n} testes, e {r} não seguiram a regra. Foram esses que mais ensinaram."
+}
