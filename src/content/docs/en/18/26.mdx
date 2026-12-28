@@ -1,0 +1,63 @@
+---
+title: "Scalping WIN: characteristics and costs"
+lesson: "18.26"
+question: "Does scalping the mini index work?"
+description: "The math is hard: with short targets, cost decides. See how often you must be right before thinking about the chart."
+level: essential
+minutes: 5
+tags: ["futures", "scalping", "costs"]
+synonyms: ["scalping", "scalping index futures", "short-term trades"]
+prerequisites: ["18.21"]
+reviewed: 2026-12-28
+sourceHash: "1b030d4dddfc"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**It can, but the math is against a beginner.** With a 75-point target, the cost of a round trip eats close to a sixth of the gain.
+
+<CalcLab kind="scalp" />
+
+## What it demands
+
+| Demand | Why |
+| --- | --- |
+| A high, stable win rate | The target is small next to the cost |
+| Limit orders | Each tick at market costs R$1 per contract |
+| Reaction in seconds | Price does not wait for you to decide |
+| Total attention | Two hours a day is already a lot |
+| A good connection and platform | Delay becomes slippage |
+
+You compete with programs that react in thousandths of a second and pay lower fees. They do not misclick at 17:00 on a Friday.
+
+## The mistake hidden in the result
+
+Many scalpers are right 80% of the time and lose money. The target is 50 points, and the stop is 300 "because it almost never gets hit". One stop erases six gains. Change the stop in the calculator and see.
+
+## If you want to test it
+
+1. In the simulator, with costs **turned on**.
+2. A target of at least 100 points, and a stop no larger than that.
+3. Only in the hours with the most volume.
+4. A maximum of 10 trades a day.
+5. One hundred trades before any conclusion.
+
+Compare it with the directional day trade of the next lesson. For most people, fewer trades with a larger target leave more room for error.
+
+<Mistake>
+Thinking scalping is safer because the exposure is short. It means more entries, more costs and more chances to lose your calm.
+</Mistake>
+
+<Exercise>
+A 50-point target, a 50-point stop and a total cost of 15 points. What win rate breaks even?
+
+<Fragment slot="answer">
+(50 + 15) ÷ 100 = 65%. Without costs, it would be 50%.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Fees for Ibovespa futures](https://www.b3.com.br/pt_br/produtos-e-servicos/tarifas/listados-a-vista-e-derivativos/renda-variavel/tarifas-de-ibovespa-e-indice-brasil-50/futuros-e-estruturadas/) (B3, in Portuguese).
+</Sources>
