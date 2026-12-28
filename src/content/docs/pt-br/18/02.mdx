@@ -1,0 +1,58 @@
+---
+title: "Mini-índice (WIN): o que ele representa"
+lesson: "18.02"
+question: "O que é o mini-índice (WIN)?"
+description: "Um contrato futuro sobre o Ibovespa, com R$ 0,20 por ponto. Veja quanto ele vale de verdade e por que a margem engana."
+level: essential
+minutes: 4
+tags: ["futuros", "mini-índice", "Brasil"]
+synonyms: ["WIN", "mini índice", "Ibovespa futuro"]
+prerequisites: ["18.01"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**É uma aposta no nível do Ibovespa em uma data, valendo R$ 0,20 por ponto.** Com o índice perto de 167 mil pontos, cada contrato representa cerca de **R$ 33.400** em ações.
+
+<CalcLab kind="winpoint" />
+
+## Ficha do contrato
+
+| | WIN |
+| --- | --- |
+| Representa | Ibovespa × R$ 0,20 |
+| Variação mínima | 5 pontos, ou R$ 1,00 |
+| Vencimentos | Meses pares, na quarta-feira mais próxima do dia 15 |
+| Encerramento | Em dinheiro, sem entrega de ações |
+| Margem mínima de day trade | R$ 155 por contrato |
+| Lote mínimo | 1 contrato |
+
+## O que move o WIN
+
+O Ibovespa é uma média com pesos. Poucas empresas, como Vale, Itaú e Petrobras, fazem boa parte do movimento. Minério, petróleo, juros no Brasil e o humor em Nova York chegam ao WIN por elas.
+
+## Por que tanta gente começa por ele
+
+É barato de entrar, tem muito volume e permite vender com a mesma facilidade. São as mesmas razões que fazem tanta gente perder rápido. O estudo da FGV que encontrou **97%** de perdas entre quem insistiu por mais de 300 pregões foi feito com o mini-índice (aula 00.05).
+
+<Mistake>
+Comparar o WIN a "apostar R$ 155". Um movimento de 0,5% no índice, que acontece quase todo dia, já passa desse valor.
+</Mistake>
+
+<Exercise>
+O índice está a 167.000 e cai 1%. Quanto perde quem está comprado em 2 WIN?
+
+<Fragment slot="answer">
+1.670 pontos × R$ 0,20 × 2 = R$ 668.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Futuro de Ibovespa e mini-índice](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3).
+- [Margem mínima requerida para minicontratos](https://b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/regras-e-parametros-de-negociacao/margem-minima-requerida-e-guia-educacional-para-minicontratos/) (B3).
+- [Fechamento de 23 de dezembro de 2026](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/) (InfoMoney).
+- [Day Trading for a Living?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3423101) (Chague, De-Losso e Giovannetti).
+</Sources>
