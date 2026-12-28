@@ -4,9 +4,9 @@ Arquivo de retomada. Quem abrir o projeto depois de uma pausa começa por aqui e
 
 ## Onde estamos
 
-**Etapa 3: núcleo comum. O Rics aprovou as piloto e mandou seguir com o resto do projeto.**
+**Etapa 4: demais módulos. As 120 aulas ★ do núcleo comum estão prontas nos dois idiomas. O Rics aprovou as piloto e mandou seguir com o resto do projeto.**
 
-**Próxima ação:** escrever as aulas ★ na ordem que `npm run status` mostra. Ao fechar as aulas ★ de um módulo, fazer o quiz e a prática dele em `MM/review.mdx`.
+**Próxima ação:** escrever as aulas que faltam, na ordem que `npm run status` mostra, um módulo por vez. Ao completar um módulo, ampliar o quiz e a prática dele em `MM/review.mdx` para cobrir também as aulas novas.
 
 ## Etapas
 
@@ -41,8 +41,26 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 - [x] Módulo 20 (4 aulas, quiz e prática)
 
 ### 4. Demais módulos e lançamento: 353 aulas
-- [ ] Aulas restantes dos módulos do núcleo
-- [ ] Módulos 9, 11, 15, 16, 17, 18 e 19
+- [ ] Módulo 0 completo (7 aulas a fazer)
+- [ ] Módulo 1 completo (11 aulas a fazer)
+- [ ] Módulo 2 completo (17 aulas a fazer)
+- [ ] Módulo 3 completo (16 aulas a fazer)
+- [ ] Módulo 4 completo (10 aulas a fazer)
+- [ ] Módulo 6 completo (20 aulas a fazer)
+- [ ] Módulo 7 completo (28 aulas a fazer)
+- [ ] Módulo 8 completo (22 aulas a fazer)
+- [ ] Módulo 9 completo (26 aulas a fazer)
+- [ ] Módulo 10 completo (11 aulas a fazer)
+- [ ] Módulo 11 completo (15 aulas a fazer)
+- [ ] Módulo 12 completo (16 aulas a fazer)
+- [ ] Módulo 13 completo (12 aulas a fazer)
+- [ ] Módulo 14 completo (26 aulas a fazer)
+- [ ] Módulo 15 completo (21 aulas a fazer)
+- [ ] Módulo 16 completo (21 aulas a fazer)
+- [ ] Módulo 17 completo (19 aulas a fazer)
+- [ ] Módulo 18 completo (34 aulas a fazer)
+- [ ] Módulo 19 completo (11 aulas a fazer)
+- [ ] Módulo 20 completo (9 aulas a fazer)
 - [ ] Revisão do Módulo 19 por um contador
 - [ ] Conferir de novo as aulas com data de revisão
 - [ ] Mudar `LAUNCHED` para `true`, publicar e divulgar
