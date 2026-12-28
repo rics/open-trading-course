@@ -1,0 +1,46 @@
+---
+title: "Buying aggression and selling aggression"
+lesson: "09.06"
+question: "What are buying and selling aggression?"
+description: "The quantity each side executed at market. Change the proportion and see price respond."
+level: essential
+minutes: 4
+tags: ["order flow", "aggression"]
+synonyms: ["buying pressure", "selling pressure"]
+prerequisites: ["09.05"]
+sourceHash: "0ec077144cea"
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**Buying aggression is the quantity bought at market. Selling aggression is the quantity sold at market.** The difference between the two shows which side is in more of a hurry.
+
+## Give one side a hurry
+
+<FlowLab scene="aggression" />
+
+Try 50%, 65% and 80%. At 65%, price almost always rises, but sometimes falls. **Aggression tilts the odds, it does not decide.**
+
+## How platforms show it
+
+- Colors in time & sales.
+- An **aggression balance** on screen, reset every day.
+- The **delta** of each candle (lesson 09.14).
+
+## Three cautions
+
+1. **For every aggressive purchase there is a passive sale.** Both sides traded the same quantity.
+2. **Closing is aggression too.** Someone short who exits at market is buying. That is not optimism, it is an exit.
+3. **The size of the queue matters.** An aggression of 1,000 against a queue of 5,000 moves nothing.
+
+<Mistake>
+Buying because "the balance is very bullish". The move that created that balance has already happened. The question is whether anyone is left to continue.
+</Mistake>
+
+<Exercise>
+In the simulation at 80%, price ended far above. If you entered at the end, what would you know about the next trades?
+
+<Fragment slot="answer">
+Nothing certain. The past shows the hurry there was. It can end in the next second.
+</Fragment>
+</Exercise>
