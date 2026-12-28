@@ -16,7 +16,7 @@ export function readLesson(locale, id) {
 	if (!existsSync(file)) return undefined;
 	const text = readFileSync(file, 'utf8');
 	const front = text.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '';
-	const field = (name) => front.match(new RegExp(`^${name}:\\s*(.*)$`, 'm'))?.[1].trim().replace(/^"(.*)"$/, '$1');
+	const field = (name) => front.match(new RegExp(`^${name}:\\s*(.*)$`, 'm'))?.[1].trim().replace(/^"(.*)"$/, (quoted) => JSON.parse(quoted));
 	return { file, text, front, field, body: text.slice(front.length + 8) };
 }
 /** missing | outdated | ok */

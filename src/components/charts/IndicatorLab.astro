@@ -1,0 +1,250 @@
+---
+/** One indicator at a time over random candles, with its setting and an honest count of what it did. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+type Kind = 'ema' | 'cross' | 'vwap' | 'anchored' | 'bollinger' | 'keltner' | 'donchian' | 'envelope' | 'macd' | 'rsi' | 'stochastic' | 'cci' | 'adx' | 'obv' | 'mfi' | 'ichimoku' | 'sar' | 'pivots';
+interface Props { kind: Kind }
+const { kind } = Astro.props;
+const all = stringsFor('indicator-lab', toLocale(Astro.locals.starlightRoute.locale));
+const t = { ...all, ...(all.kinds as unknown as Record<Kind, Record<string, string>>)[kind] };
+/** Slider of each kind: least, most, step and first value. */
+const RANGES: Partial<Record<Kind, number[]>> = { ema: [3, 50, 1, 20], cross: [15, 60, 1, 21], anchored: [1, 80, 1, 25], bollinger: [1, 3, 0.25, 2], keltner: [1, 3, 0.25, 2], donchian: [5, 55, 1, 20], envelope: [0.5, 5, 0.25, 2], macd: [20, 40, 1, 26], rsi: [2, 30, 1, 14], stochastic: [5, 30, 1, 14], cci: [5, 40, 1, 20], adx: [5, 30, 1, 14], mfi: [2, 30, 1, 14], sar: [0.01, 0.1, 0.01, 0.02] };
+const range = RANGES[kind];
+const panel = ['macd', 'rsi', 'stochastic', 'cci', 'adx', 'obv', 'mfi'].includes(kind);
+const keys = [t.key1, t.key2, t.key3].filter(Boolean);
+---
+<indicator-lab class="figure tool not-content" data-kind={kind} data-verdict={t.verdict} data-yes={t.yes} data-no={t.no} data-other={t.other}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg data-view="price" role="img" aria-label={t.altPrice} />
+	{panel && <svg data-view="panel" role="img" aria-label={t.altPanel} />}
+	<p class="key">{keys.map((k, i) => <span class={`k${i + 1}`}>{k}</span>)}</p>
+	{range && <label class="field">{t.setting}<output /><input type="range" min={range[0]} max={range[1]} step={range[2]} value={range[3]} /></label>}
+	<p class="verdict" role="status" />
+	<button type="button" class="action">{t.fresh}</button>
+	<p class="fictional">{t.note}</p>
+</indicator-lab>
+<script>
+	import { candleShape, randomTicks, timeBars, type Bar } from '../../lib/chartTypes';
+	import * as I from '../../lib/indicators';
+	/** Hidden candles that give the indicators their history, visible ones and the length of a session. */
+	const [PAST, SHOWN, SESSION] = [90, 90, 30];
+	const AXIS = 44;
+	/** What a kind draws. `lines` go over the price, `panel` goes below it, and `facts` fill the verdict. */
+	interface Drawing {
+		lines?: number[][];
+		fill?: [number[], number[]];
+		dots?: number[];
+		panel?: { lines: number[][]; levels: number[]; bars?: number[]; lo?: number; hi?: number };
+		levels?: { from: number; values: Record<string, number> }[];
+		facts: Record<string, number | string | boolean>;
+	}
+	const shown = (v: number[]) => v.slice(PAST);
+	const crossings = (a: number[], b: number[]) => {
+		const out: number[] = [];
+		for (let i = PAST + 1; i < PAST + SHOWN; i++) if (a[i] > b[i] !== a[i - 1] > b[i - 1]) out.push(i);
+		return out;
+	};
+	/** Points won or lost by always being on the side of `a` against `b`, changing at each crossing. */
+	const following = (a: number[], b: number[], c: number[]) => {
+		let total = 0;
+		for (let i = PAST + 1; i < PAST + SHOWN; i++) total += (a[i - 1] > b[i - 1] ? 1 : -1) * (c[i] - c[i - 1]);
+		return total;
+	};
+	/** Visits beyond two limits, and how many were followed by a move back 10 candles later. */
+	const extremes = (v: number[], low: number, high: number, c: number[]) => {
+		const visits: { i: number; side: number }[] = [];
+		for (let i = PAST; i < PAST + SHOWN; i++) {
+			if (v[i] >= high && v[i - 1] < high) visits.push({ i, side: 1 });
+			if (v[i] <= low && v[i - 1] > low) visits.push({ i, side: -1 });
+		}
+		const old = visits.filter(({ i }) => i + 10 < PAST + SHOWN);
+		return { n: visits.length, m: old.length, k: old.filter(({ i, side }) => (c[i + 10] - c[i]) * side < 0).length };
+	};
+	const kinds: Record<string, (bars: Bar[], c: number[], n: number) => Drawing> = {
+		ema: (_, c, n) => {
+			const [e, s] = [I.exponential(c, n), I.average(c, n)];
+			return { lines: [e, s], facts: { a: crossings(c, e).length, b: crossings(c, s).length } };
+		},
+		cross: (_, c, n) => {
+			const [fast, slow] = [I.average(c, 9), I.average(c, n)];
+			return { lines: [fast, slow], facts: { n: crossings(fast, slow).length, x: following(fast, slow, c) } };
+		},
+		vwap: (bars, c) => {
+			const v = I.vwap(bars, (i) => i % SESSION === 0);
+			return { lines: [v.map((x, i) => (i % SESSION ? x : NaN))], facts: { p: Math.round((shown(c).filter((x, i) => x > shown(v)[i]).length / SHOWN) * 100), n: crossings(c, v).length } };
+		},
+		anchored: (bars, c, n) => {
+			const from = PAST + n - 1;
+			const v = I.vwap(bars, (i) => i === from).map((x, i) => (i < from ? NaN : x));
+			return { lines: [v], dots: v.map((x, i) => (i === from ? x : NaN)), facts: { n, v: v.at(-1)!, x: Math.abs(c.at(-1)! - v.at(-1)!), yes: c.at(-1)! >= v.at(-1)! } };
+		},
+		bollinger: (_, c, n) => {
+			const [mid, sd] = [I.average(c, 20), I.deviation(c, 20)];
+			return bands(mid, sd.map((s) => s * n), c);
+		},
+		keltner: (bars, c, n) => bands(I.exponential(c, 20), I.atr(bars, 10).map((a) => a * n), c),
+		envelope: (_, c, n) => {
+			const mid = I.average(c, 20);
+			return bands(mid, mid.map((m) => (m * n) / 100), c);
+		},
+		donchian: (bars, c, n) => {
+			const [top, bottom] = [[NaN, ...I.highest(bars.map((k) => k.h), n).slice(0, -1)], [NaN, ...I.lowest(bars.map((k) => k.l), n).slice(0, -1)]];
+			const breaks: { i: number; side: number }[] = [];
+			let side = 0;
+			for (let i = PAST; i < PAST + SHOWN; i++) {
+				const now = c[i] > top[i] ? 1 : c[i] < bottom[i] ? -1 : 0;
+				if (now && now !== side) breaks.push({ i, side: (side = now) });
+			}
+			const old = breaks.filter(({ i }) => i + 10 < PAST + SHOWN);
+			return { lines: [top, bottom], fill: [top, bottom], facts: { n: breaks.length, m: old.length, k: old.filter((b) => (c[b.i + 10] - c[b.i]) * b.side > 0).length } };
+		},
+		macd: (_, c, n) => {
+			const { line, signal } = I.macd(c, 12, n);
+			return { panel: { lines: [line, signal], levels: [0], bars: line.map((x, i) => x - signal[i]) }, facts: { n: crossings(line, signal).length, x: following(line, signal, c) } };
+		},
+		rsi: (_, c, n) => zone(I.rsi(c, n), 30, 70, c),
+		stochastic: (bars, c, n) => zone(I.stochastic(bars, n), 20, 80, c),
+		mfi: (bars, c, n) => zone(I.moneyFlow(bars, n), 20, 80, c),
+		cci: (bars, c, n) => {
+			const v = I.cci(bars, n);
+			return { panel: { lines: [v], levels: [-100, 100] }, facts: extremes(v, -100, 100, c) };
+		},
+		adx: (bars, _, n) => {
+			const { adx, plus, minus } = I.directional(bars, n);
+			const last = adx.at(-1)!;
+			return { panel: { lines: [adx, plus, minus], levels: [25], lo: 0 }, facts: { v: Math.round(last), p: Math.round((shown(adx).filter((x) => x >= 25).length / SHOWN) * 100), yes: last >= 25 } };
+		},
+		obv: (bars, c) => {
+			const v = I.balanceVolume(bars);
+			return { panel: { lines: [v], levels: [] }, facts: { x: c.at(-1)! - c[PAST], v: v.at(-1)! - v[PAST], yes: (c.at(-1)! - c[PAST]) * (v.at(-1)! - v[PAST]) >= 0 } };
+		},
+		ichimoku: (bars, c) => {
+			const { turn, base, a, b } = I.ichimoku(bars);
+			const [top, low] = [Math.max(a[PAST + SHOWN - 1], b[PAST + SHOWN - 1]), Math.min(a[PAST + SHOWN - 1], b[PAST + SHOWN - 1])];
+			return { lines: [turn, base], fill: [a, b], facts: { where: c.at(-1)! > top ? 'yes' : c.at(-1)! < low ? 'no' : 'other' } };
+		},
+		sar: (bars, c, n) => {
+			const dots = I.parabolic(bars, n);
+			return { dots, facts: { n: crossings(c, dots).length, x: following(c, dots, c) } };
+		},
+		pivots: (bars) => {
+			const levels = [0, 1, 2].map((s) => ({ from: s * SESSION, values: I.pivots(bars.slice(PAST + (s - 1) * SESSION, PAST + s * SESSION)) as Record<string, number> }));
+			const today = bars.slice(-SESSION);
+			return { levels, facts: { k: Object.values(levels[2].values).filter((v) => today.some((k) => k.l <= v && k.h >= v)).length } };
+		},
+	};
+	function bands(mid: number[], width: number[], c: number[]): Drawing {
+		const [top, bottom] = [mid.map((m, i) => m + width[i]), mid.map((m, i) => m - width[i])];
+		const out = c.map((x, i) => (x > top[i] ? 1 : x < bottom[i] ? -1 : 0));
+		const last = PAST + SHOWN - 1;
+		const outside = out.flatMap((side, i) => (side && i >= PAST ? [{ i, side }] : []));
+		return { lines: [mid, top, bottom], fill: [top, bottom], facts: { n: outside.length, m: outside.filter(({ i }) => i < last).length, k: outside.filter(({ i, side }) => i < last && (c[i + 1] - c[i]) * side > 0).length } };
+	}
+	function zone(v: number[], low: number, high: number, c: number[]): Drawing {
+		return { panel: { lines: [v], levels: [low, high], lo: 0, hi: 100 }, facts: extremes(v, low, high, c) };
+	}
+	class IndicatorLab extends HTMLElement {
+		#bars: Bar[] = [];
+		connectedCallback() {
+			const fresh = () => {
+				this.#bars = timeBars(randomTicks(PAST + SHOWN, Math.random, 0, 0));
+				this.#draw();
+			};
+			this.querySelector('input')?.addEventListener('input', () => this.#draw());
+			this.querySelector('button')!.addEventListener('click', fresh);
+			let width = 0;
+			new ResizeObserver(() => {
+				if (this.clientWidth !== width && this.#bars.length) this.#draw();
+				width = this.clientWidth;
+			}).observe(this);
+			fresh();
+		}
+		#format = (v: number, digits = 0, sign = false) => `${v < 0 ? '\u2212' : sign && v > 0 ? '+' : ''}${Math.abs(v).toLocaleString(document.documentElement.lang, { minimumFractionDigits: digits, maximumFractionDigits: digits })}`;
+		#draw() {
+			const kind = this.dataset.kind!;
+			const input = this.querySelector('input');
+			const value = Number(input?.value ?? 0);
+			const draw = kinds[kind](this.#bars, this.#bars.map((k) => k.c), value);
+			const bars = this.#bars.slice(PAST);
+			const svg = this.querySelector<SVGElement>('[data-view=price]')!;
+			const width = (svg.clientWidth || 640) - AXIS;
+			const slot = width / SHOWN;
+			const x = (i: number) => (i + 0.5) * slot;
+			const scale = (lo: number, hi: number, height: number) => (v: number) => 8 + ((hi - v) / (hi - lo || 1)) * (height - 16);
+			const path = (v: number[], y: (v: number) => number, name: string) => {
+				let pen = false;
+				const d = v.map((p, i) => (Number.isNaN(p) ? ((pen = false), '') : `${pen ? 'L' : ((pen = true), 'M')}${x(i).toFixed(1)} ${y(p).toFixed(1)}`)).join('');
+				return `<path class="${name}" d="${d}"/>`;
+			};
+			const over = [...(draw.lines ?? []), ...(draw.fill ?? []), ...(draw.dots ? [draw.dots] : [])].flatMap((v) => shown(v).slice(0, SHOWN)).filter((v) => !Number.isNaN(v));
+			const all = [...bars.flatMap((k) => [k.h, k.l]), ...over];
+			const [lo, hi] = [Math.min(...all), Math.max(...all)];
+			const y = scale(lo, hi, 250);
+			const step = [0.5, 1, 2, 5, 10, 20].find((s) => (hi - lo) / s <= 5) ?? 50;
+			const grid = Array.from({ length: 8 }, (_, i) => (Math.ceil(lo / step) + i) * step).filter((v) => v < hi);
+			const label = (v: number, at: number, text = this.#format(v, v % 1 ? 1 : 0)) => `<path class="grid" d="M0 ${at}H${width}"/><text x="${width + 8}" y="${at + 4}">${text}</text>`;
+			let fill = '';
+			if (draw.fill) {
+				const [a, b] = draw.fill.map((v) => shown(v).slice(0, SHOWN));
+				const from = Math.max(0, a.findIndex((v, i) => !Number.isNaN(v) && !Number.isNaN(b[i])));
+				const side = (v: number[]) => v.map((p, i) => `${x(i)} ${y(p)}`).slice(from);
+				fill = `<path class="fill" d="M${[...side(a), ...side(b).reverse()].join('L')}Z"/>`;
+			}
+			const levels = (draw.levels ?? []).flatMap(({ from, values }) => Object.entries(values).filter(([, v]) => v > lo && v < hi).map(([name, v]) => `<path class="${name === 'P' ? 'line1' : 'line2'}" d="M${from * slot} ${y(v)}H${(from + SESSION) * slot}"/><text x="${from * slot + 3}" y="${y(v) - 4}">${name}</text>`));
+			const sessions = ['vwap', 'pivots'].includes(kind) ? [1, 2].map((s) => `<path class="day" d="M${s * SESSION * slot} 0V250"/>`) : [];
+			svg.innerHTML = [
+				grid.map((v) => label(v, y(v))).join(''),
+				...sessions,
+				fill,
+				bars.map((k, i) => candleShape(k, x(i), slot * 0.34, y)).join(''),
+				...(draw.lines ?? []).map((v, i) => path(shown(v).slice(0, SHOWN), y, `line${i + 1}`)),
+				draw.dots ? shown(draw.dots).map((v, i) => (Number.isNaN(v) ? '' : `<circle cx="${x(i)}" cy="${y(v)}" r="${kind === 'anchored' ? 6 : 1.8}"/>`)).join('') : '',
+				...levels,
+			].join('');
+			if (draw.panel) {
+				const { lines, levels, bars: columns } = draw.panel;
+				const values = [...lines, ...(columns ? [columns] : [])].flatMap(shown).filter((v) => !Number.isNaN(v));
+				const [low, high] = [draw.panel.lo ?? Math.min(...values, ...levels), draw.panel.hi ?? Math.max(...values, ...levels)];
+				const at = scale(low, high, 120);
+				this.querySelector('[data-view=panel]')!.innerHTML = [
+					levels.map((v) => label(v, at(v), this.#format(v))).join(''),
+					columns ? shown(columns).map((v, i) => `<rect class="column ${v >= 0 ? 'rise' : 'fall'}" x="${x(i) - slot * 0.34}" width="${slot * 0.68}" y="${Math.min(at(0), at(v))}" height="${Math.abs(at(v) - at(0))}"/>`).join('') : '',
+					...lines.map((v, i) => path(shown(v), at, `line${i + 1}`)),
+				].join('');
+			}
+			const output = this.querySelector('output');
+			if (output) output.textContent = this.#format(value, value % 1 ? 2 : 0);
+			const { yes, where, ...facts } = draw.facts;
+			const ending = this.dataset[(where as string) ?? (yes ? 'yes' : 'no')] ?? '';
+			this.querySelector('.verdict')!.innerHTML = `${this.dataset.verdict} ${ending}`.replace(/\{(\w)\}/g, (_, key) => {
+				const v = facts[key] as number;
+				return key === 'x' && kind !== 'anchored' ? this.#format(v, 1, true) : this.#format(v, Number.isInteger(v) ? 0 : 1);
+			});
+		}
+	}
+	customElements.define('indicator-lab', IndicatorLab);
+</script>
+<style>
+	svg { display: block; width: 100%; height: 250px; margin-top: 1rem; overflow: visible; }
+	[data-view='panel'] { height: 120px; margin-top: 0.75rem; }
+	svg :global(path), svg :global(rect) { fill: none; stroke-width: 1.3; }
+	svg :global(text) { fill: var(--otc-muted); font-size: 0.75rem; }
+	svg :global(.grid) { stroke: var(--otc-rule); stroke-width: 1; }
+	svg :global(.day) { stroke: var(--otc-muted); stroke-dasharray: 3 4; }
+	svg :global(.up) { stroke: var(--otc-up); }
+	svg :global(.down) { stroke: var(--otc-down); }
+	svg :global(.down rect) { fill: var(--otc-down); }
+	svg :global(.fill) { fill: var(--otc-entry); fill-opacity: 0.1; stroke: none; }
+	svg :global(.line1) { stroke: var(--otc-entry); stroke-width: 2.4; }
+	svg :global(.line2) { stroke: var(--otc-level); stroke-width: 1.9; }
+	svg :global(.line3) { stroke: var(--otc-muted); stroke-width: 1.9; }
+	svg :global(circle) { fill: var(--otc-entry); }
+	svg :global(.column) { stroke: none; fill: var(--otc-muted); fill-opacity: 0.45; }
+	.key { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 0.5rem 0 1rem; font-size: 0.875rem; }
+	.key span::before { content: ''; display: inline-block; width: 1.25rem; margin-inline-end: 0.4rem; vertical-align: middle; border-top: 3px solid var(--otc-entry); }
+	.key .k2::before { border-color: var(--otc-level); }
+	.key .k3::before { border-color: var(--otc-muted); }
+	[data-kind='bollinger'] :global(.line3), [data-kind='keltner'] :global(.line3), [data-kind='envelope'] :global(.line3), [data-kind='donchian'] :global(.line1) { stroke: var(--otc-level); stroke-width: 1.9; }
+	[data-kind='donchian'] .k1::before { border-color: var(--otc-level); }
+</style>

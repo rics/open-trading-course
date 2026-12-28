@@ -13,14 +13,14 @@ const extend = (k: Bar, t: Tick) => {
 	k.v! += t.v;
 };
 
-/** Random trades grouped in `count` periods, with calm and busy stretches. `growth` makes the price multiply over time. */
-export function randomTicks(count: number, random: () => number, growth = 0): Tick[] {
+/** Random trades grouped in `count` periods, with calm and busy stretches. `growth` makes the price multiply over time, and `trend` is how far calm and busy stretches lean to one side. */
+export function randomTicks(count: number, random: () => number, growth = 0, trend = 0.05): Tick[] {
 	const ticks: Tick[] = [];
 	let [p, drift, left, busy] = [50, 0, 0, 1];
 	for (let m = 0; m < count; m++) {
 		if (left-- <= 0) {
 			left = 5 + Math.floor(random() * 9);
-			drift = (random() - 0.5) * 0.05;
+			drift = (random() - 0.5) * trend;
 			busy = random() < 0.35 ? 2.2 : 0.7;
 		}
 		const trades = Math.round((8 + random() * 10) * busy);

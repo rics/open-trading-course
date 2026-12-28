@@ -1,0 +1,48 @@
+---
+/** How deep pullbacks go on random charts, compared with the Fibonacci levels. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('fib-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<fib-lab class="figure tool not-content" data-verdict={t.verdict}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg viewBox="0 0 700 280" role="img" aria-label={t.alt} />
+	<p class="axis">{t.axis}</p>
+	<p class="verdict" role="status" />
+	<button type="button" class="action">{t.fresh}</button>
+	<p class="fictional">{t.note}</p>
+</fib-lab>
+<script>
+	import { kagi, randomTicks } from '../../lib/chartTypes';
+	import { retracements } from '../../lib/indicators';
+	const [FIB, OTHER] = [[38.2, 50, 61.8], [33, 45, 70]];
+	const BIN = 2.5;
+	class FibLab extends HTMLElement {
+		connectedCallback() {
+			const draw = () => {
+				const depths = Array.from({ length: 150 }, () => retracements(kagi(randomTicks(120, Math.random, 0, 0).map((t) => t.p), 1.2))).flat();
+				const bins = Array.from({ length: 100 / BIN }, (_, i) => depths.filter((d) => d >= i * BIN && d < (i + 1) * BIN).length);
+				const top = Math.max(...bins);
+				const near = (levels: number[]) => Math.round((depths.filter((d) => levels.some((v) => Math.abs(d - v) <= 2)).length / depths.length) * 100);
+				const columns = bins.map((n, i) => `<rect class="${FIB.some((v) => v >= i * BIN && v < (i + 1) * BIN) ? 'on' : ''}" x="${i * 7 * BIN + 1}" width="${7 * BIN - 2}" y="${245 - (n / top) * 210}" height="${(n / top) * 210}"/>`);
+				const marks = FIB.map((v) => `<path d="M${v * 7} 20V245"/><text x="${v * 7}" y="14">${v.toLocaleString(document.documentElement.lang)}%</text>`);
+				const scale = [0, 25, 50, 75, 100].map((v) => `<text class="tick" x="${Math.min(690, Math.max(12, v * 7))}" y="268">${v}%</text>`);
+				this.querySelector('svg')!.innerHTML = [...columns, ...marks, ...scale].join('');
+				this.querySelector('.verdict')!.innerHTML = this.dataset.verdict!.replace('{n}', depths.length.toLocaleString(document.documentElement.lang)).replace('{f}', String(near(FIB))).replace('{o}', String(near(OTHER)));
+			};
+			this.querySelector('button')!.addEventListener('click', draw);
+			draw();
+		}
+	}
+	customElements.define('fib-lab', FibLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; overflow: visible; }
+	svg :global(rect) { fill: var(--otc-muted); fill-opacity: 0.45; }
+	svg :global(rect.on) { fill: var(--otc-entry); fill-opacity: 1; }
+	svg :global(path) { stroke: var(--otc-entry); stroke-dasharray: 4 4; fill: none; }
+	svg :global(text) { fill: var(--otc-ink); font-size: 16px; text-anchor: middle; }
+	svg :global(.tick) { fill: var(--otc-muted); }
+	.axis { margin: 0 0 1rem; text-align: center; font-size: 0.875rem; color: var(--otc-muted); }
+</style>

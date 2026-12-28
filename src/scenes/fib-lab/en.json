@@ -1,0 +1,9 @@
+{
+  "title": "Where pullbacks stop on random charts",
+  "ask": "If Fibonacci levels were special, the highlighted columns would have peaks.",
+  "alt": "Distribution of pullback depth, with 38.2%, 50% and 61.8% highlighted.",
+  "axis": "How much of the previous move the pullback gave back",
+  "fresh": "Draw again",
+  "note": "150 computer-generated random charts each time.",
+  "verdict": "<strong>{f}% of the {n} pullbacks stopped within 2 points of a Fibonacci level.</strong> Near three arbitrary numbers (33%, 45% and 70%), it was {o}%."
+}

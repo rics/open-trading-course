@@ -22,7 +22,7 @@ const t = stringsFor('random-pattern-lab', toLocale(Astro.locals.starlightRoute.
 		#rate = 0;
 		connectedCallback() {
 			const block = this.dataset.kind === 'block';
-			const draw = () => timeBars(randomTicks(COUNT, Math.random));
+			const draw = () => timeBars(randomTicks(COUNT, Math.random, 0, 0));
 			const seen = Array.from({ length: CHARTS }, draw).flatMap((bars) => leftZones(bars, block).filter((z) => z.from < COUNT - WITHIN - 6));
 			this.#rate = Math.round((seen.filter((z) => z.back >= 0 && z.back - z.from <= WITHIN).length / seen.length) * 100);
 			const fresh = () => {
