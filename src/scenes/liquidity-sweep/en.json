@@ -1,0 +1,15 @@
+{
+  "title": "Swept or broke?",
+  "tab.sweep": "Sweep",
+  "tab.break": "Breakout",
+  "alt.sweep": "Price goes past 55 to 56, closes at 54.4 and falls to 50.2.",
+  "alt.break": "Price goes past 55, closes at 55.8 and continues to 58.",
+  "high": "previous highs",
+  "sweep": "went past, returned",
+  "stop": "stop",
+  "a1": "<strong>Highs at 55, with orders waiting above.</strong>",
+  "a2": "<strong>Price goes to 56 and closes back at 54.4.</strong> The orders were filled, and nobody appeared to continue the buying.",
+  "a3": "<strong>The fall comes afterwards.</strong> A sale here would have its stop above the wick. Not every sweep ends like this.",
+  "b1": "<strong>The same beginning, another close: 55.8.</strong>",
+  "b2": "<strong>Price stayed above and continued.</strong> During the candle, it was impossible to tell the two cases apart."
+}
