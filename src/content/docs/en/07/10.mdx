@@ -1,0 +1,50 @@
+---
+title: "Volume: the forgotten indicator"
+lesson: "07.10"
+question: "What does volume tell you that price does not?"
+description: "Volume is the quantity traded in each candle. It shows participation, not direction. Learn to compare it."
+level: essential
+minutes: 4
+tags: ["indicators", "volume"]
+synonyms: ["trading volume", "tick volume", "participation", "volume financeiro"]
+prerequisites: ["04.12", "07.04"]
+sourceHash: "be14c56700c1"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Volume is how much was traded in each candle.** It is the only common piece of information on the chart that does not come from price. That is why it adds something, while most indicators repeat.
+
+## Two breakouts
+
+<LessonChart scene="volume-breakout" />
+
+## Always compare
+
+A volume number on its own says nothing. Compare it with:
+
+- the **neighboring candles**;
+- the **20-period average** of volume itself;
+- the **same time** on other days, on minute charts. The open and the close usually have more.
+
+## What it does not say
+
+"Buying volume" and "selling volume" are confusing terms. Every trade has a buyer and a seller, in the same quantity. What can be measured is **who was in a hurry**, the subject of Module 9.
+
+## Mind the source
+
+- **Stocks and exchange futures:** volume is what traded on that exchange.
+- **Spot forex and CFDs:** there is no central exchange. The platform usually shows *tick volume*, which counts price changes at that broker.
+- **Crypto:** each exchange has its own, and the numbers are not always audited.
+
+<Mistake>
+Treating high volume as a buy signal. It also appears in strong falls and at the end of a move, when many people leave at once.
+</Mistake>
+
+<Exercise>
+A breakout has a volume of 1,200. The last 20 candles averaged 1,150. Does the volume confirm anything?
+
+<Fragment slot="answer">
+Not really. It is only 4% above average, an ordinary candle. Define beforehand what counts as high volume, for example 1.5 times the average.
+</Fragment>
+</Exercise>

@@ -1,0 +1,14 @@
+{
+  "title": "Dois rompimentos, dois volumes",
+  "tab.strong": "Com volume",
+  "tab.weak": "Sem volume",
+  "alt.strong": "Rompimento com volume duas vezes maior que os vizinhos. O preço continua.",
+  "alt.weak": "Rompimento com volume menor que a média. O preço volta.",
+  "zone": "resistência",
+  "vol": "volume",
+  "s1": "<strong>As barras de baixo contam quanto foi negociado em cada candle.</strong> O preço volta à resistência.",
+  "a2": "<strong>O rompimento vem com o dobro do volume.</strong> Muita gente negociou naquele preço.",
+  "a3": "<strong>Neste exemplo, o preço continuou.</strong> O volume mostrou participação, e não garantiu a direção.",
+  "b2": "<strong>O rompimento vem com menos volume que os candles anteriores.</strong> Poucos participaram.",
+  "b3": "<strong>Neste exemplo, ele voltou.</strong> O volume cresceu na queda, quando mais gente apareceu para vender."
+}
