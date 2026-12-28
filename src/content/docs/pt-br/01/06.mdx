@@ -1,0 +1,43 @@
+---
+title: "Operação comprada (long)"
+lesson: "01.06"
+question: "O que significa estar comprado?"
+description: "Operação comprada é comprar para vender mais caro depois. Veja como o resultado muda e qual é a perda máxima."
+level: essential
+minutes: 3
+tags: ["ordens", "posição"]
+synonyms: ["long", "posição comprada", "compra", "estar comprado"]
+prerequisites: ["01.03"]
+---
+
+import { LessonChart, PositionLab, Mistake, Exercise } from '@lesson';
+
+**Estar comprado, ou long, é comprar um ativo esperando vendê-lo mais caro.** Você ganha quando o preço sobe e perde quando ele cai.
+
+## Do começo ao fim
+
+<LessonChart scene="long-trade" />
+
+## A conta
+
+> Resultado = (preço de saída − preço de entrada) × quantidade − custos
+
+Enquanto a posição está aberta, o ganho ou a perda são **flutuantes**. Eles mudam a cada negócio e só ficam definitivos na saída.
+
+<PositionLab side="long" />
+
+## Qual é a perda máxima
+
+Sem alavancagem, o preço pode no máximo ir a zero, e você perde o que pagou. Com alavancagem, a conta pode zerar muito antes. A aula 01.17 mostra como.
+
+<Mistake>
+Contar com o lucro flutuante como se já fosse seu. Ele depende do preço que você conseguir na saída, e não do melhor preço que apareceu na tela.
+</Mistake>
+
+<Exercise>
+Você comprou 200 unidades a 15,40 e vendeu a 14,90. Os custos somaram 6. Qual foi o resultado?
+
+<Fragment slot="answer">
+(14,90 − 15,40) × 200 = −100. Com os custos, −106.
+</Fragment>
+</Exercise>
