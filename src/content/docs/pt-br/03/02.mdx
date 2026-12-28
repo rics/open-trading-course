@@ -1,0 +1,44 @@
+---
+title: "Gráfico de linha e gráfico de área"
+lesson: "03.02"
+question: "O que um gráfico de linha mostra e o que ele esconde?"
+description: "A linha liga os fechamentos e apaga o resto. Isso é bom para ver o caminho e ruim para escolher um stop."
+level: essential
+minutes: 3
+tags: ["gráficos"]
+synonyms: ["line chart", "area chart", "gráfico de fechamento"]
+prerequisites: ["02.01"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**O gráfico de linha liga só os fechamentos. O de área é a mesma linha, pintada embaixo.** Você ganha clareza e perde máximas, mínimas e aberturas.
+
+## Veja o que some
+
+<ChartTypeLab type="line" />
+
+## Quando ajuda
+
+- **Ver o caminho geral** em poucos segundos.
+- **Comparar vários ativos** no mesmo gráfico. Vários candles sobrepostos viram um borrão.
+- **Conferir topos e fundos** sem se distrair com pavios.
+
+## Quando atrapalha
+
+- **Para colocar stop.** A linha não mostra até onde o preço foi antes de fechar. O seu stop seria acionado por um pavio que ela esconde.
+- **Para ler rejeição.** Um pavio longo em uma resistência simplesmente não existe ali.
+
+A área pintada não quer dizer volume. É só enfeite.
+
+<Mistake>
+Testar um stop em um gráfico de linha. O resultado parece ótimo porque as mínimas que o acionariam não estão desenhadas.
+</Mistake>
+
+<Exercise>
+O fechamento de hoje foi 30,0. A mínima foi 28,5. Um stop em 29,0 foi acionado? O gráfico de linha mostra isso?
+
+<Fragment slot="answer">
+Foi acionado, porque o preço passou por 29,0. A linha só mostra 30,0, então pareceria que nada aconteceu.
+</Fragment>
+</Exercise>
