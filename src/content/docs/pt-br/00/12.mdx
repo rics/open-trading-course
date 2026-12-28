@@ -1,0 +1,48 @@
+---
+title: "Conta demo: onde ela engana"
+lesson: "00.12"
+question: "Por que o resultado da demo não se repete na conta real?"
+description: "A conta demo pode executar ordens melhor do que o mercado e não mostra como você reage a perder dinheiro de verdade."
+level: essential
+minutes: 4
+tags: ["fundamentos", "prática", "execução"]
+synonyms: ["simulador", "slippage", "execução perfeita", "demo vs live"]
+prerequisites: ["00.11"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A demo costuma ser mais fácil do que a conta real por dois motivos: a execução é melhor, e o dinheiro não dói.** Um bom resultado nela é um requisito para seguir, e não uma prova.
+
+## Onde a execução engana
+
+<LessonChart scene="demo-vs-real" />
+
+Cada plataforma simula de um jeito. Os desvios mais comuns são:
+
+- **Stop executado no preço exato**, mesmo quando o mercado saltou.
+- **Ordem limitada executada só porque o preço encostou nela.** No mercado, há uma fila na sua frente.
+- **Posições grandes sem efeito no preço**, como se sempre houvesse alguém do outro lado.
+- **Custos ausentes** ou menores do que os reais.
+
+## Onde a cabeça engana
+
+Na demo, esperar o stop é fácil. Com dinheiro real, a mesma perda dá vontade de mexer no stop, sair cedo ou recuperar na operação seguinte. A demo não treina isso.
+
+## Como reduzir a diferença
+
+1. Lance os custos à mão no diário.
+2. Desconte um valor de slippage em cada entrada e saída.
+3. Depois da demo, passe por uma fase com o **menor tamanho possível** de dinheiro real. A aula 20.07 mostra essa transição.
+
+<Mistake>
+Ir da demo direto para o tamanho cheio porque "já deu certo". A mudança de dinheiro fictício para real é um teste novo, e deve começar pequeno.
+</Mistake>
+
+<Exercise>
+Uma regra rendeu +0,15R por operação na demo, sem custos. Na conta real, custos e slippage somam 0,1R por operação. O que sobra? E se eles somarem 0,2R?
+
+<Fragment slot="answer">
+No primeiro caso sobra 0,05R, um terço do que a demo mostrava. No segundo, a regra perde 0,05R por operação. O gráfico e as entradas são os mesmos: só a execução mudou.
+</Fragment>
+</Exercise>

@@ -1,0 +1,49 @@
+---
+title: "Demo account: where it misleads you"
+lesson: "00.12"
+question: "Why does the demo result not repeat on a real account?"
+description: "A demo account may fill orders better than the market does, and it does not show how you react to losing real money."
+level: essential
+minutes: 4
+tags: ["fundamentals", "practice", "execution"]
+synonyms: ["simulator", "slippage", "paper trading", "demo vs live"]
+prerequisites: ["00.11"]
+sourceHash: "80404f6f0845"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**The demo is usually easier than a real account for two reasons: fills are better, and the money does not hurt.** A good result there is a requirement for moving on, not proof.
+
+## Where execution misleads
+
+<LessonChart scene="demo-vs-real" />
+
+Each platform simulates in its own way. The most common differences are:
+
+- **Stops filled at the exact price**, even when the market jumped.
+- **Limit orders filled just because price touched them.** In the market, there is a queue ahead of you.
+- **Large positions with no effect on price**, as if someone were always on the other side.
+- **Missing costs**, or costs lower than the real ones.
+
+## Where your head misleads
+
+On the demo, waiting for the stop is easy. With real money, the same loss makes you want to move the stop, leave early or win it back on the next trade. The demo does not train that.
+
+## How to narrow the gap
+
+1. Add the costs to your journal by hand.
+2. Take off an amount for slippage on each entry and exit.
+3. After the demo, go through a phase with the **smallest possible size** of real money. Lesson 20.07 shows this transition.
+
+<Mistake>
+Going from the demo straight to full size because "it already worked". Moving from fake money to real money is a new test, and it should start small.
+</Mistake>
+
+<Exercise>
+A rule made +0.15R per trade on the demo, without costs. On the real account, costs and slippage add up to 0.1R per trade. What is left? And if they add up to 0.2R?
+
+<Fragment slot="answer">
+In the first case 0.05R is left, a third of what the demo showed. In the second, the rule loses 0.05R per trade. The chart and the entries are the same: only the execution changed.
+</Fragment>
+</Exercise>
