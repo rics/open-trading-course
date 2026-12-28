@@ -1,0 +1,75 @@
+---
+title: "Scalp de fluxo: exaustão e reversão curta"
+lesson: "14.26"
+question: "Como operar o momento em que os compradores acabam?"
+description: "Regra completa do scalp de exaustão: contexto, gatilho, stop, alvo, custos, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "scalp", "fluxo", "reversão"]
+synonyms: ["exaustão", "exhaustion scalp", "buyer exhaustion", "climax"]
+prerequisites: ["09.08", "14.25"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **vende quando o preço ainda sobe, mas quase ninguém mais está comprando**. É uma operação contra o movimento, e por isso precisa sair rápido, para um lado ou para o outro.
+
+Para a exaustão dos vendedores, inverta.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-exhaustion" />
+
+## Contexto em que vale
+
+1. **Um movimento esticado**, de várias ondas seguidas, sem pausa.
+2. **Uma resistência do gráfico maior** por perto.
+3. **O preço chega lá com cada vez menos compra agressiva.**
+
+## Gatilho de entrada
+
+1. Pelo menos dois candles fazem máximas novas com menos compra do que os anteriores.
+2. Um candle fecha abaixo da mínima dos dois últimos, com venda agressiva.
+3. Venda um tick abaixo da mínima dele, em 50,7.
+
+## Stop
+
+Acima da máxima do movimento: 52,1, com risco de 1,4 ticks.
+
+## Alvo
+
+O meio da última subida: 48,6. São 2,1 ticks, ou 1,5R, antes dos custos. O alvo é curto de propósito. Contra o movimento, não espere uma tendência nova.
+
+## Quando não operar
+
+- A compra ainda está crescendo.
+- A alta tem uma notícia por trás.
+- O gráfico maior acabou de romper uma resistência.
+- Você já tentou vender este mesmo topo uma vez.
+
+## Absorção e exaustão são diferentes
+
+| | Absorção (14.25) | Exaustão (esta aula) |
+| --- | --- | --- |
+| Agressão | Muito forte | Some |
+| Preço | Não anda | Anda cada vez menos |
+| O que acontece | Alguém segura | Ninguém mais empurra |
+
+## Como testar
+
+1. Defina a queda da compra com um número, como metade da média dos cinco candles anteriores.
+2. Limite a uma tentativa por topo. Conte quantas vezes a segunda e a terceira teriam custado caro.
+3. Compare com sair em 1R fixo.
+4. Junte pelo menos 100 casos no simulador, com um tick de custo por operação.
+
+<Mistake>
+Vender só porque o preço subiu muito. Em um dia forte, cada topo parece o último, e as vendas se acumulam contra a tendência.
+</Mistake>
+
+<Exercise>
+Você vendeu a exaustão, levou o stop, e o preço fez uma nova máxima com a compra fraca de novo. O sinal voltou. O que a regra diz?
+
+<Fragment slot="answer">
+Uma tentativa por topo. O segundo sinal é tentador, porque parece uma chance de recuperar. É por isso que o limite é escrito antes.
+</Fragment>
+</Exercise>
