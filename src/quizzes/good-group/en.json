@@ -1,0 +1,35 @@
+{
+  "title": "Does this group help or hurt?",
+  "ask": "Think about the effect of each habit on your decisions.",
+  "options": [
+    "Helps",
+    "Hurts"
+  ],
+  "items": [
+    {
+      "q": "Everyone posts the chart first, with entry, stop and reason.",
+      "answer": 0,
+      "why": "The reasoning shows up before the result."
+    },
+    {
+      "q": "Only screenshots of gains appear.",
+      "answer": 1,
+      "why": "You see a selection and think you are the only one losing."
+    },
+    {
+      "q": "Someone tells you when you break your limit.",
+      "answer": 0,
+      "why": "It is the best use of a group."
+    },
+    {
+      "q": "Everyone enters the same trade as the administrator.",
+      "answer": 1,
+      "why": "That is a signal, not an exchange. And it may help someone sell to you."
+    },
+    {
+      "q": "The chat runs freely during the session.",
+      "answer": 1,
+      "why": "It distracts and it is contagious. Leave it for after the close."
+    }
+  ]
+}
