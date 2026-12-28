@@ -1,0 +1,16 @@
+{
+  "title": "Xícara com alça",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Curva larga entre 60 e 52, recuo pequeno, rompimento e alta até 67.",
+  "alt.fail": "O mesmo desenho, seguido de queda até 53.",
+  "s1": "<strong>Uma curva larga volta à borda, e o recuo seguinte é raso.</strong> Essa é a alça.",
+  "s2": "<strong>Fechou acima da borda.</strong> O stop fica abaixo da alça.",
+  "line": "borda",
+  "stop": "stop",
+  "target": "projeção",
+  "cup": "xícara",
+  "handle": "alça",
+  "e.ok": "<strong>Subiu bem, sem chegar à projeção.</strong> Ela é uma referência, e não uma promessa.",
+  "e.fail": "<strong>Perdeu a alça e voltou para o fundo da xícara.</strong>"
+}

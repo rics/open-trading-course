@@ -1,0 +1,16 @@
+{
+  "title": "Cup and handle",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "A wide curve between 60 and 52, a small pullback, a breakout and a rise to 67.",
+  "alt.fail": "The same drawing, followed by a fall to 53.",
+  "s1": "<strong>A wide curve returns to the rim, and the next pullback is shallow.</strong> That is the handle.",
+  "s2": "<strong>It closed above the rim.</strong> The stop goes below the handle.",
+  "line": "rim",
+  "stop": "stop",
+  "target": "projection",
+  "cup": "cup",
+  "handle": "handle",
+  "e.ok": "<strong>It rose well, without reaching the projection.</strong> That is a reference, not a promise.",
+  "e.fail": "<strong>It lost the handle and went back to the bottom of the cup.</strong>"
+}
