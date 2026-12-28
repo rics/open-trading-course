@@ -1,0 +1,14 @@
+{
+  "title": "The cost of staying in a perpetual",
+  "ask": "You are long. Funding is charged three times a day, on the whole position.",
+  "margin": "Margin",
+  "lever": "Leverage",
+  "rate": "Funding every 8 hours",
+  "days": "Days in the position",
+  "marginBar": "Your margin",
+  "fundingBar": "Funding in the period",
+  "pay": "<strong>You pay {paid}, or {pct} of the margin, with price standing still.</strong> That rate is {year} a year on the position.",
+  "receive": "<strong>You receive {paid}, or {pct} of the margin.</strong> With negative funding, those who are short pay. It usually does not last.",
+  "gone": "<strong>Funding costs {paid}: more than your margin.</strong> The position would be liquidated by the cost of waiting alone.",
+  "note": "A made-up example, with a constant rate. In practice, it changes every period, and the frequency depends on the exchange."
+}

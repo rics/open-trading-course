@@ -1,0 +1,13 @@
+{
+  "title": "Quanto as taxas levam no mês",
+  "ask": "Cada operação paga a taxa duas vezes, na compra e na venda, e o spread uma vez.",
+  "order": "Valor de cada operação",
+  "fee": "Taxa por ordem",
+  "spread": "Spread",
+  "trades": "Operações no mês",
+  "orderBar": "Valor de cada operação",
+  "costBar": "Custo do mês",
+  "light": "<strong>Cada operação custa {each}. No mês, são {cost}.</strong>",
+  "heavy": "<strong>Cada operação custa {each}. No mês, são {cost}, ou {pct} do valor de uma operação.</strong> Você precisa ganhar isso só para empatar.",
+  "note": "Exemplo com números fictícios."
+}

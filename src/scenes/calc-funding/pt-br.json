@@ -1,0 +1,14 @@
+{
+  "title": "O custo de ficar no perpétuo",
+  "ask": "Você está comprado. O funding é cobrado três vezes por dia, sobre a posição inteira.",
+  "margin": "Garantia",
+  "lever": "Alavancagem",
+  "rate": "Funding a cada 8 horas",
+  "days": "Dias na posição",
+  "marginBar": "Sua garantia",
+  "fundingBar": "Funding no período",
+  "pay": "<strong>Você paga {paid}, ou {pct} da garantia, com o preço parado.</strong> Essa taxa equivale a {year} ao ano sobre a posição.",
+  "receive": "<strong>Você recebe {paid}, ou {pct} da garantia.</strong> Com funding negativo, quem está vendido paga. Costuma durar pouco.",
+  "gone": "<strong>O funding custa {paid}: mais do que a sua garantia.</strong> A posição seria liquidada só pelo custo de esperar.",
+  "note": "Exemplo fictício, com taxa constante. Na prática, ela muda a cada período, e a frequência depende da exchange."
+}

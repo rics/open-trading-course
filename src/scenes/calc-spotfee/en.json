@@ -1,0 +1,13 @@
+{
+  "title": "What fees take in a month",
+  "ask": "Each trade pays the fee twice, when buying and when selling, and the spread once.",
+  "order": "Value of each trade",
+  "fee": "Fee per order",
+  "spread": "Spread",
+  "trades": "Trades in the month",
+  "orderBar": "Value of each trade",
+  "costBar": "Cost of the month",
+  "light": "<strong>Each trade costs {each}. In the month, that is {cost}.</strong>",
+  "heavy": "<strong>Each trade costs {each}. In the month, that is {cost}, or {pct} of the value of one trade.</strong> You need to make that much just to break even.",
+  "note": "An example with made-up numbers."
+}

@@ -1,0 +1,12 @@
+{
+  "title": "A mesma ordem, em dois livros",
+  "ask": "Escolha a ordem a mercado e quanto dinheiro existe a até 1% do preço em cada par.",
+  "order": "Sua ordem",
+  "deep": "Profundidade do bitcoin",
+  "thin": "Profundidade da moeda pequena",
+  "deepBar": "Slippage no bitcoin",
+  "thinBar": "Slippage na moeda pequena",
+  "light": "<strong>A ordem custa {deep} em um e {thin} no outro.</strong> Os dois livros aguentam esse tamanho.",
+  "heavy": "<strong>A ordem custa {deep} em um e {thin} no outro, ou {pct}.</strong> E você ainda vai precisar sair.",
+  "note": "Exemplo fictício. O custo cresce em linha reta aqui; na prática, os buracos do livro pioram a conta."
+}

@@ -191,4 +191,45 @@ export const CALCS: Record<string, Calc> = {
 			return { bars: [{ id: 'moneyBar', amount: [money, 'brl0'], tone: 'level' }, { id: 'resultBar', amount: [result, 'brl0'], tone: result < 0 ? 'down' : 'up' }], text: result < 0 && -result >= money ? 'wiped' : 'verdict', out: { size: [contracts * 10000, 'usd0'], result: [result, 'brl0'], pct: [(100 * result) / money, 'pct1'] } };
 		},
 	},
+	/** Trading costs of a spot account over a month. */
+	spotfee: {
+		fields: [f('order', 50, 5000, 50, 500, 'cur0'), f('fee', 0, 1, 0.05, 0.25, 'pct2'), f('spread', 0, 1, 0.05, 0.1, 'pct2'), f('trades', 1, 100, 1, 20, 'int')],
+		solve: ({ order, fee, spread, trades }) => {
+			const each = (order * (2 * fee + spread)) / 100;
+			return { bars: [{ id: 'orderBar', amount: [order, 'cur0'], tone: 'level' }, { id: 'costBar', amount: [each * trades, 'cur0'], tone: 'down' }], text: each * trades > order * 0.1 ? 'heavy' : 'light', out: { each: [2 * fee + spread, 'pct2'], cost: [each * trades, 'cur'], pct: [(100 * each * trades) / order, 'pct1'] } };
+		},
+	},
+	/** Funding on a perpetual: charged on the position, felt on the margin. Three payments a day. */
+	funding: {
+		fields: [f('margin', 50, 5000, 50, 500, 'usd0'), f('lever', 1, 50, 1, 10, 'int'), f('rate', -0.1, 0.3, 0.01, 0.03, 'pct2'), f('days', 1, 60, 1, 15, 'int')],
+		solve: ({ margin, lever, rate, days }) => {
+			const paid = (margin * lever * rate * 3 * days) / 100;
+			return { bars: [{ id: 'marginBar', amount: [margin, 'usd0'], tone: 'level' }, { id: 'fundingBar', amount: [Math.abs(paid), 'usd'], tone: paid < 0 ? 'up' : 'down' }], text: paid < 0 ? 'receive' : paid >= margin ? 'gone' : 'pay', out: { paid: [Math.abs(paid), 'usd'], pct: [Math.abs((100 * paid) / margin), 'pct1'], year: [Math.abs(rate * 3 * 365), 'pct'] } };
+		},
+	},
+	/** How far the price can go against a leveraged position before the exchange closes it. Maintenance margin of 0.5%. */
+	liquidation: {
+		fields: [f('lever', 2, 100, 1, 25, 'int'), f('day', 1, 15, 0.5, 4, 'pct1')],
+		solve: ({ lever, day }) => {
+			const room = 100 / lever - 0.5;
+			return { bars: [{ id: 'roomBar', amount: [room, 'pct1'], tone: 'entry' }, { id: 'dayBar', amount: [day, 'pct1'], tone: 'down' }], text: room <= day ? 'inside' : room < 3 * day ? 'near' : 'far', out: { room: [room, 'pct1'], price: [50000 * (1 - room / 100), 'usd0'], days: [room / day, 'dec1'] } };
+		},
+	},
+	/** The same market order in a deep and in a shallow book. `depth` is the money resting within 1% of the price. */
+	depth: {
+		fields: [f('order', 100, 50000, 100, 10000, 'usd0'), f('deep', 1000000, 50000000, 1000000, 20000000, 'usd0'), f('thin', 5000, 500000, 5000, 15000, 'usd0')],
+		solve: ({ order, deep, thin }) => {
+			const slip = (d: number) => order / d;
+			return { bars: [{ id: 'deepBar', amount: [slip(deep), 'pct2'], tone: 'up' }, { id: 'thinBar', amount: [slip(thin), 'pct2'], tone: 'down' }], text: slip(thin) > 0.5 ? 'heavy' : 'light', out: { deep: [(order * slip(deep)) / 100, 'usd'], thin: [(order * slip(thin)) / 100, 'usd'], pct: [slip(thin), 'pct2'] } };
+		},
+	},
+	/** Position size from risk when stops are wide. */
+	cryptosize: {
+		fields: [f('balance', 100, 20000, 100, 2000, 'cur0'), f('risk', 0.25, 5, 0.25, 1, 'pct2'), f('stop', 1, 30, 0.5, 8, 'pct1')],
+		solve: ({ balance, risk, stop }) => {
+			const money = (balance * risk) / 100;
+			const size = (100 * money) / stop;
+			return { bars: [{ id: 'balanceBar', amount: [balance, 'cur0'], tone: 'level' }, { id: 'sizeBar', amount: [size, 'cur0'], tone: 'entry' }], text: size > balance ? 'over' : 'verdict', out: { money: [money, 'cur'], size: [size, 'cur0'], pct: [(100 * size) / balance, 'pct1'], gap: [(size * Math.min(100, stop * 3)) / 100, 'cur'] } };
+		},
+	},
 };

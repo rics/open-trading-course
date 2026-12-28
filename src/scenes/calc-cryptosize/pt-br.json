@@ -1,0 +1,12 @@
+{
+  "title": "Stop largo, posição pequena",
+  "ask": "O tamanho sai do saldo, do risco e da distância do stop.",
+  "balance": "Saldo",
+  "risk": "Risco por operação",
+  "stop": "Distância do stop",
+  "balanceBar": "Saldo",
+  "sizeBar": "Valor da posição",
+  "verdict": "<strong>Posição de {size}, ou {pct} do saldo, para arriscar {money}.</strong> Se o preço saltar três vezes a distância do stop, a perda é de {gap}.",
+  "over": "<strong>A conta pede {size}, mais do que o seu saldo.</strong> Só daria com alavancagem. Compre menos e aceite arriscar menos.",
+  "note": "Exemplo com números fictícios."
+}
