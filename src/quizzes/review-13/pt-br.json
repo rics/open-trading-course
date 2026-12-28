@@ -1,5 +1,5 @@
 {
-  "title": "Oito perguntas sobre o núcleo do Módulo 13",
+  "title": "Doze perguntas sobre o Módulo 13",
   "ask": "Cada resposta aponta a aula para rever.",
   "items": [
     {
@@ -81,6 +81,44 @@
       ],
       "answer": 1,
       "why": "30 ÷ 25 = 1,2. (Aula 13.14)"
+    },
+    {
+      "q": "Você testou 80 versões e escolheu a melhor. O principal risco é",
+      "options": [
+        "Overfitting",
+        "Falta de liquidez",
+        "Slippage"
+      ],
+      "answer": 0,
+      "why": "Entre muitas tentativas, uma brilha por sorte. (Aula 13.07)"
+    },
+    {
+      "q": "O teste compra na abertura usando o fechamento do mesmo dia. Isso é",
+      "options": [
+        "Normal",
+        "Viés de antecipação",
+        "Viés de sobrevivência"
+      ],
+      "answer": 1,
+      "why": "O fechamento ainda não existia. (Aula 13.09)"
+    },
+    {
+      "q": "O período guardado pode ser aberto",
+      "options": [
+        "Quantas vezes quiser",
+        "Uma vez"
+      ],
+      "answer": 1,
+      "why": "Depois de ajustar por ele, vira parte do teste. (Aula 13.11)"
+    },
+    {
+      "q": "Um robô com curva reta, sem quedas, provavelmente",
+      "options": [
+        "Achou uma vantagem",
+        "Usa grade ou martingale"
+      ],
+      "answer": 1,
+      "why": "A perda está escondida, e chega de uma vez. (Aula 13.20)"
     }
   ]
 }

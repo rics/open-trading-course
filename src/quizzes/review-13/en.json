@@ -1,5 +1,5 @@
 {
-  "title": "Eight questions on the core of Module 13",
+  "title": "Twelve questions on Module 13",
   "ask": "Each answer points to the lesson to review.",
   "items": [
     {
@@ -81,6 +81,44 @@
       ],
       "answer": 1,
       "why": "30 ÷ 25 = 1.2. (Lesson 13.14)"
+    },
+    {
+      "q": "You tested 80 versions and chose the best. The main risk is",
+      "options": [
+        "Overfitting",
+        "Lack of liquidity",
+        "Slippage"
+      ],
+      "answer": 0,
+      "why": "Among many attempts, one shines by luck. (Lesson 13.07)"
+    },
+    {
+      "q": "The test buys at the open using the close of the same day. That is",
+      "options": [
+        "Normal",
+        "Look-ahead bias",
+        "Survivorship bias"
+      ],
+      "answer": 1,
+      "why": "The close did not exist yet. (Lesson 13.09)"
+    },
+    {
+      "q": "The reserved period may be opened",
+      "options": [
+        "As often as you like",
+        "Once"
+      ],
+      "answer": 1,
+      "why": "After adjusting to it, it becomes part of the test. (Lesson 13.11)"
+    },
+    {
+      "q": "A robot with a straight curve and no falls probably",
+      "options": [
+        "Found an edge",
+        "Uses a grid or martingale"
+      ],
+      "answer": 1,
+      "why": "The loss is hidden, and arrives all at once. (Lesson 13.20)"
     }
   ]
 }

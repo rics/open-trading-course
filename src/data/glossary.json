@@ -2507,5 +2507,89 @@
       "term": "House money effect",
       "definition": "Treating recent profit as if it were not real money."
     }
+  },
+  {
+    "id": "overfitting",
+    "lessons": [
+      "13.07"
+    ],
+    "pt-br": {
+      "term": "Overfitting",
+      "definition": "Ajustar uma regra até ela descrever a sorte do passado."
+    },
+    "en": {
+      "term": "Overfitting",
+      "definition": "Adjusting a rule until it describes the luck of the past."
+    }
+  },
+  {
+    "id": "look-ahead-bias",
+    "lessons": [
+      "13.09"
+    ],
+    "pt-br": {
+      "term": "Viés de antecipação",
+      "definition": "Usar em um teste um dado que ainda não existia na hora da decisão."
+    },
+    "en": {
+      "term": "Look-ahead bias",
+      "definition": "Using in a test data that did not exist yet at the time of the decision."
+    }
+  },
+  {
+    "id": "out-of-sample",
+    "lessons": [
+      "13.11"
+    ],
+    "pt-br": {
+      "term": "Fora da amostra",
+      "definition": "Período guardado, usado só uma vez para confirmar a regra pronta."
+    },
+    "en": {
+      "term": "Out-of-sample",
+      "definition": "A reserved period, used only once to confirm the finished rule."
+    }
+  },
+  {
+    "id": "walk-forward",
+    "lessons": [
+      "13.12"
+    ],
+    "pt-br": {
+      "term": "Walk-forward",
+      "definition": "Ajustar em uma janela, usar na seguinte e avançar, somando só os trechos novos."
+    },
+    "en": {
+      "term": "Walk-forward",
+      "definition": "Adjusting on one window, using on the next and moving on, adding up only the new stretches."
+    }
+  },
+  {
+    "id": "trading-robot",
+    "lessons": [
+      "13.19"
+    ],
+    "pt-br": {
+      "term": "Robô de trading",
+      "definition": "Programa que envia ordens seguindo uma regra escrita."
+    },
+    "en": {
+      "term": "Trading robot",
+      "definition": "A program that sends orders following a written rule."
+    }
+  },
+  {
+    "id": "copytrade",
+    "lessons": [
+      "13.20"
+    ],
+    "pt-br": {
+      "term": "Copytrade",
+      "definition": "Serviço em que a sua conta copia as ordens de outra pessoa."
+    },
+    "en": {
+      "term": "Copy trading",
+      "definition": "A service in which your account copies another person's orders."
+    }
   }
 ]
