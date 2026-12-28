@@ -1,0 +1,11 @@
+{
+  "title": "Três gaps na mesma alta",
+  "alt.main": "O preço sai de uma lateral com um gap, sobe, abre outro gap, sobe mais e abre um terceiro antes de cair.",
+  "b": "rompimento",
+  "c": "continuação",
+  "e": "exaustão",
+  "s1": "<strong>Rompimento:</strong> o gap sai de uma lateral e não é fechado.",
+  "s2": "<strong>Continuação:</strong> aparece no meio do caminho, com a tendência já em curso.",
+  "s3": "<strong>Exaustão?</strong> Mais um gap depois de muito andar. Na hora, ele é igual ao anterior.",
+  "s4": "<strong>O gap foi fechado logo em seguida.</strong> Só agora dá para chamar de exaustão."
+}
