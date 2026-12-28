@@ -1,0 +1,11 @@
+{
+  "title": "The mini dollar moves in bursts",
+  "alt.main": "Price stays between 5,647 and 5,653, jumps to 5,664 in two candles, rests near 5,660 and rises to 5,670.",
+  "calm": "still",
+  "burst": "burst",
+  "rest": "rest",
+  "s1": "<strong>For an hour, WDO moves five points.</strong> It looks as if there is no market.",
+  "s2": "<strong>In two candles, it rises 14 points: R$140 per contract.</strong> Someone needed to buy a lot, right now.",
+  "s3": "<strong>Chasing here is expensive.</strong> Price gives back a little and holds above half of the burst.",
+  "s4": "<strong>The entry with a defined risk was in the rest.</strong> When it does not hold, the burst was only one order, and price goes all the way back."
+}
