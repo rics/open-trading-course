@@ -1,0 +1,13 @@
+{
+  "title": "The same week, split by reason",
+  "alt.main": "Following the rule, +3.2R. Setup with a broken rule, −1.1R. No setup, −3.4R.",
+  "t1": "followed",
+  "t2": "broke it",
+  "t3": "no setup",
+  "n1": "9 times",
+  "n2": "3 times",
+  "n3": "4 times",
+  "s1": "<strong>Nine trades within the rule added up to +3.2R.</strong>",
+  "s2": "<strong>Three had a setup, but execution left the plan: −1.1R.</strong>",
+  "s3": "<strong>Four did not even have a setup: −3.4R.</strong> The week closed at −1.3R, and the rule is not the problem."
+}
