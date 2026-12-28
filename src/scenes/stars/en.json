@@ -1,0 +1,17 @@
+{
+  "title": "Strength, pause and turn",
+  "tab.morning": "Morning star",
+  "tab.evening": "Evening star",
+  "alt.morning": "After a fall, a large bearish candle, a small one below it and a large bullish one that closes above the middle of the first.",
+  "alt.evening": "After a rise, a large bullish candle, a small one above it and a large bearish one that closes below the middle of the first.",
+  "star": "star",
+  "half": "middle of 1st",
+  "m1": "<strong>First, a large candle in favor of the fall.</strong>",
+  "m2": "<strong>Then a small candle.</strong> Selling could not go much further. This is the star.",
+  "m3": "<strong>The third rises and closes above the middle of the first.</strong> Only now does the pattern exist.",
+  "m4": "<strong>Here, the rise continued.</strong> By the time the third candle closes, much of the move has already happened.",
+  "e1": "<strong>First, a large candle in favor of the rise.</strong>",
+  "e2": "<strong>Then the star: a small candle up high.</strong>",
+  "e3": "<strong>The third falls and closes below the middle of the first.</strong>",
+  "e4": "<strong>Here, the fall continued.</strong> It is the same sequence, inverted."
+}
