@@ -1,0 +1,86 @@
+{
+  "title": "Oito perguntas sobre o núcleo do Módulo 13",
+  "ask": "Cada resposta aponta a aula para rever.",
+  "items": [
+    {
+      "q": "Qual frase pertence a um plano de trade?",
+      "options": [
+        "Ganhar 3% por mês",
+        "Stop abaixo do pavio, com 0,25 ATR de folga",
+        "Operar com confiança"
+      ],
+      "answer": 1,
+      "why": "O plano só tem o que você faz, com medidas. (Aula 13.01)"
+    },
+    {
+      "q": "O seu checklist aprova tudo, sempre. O que isso indica?",
+      "options": [
+        "Que você é disciplinado",
+        "Que ele não está filtrando nada",
+        "Que o setup é ótimo"
+      ],
+      "answer": 1,
+      "why": "Itens úteis reprovam de vez em quando. (Aula 13.02)"
+    },
+    {
+      "q": "Você saiu antes, com +0,2R, e o alvo daria +1,6R. O que vai no diário?",
+      "options": [
+        "Só o +0,2R",
+        "Os dois números e \"não segui a regra\"",
+        "Nada, porque deu lucro"
+      ],
+      "answer": 1,
+      "why": "A diferença mostra quanto custa a execução. (Aula 13.03)"
+    },
+    {
+      "q": "A semana fechou negativa por causa de operações sem setup. O que mudar?",
+      "options": [
+        "O setup",
+        "A entrada sem checklist",
+        "O timeframe"
+      ],
+      "answer": 1,
+      "why": "O problema está nas operações que a regra não pediu. (Aula 13.04)"
+    },
+    {
+      "q": "No replay, você viu sem querer os próximos candles. E agora?",
+      "options": [
+        "Usa a informação",
+        "Pula aquele trecho",
+        "Conta metade"
+      ],
+      "answer": 1,
+      "why": "A decisão já está contaminada. (Aula 13.05)"
+    },
+    {
+      "q": "Custo total de 5, risco de 50. Qual é o custo em R?",
+      "options": [
+        "0,05R",
+        "0,1R",
+        "0,5R"
+      ],
+      "answer": 1,
+      "why": "5 ÷ 50 = 0,1. (Aula 13.10)"
+    },
+    {
+      "q": "Uma regra perdeu em 20 operações, todas bem executadas. O que concluir?",
+      "options": [
+        "A regra não funciona",
+        "Ainda não dá para concluir",
+        "A regra funciona"
+      ],
+      "answer": 1,
+      "why": "Uma regra boa pode perder em 1 de cada 4 amostras assim. (Aula 13.13)"
+    },
+    {
+      "q": "Ganhos somam 30R e perdas somam 25R. Qual é o fator de lucro?",
+      "options": [
+        "0,83",
+        "1,2",
+        "5"
+      ],
+      "answer": 1,
+      "why": "30 ÷ 25 = 1,2. (Aula 13.14)"
+    }
+  ]
+}

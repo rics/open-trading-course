@@ -1051,5 +1051,75 @@
       "term": "Loss aversion",
       "definition": "Feeling a loss more strongly than a gain of the same size."
     }
+  },
+  {
+    "id": "trading-plan",
+    "lessons": [
+      "13.01"
+    ],
+    "pt-br": {
+      "term": "Plano de trade",
+      "definition": "Página que diz o que operar, quando entrar, quando sair e quanto arriscar."
+    },
+    "en": {
+      "term": "Trading plan",
+      "definition": "A page that says what to trade, when to enter, when to leave and how much to risk."
+    }
+  },
+  {
+    "id": "trading-journal",
+    "lessons": [
+      "13.03"
+    ],
+    "pt-br": {
+      "term": "Diário de operações",
+      "definition": "Registro do que foi planejado, do que foi feito e do resultado de cada operação."
+    },
+    "en": {
+      "term": "Trading journal",
+      "definition": "A record of what was planned, what was done and the result of each trade."
+    }
+  },
+  {
+    "id": "backtest",
+    "lessons": [
+      "13.05"
+    ],
+    "pt-br": {
+      "term": "Backtest",
+      "definition": "Aplicação de uma regra a dados passados, para medir como ela teria se saído."
+    },
+    "en": {
+      "term": "Backtest",
+      "definition": "Applying a rule to past data to measure how it would have done."
+    }
+  },
+  {
+    "id": "profit-factor",
+    "lessons": [
+      "13.14"
+    ],
+    "pt-br": {
+      "term": "Fator de lucro",
+      "definition": "Soma dos ganhos dividida pela soma das perdas."
+    },
+    "en": {
+      "term": "Profit factor",
+      "definition": "The sum of gains divided by the sum of losses."
+    }
+  },
+  {
+    "id": "forward-test",
+    "lessons": [
+      "13.15"
+    ],
+    "pt-br": {
+      "term": "Forward test",
+      "definition": "Teste de uma regra em tempo real, em conta demo, sem mudar nada."
+    },
+    "en": {
+      "term": "Forward test",
+      "definition": "Testing a rule in real time, on a demo account, without changing anything."
+    }
   }
 ]
