@@ -1,0 +1,52 @@
+---
+title: "Swap / rollover: o custo de dormir posicionado"
+lesson: "16.11"
+question: "Por que a corretora cobra ou paga por noite?"
+description: "Porque você está emprestando uma moeda e tomando outra. A diferença de juros vira o swap, e quase sempre alguém perde nos dois lados."
+level: essential
+minutes: 5
+tags: ["forex", "custos", "juros"]
+synonyms: ["swap", "rollover", "juros overnight", "swap triplo"]
+prerequisites: ["16.08"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**Porque toda posição de câmbio é um empréstimo e uma aplicação ao mesmo tempo.** Você toma a moeda que vendeu, e paga os juros dela. Aplica na que comprou, e recebe os juros dela. A diferença cai na conta a cada noite: é o **swap**.
+
+<CalcLab kind="swap" />
+
+## Quando ele é cobrado
+
+A data vira às 17h de Nova York. Quem está posicionado nesse momento paga ou recebe uma noite.
+
+Em um dia da semana, em geral a quarta-feira, o swap vem **triplicado**. O câmbio à vista liquida em dois dias úteis, então a posição de quarta passa a valer por cima do fim de semana.
+
+## A corretora fica com uma parte
+
+Na teoria, o que um lado paga, o outro recebe. Na prática, a corretora retém uma parte dos dois. Quando os juros das duas moedas são parecidos, **os dois lados pagam**.
+
+## Quanto pesa
+
+- **Day trade:** zero, se você fecha antes da virada.
+- **Swing de alguns dias:** pouco, em pares principais.
+- **Posição de meses:** pode passar do spread muitas vezes. Em pares exóticos, os juros podem levar mais de 10% ao ano.
+
+Olhe a tabela de swap **antes de entrar**. Ela está nas especificações do contrato, às vezes em pontos, e não em dinheiro. A tabela muda quando os juros mudam.
+
+## Contas "sem swap"
+
+Existem para quem não pode receber juros por motivo religioso. Costumam cobrar uma taxa fixa no lugar. Não são um jeito de escapar do custo.
+
+<Mistake>
+Escolher só o lado que recebe swap. Uma diferença de 3% ao ano são menos de 0,01% por dia. Um movimento comum do par apaga isso em minutos.
+</Mistake>
+
+<Exercise>
+Você fica comprado por 10 dias, incluindo uma quarta-feira, com swap de −US$ 0,80 por noite. Quanto pagou, se foram 7 viradas em dias úteis e uma delas contou três vezes?
+
+<Fragment slot="answer">
+Seis noites simples e uma tripla: 9 × 0,80 = US$ 7,20.
+</Fragment>
+</Exercise>

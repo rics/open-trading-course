@@ -1,0 +1,53 @@
+---
+title: "Swap / rollover: the cost of holding overnight"
+lesson: "16.11"
+question: "Why does the broker charge or pay you per night?"
+description: "Because you are lending one currency and borrowing another. The rate gap becomes the swap, and often both sides lose."
+level: essential
+minutes: 5
+tags: ["forex", "costs", "interest rates"]
+synonyms: ["swap", "rollover", "overnight interest", "triple swap"]
+prerequisites: ["16.08"]
+reviewed: 2026-12-28
+sourceHash: "4058b7e0699f"
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**Because every currency position is a loan and a deposit at the same time.** You borrow the currency you sold, and pay its interest. You deposit the one you bought, and receive its interest. The difference hits the account every night: that is the **swap**.
+
+<CalcLab kind="swap" />
+
+## When it is charged
+
+The date changes at 17:00 in New York. Whoever holds a position at that moment pays or receives one night.
+
+On one day of the week, usually Wednesday, the swap comes **tripled**. Spot currency settles in two business days, so Wednesday's position starts to count over the weekend.
+
+## The broker keeps a part
+
+In theory, what one side pays the other receives. In practice, the broker keeps a part of both. When the interest rates of the two currencies are similar, **both sides pay**.
+
+## How much it weighs
+
+- **Day trading:** zero, if you close before the change of day.
+- **A swing of a few days:** little, in major pairs.
+- **A position of months:** it can exceed the spread many times over. In exotic pairs, interest can take more than 10% a year.
+
+Look at the swap table **before entering**. It is in the contract specifications, sometimes in points rather than money. The table changes when interest rates change.
+
+## "Swap-free" accounts
+
+They exist for people who cannot receive interest for religious reasons. They usually charge a fixed fee instead. They are not a way to escape the cost.
+
+<Mistake>
+Choosing only the side that receives the swap. A gap of 3% a year is less than 0.01% a day. An ordinary move of the pair wipes that out in minutes.
+</Mistake>
+
+<Exercise>
+You stay long for 10 days, including a Wednesday, with a swap of −$0.80 per night. How much did you pay, if there were 7 rollovers on business days and one counted three times?
+
+<Fragment slot="answer">
+Six single nights and one triple: 9 × 0.80 = $7.20.
+</Fragment>
+</Exercise>
