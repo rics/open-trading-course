@@ -1,0 +1,18 @@
+{
+  "bidHead": "querem comprar",
+  "askHead": "querem vender",
+  "title": "A mesma compra de 500 unidades em dois ativos",
+  "tab.deep": "Muita liquidez",
+  "tab.thin": "Pouca liquidez",
+  "alt.deep": "Ofertas grandes em todos os preços. Uma compra de 500 é atendida inteira a 10,02.",
+  "alt.thin": "Ofertas pequenas. A mesma compra de 500 consome três preços, de 10,02 a 10,04.",
+  "n1": "chega uma compra de 500",
+  "dn": "tudo a 10,02",
+  "tn": "preço médio: 10,033",
+  "d1": "<strong>Há muita gente em cada preço.</strong> Centenas de unidades de cada lado.",
+  "d2": "<strong>Chega uma ordem de compra de 500.</strong> Só o primeiro preço já dá conta.",
+  "d3": "<strong>O preço quase não sente.</strong> Ainda sobram 300 unidades a 10,02.",
+  "t1": "<strong>Aqui há pouca gente.</strong> As quantidades são bem menores.",
+  "t2": "<strong>Chega a mesma ordem de 500.</strong> O primeiro preço tem 100, o segundo 150 e o terceiro 250.",
+  "t3": "<strong>A ordem consome os três preços.</strong> O comprador pagou mais e ainda empurrou o mercado."
+}

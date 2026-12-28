@@ -1,0 +1,45 @@
+---
+title: "Liquidez: o que é e por que manda em tudo"
+lesson: "01.04"
+question: "O que é liquidez e como ela afeta cada operação?"
+description: "Liquidez é a facilidade de comprar e vender sem mudar o preço. Ela define spread, slippage e se você consegue sair."
+level: essential
+minutes: 4
+tags: ["mercado", "execução", "risco"]
+synonyms: ["liquidity", "volume", "profundidade", "mercado raso"]
+prerequisites: ["01.03"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Liquidez é a facilidade de comprar ou vender uma quantidade sem mexer no preço.** Ela decide quanto você paga para entrar e, principalmente, se vai conseguir sair.
+
+## A mesma ordem, dois mercados
+
+<LessonChart scene="liquidity" />
+
+## O que a liquidez decide
+
+- **O spread.** Com muita gente disputando, bid e ask ficam próximos.
+- **O slippage.** Ordens maiores do que a oferta avançam para preços piores.
+- **A saída.** Com pouca liquidez, o stop pode ser executado bem longe do planejado.
+- **O gráfico.** Pouco negócio deixa buracos e pavios que não significam muito.
+
+## Como conferir
+
+1. Veja o **volume médio** negociado por dia.
+2. Compare o **spread** com o tamanho do movimento que você busca.
+3. Veja se a **sua quantidade** cabe nas primeiras ofertas.
+4. Repita no **horário em que você opera**. O mesmo ativo pode ter muita liquidez às 10h e pouca às 18h.
+
+<Mistake>
+Escolher um ativo porque ele "anda muito" sem olhar a liquidez. Variações grandes com pouco negócio são fáceis de ver e difíceis de aproveitar: o preço some quando você tenta sair.
+</Mistake>
+
+<Exercise>
+Na aba "Pouca liquidez", 100 unidades saíram a 10,02, 150 a 10,03 e 250 a 10,04. Confira o preço médio. Quanto a mais o comprador pagou no total, comparado com pagar 10,02 em tudo?
+
+<Fragment slot="answer">
+(100 × 10,02 + 150 × 10,03 + 250 × 10,04) ÷ 500 = 10,033. A diferença foi de 0,013 por unidade, ou 6,50 no total. Na saída, o mesmo problema aparece de novo.
+</Fragment>
+</Exercise>

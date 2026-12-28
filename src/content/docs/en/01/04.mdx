@@ -1,0 +1,46 @@
+---
+title: "Liquidity: what it is and why it rules everything"
+lesson: "01.04"
+question: "What is liquidity, and how does it affect every trade?"
+description: "Liquidity is how easily you can buy and sell without changing the price. It sets the spread, the slippage and whether you can get out."
+level: essential
+minutes: 4
+tags: ["market", "execution", "risk"]
+synonyms: ["depth", "volume", "thin market", "liquidez"]
+prerequisites: ["01.03"]
+sourceHash: "979facb5189b"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Liquidity is how easily you can buy or sell a quantity without moving the price.** It decides how much you pay to get in and, above all, whether you will be able to get out.
+
+## The same order, two markets
+
+<LessonChart scene="liquidity" />
+
+## What liquidity decides
+
+- **The spread.** With many people competing, bid and ask stay close.
+- **The slippage.** Orders larger than the offer move on to worse prices.
+- **The exit.** With low liquidity, your stop can be filled far from where you planned.
+- **The chart.** Few trades leave holes and wicks that do not mean much.
+
+## How to check
+
+1. Look at the **average volume** traded per day.
+2. Compare the **spread** with the size of the move you are after.
+3. See whether **your quantity** fits in the first offers.
+4. Repeat at **the time you trade**. The same asset can be very liquid at 10 a.m. and thin at 6 p.m.
+
+<Mistake>
+Choosing an asset because it "moves a lot" without looking at liquidity. Big moves with few trades are easy to see and hard to use: the price vanishes when you try to leave.
+</Mistake>
+
+<Exercise>
+In the "Low liquidity" tab, 100 units were filled at 10.02, 150 at 10.03 and 250 at 10.04. Check the average price. How much more did the buyer pay in total, compared with paying 10.02 for everything?
+
+<Fragment slot="answer">
+(100 × 10.02 + 150 × 10.03 + 250 × 10.04) ÷ 500 = 10.033. The difference was 0.013 per unit, or 6.50 in total. On the way out, the same problem appears again.
+</Fragment>
+</Exercise>
