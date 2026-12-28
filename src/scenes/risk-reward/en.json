@@ -1,0 +1,20 @@
+{
+  "title": "The same entry with three targets",
+  "tab.one": "1 to 1",
+  "tab.two": "2 to 1",
+  "tab.half": "0.5 to 1",
+  "alt.one": "Risk of 1.4 and possible gain of 1.4.",
+  "alt.two": "Risk of 1.4 and possible gain of 2.8.",
+  "alt.half": "Risk of 1.4 and possible gain of 0.7.",
+  "entry": "entry 31.6",
+  "risk": "risk 1.4",
+  "gone": "gain 1.4",
+  "gtwo": "gain 2.8",
+  "ghalf": "gain 0.7",
+  "a1": "<strong>Risks 1.4 to gain 1.4.</strong> You must win more than 50% just to avoid losing, before costs.",
+  "a2": "<strong>The target was hit within a few candles.</strong> Close targets are hit more often.",
+  "b1": "<strong>Risks 1.4 to gain 2.8.</strong> Winning more than 33% of the time is enough.",
+  "b2": "<strong>The target took longer.</strong> Distant targets are hit less often, and you sit through more pullbacks.",
+  "c1": "<strong>Risks 1.4 to gain 0.7.</strong> Now you must win more than 67%.",
+  "c2": "<strong>Target hit almost at once.</strong> It looks easy, but one loss wipes out two gains."
+}

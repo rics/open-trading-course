@@ -1,0 +1,51 @@
+---
+title: "Relação risco/retorno"
+lesson: "05.06"
+question: "O ganho possível compensa o risco?"
+description: "A relação risco/retorno compara o alvo com o stop. Ela só faz sentido junto com a taxa de acerto."
+level: essential
+minutes: 4
+tags: ["risco", "alvo"]
+synonyms: ["RR", "payoff", "risk reward", "risco retorno", "retorno risco"]
+prerequisites: ["05.03", "00.06"]
+---
+
+import { LessonChart, ExpectancyLab, Mistake, Exercise } from '@lesson';
+
+**A relação risco/retorno compara quanto você pode ganhar com quanto pode perder.** Com stop a 1 e alvo a 2, ela é de 2 para 1: dois de ganho para cada um de risco.
+
+## A mesma entrada, três alvos
+
+<LessonChart scene="risk-reward" />
+
+## Quanto é preciso acertar
+
+> Acerto mínimo = 1 ÷ (1 + relação)
+
+| Ganho para cada 1 de risco | Acerto para empatar, antes dos custos |
+| --- | --- |
+| 0,5 | 67% |
+| 1 | 50% |
+| 1,5 | 40% |
+| 2 | 33% |
+| 3 | 25% |
+
+<ExpectancyLab win={40} pay={2} />
+
+## Não existe relação ideal
+
+É comum ouvir "só entre com 3 para 1". Mas o alvo distante é atingido menos vezes. O que conta é a combinação dos dois números, medida nas suas operações.
+
+O alvo precisa vir do gráfico: a próxima região em que o preço pode parar. Esticar o alvo até a conta ficar bonita não muda o mercado.
+
+<Mistake>
+Calcular a relação com um alvo depois da resistência. Se há um obstáculo no caminho, é até ele que você deve contar.
+</Mistake>
+
+<Exercise>
+Entrada em 48,0, stop em 47,2 e próxima resistência em 49,2. Qual é a relação, e qual o acerto mínimo antes dos custos?
+
+<Fragment slot="answer">
+Risco de 0,8 e ganho de 1,2: 1,5 para 1. O acerto mínimo é 1 ÷ 2,5 = 40%.
+</Fragment>
+</Exercise>
