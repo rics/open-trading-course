@@ -1,0 +1,46 @@
+{
+  "title": "Isso é um mercado financeiro?",
+  "ask": "Procure as três partes: algo negociado, gente dos dois lados e um preço que muda.",
+  "items": [
+    {
+      "q": "Pessoas compram e vendem partes de uma empresa em um sistema eletrônico.",
+      "options": [
+        "Sim, de ações",
+        "Sim, de moedas",
+        "Não"
+      ],
+      "answer": 0,
+      "why": "O que se negocia são ações, e o sistema é o da bolsa."
+    },
+    {
+      "q": "Bancos e empresas trocam reais por dólares.",
+      "options": [
+        "Sim, de ações",
+        "Sim, de câmbio",
+        "Não"
+      ],
+      "answer": 1,
+      "why": "O mercado de câmbio não fica em um lugar só. É uma rede de instituições."
+    },
+    {
+      "q": "Você compra um pão a preço fixo na padaria.",
+      "options": [
+        "Sim, de commodities",
+        "Sim, de futuros",
+        "É um mercado, mas não financeiro"
+      ],
+      "answer": 2,
+      "why": "Não há disputa de preço a cada segundo nem revenda. O trigo da farinha, sim, é negociado em bolsas."
+    },
+    {
+      "q": "Produtores vendem hoje, com preço combinado, a soja que vão entregar depois.",
+      "options": [
+        "Sim, de derivativos",
+        "Sim, de ações",
+        "Não"
+      ],
+      "answer": 0,
+      "why": "Um acordo para o futuro sobre outro ativo é um derivativo."
+    }
+  ]
+}
