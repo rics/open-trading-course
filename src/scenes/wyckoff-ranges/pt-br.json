@@ -1,0 +1,21 @@
+{
+  "title": "As duas faixas de Wyckoff",
+  "tab.acc": "Acumulação",
+  "tab.dist": "Distribuição",
+  "alt.acc": "Queda, faixa entre 50 e 56, falha na mínima e alta até 60,5.",
+  "alt.dist": "Alta, faixa entre 56 e 61,6, falha na máxima e queda até 51,5.",
+  "sc": "clímax",
+  "ar": "repique",
+  "spring": "spring",
+  "lps": "teste",
+  "range": "faixa",
+  "bc": "clímax",
+  "ut": "upthrust",
+  "lpsy": "teste",
+  "a1": "<strong>Uma queda forte para, e o preço passa a girar em uma faixa.</strong> A hipótese: compradores grandes absorvem as vendas.",
+  "a2": "<strong>Spring: o preço perde o fundo da faixa e volta.</strong> É a varredura da aula 06.19.",
+  "a3": "<strong>Saiu por cima, testou e subiu.</strong> Antes da saída, ninguém sabia se a faixa era acumulação ou só pausa.",
+  "d1": "<strong>O mesmo, ao contrário: uma alta forte para em uma faixa.</strong>",
+  "d2": "<strong>Upthrust: passa do topo e volta.</strong>",
+  "d3": "<strong>Saiu por baixo, testou e caiu.</strong>"
+}

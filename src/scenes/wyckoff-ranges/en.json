@@ -1,0 +1,21 @@
+{
+  "title": "Wyckoff's two ranges",
+  "tab.acc": "Accumulation",
+  "tab.dist": "Distribution",
+  "alt.acc": "A fall, a range between 50 and 56, a failure at the low and a rise to 60.5.",
+  "alt.dist": "A rise, a range between 56 and 61.6, a failure at the high and a fall to 51.5.",
+  "sc": "climax",
+  "ar": "bounce",
+  "spring": "spring",
+  "lps": "test",
+  "range": "range",
+  "bc": "climax",
+  "ut": "upthrust",
+  "lpsy": "test",
+  "a1": "<strong>A strong fall stops, and price begins to rotate in a range.</strong> The hypothesis: large buyers absorb the sales.",
+  "a2": "<strong>Spring: price loses the bottom of the range and returns.</strong> It is the sweep of lesson 06.19.",
+  "a3": "<strong>It left upward, tested and rose.</strong> Before the exit, nobody knew whether the range was accumulation or just a pause.",
+  "d1": "<strong>The same in reverse: a strong rise stops in a range.</strong>",
+  "d2": "<strong>Upthrust: it goes past the top and returns.</strong>",
+  "d3": "<strong>It left downward, tested and fell.</strong>"
+}
