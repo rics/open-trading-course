@@ -1,0 +1,13 @@
+{
+  "title": "Before the area or beyond it",
+  "alt.main": "With a target at 24.8, before the resistance, the trade wins. With a target at 26.3, beyond it, price turns before getting there.",
+  "zone": "resistance",
+  "entry": "buy 21.5",
+  "stop": "stop 19.7",
+  "near": "target 24.8",
+  "far": "target 26.3",
+  "s1": "<strong>Buy at 21.5, with a stop at 19.7.</strong> The next obstacle is the resistance between 25.0 and 25.7.",
+  "s2": "<strong>A target at 26.3 would give 2.7R.</strong> It is tempting, but it depends on beating the area.",
+  "s3": "<strong>A target at 24.8, slightly before it, gives 1.8R.</strong> Price gets there.",
+  "s4": "<strong>Price touches 25.2 and turns.</strong> This time, the distant target was never reached."
+}
