@@ -1,0 +1,11 @@
+{
+  "title": "How an account ends",
+  "alt.main": "The account that follows the rule ends at 102%. The one that removes the stop ends at 52%. The one that doubles after each loss ends at zero.",
+  "rule": "follows the rule",
+  "nostop": "removes the stop",
+  "double": "doubles after each loss",
+  "x": "trades",
+  "s1": "<strong>Those who follow the rule lose several times and stay in place.</strong> No single loss matters.",
+  "s2": "<strong>Those who remove the stop turn a loss into a hole.</strong> One trade carried for days was enough.",
+  "s3": "<strong>Those who double after each loss reach zero even faster.</strong> An ordinary streak does the job."
+}

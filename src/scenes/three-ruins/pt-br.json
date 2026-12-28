@@ -1,0 +1,11 @@
+{
+  "title": "Como uma conta acaba",
+  "alt.main": "A conta que segue a regra termina em 102%. A que tira o stop termina em 52%. A que dobra a posição a cada perda termina em zero.",
+  "rule": "segue a regra",
+  "nostop": "tira o stop",
+  "double": "dobra após cada perda",
+  "x": "operações",
+  "s1": "<strong>Quem segue a regra perde várias vezes e fica no lugar.</strong> Nenhuma perda isolada importa.",
+  "s2": "<strong>Quem tira o stop transforma uma perda em um buraco.</strong> Bastou uma operação carregada por dias.",
+  "s3": "<strong>Quem dobra a cada perda chega ao zero ainda mais rápido.</strong> Uma sequência comum resolve o assunto."
+}

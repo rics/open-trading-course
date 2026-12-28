@@ -1,0 +1,26 @@
+{
+  "title": "Which mistake is it?",
+  "ask": "Read what each person thought and choose the mistake.",
+  "options": [
+    "Trading without a stop",
+    "Adding to a losing position",
+    "Trying to win it back"
+  ],
+  "items": [
+    {
+      "q": "\"It has fallen a lot. I will buy more and improve my average price.\"",
+      "answer": 1,
+      "why": "The position grows exactly when the idea is going wrong."
+    },
+    {
+      "q": "\"It is already past my stop, but it will come back. I will wait.\"",
+      "answer": 0,
+      "why": "Without the stop, the loss no longer has a limit."
+    },
+    {
+      "q": "\"I lost three today. I will go in big now and win it all back.\"",
+      "answer": 2,
+      "why": "The decision answers the loss, not the chart."
+    }
+  ]
+}

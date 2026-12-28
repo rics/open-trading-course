@@ -1,0 +1,46 @@
+---
+title: "Three mistakes that blow up accounts: no stop, adding size after losses and too much leverage"
+lesson: "05.12"
+question: "What usually destroys an account?"
+description: "Trading without a stop, adding to losers and trying to win it back. See how each mistake works and which rule prevents it."
+level: essential
+minutes: 5
+tags: ["risk", "discipline"]
+synonyms: ["averaging down", "martingale", "blowing up an account", "revenge trading", "preço médio"]
+prerequisites: ["05.09", "05.10"]
+sourceHash: "a771d95f2591"
+---
+
+import { LessonChart, Mistake, Exercise, Quiz } from '@lesson';
+
+**Accounts rarely end because of many small losses. They end because of one loss left without a limit.** Three mistakes do this, and they tend to show up together.
+
+## Three endings
+
+<LessonChart scene="three-ruins" />
+
+## 1. Trading without a stop
+
+It starts with "I will give it more room". Without a limit, the decision to leave gets more and more expensive, and harder.
+
+**The rule that prevents it:** the stop goes in with the order, and can only move in your favor.
+
+## 2. Adding to a losing position
+
+Buying more on the way down lowers the average price and increases the risk. It often works, which is why it is dangerous: the time price does not come back takes all the earlier gains with it. Doubling after each loss is the extreme version, called martingale.
+
+**The rule that prevents it:** never add to a position that is losing.
+
+## 3. Trying to win it back
+
+After a loss, the next trade becomes a mission. Size grows, and criteria vanish.
+
+**The rule that prevents it:** a fixed risk per trade and a daily stop (lesson 05.10).
+
+<Mistake>
+Believing this only happens to others. All three mistakes look reasonable at the moment they are made. That is why the rules are written beforehand.
+</Mistake>
+
+<Exercise>
+<Quiz set="account-killers" />
+</Exercise>
