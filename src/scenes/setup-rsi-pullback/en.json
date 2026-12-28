@@ -1,0 +1,22 @@
+{
+  "title": "A low RSI in a rise and in a fall",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "An uptrend. During a correction, the RSI falls below 40 and comes back up. Buy at 45.7, stop at 44.0 and target at 50.0, which is reached.",
+  "alt.bad": "An uptrend. During a correction, the RSI falls below 40 and comes back up. Buy at 45.7. Price turns back and hits the stop at 44.0.",
+  "alt.skip": "A downtrend. The RSI stays below 40 almost all the time, and price keeps falling.",
+  "entry": "buy 45.7",
+  "stop": "stop 44.0",
+  "target": "target 50.0",
+  "rsi": "7-period RSI, with the 40 line",
+  "s1": "<strong>Context.</strong> An uptrend. The correction stops above the last low, and the RSI falls below 40.",
+  "s2": "<strong>Signal.</strong> The RSI closes back above 40, with an up candle.",
+  "s3": "<strong>Trigger.</strong> Price passes the high of the signal.",
+  "s4": "<strong>Stop below the low of the correction, target before the last high.</strong> Risk of 1.7 and gain of 4.3, or 2.5R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +2.5R, minus costs.",
+  "b5": "<strong>The correction continues, and the stop is hit.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>A downtrend.</strong> The RSI is already very low.",
+  "k2": "<strong>A short pause.</strong> The RSI cannot even get past 40.",
+  "k3": "<strong>The RSI stays low, and price keeps falling.</strong> Low does not mean cheap."
+}

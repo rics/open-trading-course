@@ -1,0 +1,67 @@
+---
+title: "RSI em sobrevenda dentro de tendência de alta"
+lesson: "14.18"
+question: "Como usar o RSI baixo a favor da tendência, e não contra ela?"
+description: "Regra completa do RSI em sobrevenda dentro de tendência de alta: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "rsi", "pullback"]
+synonyms: ["RSI sobrevendido", "RSI pullback", "oversold in uptrend", "IFR"]
+prerequisites: ["07.19", "14.05"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **usa o RSI para medir quando uma correção foi funda, dentro de uma tendência de alta**. O nível de 40, no lugar do clássico 30, vem da observação de Andrew Cardwell, divulgada por Constance Brown: em alta, o RSI costuma parar mais acima. Trate isso como ponto de partida.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-rsi-pullback" />
+
+## Contexto em que vale
+
+1. **Topos e fundos ascendentes.** Sem isso, pare aqui.
+2. **A correção não perdeu o último fundo.**
+3. **Pelo menos 1,5R** até o último topo.
+
+## Gatilho de entrada
+
+1. O RSI de 7 fecha abaixo de 40.
+2. Um candle depois, ou alguns, ele fecha de volta acima de 40.
+3. Ordem stop de compra um tick acima da máxima desse candle, em 45,7, válida para o candle seguinte.
+
+## Stop
+
+Abaixo do fundo da correção: 44,0, com risco de 1,7.
+
+## Alvo
+
+Pouco antes do último topo: 50,0. São 4,3 de ganho, ou 2,5R.
+
+## Quando não operar
+
+- A tendência é de baixa. O RSI pode ficar baixo por semanas.
+- A correção perdeu o último fundo.
+- Você também espera a média, o estocástico e o CCI. Eles medem quase a mesma coisa (aula 06.17).
+
+## RSI ou preço?
+
+Repare que a tendência, o stop e o alvo vêm do preço. O RSI só responde a uma pergunta: a correção já foi grande o bastante? Se você tirar o indicador e o resultado não mudar, ele era enfeite.
+
+## Como testar
+
+1. Teste 30, 35, 40 e 45 com a mesma regra. Procure uma região boa, não o melhor número.
+2. Compare com o mesmo setup sem o RSI, comprando qualquer candle de alta depois de três de baixa.
+3. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Comprar no momento em que o RSI passa para baixo de 40. O sinal é a volta. Na ida, o preço ainda está caindo.
+</Mistake>
+
+<Exercise>
+O RSI está em 12, o menor valor do ano. O preço perdeu o último fundo ontem. É uma compra melhor ou pior do que a do exemplo?
+
+<Fragment slot="answer">
+Pior. O fundo perdido desfaz a tendência de alta, e a regra para no primeiro item. Um RSI tão baixo mostra a força da queda.
+</Fragment>
+</Exercise>

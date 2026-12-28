@@ -1,0 +1,22 @@
+{
+  "title": "RSI baixo em alta e em queda",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Tendência de alta. Em uma correção, o RSI cai abaixo de 40 e volta para cima. Compra a 45,7, stop em 44,0 e alvo em 50,0, atingido.",
+  "alt.bad": "Tendência de alta. Em uma correção, o RSI cai abaixo de 40 e volta para cima. Compra a 45,7. O preço volta e aciona o stop em 44,0.",
+  "alt.skip": "Tendência de baixa. O RSI fica quase o tempo todo abaixo de 40, e o preço continua caindo.",
+  "entry": "compra 45,7",
+  "stop": "stop 44,0",
+  "target": "alvo 50,0",
+  "rsi": "RSI de 7, com a linha de 40",
+  "s1": "<strong>Contexto.</strong> Tendência de alta. A correção para acima do último fundo, e o RSI cai abaixo de 40.",
+  "s2": "<strong>Sinal.</strong> O RSI fecha de volta acima de 40, com um candle de alta.",
+  "s3": "<strong>Gatilho.</strong> O preço passa da máxima do sinal.",
+  "s4": "<strong>Stop abaixo do fundo da correção, alvo antes do último topo.</strong> Risco de 1,7 e ganho de 4,3, ou 2,5R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +2,5R, menos os custos.",
+  "b5": "<strong>A correção continua, e o stop é acionado.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>Tendência de baixa.</strong> O RSI já está muito baixo.",
+  "k2": "<strong>Uma pausa curta.</strong> O RSI nem consegue passar de 40.",
+  "k3": "<strong>O RSI continua baixo, e o preço continua caindo.</strong> Baixo não quer dizer barato."
+}
