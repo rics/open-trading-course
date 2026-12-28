@@ -1,0 +1,71 @@
+---
+title: "Bollinger: reversão à média em lateralidade"
+lesson: "14.16"
+question: "Quando dá para comprar na banda inferior e vender na superior?"
+description: "Regra completa da reversão à média com Bandas de Bollinger: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "bollinger", "reversão à média"]
+synonyms: ["mean reversion", "reversão à média", "Bollinger bounce", "banda de Bollinger"]
+prerequisites: ["07.14", "06.26", "14.01"]
+---
+
+import { LessonChart, RuleLab, Mistake, Exercise } from '@lesson';
+
+Este setup **aposta que o preço volta para a média, e só vale em mercado lateral**. Em tendência, a mesma compra na banda inferior é uma compra contra o movimento.
+
+Para a venda na banda superior, inverta.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-bollinger-reversion" />
+
+## Contexto em que vale
+
+1. **Range visível**, com pelo menos dois toques em cada borda.
+2. **Média quase plana**: ela mudou menos de meio ATR nos últimos dez candles.
+3. **Bandas que não estão se abrindo.**
+
+## Gatilho de entrada
+
+1. O preço passa da banda inferior.
+2. Um candle **fecha de volta** dentro das bandas.
+3. Ordem stop de compra um tick acima da máxima dele, em 48,3, válida para o candle seguinte.
+
+## Stop
+
+Abaixo da mínima do sinal: 47,0, com risco de 1,3.
+
+## Alvo
+
+Um pouco antes da **média**, em 49,7. São 1,4 de ganho, ou 1,1R. A média se move, então refaça a conta quando ela mudar.
+
+Este setup paga pouco por operação, e por isso precisa de uma taxa de acerto maior. Com 1,1R, o ponto de equilíbrio fica perto de 48%, sem contar os custos. Se o seu plano exige 1,5R, ele não serve para você, a menos que mire a banda oposta e aceite acertar menos.
+
+## Quando não operar
+
+- As bandas estão se abrindo.
+- Dois ou mais candles seguidos fecharam fora da banda.
+- Há notícia no caminho.
+- O preço já tocou a mesma borda muitas vezes. Níveis gastos se rompem (aula 06.09).
+
+<RuleLab rule="reversion" />
+
+## Como testar
+
+1. Defina "mercado lateral" com um número, como ADX abaixo de 20 (aula 07.23).
+2. Separe o resultado das operações em range e em tendência.
+3. Dê atenção à pior sequência. Reversão à média ganha pouco muitas vezes e perde várias juntas quando o range acaba.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Comprar porque o preço "não pode ficar fora da banda". Pode, e em uma tendência forte ele fica por muitos candles.
+</Mistake>
+
+<Exercise>
+A média está em 49,8, e a banda inferior está em 47,4. O preço fecha em 47,1, e no candle anterior a banda inferior estava em 48,0. O que as bandas estão dizendo?
+
+<Fragment slot="answer">
+Elas estão se abrindo depressa, e o preço fechou fora. A volatilidade está aumentando na direção da queda. Não há sinal de compra até um fechamento de volta para dentro, com as bandas parando de abrir.
+</Fragment>
+</Exercise>
