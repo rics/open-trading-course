@@ -1,0 +1,56 @@
+---
+title: "Tracking spreadsheet: the bare minimum"
+lesson: "13.21"
+question: "Which spreadsheet do I really need?"
+description: "Eight columns: date, setup, side, entry, stop, exit, whether you followed the plan and the result in R. Use this one and download a copy."
+level: essential
+minutes: 4
+tags: ["records", "spreadsheet"]
+synonyms: ["trading spreadsheet", "trade log", "trading journal template"]
+prerequisites: ["13.03", "05.03"]
+sourceHash: "47bc541845a5"
+---
+
+import { TradeSheet, Mistake, Exercise } from '@lesson';
+
+**The best spreadsheet is the one you fill in within thirty seconds, every day.** Eight columns answer almost everything that matters.
+
+## Use it now
+
+<TradeSheet />
+
+The CSV file opens in Excel, Google Sheets and LibreOffice.
+
+## Why these columns
+
+| Column | The question it answers |
+| --- | --- |
+| Setup | Which rule wins? |
+| Entry, stop, exit | How much was it, in R? |
+| In the plan? | Is the problem the rule or me? |
+| Date | Are there bad days or hours? |
+
+## Formulas for your own version
+
+- **R on a buy:** `(exit − entry) ÷ (entry − stop)`
+- **R on a sell:** `(entry − exit) ÷ (stop − entry)`
+- **Expectancy:** the average of the R column
+- **Win rate:** how many R values are positive, divided by the total
+
+Once you have twenty rows, copy the R column into the calculator of lesson 13.14.
+
+## What to add later
+
+One column at a time, only if you will use it in the weekly review: cost in R, state of mind (lesson 12.21), a link to the screenshot.
+
+<Mistake>
+Starting with thirty columns and colorful charts. In two weeks, the spreadsheet is beautiful and empty.
+</Mistake>
+
+<Exercise>
+Put your last ten trades in the spreadsheet. Which of the two sums is larger: in the plan or outside it?
+
+<Fragment slot="answer">
+It is the first answer your journal gives. If "outside the plan" is negative, you already know where to start.
+</Fragment>
+</Exercise>
