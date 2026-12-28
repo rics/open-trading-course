@@ -1,0 +1,14 @@
+{
+  "title": "From 50 to 52, by two paths",
+  "tab.calm": "Low volatility",
+  "tab.wild": "High volatility",
+  "alt.calm": "Price rises from 50 to 52 with small candles and never reaches 49.",
+  "alt.wild": "Price goes from 50 to 52 with large candles, passing 48 and 54 on the way, and hits a stop at 49.",
+  "stop": "stop at 49",
+  "c1": "<strong>Small candles.</strong> Each one covers about 0.6 points.",
+  "c2": "<strong>Price reaches 52 slowly.</strong> There are almost no scares.",
+  "c3": "<strong>A stop at 49 would not be touched.</strong> The distance is large for this asset.",
+  "w1": "<strong>Large candles.</strong> Each one covers about 3 points.",
+  "w2": "<strong>Price also reaches 52.</strong> Along the way, it went below 49 and above 53.",
+  "w3": "<strong>The same stop at 49 is hit early.</strong> The distance that worked for the other asset is short for this one."
+}
