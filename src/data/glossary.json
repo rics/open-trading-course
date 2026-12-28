@@ -1135,5 +1135,47 @@
       "term": "Invalidation",
       "definition": "A fact that takes the meaning out of a trade idea, before the entry or without reaching the stop."
     }
+  },
+  {
+    "id": "broker",
+    "lessons": [
+      "00.13"
+    ],
+    "pt-br": {
+      "term": "Corretora",
+      "definition": "Empresa autorizada que leva as ordens do cliente ao mercado e guarda o registro da conta."
+    },
+    "en": {
+      "term": "Broker",
+      "definition": "An authorized company that takes a client's orders to the market and keeps the account record."
+    }
+  },
+  {
+    "id": "risk-of-ruin",
+    "lessons": [
+      "00.08"
+    ],
+    "pt-br": {
+      "term": "Risco de ruína",
+      "definition": "Chance de perder tanto que não dá mais para continuar operando."
+    },
+    "en": {
+      "term": "Risk of ruin",
+      "definition": "The chance of losing so much that you can no longer keep trading."
+    }
+  },
+  {
+    "id": "survivorship-bias",
+    "lessons": [
+      "00.17"
+    ],
+    "pt-br": {
+      "term": "Viés de sobrevivência",
+      "definition": "Erro de julgar só por quem restou, sem ver quem desapareceu."
+    },
+    "en": {
+      "term": "Survivorship bias",
+      "definition": "The error of judging only by those who remain, without seeing those who disappeared."
+    }
   }
 ]

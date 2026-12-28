@@ -41,7 +41,7 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 - [x] Módulo 20 (4 aulas, quiz e prática)
 
 ### 4. Demais módulos e lançamento: 353 aulas
-- [ ] Módulo 0 completo (7 aulas a fazer)
+- [x] Módulo 0 completo
 - [ ] Módulo 1 completo (11 aulas a fazer)
 - [ ] Módulo 2 completo (17 aulas a fazer)
 - [ ] Módulo 3 completo (16 aulas a fazer)

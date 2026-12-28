@@ -1,5 +1,5 @@
 {
-  "title": "Eight questions on Module 0",
+  "title": "Twelve questions on Module 0",
   "ask": "If you miss more than two, reread the lessons shown before moving on.",
   "items": [
     {
@@ -81,6 +81,46 @@
       ],
       "answer": 1,
       "why": "Guaranteed profit does not exist in trading. Even if the first withdrawal works, it can be a scam. (Lesson 00.16)"
+    },
+    {
+      "q": "In futures contracts, where does a trader's gain come from?",
+      "options": [
+        "From the growth of the contract",
+        "From other participants' losses",
+        "From the exchange"
+      ],
+      "answer": 1,
+      "why": "Before costs, the sum is zero. (Lesson 00.04)"
+    },
+    {
+      "q": "A good rule, with 20% risk per trade. What should you expect?",
+      "options": [
+        "Fast, safe growth",
+        "A high chance of breaking the account",
+        "No change"
+      ],
+      "answer": 1,
+      "why": "In the example, 82% of accounts lost half at some point. (Lesson 00.08)"
+    },
+    {
+      "q": "A profile was right seven weeks in a row. What does that prove?",
+      "options": [
+        "That it has a method",
+        "Little, without knowing how many profiles tried",
+        "That the eighth will come too"
+      ],
+      "answer": 1,
+      "why": "Out of 1,024 coins, eight get seven in a row. (Lesson 00.17)"
+    },
+    {
+      "q": "What can Brazil's MRP fund reimburse?",
+      "options": [
+        "A stock that fell",
+        "A broker's failure to execute an order",
+        "A bank deposit that was not paid"
+      ],
+      "answer": 1,
+      "why": "Market losses are never covered. (Lesson 00.18)"
     }
   ]
 }
