@@ -1,0 +1,54 @@
+---
+title: "Technical stop in detail: distance, buffer and structure"
+lesson: "06.14"
+question: "How much slack should you give the stop?"
+description: "A technical stop has three parts: the structure it protects, the slack and the final distance. Learn to set each one."
+level: essential
+minutes: 5
+tags: ["risk", "stop"]
+synonyms: ["stop buffer", "stop distance", "stop hunt", "folga do stop"]
+prerequisites: ["05.02", "05.05", "06.05"]
+sourceHash: "a31b9e1b4763"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A technical stop has two parts: the structure that invalidates the idea and some slack beyond it.** Together they give the distance, and the distance sets the position size.
+
+## What slack avoids
+
+<LessonChart scene="stop-buffer" />
+
+## 1. Structure
+
+Ask which point, if lost, brings the idea down:
+
+- **Rejection at a level:** the signal's wick and the edge of the area, whichever is farther.
+- **Trend:** the last low, for a buy.
+- **Breakout:** the other side of the broken area.
+
+## 2. Slack
+
+Measure the average of the last 14 candles, ignoring the extremes. Slack of between **a quarter and a half** of it covers most ordinary wicks. The ATR does this math for you (lesson 07.11).
+
+Add the spread, if it matters on your asset.
+
+## 3. Distance
+
+Entry minus stop. Take the number to the position size formula (lesson 05.05). If the distance calls for a target the chart does not offer, there is no trade.
+
+## "The market went after my stop"
+
+Stops in the most obvious place, right at the wick, are hit often. There is no need to imagine a pursuit: prices tend to test extremes. Slack helps, and no amount of slack always works.
+
+<Mistake>
+Increasing the slack until the stop is "never" hit. Risk grows, the ratio to the target gets worse, and a single loss starts to cost several trades.
+</Mistake>
+
+<Exercise>
+The low of the signal is 34.20, the edge of support is 34.00 and the average candle measures 0.60. Where would the stop go, with slack of half a candle?
+
+<Fragment slot="answer">
+The farther reference is 34.00. With 0.30 of slack, the stop goes at 33.70.
+</Fragment>
+</Exercise>

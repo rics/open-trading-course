@@ -1,0 +1,13 @@
+{
+  "title": "O stop colado e o stop com folga",
+  "alt.main": "O stop em 69,7, colado no pavio, é atingido por um movimento até 69,5. O stop em 69,2, com folga, não é.",
+  "zone": "suporte",
+  "entry": "compra 71,5",
+  "tight": "stop colado 69,7",
+  "buffer": "stop com folga 69,2",
+  "s1": "<strong>Rejeição no suporte, e a compra sai a 71,5.</strong> A mínima do sinal foi 69,7.",
+  "s2": "<strong>O stop óbvio é exatamente a mínima: 69,7.</strong> É onde muita gente põe o seu.",
+  "s3": "<strong>Outro teste desce até 69,5 e volta.</strong> Passou 0,2 do pavio anterior e tirou quem estava colado.",
+  "s4": "<strong>Com folga de meio candle médio, o stop fica em 69,2.</strong> O mesmo teste não chega lá.",
+  "s5": "<strong>A região segurou.</strong> A folga custou 0,5 a mais de risco por unidade, e a posição ficou um pouco menor."
+}
