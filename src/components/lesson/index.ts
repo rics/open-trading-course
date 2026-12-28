@@ -29,5 +29,6 @@ export { default as RandomPatternLab } from '../charts/RandomPatternLab.astro';
 export { default as ExitLab } from '../charts/ExitLab.astro';
 export { default as IndicatorLab } from '../charts/IndicatorLab.astro';
 export { default as FibLab } from '../charts/FibLab.astro';
+export { default as MeasureLab } from '../charts/MeasureLab.astro';
 export { default as Quiz } from './Quiz.astro';
 export { default as Checklist } from './Checklist.astro';

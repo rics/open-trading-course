@@ -1,0 +1,10 @@
+{
+  "title": "Topos e fundos duplos em preços sorteados",
+  "ask": "Entrada no rompimento da linha, stop além dos extremos. Mude o alvo.",
+  "alt": "Porcentagem de padrões que chegaram a cada alvo antes do stop.",
+  "axis": "Alvo, em relação à altura do padrão",
+  "setting": "Alvo",
+  "fresh": "Sortear de novo",
+  "note": "Preços sorteados por computador, sem custos. Cada passo sobe ou desce com a mesma chance.",
+  "verdict": "<strong>{h} dos {n} padrões chegaram ao alvo antes do stop. Resultado médio: {r}.</strong> Alvo maior, acerto menor. Sem vantagem real no mercado, a média fica perto de zero."
+}

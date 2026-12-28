@@ -1,0 +1,96 @@
+---
+/** Double tops and bottoms found on random prices: how often each target is reached before the stop. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('measure-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<measure-lab class="figure tool not-content" data-verdict={t.verdict}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg viewBox="0 0 700 270" role="img" aria-label={t.alt} />
+	<p class="axis">{t.axis}</p>
+	<label class="field">{t.setting}<output /><input type="range" min="25" max="200" step="25" value="100" /></label>
+	<p class="verdict" role="status" />
+	<button type="button" class="action">{t.fresh}</button>
+	<p class="fictional">{t.note}</p>
+</measure-lab>
+<script>
+	/** Best move in favour, in pattern heights, and the size and result of the loss in the same unit. */
+	interface Case { best: number; loss: number }
+	const [STEPS, TURN, SIZES] = [200_000, 12, [25, 50, 75, 100, 125, 150, 175, 200]];
+
+	/** Turning points of a random path, confirmed by a move of TURN against them. */
+	function turns(path: number[]) {
+		const found: { at: number; p: number }[] = [];
+		let [up, best] = [true, 0];
+		for (let i = 1; i < path.length; i++) {
+			if (up ? path[i] > path[best] : path[i] < path[best]) best = i;
+			else if (Math.abs(path[i] - path[best]) >= TURN) {
+				found.push({ at: best, p: path[best] });
+				[up, best] = [!up, i];
+			}
+		}
+		return found;
+	}
+	function cases(): Case[] {
+		const path = [0];
+		for (let i = 1; i < STEPS; i++) path.push(path[i - 1] + (Math.random() - 0.5) * 6);
+		const list = turns(path);
+		return list.flatMap((a, k) => {
+			const [mid, b] = [list[k + 1], list[k + 2]];
+			if (!b) return [];
+			const height = Math.abs((a.p + b.p) / 2 - mid.p);
+			if (Math.abs(a.p - b.p) > height * 0.2) return [];
+			const side = Math.sign(mid.p - a.p);
+			const stop = (side > 0 ? Math.min(a.p, b.p) : Math.max(a.p, b.p)) - side * height * 0.1;
+			let i = b.at;
+			while (i < STEPS && (path[i] - mid.p) * side < 0 && (path[i] - stop) * side > 0) i++;
+			if (i >= STEPS || (path[i] - stop) * side <= 0) return [];
+			const entry = path[i];
+			let best = 0;
+			for (; i < STEPS; i++) {
+				const move = ((path[i] - entry) * side) / height;
+				best = Math.max(best, move);
+				if (best >= 2) return [{ best, loss: ((entry - stop) * side) / height }];
+				if ((path[i] - stop) * side <= 0) return [{ best, loss: -move }];
+			}
+			return [];
+		});
+	}
+	class MeasureLab extends HTMLElement {
+		#cases: Case[] = [];
+		connectedCallback() {
+			this.querySelector('button')!.addEventListener('click', () => this.#fresh());
+			this.querySelector('input')!.addEventListener('input', () => this.#show());
+			this.#fresh();
+		}
+		#fresh() {
+			this.#cases = cases();
+			this.#show();
+		}
+		#show() {
+			const size = this.querySelector('input')!.valueAsNumber;
+			const hits = (s: number) => this.#cases.filter((c) => c.best >= s / 100).length / this.#cases.length;
+			const average = this.#cases.reduce((sum, c) => sum + (c.best >= size / 100 ? size / 100 / c.loss : -1), 0) / this.#cases.length;
+			const lang = document.documentElement.lang;
+			const slot = 700 / SIZES.length;
+			this.querySelector('svg')!.innerHTML = SIZES.map((s, i) => {
+				const [x, h] = [i * slot, hits(s) * 215];
+				return `<g class="${s === size ? 'on' : ''}"><rect x="${x + 12}" width="${slot - 24}" y="${235 - h}" height="${h}"/><text x="${x + slot / 2}" y="${227 - h}">${Math.round(hits(s) * 100)}%</text><text class="tick" x="${x + slot / 2}" y="260">${s}%</text></g>`;
+			}).join('');
+			this.querySelector('output')!.textContent = `${size}%`;
+			const r = `${average >= 0.005 ? '+' : average <= -0.005 ? '−' : ''}${Math.abs(average).toLocaleString(lang, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}R`;
+			const values: Record<string, string> = { n: this.#cases.length.toLocaleString(lang), h: `${Math.round(hits(size) * 100)}%`, r };
+			this.querySelector('.verdict')!.innerHTML = this.dataset.verdict!.replace(/\{(\w)\}/g, (_, k) => values[k]);
+		}
+	}
+	customElements.define('measure-lab', MeasureLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; overflow: visible; }
+	svg :global(rect) { fill: var(--otc-muted); fill-opacity: 0.45; }
+	svg :global(.on rect) { fill: var(--otc-entry); fill-opacity: 1; }
+	svg :global(text) { fill: var(--otc-ink); font-size: 18px; text-anchor: middle; }
+	svg :global(.tick) { fill: var(--otc-muted); }
+	.axis { margin: 0 0 1rem; text-align: center; font-size: 0.875rem; color: var(--otc-muted); }
+</style>
