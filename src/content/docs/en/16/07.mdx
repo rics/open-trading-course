@@ -1,0 +1,54 @@
+---
+title: "Pip, pipette and pip value"
+lesson: "16.07"
+question: "How much money is a pip worth?"
+description: "It depends on the lot and the pair: in EUR/USD, a full lot is 10 dollars per pip. Calculate it for your size."
+level: essential
+minutes: 4
+tags: ["forex", "calculation"]
+synonyms: ["pip", "pipette", "pip value"]
+prerequisites: ["16.05"]
+reviewed: 2026-12-28
+sourceHash: "d667a516c65b"
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**In EUR/USD, 10 dollars per standard lot, 1 dollar per mini lot and 10 cents per micro lot.** The pip is the unit Forex uses to measure movement.
+
+<CalcLab kind="pip" />
+
+## Where the pip is
+
+| Pair | Price | The pip is | The pipette is |
+| --- | --- | --- | --- |
+| EUR/USD | 1.1052**3** | The 4th decimal place | The 5th |
+| USD/JPY | 150.42**7** | The 2nd decimal place | The 3rd |
+
+A **pipette** is a tenth of a pip. Most platforms show this extra, smaller digit at the end of the price. Confusing the two multiplies your risk by ten.
+
+## The formula
+
+```
+pip value = units × pip size
+```
+
+The result comes in the **quote currency**, the second of the pair. In EUR/USD, it is already dollars: 100,000 × 0.0001 = $10. In USD/JPY, it comes in yen: 100,000 × 0.01 = 1,000 yen. Divide by the rate to get dollars.
+
+If your account is in another currency, convert once more. Platforms do this on their own, but do it by hand once so you can check.
+
+## Pips do not measure results
+
+"I made 80 pips" says nothing without the size and the stop. Eighty pips with a 200 stop is 0.4R. Ten pips with a 5 stop is 2R. Count in R (lesson 05.03).
+
+<Mistake>
+Setting the stop at "200" on the platform thinking they are pips, when the field is in points or pipettes. That is 20 pips.
+</Mistake>
+
+<Exercise>
+You buy 0.05 lots of EUR/USD with a 40-pip stop. How much do you risk?
+
+<Fragment slot="answer">
+0.05 lots is $0.50 per pip. Times 40, that is $20.
+</Fragment>
+</Exercise>
