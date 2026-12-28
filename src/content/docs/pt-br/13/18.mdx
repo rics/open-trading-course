@@ -1,0 +1,55 @@
+---
+title: "Mudando uma variável por vez"
+lesson: "13.18"
+question: "Por que mudar uma coisa por vez?"
+description: "Porque só assim você sabe o que fez efeito. Duas mudanças juntas podem esconder que uma delas piorou tudo."
+level: essential
+minutes: 3
+tags: ["teste", "método"]
+synonyms: ["change one variable", "testar mudanças"]
+prerequisites: ["13.04", "13.07"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Mude uma variável, mantenha o resto e compare com a mesma amostra.** É devagar, e é o único jeito de aprender algo com a mudança.
+
+## O que duas mudanças escondem
+
+<LessonChart scene="one-change" />
+
+## O ciclo
+
+1. **Escreva a hipótese:** "o stop está curto, porque 40% das perdas voltaram ao alvo depois".
+2. **Mude só aquilo.**
+3. **Teste nos mesmos dados** da versão anterior.
+4. **Confirme** no período guardado (aula 13.11).
+5. **Anote** em uma lista de versões, com data e resultado.
+
+## Um registro simples
+
+| Versão | Mudança | Teste | Decisão |
+| --- | --- | --- | --- |
+| 1.0 | Original | +12R | |
+| 1.1 | Stop de 1,5 para 2 ATR | +18R | Fica |
+| 1.2 | Alvo de 2R para 3R | +15R | Volta para a 1.1 |
+
+## Quando mudar
+
+Só na revisão do mês, com o mercado fechado e pelo menos **30 operações** novas. Mudanças no meio do pregão são reação, e não teste.
+
+## Um limite
+
+Cada versão testada é mais uma tentativa, e tentativas acumulam sorte (aula 13.07). Cinco versões por ano, bem pensadas, valem mais do que cinquenta.
+
+<Mistake>
+Mudar a regra e o tamanho no mesmo dia. Se o resultado melhora, você não sabe se foi a regra ou a mão maior.
+</Mistake>
+
+<Exercise>
+Um setup perde mais às segundas e às sextas, e você quer tirar os dois dias e trocar o alvo. Por onde começa?
+
+<Fragment slot="answer">
+Escolha um. E pergunte antes se há um motivo para os dias. Cinco dias da semana são cinco tentativas, e um sempre será o pior.
+</Fragment>
+</Exercise>

@@ -1,0 +1,12 @@
+{
+  "title": "O que melhorou a regra? Resultado em R",
+  "alt.main": "Original 12R, só o stop 18R, só o alvo 9R e os dois juntos 14R.",
+  "a": "original",
+  "b": "só o stop",
+  "c": "só o alvo",
+  "d": "os dois",
+  "s1": "<strong>A regra original rende 12R em 100 operações.</strong>",
+  "s2": "<strong>Mudando só o stop, 18R.</strong> Uma melhora clara.",
+  "s3": "<strong>Mudando só o alvo, 9R.</strong> Essa mudança piora.",
+  "s4": "<strong>Mudando os dois de uma vez, 14R.</strong> Você comemoraria os 2R a mais, sem saber que carrega uma mudança ruim."
+}
