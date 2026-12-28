@@ -1,0 +1,16 @@
+{
+  "title": "Draw 100 trades",
+  "ask": "The same rule can have very different months. Change the numbers and draw several times.",
+  "win": "Win rate",
+  "pay": "Average gain, in R",
+  "risk": "Risk per trade",
+  "draw": "Draw again",
+  "alt": "Account curve over 100 randomly drawn trades.",
+  "start": "start: 100%",
+  "result": "<strong>The account ended at {e}.</strong> Worst streak: {s} losses in a row. Largest fall from a peak: {d}.",
+  "edge": "On average, this rule {k} {x} per trade, before costs.",
+  "gains": "gains",
+  "loses": "loses",
+  "even": "On average, this rule breaks even, before costs.",
+  "note": "A simulation with independent draws and 1R losses. The real market guarantees none of these numbers. The faint lines are the previous draws."
+}

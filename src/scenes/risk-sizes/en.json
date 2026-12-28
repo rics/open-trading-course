@@ -1,0 +1,11 @@
+{
+  "title": "The same 18 trades, three sizes of risk",
+  "alt.main": "With the same results, the account falls to 97.3% when risking 0.5%, to 89.2% with 2% and to 73.7% with 5%.",
+  "a": "0.5%",
+  "b": "2%",
+  "c": "5%",
+  "x": "trades",
+  "s1": "<strong>Risking 0.5%, the worst phase takes the account to 97.3%.</strong> You barely notice it.",
+  "s2": "<strong>With 2%, the same phase takes it to 89.2%.</strong> It is uncomfortable, and recoverable.",
+  "s3": "<strong>With 5%, the account goes to 73.7%.</strong> The wins and losses are the same. Only the size changed."
+}

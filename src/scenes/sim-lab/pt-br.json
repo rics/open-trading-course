@@ -1,0 +1,16 @@
+{
+  "title": "Sorteie 100 operações",
+  "ask": "A mesma regra pode ter meses muito diferentes. Mude os números e sorteie várias vezes.",
+  "win": "Taxa de acerto",
+  "pay": "Ganho médio, em R",
+  "risk": "Risco por operação",
+  "draw": "Sortear de novo",
+  "alt": "Curva da conta ao longo de 100 operações sorteadas.",
+  "start": "início: 100%",
+  "result": "<strong>A conta terminou em {e}.</strong> Pior sequência: {s} perdas seguidas. Maior queda desde um topo: {d}.",
+  "edge": "Pela média, esta regra {k} {x} por operação, antes dos custos.",
+  "gains": "ganha",
+  "loses": "perde",
+  "even": "Pela média, esta regra empata, antes dos custos.",
+  "note": "Simulação com sorteios independentes e perda de 1R. O mercado real não garante nenhum destes números. As linhas claras são os sorteios anteriores."
+}

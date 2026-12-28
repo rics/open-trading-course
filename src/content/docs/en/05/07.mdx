@@ -1,0 +1,49 @@
+---
+title: "How much to risk: 0.5%, 1%, 2%, and what changes"
+lesson: "05.07"
+question: "Should I risk 0.5%, 1% or 2% per trade?"
+description: "A larger risk speeds up gains and falls alike. Compare the same trades at three sizes."
+level: essential
+minutes: 4
+tags: ["risk"]
+synonyms: ["1% rule", "fixed fractional", "risk percentage", "porcentagem de risco"]
+prerequisites: ["05.01", "05.03"]
+sourceHash: "08eff4ae2101"
+---
+
+import { LessonChart, SimLab, Mistake, Exercise } from '@lesson';
+
+**Doubling the risk per trade doubles the speed of the gains and, roughly, the depth of the falls.** The wins stay the same.
+
+## The same trades
+
+<LessonChart scene="risk-sizes" />
+
+## To compare
+
+| Risk | After 10 losses in a row | Who it may suit |
+| --- | --- | --- |
+| 0.25% to 0.5% | Falls about 2% to 5% | Those starting with real money |
+| 1% | Falls 10% | Those with a tested rule and a journal |
+| 2% | Falls 18% | Those with a long record who accept larger falls |
+| Above 2% | Falls too fast | Outside what this course recommends |
+
+These are references to think with, not a prescription. Your rule may have worse streaks than the ones you tested.
+
+## Draw and compare
+
+<SimLab win={45} pay={1.5} risk={2} />
+
+Keep the win rate fixed and change only the risk, from 0.5% to 5%. Watch what happens to the largest fall.
+
+<Mistake>
+Raising the risk after a good phase. The largest position ends up falling right at the start of the bad phase, and gives back in days what took months.
+</Mistake>
+
+<Exercise>
+Two people use the same rule. One risks 0.5%, the other 3%. After eight losses in a row, how much has each lost, roughly?
+
+<Fragment slot="answer">
+The first lost about 4%. The second, about 22%. The first can still follow the rule calmly, and that is what matters.
+</Fragment>
+</Exercise>
