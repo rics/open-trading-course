@@ -1,0 +1,52 @@
+---
+title: "Currency pairs: base and quote"
+lesson: "16.05"
+question: "What does EUR/USD at 1.10 mean?"
+description: "That one euro costs 1.10 dollars. The first currency is the one you buy or sell, and the second is the price. Move the pair and see."
+level: essential
+minutes: 4
+tags: ["forex", "pairs"]
+synonyms: ["currency pair", "base currency", "quote currency"]
+prerequisites: ["16.02"]
+reviewed: 2026-12-28
+sourceHash: "7dd47f4840fd"
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**That one euro costs 1.10 dollars.** Every exchange rate compares two currencies. The first is the **base**: the one you buy or sell. The second is the **quote**: the one the price is written in.
+
+<CalcLab kind="pair" />
+
+## Buying a pair is doing two things
+
+| You | Are buying | Are selling |
+| --- | --- | --- |
+| Buy EUR/USD | Euros | Dollars |
+| Sell EUR/USD | Dollars | Euros |
+| Buy USD/BRL | Dollars | Brazilian reais |
+| Sell USD/JPY | Yen | Dollars |
+
+Selling does not require borrowing anything, unlike stocks. Every currency trade is already a sale on one side.
+
+## Reading direction without mistakes
+
+If the pair rises, the **first** currency is gaining value. EUR/USD rising: strong euro. USD/JPY rising: strong dollar and weak yen.
+
+The most common mistake comes with two pairs at once. If the dollar gets stronger against everyone, EUR/USD **falls** and USD/JPY **rises**. The charts look opposite, and the reason is the same.
+
+## Why this order?
+
+It is a convention. The euro, the pound, the Australian dollar and the New Zealand dollar come before the dollar. Other currencies usually come after. You do not choose the order: you use the one the market uses.
+
+<Mistake>
+Buying EUR/USD and USD/CHF thinking they are two ideas. The dollar is on opposite sides in each, and the trades almost cancel out.
+</Mistake>
+
+<Exercise>
+You think the dollar will fall. What would you do in GBP/USD and USD/JPY?
+
+<Fragment slot="answer">
+You would buy GBP/USD and sell USD/JPY. They are two forms of the same idea, so the risk adds up (lesson 11.10).
+</Fragment>
+</Exercise>

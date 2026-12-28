@@ -1,0 +1,51 @@
+---
+title: "Pares de moeda: base e cotada"
+lesson: "16.05"
+question: "O que quer dizer EUR/USD a 1,10?"
+description: "Que um euro custa 1,10 dólar. A primeira moeda é a que você compra ou vende, e a segunda é o preço. Mova o par e veja."
+level: essential
+minutes: 4
+tags: ["forex", "pares"]
+synonyms: ["par de moedas", "moeda base", "moeda cotada", "base currency", "quote currency"]
+prerequisites: ["16.02"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise } from '@lesson';
+
+**Que um euro custa 1,10 dólar.** Todo preço de câmbio compara duas moedas. A primeira é a **base**: é ela que você compra ou vende. A segunda é a **cotada**: é nela que o preço está escrito.
+
+<CalcLab kind="pair" />
+
+## Comprar um par é fazer duas coisas
+
+| Você faz | Está comprando | Está vendendo |
+| --- | --- | --- |
+| Compra EUR/USD | Euro | Dólar |
+| Vende EUR/USD | Dólar | Euro |
+| Compra USD/BRL | Dólar | Real |
+| Vende USD/JPY | Iene | Dólar |
+
+Vender não exige alugar nada, como nas ações. Toda operação de câmbio já é uma venda de um lado.
+
+## Ler a direção sem errar
+
+Se o par sobe, a **primeira** moeda está ganhando valor. EUR/USD em alta: euro forte. USD/JPY em alta: dólar forte e iene fraco.
+
+O erro mais comum é com dois pares ao mesmo tempo. Se o dólar se fortalece contra todos, o EUR/USD **cai** e o USD/JPY **sobe**. Os gráficos parecem opostos, e o motivo é um só.
+
+## Por que essa ordem?
+
+É uma convenção. Euro, libra, dólar australiano e dólar neozelandês vêm antes do dólar. As outras moedas costumam vir depois. Você não escolhe a ordem: usa a que o mercado usa.
+
+<Mistake>
+Comprar EUR/USD e USD/CHF achando que são duas ideias. Nos dois, o dólar está em jogo em lados opostos, e as operações quase se anulam.
+</Mistake>
+
+<Exercise>
+Você acha que o dólar vai cair. O que faria no GBP/USD e no USD/JPY?
+
+<Fragment slot="answer">
+Compraria GBP/USD e venderia USD/JPY. São duas formas da mesma ideia, então o risco se soma (aula 11.10).
+</Fragment>
+</Exercise>
