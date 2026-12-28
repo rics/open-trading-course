@@ -1,0 +1,17 @@
+{
+  "title": "A downtrend, from start to finish",
+  "alt.main": "Lows at 45.6, 43.0 and 40.2 and highs at 48.4, 45.8 and 43.4, each one lower. In the end, the low is higher and price passes the last high.",
+  "l1": "low 1",
+  "l2": "low 2",
+  "l3": "low 3",
+  "l4": "higher low",
+  "h1": "high 1",
+  "h2": "high 2",
+  "h3": "high 3",
+  "break": "last high, 43.4",
+  "s1": "<strong>One fall is not a trend.</strong> You still have to see how far price can come back.",
+  "s2": "<strong>The reaction stops at 48.4.</strong> Price falls again and loses low 1.",
+  "s3": "<strong>A lower high and a lower low.</strong> The sequence is formed.",
+  "s4": "<strong>One more reaction, which stops at 43.4.</strong> Sellers still accept lower prices.",
+  "s5": "<strong>The next low holds higher, and price passes high 3.</strong> The sequence is over."
+}
