@@ -1,0 +1,71 @@
+---
+title: "Pin bar em nível"
+lesson: "14.06"
+question: "Como transformar um pin bar em uma operação completa?"
+description: "Regra completa do pin bar em nível: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "candles", "suporte e resistência"]
+synonyms: ["pin bar", "martelo em suporte", "pin bar at support"]
+prerequisites: ["03.15", "06.05", "14.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **compra a rejeição de um suporte, mostrada por um único candle de pavio longo**. O nível vem primeiro. O pin bar só diz a hora.
+
+Para a venda em resistência, inverta: pavio para cima e stop acima dele.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-pin-bar" />
+
+## Contexto em que vale
+
+1. **Um suporte marcado antes**, onde o preço já reagiu.
+2. **Tendência de alta ou range** no gráfico maior. Contra uma queda forte, não.
+3. **Pelo menos 1,5R** até o último topo.
+
+## Gatilho de entrada
+
+1. O pavio inferior tem pelo menos **dois terços** da amplitude do candle e entra na faixa.
+2. O candle fecha acima da faixa.
+3. Ordem stop de compra um tick acima da máxima do pin bar, em 51,9, válida para o candle seguinte.
+
+## Stop
+
+Abaixo da mínima do pin bar, com folga: 49,7. O risco é de 2,2. Se o preço passar dali, a rejeição foi desfeita.
+
+## Alvo
+
+Pouco antes do último topo: 55,6. São 3,7 de ganho, ou 1,7R.
+
+## Quando não operar
+
+- O pin bar aparece longe de qualquer nível marcado.
+- Ele é menor do que os candles vizinhos, e a rejeição não se destaca.
+- O candle seguinte fecha abaixo da metade do pavio antes de a ordem ser executada.
+- O stop fica tão longe que o alvo não paga 1,5R.
+
+## Entrar na metade do pavio?
+
+Há quem coloque uma ordem limitada no meio do pavio, para ter um stop menor. O preço melhora quando volta. Só que as operações que saem andando ficam de fora, e as que voltam são justamente as mais fracas. Teste as duas como setups separados.
+
+## Como testar
+
+1. Escreva a proporção do pavio em número. "Pavio grande" não se testa.
+2. Separe dois grupos: pin bars em nível e pin bars fora de nível.
+3. Compare os dois em R. A diferença entre eles é o que o nível acrescenta no seu mercado.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Procurar pin bars e só depois desenhar um nível embaixo deles. Assim, todo pin bar parece estar em suporte.
+</Mistake>
+
+<Exercise>
+O pin bar tem mínima 50,0 e máxima 51,8. Você entra com ordem limitada na metade, em 50,9, com o mesmo stop e o mesmo alvo. Quanto paga? O que você perde?
+
+<Fragment slot="answer">
+O risco cai para 1,2 e o ganho sobe para 4,7, perto de 3,9R. Só que, no primeiro gráfico, o preço nunca voltou a 50,9. A operação que chegou ao alvo teria ficado de fora, e a do segundo gráfico teria entrado.
+</Fragment>
+</Exercise>

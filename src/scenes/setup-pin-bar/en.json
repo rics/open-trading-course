@@ -1,0 +1,22 @@
+{
+  "title": "A pin bar at support and away from it",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "Support between 50 and 50.8. A pin bar enters the zone and closes at 51.5. Buy at 51.9, stop at 49.7 and target at 55.6, which is reached.",
+  "alt.bad": "Support between 50 and 50.8. A pin bar enters the zone and closes at 51.5. Buy at 51.9. Price turns back and hits the stop at 49.7.",
+  "alt.skip": "An identical pin bar shows up at 54, far from support. Price keeps falling.",
+  "entry": "buy 51.9",
+  "stop": "stop 49.7",
+  "target": "target 55.6",
+  "zone": "support",
+  "s1": "<strong>Context.</strong> Support has held once, and price is coming back to it.",
+  "s2": "<strong>Signal.</strong> The pin bar tests the whole zone and closes well above it. The wick takes up more than two thirds of the candle.",
+  "s3": "<strong>Trigger.</strong> The next candle passes the high of the pin bar.",
+  "s4": "<strong>Stop below the wick, target before the last high.</strong> Risk of 2.2 and gain of 3.7, or 1.7R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.7R, minus costs.",
+  "b5": "<strong>Price breaks the wick and hits the stop.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>Price falls from the high</strong> and is still far from support.",
+  "k2": "<strong>A perfect pin bar, halfway down.</strong> The shape is the same. There is no level there.",
+  "k3": "<strong>Price carries on to support.</strong> The shape alone was not a reason to buy."
+}

@@ -1,0 +1,72 @@
+---
+title: "Pin bar at a level"
+lesson: "14.06"
+question: "How do you turn a pin bar into a complete trade?"
+description: "Complete rule for the pin bar at a level: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "candles", "support and resistance"]
+synonyms: ["pin bar entry", "hammer at support", "pin bar at support"]
+prerequisites: ["03.15", "06.05", "14.01"]
+sourceHash: "9b5ad31ad607"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **buys the rejection of a support, shown by a single candle with a long wick**. The level comes first. The pin bar only tells you when.
+
+To sell at resistance, flip it: the wick points up and the stop goes above it.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-pin-bar" />
+
+## Context where it applies
+
+1. **A support marked beforehand**, where price has already reacted.
+2. **An uptrend or a range** on the larger chart. Not against a strong fall.
+3. **At least 1.5R** to the last high.
+
+## Entry trigger
+
+1. The lower wick is at least **two thirds** of the candle's range and enters the zone.
+2. The candle closes above the zone.
+3. Buy stop order one tick above the high of the pin bar, at 51.9, valid for the next candle.
+
+## Stop
+
+Below the low of the pin bar, with a buffer: 49.7. The risk is 2.2. If price goes past that, the rejection has been undone.
+
+## Target
+
+Just before the last high: 55.6. That is 3.7 of gain, or 1.7R.
+
+## When not to trade
+
+- The pin bar shows up far from any marked level.
+- It is smaller than the neighboring candles, and the rejection does not stand out.
+- The next candle closes below the middle of the wick before the order is filled.
+- The stop is so far away that the target does not pay 1.5R.
+
+## Entering at the middle of the wick?
+
+Some people place a limit order in the middle of the wick, to have a smaller stop. The price is better when it comes back. But the trades that leave right away are missed, and the ones that return are precisely the weaker ones. Test the two as separate setups.
+
+## How to test it
+
+1. Write the wick proportion as a number. "A long wick" cannot be tested.
+2. Separate two groups: pin bars at a level and pin bars away from one.
+3. Compare the two in R. The difference between them is what the level adds in your market.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Looking for pin bars and only then drawing a level under them. That way, every pin bar seems to be at support.
+</Mistake>
+
+<Exercise>
+The pin bar has a low of 50.0 and a high of 51.8. You enter with a limit order at the middle, 50.9, with the same stop and the same target. What does it pay? What do you lose?
+
+<Fragment slot="answer">
+The risk falls to 1.2 and the gain rises to 4.7, close to 3.9R. But in the first chart price never came back to 50.9. The trade that reached the target would have been missed, and the one in the second chart would have been taken.
+</Fragment>
+</Exercise>
