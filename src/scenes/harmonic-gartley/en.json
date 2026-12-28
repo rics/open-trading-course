@@ -1,0 +1,12 @@
+{
+  "title": "A bullish Gartley",
+  "alt.main": "Price rises from 50 to 60, falls back to 53.8, rises to 57.6, falls to 52.1 and rises to 57.",
+  "A": "A",
+  "B": "B",
+  "C": "C",
+  "D": "D",
+  "stop": "stop, below X",
+  "s1": "<strong>Four legs with defined proportions.</strong> B gives back 61.8% of XA. C recovers part of AB.",
+  "s2": "<strong>D sits at 78.6% of XA: it is the buying point.</strong> The stop goes below the start, X.",
+  "s3": "<strong>This time, it reacted.</strong> Notice: the entry is a deep pullback in a rise, with the stop at the previous low."
+}
