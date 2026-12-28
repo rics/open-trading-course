@@ -1,0 +1,63 @@
+---
+title: "Costs in the minis: commission, exchange fees and charges"
+lesson: "18.21"
+question: "How much does it cost to trade the mini contracts?"
+description: "About R$0.50 per WIN and R$2.30 per WDO, round trip, in exchange fees alone. Add commission, platform, spread and slippage."
+level: essential
+minutes: 5
+tags: ["futures", "costs", "Brazil"]
+synonyms: ["commission", "exchange fees", "trading costs"]
+prerequisites: ["18.07", "18.08"]
+reviewed: 2026-12-28
+sourceHash: "fb102a6798d7"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Close to R$0.50 per WIN and R$2.30 per WDO, round trip, in B3 fees alone.** Zero commission is not zero cost: the spread and slippage are usually the larger part.
+
+<CalcLab kind="minicost" />
+
+## What goes into the total
+
+| Cost | WIN | WDO |
+| --- | --- | --- |
+| B3 fees, day trade round trip | Close to R$0.50 | Close to R$2.30 |
+| Commission | From zero to a few reais | From zero to a few reais |
+| 1-tick spread, at market | R$1.00 | R$5.00 |
+| Slippage | Depends on the time | Depends on the time |
+| Platform | Free with conditions, or monthly | The same |
+
+The fees are for those who trade few contracts a day, on the December 2026 table. The dollar fee is set in dollars and converted every month. Those who trade a lot pay less per contract.
+
+## Zero commission
+
+The broker earns in other ways. In Brazil, one is **RLP**: the broker itself, or a partner, takes the other side of your order, at the book price or better. It is allowed, and you may accept it or not. Another is the forced closing fee (lesson 18.15). Read the cost table first.
+
+## Tax comes later
+
+In Brazil, day trading pays 20% on the profit of the month. Trading costs reduce that profit, so keep your statements.
+
+## Where to cut
+
+Trading less is the largest saving. After that, using limit orders when your rule allows it.
+
+<Mistake>
+Doing the math per trade and not per month. R$2.50 looks like nothing. With 10 trades a day and 3 contracts, it is R$1,500 in 20 days.
+</Mistake>
+
+<Exercise>
+You make 6 trades a day with 2 WIN, at R$2 per contract, round trip. What is the cost in 20 days? On an R$4,000 account, how much is that?
+
+<Fragment slot="answer">
+6 × 2 × 2 × 20 = R$480, or 12% of the account in a month. You need to make that much just to break even.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Fees for Ibovespa futures](https://www.b3.com.br/pt_br/produtos-e-servicos/tarifas/listados-a-vista-e-derivativos/renda-variavel/tarifas-de-ibovespa-e-indice-brasil-50/futuros-e-estruturadas/) (B3, in Portuguese).
+- [Fees for dollar futures](https://www.b3.com.br/pt_br/produtos-e-servicos/tarifas/listados-a-vista-e-derivativos/moedas/tarifas-de-dolar-dos-estados-unidos/futuros-de-dolar/) (B3, in Portuguese).
+- [Brokers and platforms for day trading](https://www.idinheiro.com.br/investimentos/corretoras/melhores-corretoras-para-day-trade/) (iDinheiro, in Portuguese).
+</Sources>
