@@ -1,0 +1,52 @@
+---
+title: "VWAP: the volume-weighted average price"
+lesson: "07.12"
+question: "What does VWAP show?"
+description: "The day's average price, weighted by volume. Above it, today's buyers are ahead, on average."
+level: essential
+minutes: 4
+tags: ["indicators", "volume", "day trade"]
+synonyms: ["VWAP", "volume weighted average price"]
+prerequisites: ["07.10", "04.25"]
+sourceHash: "971105aa1f6e"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**VWAP is the average price paid during the day, giving more weight to prices where more was traded.** It answers whether those who bought today are, on average, winning or losing.
+
+## Three days in a row
+
+<IndicatorLab kind="vwap" />
+
+## The calculation
+
+> VWAP = sum of (price × volume) ÷ sum of volume
+
+It **resets every session**. In the morning it moves fast. In the afternoon, with a lot of accumulated volume, it barely moves.
+
+## Why so many people watch it
+
+Funds and brokers use VWAP to **judge their own execution**: buying below it means having bought better than the day's average. It is one of the few indicators with a known professional use.
+
+## How to use it
+
+- **Side of the day:** price above a rising VWAP favors buys.
+- **Pullbacks:** on a day with direction, the return to it is an area of interest.
+- **Crossed many times?** Nobody owns the day (lesson 04.25).
+
+## Limits
+
+It needs reliable volume. In spot forex, it is approximate. On the daily chart, session VWAP makes no sense: use the anchored one (lesson 07.13).
+
+<Mistake>
+Buying every touch of VWAP. On a day without direction, price goes through it dozens of times.
+</Mistake>
+
+<Exercise>
+100 units traded at 10 and 300 at 12. What is VWAP? And the simple average of the two prices?
+
+<Fragment slot="answer">
+(1,000 + 3,600) ÷ 400 = 11.5. The simple average would be 11. Volume pulled it to the side where more was traded.
+</Fragment>
+</Exercise>
