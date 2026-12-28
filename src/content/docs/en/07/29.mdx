@@ -1,0 +1,50 @@
+---
+title: "Fibonacci: retracement"
+lesson: "07.29"
+question: "How do I measure a pullback with Fibonacci?"
+description: "Divide the leg into percentages and use it as a ruler. 38.2%, 50% and 61.8% are the most watched."
+level: essential
+minutes: 4
+tags: ["fibonacci", "pullback"]
+synonyms: ["Fibonacci retracement", "61.8%", "golden pocket"]
+prerequisites: ["04.06", "06.11"]
+sourceHash: "033eaaa8a06f"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Fibonacci retracement shows what part of a leg the pullback gave back.** The usual lines are 38.2%, 50% and 61.8%. It is a ruler for measuring pullbacks, not a wall to hold them.
+
+## Measure a leg
+
+<LessonChart scene="fib-retracement" />
+
+## Where the numbers come from
+
+In the Fibonacci sequence (1, 1, 2, 3, 5, 8, 13...), each number divided by the next approaches **0.618**. Divided by the one after that, **0.382**. The 50% does not even come from the sequence: it entered by custom.
+
+## How to draw it
+
+1. Choose **one clear leg**, from confirmed low to high.
+2. In a rise, draw from bottom to top. In a fall, the opposite.
+3. Use the **extremes of the wicks**, always.
+
+## How to read it
+
+- **Up to 38.2%:** a shallow pullback, a strong trend.
+- **From 38.2% to 61.8%:** an ordinary pullback.
+- **Beyond 61.8%:** the leg lost almost everything. The structure is in doubt.
+
+These bands are worth more than the exact lines. Lesson 07.31 tests whether the numbers are special.
+
+<Mistake>
+Placing a buy order at 61.8% with nothing else. If there is no level, structure or signal there, you are buying a percentage.
+</Mistake>
+
+<Exercise>
+A fall from 80 to 60, and price returns to 68. How much did it recover?
+
+<Fragment slot="answer">
+8 out of 20: 40%. Slightly beyond 38.2%, a shallow bounce.
+</Fragment>
+</Exercise>

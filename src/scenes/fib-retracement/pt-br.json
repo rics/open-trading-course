@@ -1,0 +1,11 @@
+{
+  "title": "Quanto o recuo devolveu?",
+  "alt.main": "Alta de 50 a 60, recuo até 55,1 e nova alta até 63,5, com linhas em 38,2%, 50% e 61,8%.",
+  "leg": "10 pontos",
+  "a": "38,2%",
+  "b": "50%",
+  "c": "61,8%",
+  "s1": "<strong>Uma perna de 50 a 60.</strong> A ferramenta mede sempre uma perna.",
+  "s2": "<strong>Os níveis dividem os 10 pontos.</strong> 38,2% fica em 56,2, 50% em 55 e 61,8% em 53,8.",
+  "s3": "<strong>O recuo parou perto de 50%.</strong> A linha não o segurou. Ela só mede até onde ele foi."
+}

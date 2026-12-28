@@ -1,0 +1,11 @@
+{
+  "title": "How much did the pullback give back?",
+  "alt.main": "A rise from 50 to 60, a pullback to 55.1 and another rise to 63.5, with lines at 38.2%, 50% and 61.8%.",
+  "leg": "10 points",
+  "a": "38.2%",
+  "b": "50%",
+  "c": "61.8%",
+  "s1": "<strong>A leg from 50 to 60.</strong> The tool always measures one leg.",
+  "s2": "<strong>The levels divide the 10 points.</strong> 38.2% is at 56.2, 50% at 55 and 61.8% at 53.8.",
+  "s3": "<strong>The pullback stopped near 50%.</strong> The line did not hold it. It only measures how far it went."
+}
