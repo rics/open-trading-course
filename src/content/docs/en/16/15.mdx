@@ -1,0 +1,59 @@
+---
+title: "Daylight saving time and session shifts"
+lesson: "16.15"
+question: "Why did the London open change hour on my clock?"
+description: "Because the United States and Europe change their clocks in different weeks. See the 2027 dates and the days when the math goes wrong."
+level: essential
+minutes: 4
+tags: ["forex", "hours"]
+synonyms: ["daylight saving time", "DST", "time zones"]
+prerequisites: ["16.13"]
+reviewed: 2026-12-28
+sourceHash: "4191dcfef320"
+---
+
+import { SessionLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Because the United States and Europe move their clocks on different dates, and many countries do not move them at all.** The sessions shift by an hour twice a year, and they do not shift together.
+
+<SessionLab season />
+
+## The 2027 dates
+
+| Change | United States | Europe |
+| --- | --- | --- |
+| Clocks go forward | 14 March | 28 March |
+| Clocks go back | 7 November | 31 October |
+
+Between 14 and 28 March, and between 31 October and 7 November, the gap between the two cities falls from five hours to four. The overlap gains an hour.
+
+Japan, China and Brazil do not change their clocks. Australia does, the other way around, because its summer is in December.
+
+## What to check in those weeks
+
+1. The **economic calendar**: is it showing your time, and has it been updated?
+2. The hours of your **local exchange**. B3, in Brazil, follows the American change.
+3. Your **alarms** and robots, if they use a fixed hour.
+4. The **broker's server**. The daily candle may change hour (lesson 16.19).
+
+## In a backtest
+
+If your rule is "from 10:00 to 11:00" on a clock that does not change, it catches different moments in summer and winter. Write the rule in market time: "the first hour of New York".
+
+<Mistake>
+Missing the news of the month because it came out an hour earlier. It happens to many people in the second half of March.
+</Mistake>
+
+<Exercise>
+On 17 March 2027, at what time in New York do business hours open in London? And on 14 April?
+
+<Fragment slot="answer">
+On 17 March, 8:00 in London is 4:00 in New York, because only New York has changed its clock. On 14 April, it is 3:00 again.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Daylight Saving Time Around the World 2027](https://timeanddate.com/time/dst/2027.html) (timeanddate.com).
+</Sources>
