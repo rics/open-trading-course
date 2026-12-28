@@ -1,0 +1,54 @@
+---
+title: "Increasing size after winning"
+lesson: "11.05"
+question: "Can I increase my size when I am winning?"
+description: "Gradually, and by the size of the account, yes. Because of a good streak, no: the next trade does not know about the last one."
+level: essential
+minutes: 4
+tags: ["risk", "size"]
+synonyms: ["increase position size", "sizing up"]
+prerequisites: ["05.07", "11.02"]
+sourceHash: "9e86d7c4b941"
+---
+
+import { SizingLab, Mistake, Exercise } from '@lesson';
+
+**There are two ways to increase after winning. One follows the account, and the other, the euphoria.** The first is fixed percentage risk. The second often gives back in one trade what three had made.
+
+## Increasing because of the streak
+
+<SizingLab scheme="afterWin" win={45} pay={1.5} />
+
+Compare the two columns. When the rule has an edge, tripling increases the result **because it risks more in total**, and the fall grows with it. Now set a 40% win rate: the edge vanishes, and the extra risk stays.
+
+Whoever wants to risk more can go from 1% to 1.2% on all of them. It is simpler, and does not depend on believing that luck has a memory.
+
+## Increasing with the account
+
+With a fixed 1%, the amount grows on its own:
+
+| Account | 1% risk |
+| --- | --- |
+| 10,000 | 100 |
+| 12,000 | 120 |
+| 15,000 | 150 |
+
+## When to raise the percentage
+
+1. At least **100 trades** at the current risk.
+2. A positive result, after costs.
+3. More than 90% of them within the plan.
+4. One step at a time, and a small one: from 0.5% to 0.75%.
+5. **Back down a step** if you fall 5%.
+
+<Mistake>
+"I am playing with the market's money." Yesterday's profit is yours. Losing $500 costs the same, whether it came from your salary or from a trade.
+</Mistake>
+
+<Exercise>
+In three days you made 6R and want to go from 1% to 3%. What is missing to justify it?
+
+<Fragment slot="answer">
+Almost everything: three days are not a sample. Keep 1%. If the account grew, the amount in money has already risen a little.
+</Fragment>
+</Exercise>

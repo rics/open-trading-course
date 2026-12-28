@@ -1,0 +1,53 @@
+---
+title: "Aumentar mão depois de ganhar"
+lesson: "11.05"
+question: "Posso aumentar a mão quando estou ganhando?"
+description: "Aos poucos, e pelo tamanho da conta, sim. Por causa de uma sequência boa, não: a próxima operação não sabe da anterior."
+level: essential
+minutes: 4
+tags: ["risco", "tamanho"]
+synonyms: ["increase position size", "aumentar a mão"]
+prerequisites: ["05.07", "11.02"]
+---
+
+import { SizingLab, Mistake, Exercise } from '@lesson';
+
+**Há dois jeitos de aumentar depois de ganhar. Um acompanha a conta, e o outro, a euforia.** O primeiro é o risco fixo em porcentagem. O segundo costuma devolver em uma operação o que três fizeram.
+
+## Aumentar por causa da sequência
+
+<SizingLab scheme="afterWin" win={45} pay={1.5} />
+
+Compare as duas colunas. Quando a regra tem vantagem, triplicar aumenta o resultado **porque arrisca mais no total**, e a queda cresce junto. Agora ponha acerto de 40%: a vantagem some, e o risco extra fica.
+
+Quem quer arriscar mais pode subir de 1% para 1,2% em todas. É mais simples, e não depende de achar que a sorte tem memória.
+
+## Aumentar com a conta
+
+Com 1% fixo, o valor cresce sozinho:
+
+| Conta | Risco de 1% |
+| --- | --- |
+| 10.000 | 100 |
+| 12.000 | 120 |
+| 15.000 | 150 |
+
+## Quando subir a porcentagem
+
+1. Pelo menos **100 operações** com o risco atual.
+2. Resultado positivo, com custos.
+3. Mais de 90% delas dentro do plano.
+4. Um degrau por vez, e pequeno: de 0,5% para 0,75%.
+5. **Volta ao degrau de baixo** se cair 5%.
+
+<Mistake>
+"Estou com o dinheiro do mercado." O lucro de ontem é seu. Perder R$ 500 custa o mesmo, tenha vindo do salário ou do trade.
+</Mistake>
+
+<Exercise>
+Em três dias você ganhou 6R e quer passar de 1% para 3%. O que falta para justificar?
+
+<Fragment slot="answer">
+Quase tudo: três dias não são amostra. Mantenha 1%. Se a conta cresceu, o valor em dinheiro já subiu um pouco.
+</Fragment>
+</Exercise>
