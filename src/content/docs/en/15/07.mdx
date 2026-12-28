@@ -1,0 +1,62 @@
+---
+title: "Split, reverse split and bonus shares"
+lesson: "15.07"
+question: "The stock fell 75% in one day. Was it a split?"
+description: "Splits, reverse splits and bonus shares change the number of shares and the price, but not what you own. Learn to recognize them on a chart."
+level: essential
+minutes: 4
+tags: ["stocks", "corporate events"]
+synonyms: ["stock split", "reverse split", "bonus shares", "stock dividend"]
+prerequisites: ["15.01"]
+reviewed: 2026-12-28
+sourceHash: "3a8be3907301"
+---
+
+import { CalcLab, LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**It may have been.** When a company changes its number of shares, price changes in the opposite proportion. The total you own stays the same.
+
+<CalcLab kind="split" />
+
+## The three events
+
+| Event | What happens | Example |
+| --- | --- | --- |
+| **Split** | More shares, lower price | 1 becomes 4 |
+| **Reverse split** | Fewer shares, higher price | 10 become 1 |
+| **Bonus shares** | Free new shares, price adjusts | 10% more |
+
+A bonus uses the company's profit reserves. In your pocket, the effect is the same as that of a small split. For tax purposes, it may change your average cost.
+
+## What the chart shows
+
+<LessonChart scene="split-on-chart" />
+
+## Why companies do this
+
+- They **split** so the stock becomes affordable to more people.
+- They **reverse split** when price has become too low. Stocks worth cents swing a lot in percentage terms, and exchanges and indices have rules against them.
+
+A reverse split is not bad in itself. But it usually comes after a long fall, and the cause of the fall is still there.
+
+## If you hold a position
+
+Your orders may be cancelled or keep the old price. Redo the stop and target in the new proportion. With 100 shares and a stop at $112, a 1-for-4 split gives 400 shares and a stop at $28.
+
+<Mistake>
+Buying after a split because "it became cheap". The company is worth the same. Only the size of the piece changed.
+</Mistake>
+
+<Exercise>
+You own 250 shares at $0.80, and the company does a 10-for-1 reverse split. How many shares will you have, at what price, and how much are they worth?
+
+<Fragment slot="answer">
+25 shares at $8.00, which add up to the same $200.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Appropriate pricing of shares](https://b3.com.br/pt_br/produtos-e-servicos/solucoes-para-emissores/aumento-de-liquidez/precificacao-adequada-das-acoes/) (B3, in Portuguese): splits, reverse splits and fractions.
+</Sources>

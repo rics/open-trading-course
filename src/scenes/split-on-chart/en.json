@@ -1,0 +1,14 @@
+{
+  "title": "The same split, two charts",
+  "tab.raw": "Unadjusted",
+  "tab.adjusted": "Adjusted",
+  "alt.raw": "Price goes from 120 to 30 from one day to the next.",
+  "alt.adjusted": "The past was divided by four, and the chart continues without a hole.",
+  "day": "1-for-4 split",
+  "a1": "<strong>The stock rises to $120.</strong>",
+  "a2": "<strong>The next day, it shows up at $30.</strong> It looks like a 75% fall. Nobody lost anything: each share became four.",
+  "a3": "<strong>Averages, highs and old supports became useless</strong> on this chart.",
+  "b1": "<strong>The old prices were divided by four.</strong> The drawing is the same.",
+  "b2": "<strong>The day of the split passes without a hole.</strong>",
+  "b3": "<strong>Now old levels can be compared with today’s.</strong>"
+}

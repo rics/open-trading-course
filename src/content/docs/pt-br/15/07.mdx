@@ -1,0 +1,61 @@
+---
+title: "Split, grupamento e bonificação"
+lesson: "15.07"
+question: "A ação caiu 75% em um dia. Será que foi um desdobramento?"
+description: "Desdobramento, grupamento e bonificação mudam o número de ações e o preço, mas não o que você tem. Aprenda a reconhecer cada um no gráfico."
+level: essential
+minutes: 4
+tags: ["ações", "eventos"]
+synonyms: ["split", "desdobramento", "grupamento", "inplit", "bonificação", "reverse split"]
+prerequisites: ["15.01"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Pode ter sido.** Quando a empresa muda o número de ações, o preço muda na proporção contrária. O total que você tem continua igual.
+
+<CalcLab kind="split" />
+
+## Os três eventos
+
+| Evento | O que acontece | Exemplo |
+| --- | --- | --- |
+| **Desdobramento** (split) | Mais ações, preço menor | 1 vira 4 |
+| **Grupamento** (inplit) | Menos ações, preço maior | 10 viram 1 |
+| **Bonificação** | Ações novas de graça, preço ajusta | 10% a mais |
+
+A bonificação usa reservas de lucro da empresa. No bolso, o efeito é igual ao de um desdobramento pequeno. No imposto, ela muda o seu preço médio (aula 19.06).
+
+## O que o gráfico mostra
+
+<LessonChart scene="split-on-chart" />
+
+## Por que as empresas fazem isso
+
+- **Desdobram** para a ação ficar acessível a mais gente.
+- **Agrupam** quando o preço ficou baixo demais. Ações de centavos oscilam muito em porcentagem e não podem entrar nos índices da B3.
+
+Um grupamento não é ruim por si. Só que ele costuma vir depois de uma queda longa, e a causa da queda continua lá.
+
+## Se você tem uma posição
+
+As suas ordens podem ser canceladas ou ficar com o preço antigo. Refaça stop e alvo na nova proporção. Com 100 ações e stop em R$ 112, um desdobramento de 1 para 4 dá 400 ações e stop em R$ 28.
+
+<Mistake>
+Comprar depois de um desdobramento porque "ficou barato". A empresa vale o mesmo. Só o tamanho do pedaço mudou.
+</Mistake>
+
+<Exercise>
+Você tem 250 ações a R$ 0,80, e a empresa faz um grupamento de 10 para 1. Quantas ações você terá, a que preço, e quanto elas valem?
+
+<Fragment slot="answer">
+25 ações a R$ 8,00, que somam os mesmos R$ 200.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Precificação adequada das ações](https://b3.com.br/pt_br/produtos-e-servicos/solucoes-para-emissores/aumento-de-liquidez/precificacao-adequada-das-acoes/) (B3): desdobramento, grupamento e tratamento das frações.
+</Sources>
