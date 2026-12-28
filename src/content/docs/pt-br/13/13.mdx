@@ -1,0 +1,52 @@
+---
+title: "Amostra pequena: por que 20 trades não provam nada"
+lesson: "13.13"
+question: "Vinte operações bastam para saber se a regra funciona?"
+description: "Não. Em amostras pequenas, a sorte fala mais alto que a regra. Sorteie quarenta pessoas e veja com os próprios olhos."
+level: essential
+minutes: 4
+tags: ["estatística", "teste"]
+synonyms: ["sample size", "tamanho da amostra", "significância", "sorte"]
+prerequisites: ["05.08", "13.05"]
+---
+
+import { SampleLab, Mistake, Exercise } from '@lesson';
+
+**Com vinte operações, você está medindo sorte.** Uma regra boa pode estar perdendo, e uma ruim pode estar ganhando. A regra só aparece com mais casos.
+
+## Quarenta pessoas, a mesma regra
+
+<SampleLab />
+
+## Os números
+
+Para uma regra que acerta 40%, com ganho de 2R e perda de 1R, em média +0,2R por operação:
+
+| Operações | Chance de estar no prejuízo |
+| --- | --- |
+| 20 | 25% |
+| 100 | 9% |
+| 200 | 2% |
+
+O contrário também engana. Uma regra **perdedora**, que acerta só 30% com os mesmos 2R, termina 20 operações no lucro em **39%** dos casos. É assim que muita gente se convence de que achou algo.
+
+## O que fazer com isso
+
+- Não mude nem comemore uma regra antes de **50 operações**. Prefira 100 ou mais.
+- Junte operações da **mesma regra**. Vinte de cada uma de cinco regras não são cem.
+- Use o **teste no histórico** para somar casos mais depressa.
+- Enquanto a amostra é pequena, avalie **se você seguiu a regra**. Isso dá para saber desde a primeira.
+
+Mesmo 200 operações não garantem o futuro, porque o mercado muda. Elas só diminuem a chance de a sorte enganar você.
+
+<Mistake>
+Aumentar o risco depois de vinte operações boas. Esse resultado aparece com frequência por acaso, e o aumento coloca mais dinheiro justamente quando falta informação.
+</Mistake>
+
+<Exercise>
+Um vídeo mostra um setup que ganhou 14 de 20 operações. Que três perguntas você faria?
+
+<Fragment slot="answer">
+Quantas operações foram feitas ao todo, e estas vinte foram escolhidas? Qual foi o ganho e a perda média, em R? Os custos estão incluídos?
+</Fragment>
+</Exercise>
