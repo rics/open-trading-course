@@ -1,0 +1,12 @@
+{
+  "title": "Risking 1% with different stops",
+  "alt.main": "A position of 500% of the account with a 0.2% stop, 125% with 0.8%, 20% with 5% and 7% with 15%.",
+  "a": "0.2% stop",
+  "b": "0.8% stop",
+  "c": "5% stop",
+  "d": "15% stop",
+  "s1": "<strong>Scalping, with a 0.2% stop.</strong> To risk 1% of the account, the position is worth five times the account. Only with leverage.",
+  "s2": "<strong>Day trading, with a 0.8% stop.</strong> The position goes slightly beyond the size of the account.",
+  "s3": "<strong>Swing, with a 5% stop.</strong> It uses a fifth of the account and leaves money for other positions.",
+  "s4": "<strong>Position, with a 15% stop.</strong> The position is small, and the risk is the same: 1%."
+}
