@@ -1,7 +1,7 @@
 {
   "title": "O limite olha para o total vendido, não para o lucro",
   "alt.main": "Barras com o total de ações vendidas em três meses e uma linha em 20 mil reais. Mês A: 18 mil vendidos, ganho isento. Mês B: 26 mil vendidos, ganho tributado. Mês C: exatamente 20 mil vendidos, ganho isento.",
-  "limit": "limite: R$ 20 mil vendidos no mês",
+  "limit": "limite: R$ 20 mil",
   "m1": "Mês A",
   "m2": "Mês B",
   "m3": "Mês C",

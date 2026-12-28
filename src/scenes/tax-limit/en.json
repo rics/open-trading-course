@@ -1,7 +1,7 @@
 {
   "title": "The limit looks at total sales, not profit",
   "alt.main": "Bars showing total stock sales in three months and a line at 20 thousand reais. Month A: 18 thousand sold, gain exempt. Month B: 26 thousand sold, gain taxed. Month C: exactly 20 thousand sold, gain exempt.",
-  "limit": "limit: R$20,000 sold in the month",
+  "limit": "limit: R$20,000",
   "m1": "Month A",
   "m2": "Month B",
   "m3": "Month C",
