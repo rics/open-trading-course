@@ -1,0 +1,46 @@
+---
+title: "Spinning top"
+lesson: "02.13"
+question: "What is the difference between a spinning top and a doji?"
+description: "A spinning top has a small but visible body and wicks on both sides. See what it shows when it appears in a group."
+level: essential
+minutes: 3
+tags: ["candles"]
+synonyms: ["spinning top", "indecision candle"]
+prerequisites: ["02.10", "02.11"]
+sourceHash: "ecd3c73ea03e"
+---
+
+import { LessonChart, CandleLab, Mistake, Exercise } from '@lesson';
+
+**A spinning top is a candle with a small body in the middle and wicks on both sides.** It is named after the toy.
+
+## A group of them
+
+<LessonChart scene="spinning-tops" />
+
+## Compare
+
+| | Body | Wicks |
+| --- | --- | --- |
+| **Doji** | Up to 5% of the range | They vary |
+| **Spinning top** | Between 5% and 30%, in the middle | On both sides, similar |
+| **Pin bar** | Small, at one end | One long and one short |
+
+<CandleLab open={43} high={92} low={8} close={57} />
+
+## What it shows
+
+Both sides tried and neither won. A single one says almost nothing. **Three or four in a row**, after a move, show that it has stopped. Mark the high and low of the group: leaving it on one side is the fact that matters.
+
+<Mistake>
+Trading inside the group, buying and selling on each candle. The room is small, the costs are the same, and there is no direction.
+</Mistake>
+
+<Exercise>
+A range of 2.0, with a body of 0.5 in the middle. Doji, spinning top or pin bar?
+
+<Fragment slot="answer">
+The body is 25% of the range and sits in the middle: a spinning top.
+</Fragment>
+</Exercise>

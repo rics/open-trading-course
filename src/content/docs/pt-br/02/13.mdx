@@ -1,0 +1,45 @@
+---
+title: "Spinning top"
+lesson: "02.13"
+question: "Qual a diferença entre um spinning top e um doji?"
+description: "O spinning top tem corpo pequeno, mas visível, e pavios dos dois lados. Veja o que ele mostra quando aparece em grupo."
+level: essential
+minutes: 3
+tags: ["candles"]
+synonyms: ["spinning top", "pião", "indecision candle"]
+prerequisites: ["02.10", "02.11"]
+---
+
+import { LessonChart, CandleLab, Mistake, Exercise } from '@lesson';
+
+**Spinning top é um candle de corpo pequeno, no meio, com pavios dos dois lados.** O nome vem do pião. Em português, muita gente usa o termo em inglês.
+
+## Um grupo deles
+
+<LessonChart scene="spinning-tops" />
+
+## Compare
+
+| | Corpo | Pavios |
+| --- | --- | --- |
+| **Doji** | Até 5% da amplitude | Variam |
+| **Spinning top** | Entre 5% e 30%, no meio | Dos dois lados, parecidos |
+| **Pin bar** | Pequeno, em uma ponta | Um longo e um curto |
+
+<CandleLab open={43} high={92} low={8} close={57} />
+
+## O que ele mostra
+
+Os dois lados tentaram e nenhum levou. Um só quase não informa. **Três ou quatro seguidos**, depois de um movimento, mostram que ele parou. Marque a máxima e a mínima do grupo: a saída por um dos lados é o fato que interessa.
+
+<Mistake>
+Operar dentro do grupo, comprando e vendendo a cada candle. O espaço é pequeno, os custos são os mesmos, e não há direção.
+</Mistake>
+
+<Exercise>
+Amplitude de 2,0, com corpo de 0,5 no meio. Doji, spinning top ou pin bar?
+
+<Fragment slot="answer">
+O corpo é 25% da amplitude e está no meio: spinning top.
+</Fragment>
+</Exercise>
