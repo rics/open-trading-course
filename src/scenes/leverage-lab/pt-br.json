@@ -1,0 +1,12 @@
+{
+  "title": "O que a alavancagem faz com a conta",
+  "ask": "A conta tem {c}. Mude a alavancagem e o quanto o preço anda.",
+  "lev": "Alavancagem",
+  "move": "Variação do preço",
+  "left": "saldo",
+  "pos": "<strong>{r} na conta, ou {p}.</strong> A posição vale {n}, e o preço andou {m}.",
+  "bust": "<strong>A conta acabou.</strong> Com {x} vezes, uma queda de {b} já consome todo o dinheiro. A corretora encerraria a posição antes disso.",
+  "safe": "Com esta alavancagem, a conta zera se o preço cair {b}.",
+  "none": "Sem alavancagem, a conta só zera se o ativo perder todo o valor.",
+  "note": "Posição comprada, sem custos nem encerramento forçado pela corretora."
+}

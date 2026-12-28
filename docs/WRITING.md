@@ -11,7 +11,7 @@ One lesson answers one question, in 3 to 7 minutes of reading.
 5. `<Mistake>`: the single most common mistake.
 6. `<Exercise>`: something to observe, ideally interactive, with a possible answer.
 
-Ready-made parts, all from `@lesson`: `LessonChart`, `Quiz` (text in `src/quizzes/<set>/`), `Checklist`, `ExpectancyLab`, `CapitalLab`, `StopLab`, `LevelFinder` and `TaxTool`.
+Ready-made parts, all from `@lesson`: `LessonChart`, `Quiz` (text in `src/quizzes/<set>/`), `Checklist`, `ExpectancyLab`, `CapitalLab`, `StopLab`, `LevelFinder`, `TaxTool`, `OrderLab`, `PositionLab`, `LeverageLab` and `CostLab`. Scenes can be `candles`, `bars`, `lines` or `book` (an order book that changes at each step).
 
 Each module closes with `MM/review.mdx`: a quiz of eight questions (`src/quizzes/review-MM/`) that points back to the lessons, and one practical exercise.
 

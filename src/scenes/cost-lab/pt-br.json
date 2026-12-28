@@ -1,0 +1,13 @@
+{
+  "title": "Quanto sobra depois dos custos?",
+  "ask": "Cada operação arrisca R$ 100. Mude o resultado médio, o custo e a quantidade de operações.",
+  "edge": "Resultado médio, antes dos custos",
+  "cost": "Custo total por operação",
+  "n": "Operações por mês",
+  "gross": "antes dos custos",
+  "net": "depois dos custos",
+  "win": "<strong>Sobram {t} no mês.</strong> Os custos levaram {s} do ganho.",
+  "zero": "<strong>Não sobra nada.</strong> Os custos levaram todo o ganho.",
+  "lose": "<strong>A regra ganha antes dos custos e perde {t} no mês depois deles.</strong> Fazer mais operações só aumenta a perda.",
+  "note": "Médias esperadas, e não uma previsão. Um mês real pode ficar longe delas."
+}

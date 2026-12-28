@@ -29,6 +29,7 @@ class View {
 	private shown: number;
 	private charts: { candles: CandleEl[]; tag: SVGGElement | null; tagText: SVGTextElement | null; svg: SVGSVGElement }[];
 	private marks: SVGElement[];
+	private values: SVGElement[];
 	private captions: HTMLElement[];
 	private dots: HTMLButtonElement[];
 	private play: HTMLButtonElement;
@@ -49,6 +50,7 @@ class View {
 			}),
 		}));
 		this.marks = [...root.querySelectorAll<SVGElement>('.mark')];
+		this.values = [...root.querySelectorAll<SVGElement>('[data-v]')];
 		this.captions = [...root.querySelectorAll<HTMLElement>('.captions li')];
 		this.dots = [...root.querySelectorAll<HTMLButtonElement>('.dots button')];
 		this.play = root.querySelector<HTMLButtonElement>('.play')!;
@@ -162,6 +164,12 @@ class View {
 		for (const m of this.marks) {
 			const hide = m.dataset.hide ? Number(m.dataset.hide) : Infinity;
 			m.classList.toggle('on', Number(m.dataset.step) <= this.step && this.step < hide);
+		}
+		// Order books: bars and quantities take the value of the current step.
+		for (const el of this.values) {
+			const v = Number(el.dataset.v!.split(' ')[Math.max(this.step, 1) - 1]);
+			if (el.tagName === 'text') el.textContent = v ? String(v) : '';
+			else el.style.transform = `scaleX(${v})`;
 		}
 		this.captions.forEach((c, i) => c.classList.toggle('on', i === Math.max(this.step, 1) - 1));
 		this.dots.forEach((d, i) => d.setAttribute('aria-current', i === this.step - 1 ? 'step' : 'false'));

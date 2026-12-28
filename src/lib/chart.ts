@@ -56,7 +56,19 @@ export interface LineScene extends Axis {
 	xLabel: string;
 	steps: { text: string }[];
 }
-export type Scene = CandleScene | BarScene | LineScene;
+export interface BookScene {
+	kind: 'book';
+	/** Best ask last, best bid first: the list reads like the screen, from the highest price down. */
+	asks: number[];
+	bids: number[];
+	/** Decimal places of the prices. */
+	digits: number;
+	/** Widest quantity, used to scale the bars. */
+	max: number;
+	/** Quantities at each step, in the order of `asks` and `bids`. `hit` marks the prices that trade. */
+	steps: { text: string; asks: number[]; bids: number[]; hit?: number[]; note?: string }[];
+}
+export type Scene = CandleScene | BarScene | LineScene | BookScene;
 
 export function formatNumber(v: number, lang: string, style: NumberStyle = 'plain'): string {
 	const sign = style.startsWith('signed') && v > 0 ? '+' : '';

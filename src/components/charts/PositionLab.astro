@@ -1,0 +1,59 @@
+---
+/** Interactive exercise: result of a long or short position as the exit price moves. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { side?: 'long' | 'short' }
+const { side = 'long' } = Astro.props;
+const locale = toLocale(Astro.locals.starlightRoute.locale);
+const t = stringsFor('position-lab', locale);
+---
+<position-lab class="figure tool not-content" data-text={JSON.stringify(t)} data-side={side} data-currency={locale === 'en' ? 'USD' : 'BRL'}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="tabs">
+		{(['long', 'short'] as const).map((k) => <button type="button" data-kind={k} aria-pressed={String(k === side)}>{t[k]}</button>)}
+	</div>
+	<div class="track" aria-hidden="true"><i /><b>{t.in}</b></div>
+	<label class="field">{t.exit}<output /><input type="range" min="40" max="60" step="0.5" value="54" /></label>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</position-lab>
+<script>
+	const ENTRY = 50;
+	const UNITS = 100;
+	class PositionLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const input = this.querySelector('input')!;
+			const buttons = [...this.querySelectorAll<HTMLButtonElement>('[data-kind]')];
+			const bar = this.querySelector<HTMLElement>('.track i')!;
+			const lang = document.documentElement.lang;
+			const update = () => {
+				const move = Number(input.value) - ENTRY;
+				const result = move * UNITS * (this.dataset.side === 'short' ? -1 : 1);
+				this.querySelector('output')!.textContent = Number(input.value).toLocaleString(lang, { minimumFractionDigits: 1 });
+				bar.style.left = `${50 + Math.min(move, 0) * 5}%`;
+				bar.style.width = `${Math.abs(move) * 5}%`;
+				bar.className = result >= 0 ? 'up' : 'down';
+				const money = Math.abs(result).toLocaleString(lang, { style: 'currency', currency: this.dataset.currency, maximumFractionDigits: 0 });
+				const text = move === 0 ? t.flat : (result > 0 ? t.win : t.loss).replace('{why}', t[`${this.dataset.side}${move > 0 ? 'up' : 'down'}`]);
+				this.querySelector('.verdict')!.innerHTML = text.replace('{r}', money);
+			};
+			buttons.forEach((b) => b.addEventListener('click', () => {
+				this.dataset.side = b.dataset.kind;
+				buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+				update();
+			}));
+			input.addEventListener('input', update);
+			update();
+		}
+	}
+	customElements.define('position-lab', PositionLab);
+</script>
+<style>
+	.track { position: relative; height: 2.8rem; margin-top: 2.4rem; border-radius: 6px; background: var(--otc-panel-2); }
+	.track i { position: absolute; top: 0; bottom: 0; }
+	.track i.up { background: var(--otc-up); }
+	.track i.down { background: repeating-linear-gradient(45deg, var(--otc-down) 0 8px, transparent 8px 11px); }
+	.track b { position: absolute; left: 50%; bottom: 0; height: calc(100% + 1.4rem); padding-inline-start: 0.5rem; border-inline-start: 2.5px solid var(--otc-ink); font-size: 0.9rem; line-height: 1.2; color: var(--otc-ink); white-space: nowrap; }
+</style>

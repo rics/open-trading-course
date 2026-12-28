@@ -1,0 +1,15 @@
+{
+  "title": "Envie uma ordem de compra",
+  "ask": "Escolha o tipo e a quantidade. As barras mostram quanto há à venda em cada preço.",
+  "market": "A mercado",
+  "limit": "Limitada",
+  "qty": "Quantidade",
+  "price": "Preço máximo",
+  "unit": "à venda",
+  "filled": "<strong>Executou {f} de {q}, a um preço médio de {p}.</strong>",
+  "slip": "Isso é {s} acima do melhor preço, {b}.",
+  "exact": "Tudo saiu no melhor preço da tela.",
+  "none": "<strong>Nada foi executado.</strong> Ninguém vende por {p} ou menos. A ordem fica na fila, à espera.",
+  "rest": "As outras {r} ficam na fila, à espera de alguém que venda por {p}.",
+  "note": "Livro de ofertas fictício e parado. No mercado, ele muda a todo instante."
+}

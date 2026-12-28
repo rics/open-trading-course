@@ -1,0 +1,43 @@
+---
+/** Order book that changes from step to step. The player updates every element with `data-v`. */
+import { LAYOUTS, type BookScene, type Strings } from '../../lib/chart';
+interface Props { scene: BookScene; t: Strings; layout: 'wide' | 'narrow'; lang: string }
+const { scene, t, layout, lang } = Astro.props;
+const text = (key: string) => {
+	if (!t[key]) throw new Error(`Missing chart text "${key}" for ${lang}`);
+	return t[key];
+};
+const W = LAYOUTS[layout].w;
+const row = 34;
+const gap = 44;
+const top = 34;
+const H = top + (scene.asks.length + scene.bids.length) * row + gap + 6;
+const mid = W / 2;
+const side = mid - 46;
+const last = scene.steps.length - 1;
+const price = (p: number) => p.toLocaleString(lang, { minimumFractionDigits: scene.digits, maximumFractionDigits: scene.digits });
+const rows = [
+	...scene.asks.map((p, i) => ({ p, kind: 'ask' as const, y: top + i * row, q: scene.steps.map((s) => s.asks[i]) })),
+	...scene.bids.map((p, i) => ({ p, kind: 'bid' as const, y: top + (scene.asks.length + i) * row + gap, q: scene.steps.map((s) => s.bids[i]) })),
+];
+---
+<svg class={`chart book ${layout}`} viewBox={`0 0 ${W} ${H}`} aria-hidden="true">
+	<text class="head" x={mid - 50} y="18" text-anchor="end">{text('bidHead')}</text>
+	<text class="head" x={mid + 50} y="18">{text('askHead')}</text>
+	{rows.map(({ p, kind, y, q }) => {
+		const width = Math.min(side - 44, 250);
+		const x = kind === 'bid' ? mid - 46 - width : mid + 46;
+		const hits = scene.steps.flatMap((s, k) => (s.hit?.includes(p) ? [k + 1] : []));
+		return (
+			<g class={kind}>
+				{hits.map((k) => <rect class="mark hit" data-step={k} data-hide={k + 1} x={mid - 42} y={y + 2} width="84" height={row - 4} rx="6" />)}
+				<text class="price" x={mid} y={y + row / 2 + 5} text-anchor="middle">{price(p)}</text>
+				<rect class="qty" data-v={q.map((v) => v / scene.max).join(' ')} style={`transform: scaleX(${q[last] / scene.max})`} x={x} y={y + 5} width={width} height={row - 10} rx="2" />
+				<text class="count" data-v={q.join(' ')} x={kind === 'bid' ? 6 : W - 6} y={y + row / 2 + 5} text-anchor={kind === 'bid' ? 'start' : 'end'}>{q[last] || ''}</text>
+			</g>
+		);
+	})}
+	{scene.steps.map((s, k) => s.note && (
+		<text class="mark book-note" data-step={k + 1} data-hide={k === last ? undefined : k + 2} x={mid} y={top + scene.asks.length * row + gap / 2 + 5} text-anchor="middle">{text(s.note)}</text>
+	))}
+</svg>

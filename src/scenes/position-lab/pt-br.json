@@ -1,0 +1,16 @@
+{
+  "title": "Quanto deu a operação?",
+  "ask": "Escolha o lado e mova o preço de saída.",
+  "long": "Comprado (long)",
+  "short": "Vendido (short)",
+  "exit": "Preço de saída",
+  "in": "entrada 50,0",
+  "win": "<strong>Ganho de {r}.</strong> {why}",
+  "loss": "<strong>Perda de {r}.</strong> {why}",
+  "flat": "<strong>Zero a zero.</strong> Entrada e saída no mesmo preço. Na prática, sobraria o prejuízo dos custos.",
+  "longup": "Comprou a 50,0 e vendeu mais caro.",
+  "longdown": "Comprou a 50,0 e vendeu mais barato.",
+  "shortup": "Vendeu a 50,0 e recomprou mais caro.",
+  "shortdown": "Vendeu a 50,0 e recomprou mais barato.",
+  "note": "Exemplo com 100 unidades e entrada em 50,0, sem custos."
+}

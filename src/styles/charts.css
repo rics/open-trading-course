@@ -134,3 +134,15 @@
 .checklist label { display: flex; gap: 0.8rem; padding-block: 0.7rem; border-top: 1px solid var(--otc-rule); line-height: 1.45; color: var(--otc-text); cursor: pointer; }
 .checklist label:first-of-type { margin-top: 0.8rem; }
 .checklist input { flex: none; width: 1.3rem; height: 1.3rem; margin: 0.1rem 0 0; accent-color: var(--otc-accent); }
+
+/* Order book */
+.chart.book .head { font-size: 12.5px; font-weight: 500; fill: var(--otc-muted); }
+.chart.book .price { font-size: 15px; }
+.chart.book .count { font-weight: 500; fill: var(--otc-text); }
+.book .qty { transform-box: fill-box; }
+.live .book .qty { transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.book .ask .qty { transform-origin: left; fill: var(--otc-down); }
+.book .bid .qty { transform-origin: right; fill: none; stroke: var(--otc-up); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.book .hit { fill: var(--otc-level-fill); stroke: var(--otc-level); stroke-width: 1.5; }
+.chart.book .book-note { font-size: 14px; fill: var(--otc-level); }
+@media (prefers-reduced-motion: reduce) { .live .book .qty { transition: none; } }
