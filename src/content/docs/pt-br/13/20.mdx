@@ -1,0 +1,53 @@
+---
+title: "Comprar robô pronto: como avaliar sem cair em golpe"
+lesson: "13.20"
+question: "Vale comprar um robô pronto?"
+description: "Quase nunca. Peça a maior queda, a conta real e a regra. Quem tem um robô que ganha sempre não precisa vender."
+level: essential
+minutes: 4
+tags: ["automação", "golpe"]
+synonyms: ["buy trading bot", "comprar robô", "golpe do robô"]
+prerequisites: ["13.07", "11.06", "00.16"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Checklist, Mistake, Exercise, Sources } from '@lesson';
+
+**A pergunta principal não é quanto o robô ganhou. É qual foi a maior queda e como ele perde.** Quem não responde está vendendo outra coisa.
+
+## A curva perfeita
+
+<LessonChart scene="robot-ad" />
+
+## Um caso real
+
+A CFTC, agência americana de derivativos, conta a história da Mirror Trading International. A empresa prometia **pelo menos 10% ao mês** com um robô de moedas, sem exigir experiência. Segundo a agência, recebeu mais de **1,7 bilhão de dólares** em bitcoin de pelo menos 23 mil pessoas, e quase nada foi negociado: o dinheiro dos novos pagava os antigos.
+
+## E no Brasil?
+
+Sobre o *copytrade*, em que a sua conta copia as ordens de outra pessoa, a área técnica da CVM orientou, em julho de 2025, que a oferta regular e paga pode caracterizar **análise de valores mobiliários**, atividade que exige analista credenciado. Confira o registro de quem oferece.
+
+<Checklist title="Peça antes de pagar" pending="Faltam {n}. Sem todas, a resposta é não." done="Mesmo assim, rode três meses na demo antes de usar dinheiro." items={["Histórico em conta real, verificado por terceiros","A maior queda e a data em que ela aconteceu","A regra explicada em palavras","Se usa martingale, grade ou preço médio","O dinheiro fica na minha conta, na minha corretora","Dá para testar na demo por três meses"]} />
+
+## A pergunta que resolve
+
+Se o robô rende 10% ao mês, R$ 10.000 viram quase **R$ 1 milhão em quatro anos**. Por que alguém venderia isso por R$ 497?
+
+<Mistake>
+Aceitar o backtest do vendedor como prova. Você já sabe, da aula 13.07, como é fácil fabricar um.
+</Mistake>
+
+<Exercise>
+Calcule: R$ 10.000 a 10% ao mês, durante 48 meses. Quanto dá?
+
+<Fragment slot="answer">
+10.000 × 1,1⁴⁸, perto de R$ 970 mil. Se fosse possível com constância, ninguém precisaria de clientes.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Customer advisory sobre robôs de trading](https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/AITradingBots.html) (CFTC, em inglês).
+- [Área técnica da CVM orienta sobre prestação de serviços de copytrade](https://www.gov.br/cvm/pt-br/assuntos/noticias/2025/area-tecnica-da-cvm-orienta-sobre-prestacao-de-servicos-de-copytrade) (CVM, 2025).
+</Sources>
