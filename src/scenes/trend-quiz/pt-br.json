@@ -1,0 +1,16 @@
+{
+  "title": "Alta, baixa ou lateral?",
+  "ask": "Olhe para a sequência de topos e fundos, e não só para o último candle.",
+  "q": " ",
+  "opt.0": "Tendência de alta",
+  "opt.1": "Tendência de baixa",
+  "opt.2": "Sem tendência",
+  "alt.a": "Topos e fundos cada vez mais altos.",
+  "alt.b": "Topos perto de 48 e fundos perto de 44.",
+  "alt.c": "Topos e fundos cada vez mais baixos.",
+  "alt.d": "Um topo mais alto seguido de um fundo mais baixo.",
+  "why.a": "Topos em 44, 47 e 49,5, com fundos em 42 e 45. Tudo sobe.",
+  "why.b": "Os topos param perto de 48 e os fundos perto de 44,3. O preço está de lado.",
+  "why.c": "Topos e fundos caem, mesmo com reações no caminho.",
+  "why.d": "O segundo topo foi mais alto, mas o fundo seguinte ficou abaixo do anterior. A estrutura não aponta para nenhum lado."
+}

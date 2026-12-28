@@ -1,0 +1,10 @@
+{
+  "title": "Quando ninguém vence",
+  "alt.main": "O preço oscila entre 60 e 64, com topos e fundos na mesma altura.",
+  "top": "topos na mesma altura",
+  "bottom": "fundos na mesma altura",
+  "mid": "no meio, sem vantagem",
+  "s1": "<strong>Uma subida e uma queda do mesmo tamanho.</strong> O preço voltou ao início.",
+  "s2": "<strong>Os topos param perto de 64, e os fundos, perto de 60,5.</strong> Não há sequência ascendente nem descendente.",
+  "s3": "<strong>É um mercado lateral.</strong> Perto das bordas há uma referência. No meio, o preço pode ir para qualquer lado."
+}
