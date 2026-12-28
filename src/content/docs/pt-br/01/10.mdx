@@ -1,0 +1,46 @@
+---
+title: "Ordem limitada"
+lesson: "01.10"
+question: "Como escolher o preço máximo que você aceita pagar?"
+description: "A ordem limitada só executa no preço que você definiu ou em um melhor. Você controla o preço e aceita a chance de ficar de fora."
+level: essential
+minutes: 4
+tags: ["ordens", "execução"]
+synonyms: ["limit order", "ordem com preço limite", "ordem apregoada"]
+prerequisites: ["01.09"]
+---
+
+import { LessonChart, OrderLab, Mistake, Exercise } from '@lesson';
+
+**A ordem limitada define o pior preço que você aceita.** Uma compra limitada a 25,00 executa a 25,00 ou menos. Uma venda limitada a 25,00 executa a 25,00 ou mais.
+
+## O preço chega, ou não
+
+<LessonChart scene="limit-order" />
+
+## A troca
+
+| | A mercado | Limitada |
+| --- | --- | --- |
+| Você controla | Quando entra | Por quanto entra |
+| Você abre mão | Do preço | Da certeza de executar |
+
+Mesmo quando o preço toca o seu, a ordem pode ficar de fora ou executar só uma parte. Há uma fila: quem chegou antes no mesmo preço é atendido primeiro.
+
+## Experimente
+
+<OrderLab type="limit" />
+
+Repare que uma ordem limitada **acima** do melhor preço de venda executa na hora, até o seu limite. Ela funciona como uma ordem a mercado com um teto.
+
+<Mistake>
+Mover a ordem limitada para cima a cada vez que o preço foge. No fim, você persegue o preço e paga caro, sem ter decidido isso.
+</Mistake>
+
+<Exercise>
+No simulador, envie 600 unidades com preço máximo de 10,02. Quantas executam? O que acontece com o resto?
+
+<Fragment slot="answer">
+Executam 300: 100 a 10,01 e 200 a 10,02. As outras 300 ficam na fila, a 10,02, e só executam se alguém aceitar vender por esse preço.
+</Fragment>
+</Exercise>

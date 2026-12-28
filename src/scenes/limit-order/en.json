@@ -1,0 +1,17 @@
+{
+  "title": "A limit order to buy at 25.00",
+  "tab.filled": "Price gets there",
+  "tab.missed": "Price does not get there",
+  "alt.filled": "Price falls from 26 until it touches 25.0, the order is filled and price then rises.",
+  "alt.missed": "Price falls to 25.15, does not touch the order at 25.0 and rises without it.",
+  "limit": "buy limit 25.0",
+  "miss": "0.15 short",
+  "f1": "<strong>Price is at 26.2, and you want to pay 25.0 at most.</strong> The order sits in the book, waiting.",
+  "f2": "<strong>Price comes your way.</strong> Nothing happens yet.",
+  "f3": "<strong>Someone sells at 25.0.</strong> The order is filled at your price.",
+  "f4": "<strong>You got in where you wanted.</strong> This time, price rose afterwards.",
+  "m1": "<strong>The same order, in the same place.</strong> Buy limit at 25.0.",
+  "m2": "<strong>Price falls again.</strong> It looks like it will get there.",
+  "m3": "<strong>The low was 25.15.</strong> Nobody sold at 25.0, and the order is still in the queue.",
+  "m4": "<strong>Price rises without you.</strong> Choosing the price means accepting that you may not be filled."
+}
