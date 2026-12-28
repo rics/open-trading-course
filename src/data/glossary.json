@@ -630,5 +630,75 @@
       "term": "Margin call",
       "definition": "A request to deposit more collateral when the balance falls below the minimum."
     }
+  },
+  {
+    "id": "engulfing",
+    "lessons": [
+      "02.19"
+    ],
+    "pt-br": {
+      "term": "Engolfo",
+      "definition": "Candle cujo corpo cobre por inteiro o corpo do anterior, na direção contrária."
+    },
+    "en": {
+      "term": "Engulfing",
+      "definition": "A candle whose body fully covers the previous body, in the opposite direction."
+    }
+  },
+  {
+    "id": "pin-bar",
+    "lessons": [
+      "02.14"
+    ],
+    "pt-br": {
+      "term": "Pin bar",
+      "definition": "Candle com um pavio longo de um lado só e o corpo pequeno na outra ponta."
+    },
+    "en": {
+      "term": "Pin bar",
+      "definition": "A candle with a long wick on one side only and a small body at the other end."
+    }
+  },
+  {
+    "id": "doji",
+    "lessons": [
+      "02.10"
+    ],
+    "pt-br": {
+      "term": "Doji",
+      "definition": "Candle que fecha praticamente no mesmo preço em que abriu."
+    },
+    "en": {
+      "term": "Doji",
+      "definition": "A candle that closes at practically the same price at which it opened."
+    }
+  },
+  {
+    "id": "body",
+    "lessons": [
+      "02.06"
+    ],
+    "pt-br": {
+      "term": "Corpo",
+      "definition": "Parte do candle entre a abertura e o fechamento."
+    },
+    "en": {
+      "term": "Body",
+      "definition": "The part of a candle between the open and the close."
+    }
+  },
+  {
+    "id": "context",
+    "lessons": [
+      "02.29"
+    ],
+    "pt-br": {
+      "term": "Contexto",
+      "definition": "O que está em volta do candle: direção, região e espaço até o próximo obstáculo."
+    },
+    "en": {
+      "term": "Context",
+      "definition": "What surrounds a candle: direction, area and room to the next obstacle."
+    }
   }
 ]
