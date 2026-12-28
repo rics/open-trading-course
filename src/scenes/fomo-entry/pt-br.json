@@ -1,0 +1,12 @@
+{
+  "title": "A entrada que ninguém planejou",
+  "alt.main": "O preço sobe de 31 a 38,6 sem você. A compra sai a 38,4, perto do topo, e o preço recua até o stop em 34,4.",
+  "plan": "o seu setup foi aqui",
+  "fomo": "compra 38,4",
+  "stop": "stop 34,4",
+  "s1": "<strong>O setup apareceu em 31, e você não estava olhando.</strong> Acontece todos os dias.",
+  "s2": "<strong>O preço sobe sem você.</strong> Cada candle parece dinheiro que era seu.",
+  "s3": "<strong>\"Não aguento mais, vou entrar.\"</strong> A compra sai a 38,4, depois de sete candles de alta.",
+  "s4": "<strong>Onde fica o stop?</strong> O primeiro lugar que faz sentido é 34,4. O risco é de 4 pontos, várias vezes o do setup original.",
+  "s5": "<strong>O preço faz um recuo comum e atinge o stop.</strong> A tendência pode até continuar. A sua entrada é que não tinha lugar."
+}
