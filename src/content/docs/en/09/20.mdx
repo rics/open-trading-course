@@ -1,0 +1,60 @@
+---
+title: "The opening auction in the order flow"
+lesson: "09.20"
+question: "How is the opening price formed?"
+description: "Before opening, the exchange looks for the price at which most orders meet. Move the orders and watch the theoretical price change."
+level: essential
+minutes: 4
+tags: ["order flow", "auction", "open"]
+synonyms: ["opening auction", "indicative price", "fixing"]
+prerequisites: ["09.02", "01.21"]
+reviewed: 2026-12-28
+sourceHash: "4c7f47dab1d8"
+---
+
+import { AuctionLab, Mistake, Exercise, Sources } from '@lesson';
+
+**In the opening auction, the exchange gathers the orders and chooses the price at which the largest quantity trades.** Until then, what appears is a theoretical price, which changes with every order.
+
+## Move the theoretical price
+
+<AuctionLab />
+
+## The rules on Brazil's exchange, B3
+
+1. The price that **trades the most** wins.
+2. In a tie, the one that leaves the **smallest leftover**.
+3. If the tie persists, the one **nearest the last price**.
+
+Everyone trades at the same price. Those who placed bids above it are filled in full. At the exact price, you may be left out.
+
+Near the end, orders that take part in the theoretical price cannot be withdrawn or worsened. Changes in the last minutes can **extend** the auction. Other exchanges follow the same idea with their own details.
+
+## What you can read
+
+- **Theoretical quantity:** if it is large, there is a lot of interest at the open.
+- **Leftover (imbalance):** the side that was left unfilled.
+- **Distance from the previous close:** the size of the gap.
+
+## What you cannot
+
+The first values change a lot. The theoretical price only becomes informative in the final minutes. And knowing the open does not tell you what comes **after**.
+
+<Mistake>
+Sending a market order into the auction in a thinly traded stock. You accept any price, and the queue may be short.
+</Mistake>
+
+<Exercise>
+At a price of 10.00 there are 800 to buy and 500 to sell. At 10.02, 600 and 600. Which price does the auction choose?
+
+<Fragment slot="answer">
+10.02: it trades 600. At 10.00, only 500 meet.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Stock market characteristics and rules](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/caracteristicas-e-regras.htm) (B3, in Portuguese).
+- [Pre-opening, pre-closing and fixing rules](https://www.b3.com.br/data/files/65/22/B2/BD/62CD9810746C7D98AC094EA8/202308%20-%20Regras%20de%20Pre-Abertura_%20Pre-fechamento_%20Fixing.pdf) (B3, in Portuguese).
+</Sources>
