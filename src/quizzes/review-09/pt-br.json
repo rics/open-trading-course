@@ -1,0 +1,105 @@
+{
+  "title": "Dez perguntas sobre o Módulo 9",
+  "ask": "Responda sem consultar as aulas.",
+  "items": [
+    {
+      "q": "O que o book mostra?",
+      "options": [
+        "Negócios fechados",
+        "Ordens que esperam",
+        "A intenção dos grandes"
+      ],
+      "answer": 1,
+      "why": "São ordens limitadas visíveis, e podem ser canceladas. (Aula 09.02)"
+    },
+    {
+      "q": "O que faz o preço subir?",
+      "options": [
+        "Haver mais compradores",
+        "A fila de venda do preço acabar",
+        "O book de compra ser maior"
+      ],
+      "answer": 1,
+      "why": "A agressão consome a fila, e o preço passa ao próximo. (Aula 09.01)"
+    },
+    {
+      "q": "Uma compra limitada no preço da melhor venda é",
+      "options": [
+        "Passiva",
+        "Agressiva"
+      ],
+      "answer": 1,
+      "why": "Ela executa na hora. (Aula 09.05)"
+    },
+    {
+      "q": "Muita compra agressiva e o preço parado mostram",
+      "options": [
+        "Absorção",
+        "Exaustão",
+        "Spoofing"
+      ],
+      "answer": 0,
+      "why": "Alguém passivo recebe tudo. (Aula 09.07)"
+    },
+    {
+      "q": "O que falta para uma absorção virar entrada?",
+      "options": [
+        "Um lote grande",
+        "O outro lado começar a agredir",
+        "O book ficar vazio"
+      ],
+      "answer": 1,
+      "why": "Sem isso, o muro ainda pode ceder. (Aula 09.07)"
+    },
+    {
+      "q": "O que torna o spoofing ilegal?",
+      "options": [
+        "Cancelar ordens",
+        "A intenção de cancelar para enganar",
+        "Usar robôs"
+      ],
+      "answer": 1,
+      "why": "Cancelar é normal. Pôr a ordem já para enganar não é. (Aula 09.10)"
+    },
+    {
+      "q": "700 comprados a mercado e 450 vendidos. Qual é o delta?",
+      "options": [
+        "+250",
+        "+1.150",
+        "−250"
+      ],
+      "answer": 0,
+      "why": "700 − 450. (Aula 09.14)"
+    },
+    {
+      "q": "O POC é o preço",
+      "options": [
+        "Mais alto do dia",
+        "Com mais volume",
+        "De abertura"
+      ],
+      "answer": 1,
+      "why": "É o ponto de controle do perfil. (Aula 09.17)"
+    },
+    {
+      "q": "O leilão de abertura escolhe o preço que",
+      "options": [
+        "Mais agrada aos vendedores",
+        "Negocia a maior quantidade",
+        "É a média das ordens"
+      ],
+      "answer": 1,
+      "why": "Empates vão para a menor sobra. (Aula 09.20)"
+    },
+    {
+      "q": "Onde o fluxo é mais completo?",
+      "options": [
+        "Forex à vista",
+        "Futuros de bolsa",
+        "Uma corretora de cripto"
+      ],
+      "answer": 1,
+      "why": "Um só book por contrato. (Aula 09.26)"
+    }
+  ]
+}

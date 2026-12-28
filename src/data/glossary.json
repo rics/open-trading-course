@@ -2073,5 +2073,229 @@
       "term": "Measured move",
       "definition": "The height of the pattern added from the breakout, used as a reference target."
     }
+  },
+  {
+    "id": "tape-reading",
+    "lessons": [
+      "09.01"
+    ],
+    "pt-br": {
+      "term": "Tape reading",
+      "definition": "Leitura das ordens e dos negócios no momento em que acontecem."
+    },
+    "en": {
+      "term": "Tape reading",
+      "definition": "Reading orders and trades as they happen."
+    }
+  },
+  {
+    "id": "time-and-sales",
+    "lessons": [
+      "09.04"
+    ],
+    "pt-br": {
+      "term": "Times & trades",
+      "definition": "Lista dos negócios já fechados, com preço, quantidade e agressor."
+    },
+    "en": {
+      "term": "Time & sales",
+      "definition": "The list of completed trades, with price, size and aggressor."
+    }
+  },
+  {
+    "id": "passive-order",
+    "lessons": [
+      "09.05"
+    ],
+    "pt-br": {
+      "term": "Ordem passiva",
+      "definition": "Ordem que espera no book."
+    },
+    "en": {
+      "term": "Passive order",
+      "definition": "An order that waits in the book."
+    }
+  },
+  {
+    "id": "aggressive-order",
+    "lessons": [
+      "09.05"
+    ],
+    "pt-br": {
+      "term": "Ordem agressiva",
+      "definition": "Ordem que executa na hora contra quem espera no book."
+    },
+    "en": {
+      "term": "Aggressive order",
+      "definition": "An order that executes at once against those waiting in the book."
+    }
+  },
+  {
+    "id": "absorption",
+    "lessons": [
+      "09.07"
+    ],
+    "pt-br": {
+      "term": "Absorção",
+      "definition": "Muita agressão em um preço sem que ele avance."
+    },
+    "en": {
+      "term": "Absorption",
+      "definition": "A lot of aggression at a price without it advancing."
+    }
+  },
+  {
+    "id": "iceberg",
+    "lessons": [
+      "09.09"
+    ],
+    "pt-br": {
+      "term": "Iceberg",
+      "definition": "Ordem grande que mostra só um pedaço por vez."
+    },
+    "en": {
+      "term": "Iceberg",
+      "definition": "A large order that shows only one piece at a time."
+    }
+  },
+  {
+    "id": "spoofing",
+    "lessons": [
+      "09.10"
+    ],
+    "pt-br": {
+      "term": "Spoofing",
+      "definition": "Colocar ordens com intenção de cancelá-las, para enganar. É ilegal."
+    },
+    "en": {
+      "term": "Spoofing",
+      "definition": "Placing orders with the intent to cancel them, to deceive. It is illegal."
+    }
+  },
+  {
+    "id": "dom",
+    "lessons": [
+      "09.12"
+    ],
+    "pt-br": {
+      "term": "DOM",
+      "definition": "Book em forma de escada de preços, usado para enviar ordens."
+    },
+    "en": {
+      "term": "DOM",
+      "definition": "The book as a price ladder, used to send orders."
+    }
+  },
+  {
+    "id": "footprint",
+    "lessons": [
+      "09.13"
+    ],
+    "pt-br": {
+      "term": "Footprint",
+      "definition": "Gráfico com as compras e vendas a mercado em cada preço do candle."
+    },
+    "en": {
+      "term": "Footprint",
+      "definition": "A chart with the buying and selling at market at each price of the candle."
+    }
+  },
+  {
+    "id": "delta",
+    "lessons": [
+      "09.14"
+    ],
+    "pt-br": {
+      "term": "Delta",
+      "definition": "Compras a mercado menos vendas a mercado em um período."
+    },
+    "en": {
+      "term": "Delta",
+      "definition": "Buying at market minus selling at market in a period."
+    }
+  },
+  {
+    "id": "cvd",
+    "lessons": [
+      "09.15"
+    ],
+    "pt-br": {
+      "term": "Delta acumulado (CVD)",
+      "definition": "Soma do delta de todos os candles."
+    },
+    "en": {
+      "term": "Cumulative delta (CVD)",
+      "definition": "The sum of the delta of every candle."
+    }
+  },
+  {
+    "id": "volume-profile",
+    "lessons": [
+      "09.17"
+    ],
+    "pt-br": {
+      "term": "Perfil de volume",
+      "definition": "Volume negociado em cada preço, em barras horizontais."
+    },
+    "en": {
+      "term": "Volume profile",
+      "definition": "Volume traded at each price, in horizontal bars."
+    }
+  },
+  {
+    "id": "poc",
+    "lessons": [
+      "09.17"
+    ],
+    "pt-br": {
+      "term": "POC",
+      "definition": "Preço com mais volume em um período."
+    },
+    "en": {
+      "term": "POC",
+      "definition": "The price with the most volume in a period."
+    }
+  },
+  {
+    "id": "value-area",
+    "lessons": [
+      "09.17"
+    ],
+    "pt-br": {
+      "term": "Área de valor",
+      "definition": "Faixa em torno do POC com cerca de 70% do volume."
+    },
+    "en": {
+      "term": "Value area",
+      "definition": "A band around the POC with about 70% of the volume."
+    }
+  },
+  {
+    "id": "tpo",
+    "lessons": [
+      "09.19"
+    ],
+    "pt-br": {
+      "term": "TPO",
+      "definition": "Letra que marca meia hora em cada preço visitado, no Market Profile."
+    },
+    "en": {
+      "term": "TPO",
+      "definition": "A letter that marks half an hour at each price visited, in Market Profile."
+    }
+  },
+  {
+    "id": "theoretical-price",
+    "lessons": [
+      "09.20"
+    ],
+    "pt-br": {
+      "term": "Preço teórico",
+      "definition": "Preço em que o leilão fecharia com as ordens do momento."
+    },
+    "en": {
+      "term": "Theoretical price",
+      "definition": "The price at which the auction would close with the orders of the moment."
+    }
   }
 ]
