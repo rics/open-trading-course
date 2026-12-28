@@ -1,0 +1,56 @@
+---
+title: "Aumentar mão depois de perder: martingale"
+lesson: "11.06"
+question: "Dobrar a mão depois de perder funciona?"
+description: "Funciona muitas vezes seguidas, e depois quebra a conta. Isso se chama martingale, e nenhum ajuste salva."
+level: essential
+minutes: 4
+tags: ["risco", "martingale"]
+synonyms: ["martingale", "dobrar a posição", "recuperar prejuízo"]
+prerequisites: ["05.12", "11.02"]
+---
+
+import { SizingLab, Mistake, Exercise } from '@lesson';
+
+**Martingale é dobrar o tamanho depois de cada perda, para recuperar tudo no primeiro acerto.** A curva sobe reta durante semanas. O problema é o dia em que o acerto demora.
+
+## Veja a curva cair
+
+<SizingLab scheme="martingale" win={50} pay={1} />
+
+Sorteie dez vezes. Muitas contas terminam bem, e é por isso que o método continua enganando gente.
+
+## A conta de uma sequência
+
+Começando com 1%:
+
+| Perdas seguidas | Próxima aposta | Já perdido |
+| --- | --- | --- |
+| 3 | 8% | 7% |
+| 5 | 32% | 31% |
+| 6 | 64% | 63% |
+| 7 | impossível | 100% |
+
+Com acerto de 50%, sete perdas seguidas aparecem em um terço das séries de 100 operações.
+
+## Os disfarces
+
+- "Gale", "recuperação", "soros invertido".
+- Dobrar só duas vezes: a perda é menor e mais frequente.
+- Robôs com acerto de 95%. Pergunte pela **maior perda**, e não pelo acerto.
+
+## Por que não há conserto
+
+O tamanho não cria vantagem. Se cada aposta perde em média, a soma delas também perde, em qualquer ordem e com qualquer tamanho. O martingale só troca muitas perdas pequenas por uma enorme.
+
+<Mistake>
+Usar uma vez, "só para sair do zero". Deu certo, então vira hábito. A conta quebra em uma das vezes seguintes.
+</Mistake>
+
+<Exercise>
+Você começa com R$ 50 e dobra a cada perda. Quanto precisa apostar na oitava, depois de sete perdas? Para ganhar quanto no total?
+
+<Fragment slot="answer">
+R$ 6.400, depois de já ter perdido R$ 6.350. Tudo para terminar com R$ 50 de lucro.
+</Fragment>
+</Exercise>
