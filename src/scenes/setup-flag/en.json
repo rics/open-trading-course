@@ -1,0 +1,22 @@
+{
+  "title": "A flag that continues and a flag that falls apart",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "A rise from 46.5 to 51.5 and a short falling channel. A candle closes above the channel, at 51. Buy at 51.3, stop at 49.0 and target at 55.5, which is reached.",
+  "alt.bad": "A rise from 46.5 to 51.5 and a short falling channel. A candle closes above the channel, at 51. Buy at 51.3. Price turns back and hits the stop at 49.0.",
+  "alt.skip": "The same rise, but the correction goes past half of the pole and keeps falling.",
+  "entry": "buy 51.3",
+  "stop": "stop 49.0",
+  "target": "target 55.5",
+  "half": "half of the pole",
+  "s1": "<strong>Context.</strong> A fast rise, the pole, followed by a short correction in a channel, the flag.",
+  "s2": "<strong>Signal.</strong> A candle closes above the upper line of the flag.",
+  "s3": "<strong>Trigger.</strong> The next candle passes the high of the signal.",
+  "s4": "<strong>Stop below the flag, target from the size of the pole.</strong> Risk of 2.3 and gain of 4.2, or 1.8R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.8R, minus costs.",
+  "b5": "<strong>Price returns into the flag and leaves through the bottom.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>The pole is the same.</strong> The correction begins.",
+  "k2": "<strong>The pullback goes past half of the pole.</strong> This is no longer a pause. The flag is discarded.",
+  "k3": "<strong>Price gives back almost everything.</strong> Whoever required a short correction stayed out."
+}

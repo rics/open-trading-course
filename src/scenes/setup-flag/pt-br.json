@@ -1,0 +1,22 @@
+{
+  "title": "Bandeira que continua e bandeira que desmancha",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Subida de 46,5 a 51,5 e um canal curto de queda. Um candle fecha acima do canal, em 51. Compra a 51,3, stop em 49,0 e alvo em 55,5, atingido.",
+  "alt.bad": "Subida de 46,5 a 51,5 e um canal curto de queda. Um candle fecha acima do canal, em 51. Compra a 51,3. O preço volta e aciona o stop em 49,0.",
+  "alt.skip": "A mesma subida, mas a correção passa da metade do mastro e continua caindo.",
+  "entry": "compra 51,3",
+  "stop": "stop 49,0",
+  "target": "alvo 55,5",
+  "half": "metade do mastro",
+  "s1": "<strong>Contexto.</strong> Uma subida rápida, o mastro, e depois uma correção curta em canal, a bandeira.",
+  "s2": "<strong>Sinal.</strong> Um candle fecha acima da linha de cima da bandeira.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da máxima do sinal.",
+  "s4": "<strong>Stop abaixo da bandeira, alvo pelo tamanho do mastro.</strong> Risco de 2,3 e ganho de 4,2, ou 1,8R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,8R, menos os custos.",
+  "b5": "<strong>O preço volta para dentro da bandeira e sai por baixo.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>O mastro é igual.</strong> A correção começa.",
+  "k2": "<strong>O recuo passa da metade do mastro.</strong> Isso já não é uma pausa. A bandeira está descartada.",
+  "k3": "<strong>O preço devolve quase tudo.</strong> Quem exigiu uma correção curta ficou de fora."
+}
