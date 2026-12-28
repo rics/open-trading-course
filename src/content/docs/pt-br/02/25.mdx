@@ -1,0 +1,54 @@
+---
+title: "Candle de ignição / candle elefante"
+lesson: "02.25"
+question: "O que é um candle de ignição, ou candle elefante?"
+description: "Um candle bem maior do que os anteriores, que sai de uma área parada. Veja como medir e por que ele também falha."
+level: essential
+minutes: 4
+tags: ["candles"]
+synonyms: ["ignition candle", "elephant bar", "wide range bar", "candle elefante"]
+prerequisites: ["02.09"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Candle de ignição é um candle bem maior do que os anteriores, que começa um movimento a partir de uma área parada.** O apelido "candle elefante" ficou conhecido com o trader Oliver Velez.
+
+## Os dois finais
+
+<LessonChart scene="ignition-candle" />
+
+## Como medir
+
+Uma regra simples, para testar:
+
+1. Amplitude de pelo menos **duas vezes a média dos últimos 20 candles**.
+2. Corpo de **70% ou mais** da amplitude.
+3. Sai de uma **base**: vários candles pequenos e sobrepostos.
+
+O terceiro item o separa do candle de exaustão, que tem a mesma forma e aparece no fim (aula 02.26).
+
+## O que dá mais peso
+
+- Rompe um nível marcado antes.
+- Vem com volume acima do normal.
+- O candle seguinte **não devolve** mais da metade.
+
+## Duas formas de usar
+
+- **Direto**: entrar no fechamento, com stop na metade ou abaixo do candle. Entra sempre, com risco maior.
+- **No recuo**: esperar o preço voltar em parte. Risco menor, e às vezes ele não volta.
+
+Teste as duas no mesmo período. Não dá para saber antes qual serve para o seu mercado.
+
+<Mistake>
+Chamar de ignição um candle grande só porque você o viu nascer. No gráfico de um minuto, qualquer notícia pequena faz um. Meça contra os 20 anteriores.
+</Mistake>
+
+<Exercise>
+A média dos últimos 20 candles é 0,8. Um candle vai de 30,1 a 32,1, com abertura em 30,2 e fechamento em 32,0. Ele passa na regra?
+
+<Fragment slot="answer">
+A amplitude é 2,0, ou 2,5 vezes a média. O corpo é 1,8, ou 90%. Passa nos dois primeiros itens. Falta conferir se saiu de uma base.
+</Fragment>
+</Exercise>
