@@ -1,0 +1,55 @@
+---
+title: "Survivorship bias in tests"
+lesson: "13.08"
+question: "What do tests forget to show?"
+description: "The companies that closed. Testing only with the stocks that exist today means picking winners with information from the future."
+level: essential
+minutes: 4
+tags: ["testing", "bias"]
+synonyms: ["survivorship bias"]
+prerequisites: ["13.05"]
+reviewed: 2026-12-28
+sourceHash: "125d517c0098"
+---
+
+import { SurvivorLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Survivorship bias is drawing conclusions only from those left standing.** Today's list of stocks already comes without the ones that went under, and the test does not even notice.
+
+## Switch tabs
+
+<SurvivorLab />
+
+## Where it appears
+
+- **Stocks:** "I bought the companies of the index in 2010 and held". Which ones, those of the 2010 index or today's?
+- **Funds:** the bad ones close and vanish from the advertising.
+- **Cryptocurrencies:** today's list of the largest is not that of five years ago.
+- **Traders:** you hear from those who stayed (lesson 12.17).
+
+Funds that disappear are usually the worst performers. Edwin Elton, Martin Gruber and Christopher Blake followed all those that existed at the end of 1976 precisely to measure this effect.
+
+## How to protect yourself
+
+1. Use the list **of the time**, not today's.
+2. Prefer data that includes **dead** assets. It is usually paid.
+3. If there is none, test on **indices and futures**, which do not have this problem in the same way.
+4. At the very least, distrust "buy the dip" rules on stocks: those that never came back are not in your data.
+
+<Mistake>
+Testing "buy stocks that fell 80%" with those that exist today. Everything on the list came back, because the others left it.
+</Mistake>
+
+<Exercise>
+An ad says: "our five funds beat the index over the last ten years". Which question is missing?
+
+<Fragment slot="answer">
+How many funds the company had ten years ago, and what happened to the others.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Survivorship bias and mutual fund performance](https://ideas.repec.org/a/oup/rfinst/v9y1996i4p1097-1120.html) (Elton, Gruber and Blake, *Review of Financial Studies*, 1996).
+</Sources>

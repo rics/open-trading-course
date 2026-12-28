@@ -1,0 +1,54 @@
+---
+title: "Viés de sobrevivência nos testes"
+lesson: "13.08"
+question: "O que os testes esquecem de mostrar?"
+description: "As empresas que fecharam. Testar só com as ações que existem hoje é escolher vencedoras com informação do futuro."
+level: essential
+minutes: 4
+tags: ["teste", "viés"]
+synonyms: ["survivorship bias", "viés de sobrevivência"]
+prerequisites: ["13.05"]
+reviewed: 2026-12-28
+---
+
+import { SurvivorLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Viés de sobrevivência é tirar conclusões só de quem sobrou.** A lista de ações de hoje já vem sem as que quebraram, e o teste nem percebe.
+
+## Troque de aba
+
+<SurvivorLab />
+
+## Onde ele aparece
+
+- **Ações:** "comprei as empresas do índice em 2010 e segurei". Quais, as do índice de 2010 ou as de hoje?
+- **Fundos:** os ruins fecham e somem da propaganda.
+- **Criptomoedas:** a lista atual das maiores não é a de cinco anos atrás.
+- **Traders:** você ouve quem ficou (aula 12.17).
+
+Fundos que desaparecem costumam ser os de pior resultado. Edwin Elton, Martin Gruber e Christopher Blake seguiram todos os que existiam no fim de 1976 justamente para medir esse efeito.
+
+## Como se proteger
+
+1. Use a lista **da época**, e não a de hoje.
+2. Prefira dados que incluam ativos **extintos**. Costumam ser pagos.
+3. Se não houver, teste em **índices e futuros**, que não têm esse problema da mesma forma.
+4. No mínimo, desconfie de regras de "comprar a queda" em ações: as que nunca voltaram não estão na sua base.
+
+<Mistake>
+Testar "comprar ações que caíram 80%" com as que existem hoje. Todas as da lista voltaram, porque as outras saíram dela.
+</Mistake>
+
+<Exercise>
+Um anúncio diz: "os nossos cinco fundos renderam acima do índice nos últimos dez anos". Qual pergunta falta?
+
+<Fragment slot="answer">
+Quantos fundos a empresa tinha há dez anos, e o que aconteceu com os outros.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Survivorship bias and mutual fund performance](https://ideas.repec.org/a/oup/rfinst/v9y1996i4p1097-1120.html) (Elton, Gruber e Blake, *Review of Financial Studies*, 1996).
+</Sources>
