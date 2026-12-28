@@ -1,0 +1,12 @@
+{
+  "title": "Four rules, in R per 100 trades",
+  "alt.main": "Gains of 20R, 20R, a loss of 10R and zero.",
+  "a": "70% × 0.71",
+  "b": "30% × 3",
+  "c": "60% × 0.5",
+  "d": "25% × 3",
+  "s1": "<strong>It wins 70% and earns 0.71R each time.</strong> That is about 20R in 100 trades.",
+  "s2": "<strong>It wins 30% and earns 3R each time.</strong> The same 20R, over a much harder road.",
+  "s3": "<strong>It wins 60%, with a gain of 0.5R.</strong> It looks good, and loses 10R.",
+  "s4": "<strong>It wins 25%, with a gain of 3R.</strong> It breaks even, and costs push it into the red."
+}

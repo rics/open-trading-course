@@ -1,0 +1,12 @@
+{
+  "title": "Quatro regras, em R por 100 operações",
+  "alt.main": "Ganhos de 20R, 20R, perda de 10R e zero.",
+  "a": "70% × 0,71",
+  "b": "30% × 3",
+  "c": "60% × 0,5",
+  "d": "25% × 3",
+  "s1": "<strong>Acerta 70% e ganha 0,71R por vez.</strong> São cerca de 20R em 100 operações.",
+  "s2": "<strong>Acerta 30% e ganha 3R por vez.</strong> Os mesmos 20R, com um caminho bem mais difícil.",
+  "s3": "<strong>Acerta 60%, com ganho de 0,5R.</strong> Parece boa, e perde 10R.",
+  "s4": "<strong>Acerta 25%, com ganho de 3R.</strong> Empata, e os custos a deixam no vermelho."
+}

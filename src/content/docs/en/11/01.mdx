@@ -1,0 +1,49 @@
+---
+title: "Expectancy in numbers: win rate and payoff together"
+lesson: "11.01"
+question: "How do you know whether a rule makes money?"
+description: "Join win rate and the size of gains into one number: expectancy per trade. Neither works on its own."
+level: essential
+minutes: 4
+tags: ["risk", "expectancy"]
+synonyms: ["expectancy", "payoff", "mathematical expectation"]
+prerequisites: ["05.03", "05.06"]
+sourceHash: "d377bbe83893"
+---
+
+import { LessonChart, ExpectancyLab, Mistake, Exercise } from '@lesson';
+
+**Expectancy is what the rule wins or loses, on average, per trade.** It joins the win rate and the size of the gains. Looking at one without the other misleads.
+
+> Expectancy = (win rate × average gain) − (loss rate × average loss)
+
+## Four rules
+
+<LessonChart scene="four-systems" />
+
+## Move both
+
+<ExpectancyLab win={35} pay={2.5} />
+
+## What the average hides
+
+- **Costs.** Subtract them from each trade. A rule of +0.08R with a cost of 0.10R loses.
+- **The road.** Two rules with the same average can have very different falls.
+- **The sample size.** With 30 trades, the average is still almost all luck (lesson 13.13).
+- **A single trade.** Take the largest gain out of the calculation. If the average turns negative, you depend on one event.
+
+## From R to the month
+
+Expectancy × trades per month = expected result in R. With +0.15R and 20 trades, that is 3R. Risking 1%, about 3% before taxes, in an **average** month. Real months vary a lot around that.
+
+<Mistake>
+Celebrating the win rate. You can win 90% and lose money, if losses are ten times larger than gains.
+</Mistake>
+
+<Exercise>
+A 42% win rate, an average gain of 1.8R, an average loss of 1R and a cost of 0.06R. What is the expectancy?
+
+<Fragment slot="answer">
+0.42 × 1.8 − 0.58 × 1 = 0.176R. Minus the cost: about +0.12R per trade.
+</Fragment>
+</Exercise>

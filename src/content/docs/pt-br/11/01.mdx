@@ -1,0 +1,48 @@
+---
+title: "Expectativa em números: acerto e payoff juntos"
+lesson: "11.01"
+question: "Como saber se uma regra ganha dinheiro?"
+description: "Junte acerto e tamanho dos ganhos em um número só: a expectativa por operação. Nenhum dos dois serve sozinho."
+level: essential
+minutes: 4
+tags: ["risco", "expectativa"]
+synonyms: ["expectancy", "expectativa matemática", "payoff"]
+prerequisites: ["05.03", "05.06"]
+---
+
+import { LessonChart, ExpectancyLab, Mistake, Exercise } from '@lesson';
+
+**Expectativa é o que a regra ganha ou perde, em média, por operação.** Ela junta o acerto e o tamanho dos ganhos. Olhar um sem o outro engana.
+
+> Expectativa = (acerto × ganho médio) − (erro × perda média)
+
+## Quatro regras
+
+<LessonChart scene="four-systems" />
+
+## Mexa nos dois
+
+<ExpectancyLab win={35} pay={2.5} />
+
+## O que a média esconde
+
+- **Custos.** Subtraia de cada operação. Uma regra de +0,08R com custo de 0,10R perde.
+- **O caminho.** Duas regras com a mesma média podem ter quedas muito diferentes.
+- **O tamanho da amostra.** Com 30 operações, a média ainda é quase só sorte (aula 13.13).
+- **Uma operação só.** Tire o maior ganho do cálculo. Se a média fica negativa, você depende de um acontecimento.
+
+## Do R para o mês
+
+Expectativa × operações por mês = resultado esperado em R. Com +0,15R e 20 operações, são 3R. Arriscando 1%, perto de 3% antes de impostos, em um mês **médio**. Os meses reais variam muito em volta disso.
+
+<Mistake>
+Comemorar o acerto. Dá para acertar 90% e perder dinheiro, se as perdas forem dez vezes maiores que os ganhos.
+</Mistake>
+
+<Exercise>
+Acerto de 42%, ganho médio de 1,8R, perda média de 1R e custo de 0,06R. Qual é a expectativa?
+
+<Fragment slot="answer">
+0,42 × 1,8 − 0,58 × 1 = 0,176R. Menos o custo: cerca de +0,12R por operação.
+</Fragment>
+</Exercise>
