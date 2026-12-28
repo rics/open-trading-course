@@ -1,0 +1,54 @@
+---
+title: "Sequência de perdas: quantas seguidas esperar"
+lesson: "05.08"
+question: "Quantas perdas seguidas são normais?"
+description: "Sequências ruins acontecem mesmo com regras boas. Veja a chance de cada uma e prepare a conta antes."
+level: essential
+minutes: 4
+tags: ["risco", "estatística"]
+synonyms: ["losing streak", "sequência negativa", "maré de azar"]
+prerequisites: ["05.07"]
+---
+
+import { LessonChart, SimLab, Mistake, Exercise } from '@lesson';
+
+**Perder várias vezes seguidas é normal, até com uma regra que ganha dinheiro.** Quanto menor a taxa de acerto, maior a sequência que você deve esperar.
+
+## Quanto esperar
+
+<LessonChart scene="losing-streaks" />
+
+A chance de ver ao menos uma sequência dessas em 100 operações, com resultados independentes:
+
+| Taxa de acerto | 5 ou mais perdas | 7 ou mais | 10 ou mais |
+| --- | --- | --- | --- |
+| 60% | 46% | 9% | 0,6% |
+| 50% | 81% | 32% | 4% |
+| 40% | 98% | 69% | 21% |
+| 30% | 99,9% | 95% | 58% |
+
+No mercado real, as perdas costumam vir ainda mais juntas, porque o mercado passa por fases que não combinam com a regra.
+
+## Sinta na prática
+
+<SimLab win={40} pay={2} risk={1} />
+
+Sorteie dez vezes e anote a pior sequência de cada uma.
+
+## Como se preparar
+
+- Escolha o risco pensando na sequência **ruim**, e não na média.
+- Escreva antes o que vai fazer depois de 5 e de 10 perdas: revisar, diminuir ou parar.
+- Não troque de regra no meio de uma sequência que já era esperada.
+
+<Mistake>
+"Já perdi seis, a próxima tem de dar certo." Cada operação tem a mesma chance de antes. A sequência não cria uma dívida a seu favor.
+</Mistake>
+
+<Exercise>
+Uma regra acerta 50%. Você fez 100 operações e teve sete perdas seguidas. É motivo para abandoná-la?
+
+<Fragment slot="answer">
+Só por isso, não. Há 32% de chance de acontecer em 100 operações. Confira se você seguiu a regra em todas e se os custos batem com o previsto. Só depois tire conclusões.
+</Fragment>
+</Exercise>
