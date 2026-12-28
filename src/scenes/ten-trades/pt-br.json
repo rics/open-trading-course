@@ -1,0 +1,8 @@
+{
+  "title": "Dez operações: seis perdas e quatro ganhos",
+  "alt.main": "Barras com o resultado de dez operações: seis de menos 1R e quatro de mais 2R.",
+  "s1": "<strong>Seis operações perdem 1R cada.</strong> R é o valor arriscado em cada uma. Total: −6R.",
+  "s2": "<strong>Quatro operações ganham 2R cada.</strong> Total: +8R.",
+  "s3": "<strong>Somando tudo, sobram +2R.</strong> A maioria das operações perdeu, e o conjunto ganhou.",
+  "s4": "<strong>Dividindo por dez operações, dá +0,2R.</strong> Essa é a expectativa: quanto cada operação rende em média."
+}

@@ -1,0 +1,46 @@
+---
+title: "Expectancy: a first look"
+lesson: "00.06"
+question: "How much does each trade yield, on average?"
+description: "Expectancy is the average result per trade. See how to calculate it and why it only shows up after many trades."
+level: essential
+minutes: 5
+tags: ["statistics", "risk"]
+synonyms: ["expected value", "edge", "expectativa matemática"]
+prerequisites: ["00.05"]
+sourceHash: "fe7f5fd7e306"
+---
+
+import { LessonChart, ExpectancyLab, Mistake, Exercise } from '@lesson';
+
+**Expectancy is the average result per trade, counting wins and losses.** If it is positive after costs, repeating the same rule tends to win. If it is negative, repeating it tends to lose, however good today's streak is.
+
+## The math in ten trades
+
+<LessonChart scene="ten-trades" />
+
+## The formula
+
+> Expectancy = (win rate × average gain) − (loss rate × average loss)
+
+In the example: (40% × 2R) − (60% × 1R) = 0.8R − 0.6R = **0.2R per trade**.
+
+If R is $50, that is $10 per trade on average. Costs come out of it. If each trade costs $12, this rule loses money.
+
+## The average takes time to show
+
+Expectancy describes many trades, not the next one. In the simulator, every line uses the same numbers and has different luck.
+
+<ExpectancyLab />
+
+<Mistake>
+Calculating expectancy from a few trades and trusting it. With ten results, a single extra win changes everything. Lesson 13.13 shows why even twenty trades are not enough.
+</Mistake>
+
+<Exercise>
+A rule wins 50% of the time, gains 1.5R when it wins and loses 1R when it loses. What is its expectancy? Check it in the simulator, then draw five times: how many lines end in a loss?
+
+<Fragment slot="answer">
+(50% × 1.5R) − (50% × 1R) = +0.25R per trade. Even so, in some draws a line can end below zero. A small edge does not protect you from a bad run.
+</Fragment>
+</Exercise>

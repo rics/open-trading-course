@@ -1,0 +1,45 @@
+---
+title: "Expectativa matemática: primeira visão"
+lesson: "00.06"
+question: "Quanto cada operação rende, em média?"
+description: "Expectativa matemática é o resultado médio por operação. Veja como calcular e por que ela só aparece depois de muitas operações."
+level: essential
+minutes: 5
+tags: ["estatística", "risco"]
+synonyms: ["expectancy", "esperança matemática", "valor esperado", "vantagem", "edge"]
+prerequisites: ["00.05"]
+---
+
+import { LessonChart, ExpectancyLab, Mistake, Exercise } from '@lesson';
+
+**Expectativa é o resultado médio por operação, contando ganhos e perdas.** Se ela for positiva depois dos custos, repetir a mesma regra tende a ganhar. Se for negativa, repetir tende a perder, por melhor que seja a sequência de hoje.
+
+## A conta em dez operações
+
+<LessonChart scene="ten-trades" />
+
+## A fórmula
+
+> Expectativa = (taxa de acerto × ganho médio) − (taxa de erro × perda média)
+
+No exemplo: (40% × 2R) − (60% × 1R) = 0,8R − 0,6R = **0,2R por operação**.
+
+Se R valer R$ 50, são R$ 10 por operação, em média. Os custos saem daí. Se cada operação custar R$ 12, essa regra perde dinheiro.
+
+## A média demora a aparecer
+
+A expectativa descreve muitas operações, e não a próxima. No simulador, cada linha usa os mesmos números e tem uma sorte diferente.
+
+<ExpectancyLab />
+
+<Mistake>
+Calcular a expectativa com poucas operações e confiar nela. Com dez resultados, um único ganho a mais muda tudo. A aula 13.13 mostra por que nem vinte operações bastam.
+</Mistake>
+
+<Exercise>
+Uma regra acerta 50% das vezes, ganha 1,5R quando acerta e perde 1R quando erra. Qual é a expectativa? Confira no simulador e depois sorteie cinco vezes: quantas linhas terminam no prejuízo?
+
+<Fragment slot="answer">
+(50% × 1,5R) − (50% × 1R) = +0,25R por operação. Mesmo assim, em alguns sorteios uma linha pode terminar abaixo de zero. Uma vantagem pequena não protege de uma sequência ruim.
+</Fragment>
+</Exercise>

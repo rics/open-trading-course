@@ -1,0 +1,8 @@
+{
+  "title": "Ten trades: six losses and four wins",
+  "alt.main": "Bars with the result of ten trades: six of minus 1R and four of plus 2R.",
+  "s1": "<strong>Six trades lose 1R each.</strong> R is the amount risked on each one. Total: −6R.",
+  "s2": "<strong>Four trades gain 2R each.</strong> Total: +8R.",
+  "s3": "<strong>Adding it all up, +2R is left.</strong> Most of the trades lost, and the group as a whole won.",
+  "s4": "<strong>Divided by ten trades, that is +0.2R.</strong> This is the expectancy: what each trade yields on average."
+}
