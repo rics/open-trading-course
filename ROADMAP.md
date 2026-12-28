@@ -6,7 +6,7 @@ Arquivo de retomada. Quem abrir o projeto depois de uma pausa começa por aqui e
 
 **As 473 aulas estão prontas nos dois idiomas, com quiz e prática em todos os módulos. O Rics escolheu lançar em 2026-12-28, já aberto aos buscadores, sem esperar a revisão do Módulo 19 por um contador.**
 
-**Próxima ação:** conferir se o site está no ar em https://rics.github.io/open-trading-course/. A publicação é manual: Settings > Pages > Source: GitHub Actions (uma vez) e depois o workflow Deploy na branch `main`. A cada mudança publicada, rodar o Deploy de novo.
+**No ar desde 2026-12-28:** https://rics.github.io/open-trading-course/. A publicação é manual. Depois de juntar uma mudança na `main`, rodar o workflow Deploy.
 
 **Pendente:** a revisão do Módulo 19 por um contador. As aulas têm aviso no topo.
 
@@ -68,7 +68,8 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 - [ ] Revisão do Módulo 19 por um contador
 - [x] Revisão final do site: todas as páginas abertas em tela de celular, links das fontes e referências entre aulas (28/12/2026)
 - [x] `LAUNCHED` em `true`
-- [ ] Site no ar e divulgação
+- [x] Site no ar
+- [ ] Divulgação
 
 ## Decisões
 

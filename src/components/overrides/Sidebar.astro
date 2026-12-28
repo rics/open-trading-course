@@ -30,7 +30,7 @@ const pages = [
 				{m.lessons.map((l) => {
 					const label = (
 						<Fragment>
-							<span class="n">{l.id.slice(3)}</span>
+							<span class="n">{l.id}</span>
 							<span>{l.title[locale]}{l.core && <b title={t.core}>★<span class="sr-only"> {t.coreShort}</span></b>}</span>
 						</Fragment>
 					);
@@ -114,8 +114,9 @@ const pages = [
 	summary::-webkit-details-marker { display: none; }
 	summary:hover, a:hover { background: var(--otc-panel); }
 	.n { flex: none; width: 1.4rem; color: var(--otc-muted); font-weight: 500; font-variant-numeric: tabular-nums; }
+	li .n { width: 2.1rem; font-size: 0.78rem; }
 	details ol { margin: 0.1rem 0 0.6rem; }
-	a, .soon { display: flex; gap: 0.6rem; padding: 0.35rem 0.5rem; border-radius: 6px; text-decoration: none; color: var(--otc-text); }
+	a, .soon { display: flex; align-items: baseline; gap: 0.5rem; padding: 0.35rem 0.5rem; border-radius: 6px; text-decoration: none; color: var(--otc-text); }
 	.pages a { font-weight: 600; color: var(--otc-ink); }
 	.soon { color: var(--otc-muted); }
 	b { margin-inline-start: 0.35em; font-weight: 400; font-size: 0.8em; color: var(--otc-level); }
