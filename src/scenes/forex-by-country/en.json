@@ -1,0 +1,13 @@
+{
+  "title": "Maximum leverage allowed to the public in major pairs",
+  "alt.main": "United States 50, Europe 30, Japan 25 and Brazil zero, because there is no authorized offering.",
+  "us": "USA",
+  "eu": "EU and UK",
+  "jp": "Japan",
+  "br": "Brazil",
+  "source": "Regulators’ limits as reported by The Industry Spread in June 2026. Brazil: CVM.",
+  "s1": "<strong>In the United States, the limit is 50 times.</strong> The broker needs to be registered.",
+  "s2": "<strong>In the European Union and the United Kingdom, 30 times.</strong> Australia uses the same number.",
+  "s3": "<strong>In Japan, 25.</strong>",
+  "s4": "<strong>In Brazil, zero: no institution is authorized to offer it.</strong> Many countries have their own rule. Find yours before opening an account."
+}
