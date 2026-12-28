@@ -1,0 +1,57 @@
+---
+title: "Tape reading in WIN and WDO"
+lesson: "18.23"
+question: "Does tape reading work in WIN and WDO?"
+description: "Their flow is centralized at B3, which makes reading possible. But they are very fast, full of robots, and ask for long training."
+level: intermediate
+minutes: 5
+tags: ["futures", "order flow"]
+synonyms: ["tape reading", "time and sales", "order flow WIN"]
+prerequisites: ["09.01", "18.11"]
+reviewed: 2026-12-28
+sourceHash: "de2c92033db4"
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**Reading is possible, because all trades go through the same exchange.** That does not happen in Forex. The problem is another one: the screen moves too fast for a person to read everything, and half of it is robot noise.
+
+<FlowLab scene="training" />
+
+## Two markets with different rhythms
+
+| | WIN | WDO |
+| --- | --- | --- |
+| Lots in the book | Many, small | Smaller and more spaced out |
+| Who moves it | IND and the stocks behind it | DOL and large company orders |
+| Speed | Very high | In bursts |
+| Usually teaches best | Aggression and rhythm | Absorption at a price |
+
+Many people who read dollar flow watch **DOL** alongside, because the large order usually shows up there.
+
+## What to look for
+
+1. **Aggression without progress.** A lot of market buying, and price standing still: someone is selling it all (lesson 09.07).
+2. **The rhythm.** When trades speed up at a chart level, there is a dispute.
+3. **What comes next.** A reading only counts if price confirms it within seconds.
+
+## What to ignore
+
+- Large orders in the book that disappear when price comes close (lesson 09.10).
+- The name of the broker in the trade. It does not say who the client is, or whether they are opening or closing a position.
+
+## Start from the chart
+
+Mark the levels first. Only look at the flow **when price reaches one of them**. Reading all day tires you and invents signals.
+
+<Mistake>
+Following a lot of 500 contracts "because it is institutional". It may be protection for someone doing the opposite in another market.
+</Mistake>
+
+<Exercise>
+At the 167,000 level, 2,000 contracts are bought at market in one minute, and price does not move. What can this be? What do you expect to see before acting?
+
+<Fragment slot="answer">
+It may be absorption: someone sells everything that is asked for. Wait for the buying to dry up and price to start falling. If it rises, the reading was wrong.
+</Fragment>
+</Exercise>
