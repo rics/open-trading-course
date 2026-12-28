@@ -1,0 +1,58 @@
+---
+title: "Daily settlement"
+lesson: "18.10"
+question: "What is daily settlement?"
+description: "At the end of each session, the exchange sets a price, and those losing pay those winning, in cash, on the same contract."
+level: essential
+minutes: 5
+tags: ["futures"]
+synonyms: ["daily settlement", "settlement price", "mark to market"]
+prerequisites: ["18.09"]
+reviewed: 2026-12-28
+sourceHash: "8c762800b3f4"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Every day, the exchange calculates an official price, and the difference goes into or out of your account in cash.** You do not need to close the position. That is how the exchange stops a debt from growing for months.
+
+<CalcLab kind="settlement" />
+
+## The math
+
+- **On the day you open:** settlement minus your price.
+- **On the following days:** today's settlement minus yesterday's.
+- **On the day you close:** your exit price minus yesterday's settlement.
+
+The sum is always exit minus entry. What changes is **when** the money leaves.
+
+## How the price is set
+
+It is a weighted average of trades in a window near the end of the afternoon, not the last price. For the nearest dollar contract, the window is from **15:50 to 16:00** in Brasília. The mini uses the settlement of the full contract. That is why the "close" on your chart can differ from the settlement.
+
+## Why settlement matters in day trading
+
+If you open and close on the same day, it does not change your math. But many people mark it on the chart, because those who held from yesterday to today are winning or losing from that point. It is a reference, with the same strength and the same flaws as other levels.
+
+## For swing trading, keep a reserve
+
+Your idea may be right over a month and still ask for R$1,000 in the first week. Those without that money are closed before being right.
+
+<Mistake>
+Using the whole balance as margin and leaving nothing for settlement. On the first bad day, the money is missing.
+</Mistake>
+
+<Exercise>
+Long 2 WIN at 167,000. Settlement of the day: 166,200. On the next day you sell at 167,500. What were the two entries in your account?
+
+<Fragment slot="answer">
+Day 1: −800 × 0.20 × 2 = −R$320. Day 2: +1,300 × 0.20 × 2 = +R$520. Total: R$200, the same as 500 points.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Pricing manual: futures](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3, in Portuguese).
+- [Ibovespa futures and mini index](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3, in Portuguese).
+</Sources>

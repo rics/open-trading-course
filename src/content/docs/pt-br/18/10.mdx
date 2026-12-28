@@ -1,0 +1,57 @@
+---
+title: "Ajuste diário"
+lesson: "18.10"
+question: "O que é o ajuste diário?"
+description: "No fim de cada pregão, a B3 define um preço, e quem está perdendo paga a quem está ganhando, em dinheiro, no mesmo contrato."
+level: essential
+minutes: 5
+tags: ["futuros"]
+synonyms: ["ajuste diário", "preço de ajuste", "settlement"]
+prerequisites: ["18.09"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Todo dia, a B3 calcula um preço oficial, e a diferença entra ou sai da sua conta em dinheiro.** Não é preciso fechar a posição. É assim que a bolsa evita que uma dívida cresça por meses.
+
+<CalcLab kind="settlement" />
+
+## A conta
+
+- **No dia em que você abre:** ajuste menos o seu preço.
+- **Nos dias seguintes:** ajuste de hoje menos o de ontem.
+- **No dia em que você fecha:** o seu preço de saída menos o ajuste de ontem.
+
+A soma sempre dá saída menos entrada. O que muda é **quando** o dinheiro sai.
+
+## Como o preço é definido
+
+É uma média ponderada de negócios em uma janela perto do fim da tarde, e não o último preço. No dólar, para o contrato mais próximo, a janela é das **15h50 às 16h**. O mini usa o ajuste do cheio. Por isso o "fechamento" que você vê no gráfico pode ser diferente do ajuste.
+
+## Por que o ajuste importa no day trade
+
+Se você abre e fecha no mesmo dia, ele não muda a sua conta. Mas muitos o marcam no gráfico, porque quem ficou posicionado de ontem para hoje está ganhando ou perdendo a partir dali. É uma referência, com a mesma força e os mesmos defeitos de outros níveis.
+
+## Para swing, reserve
+
+A sua ideia pode estar certa em um mês e ainda assim pedir R$ 1.000 na primeira semana. Quem não tem esse dinheiro é fechado antes de estar certo.
+
+<Mistake>
+Usar o saldo todo como margem e não deixar nada para o ajuste. No primeiro dia ruim, falta dinheiro.
+</Mistake>
+
+<Exercise>
+Comprado em 2 WIN a 167.000. Ajuste do dia: 166.200. No dia seguinte você vende a 167.500. Quais foram os dois lançamentos?
+
+<Fragment slot="answer">
+Dia 1: −800 × 0,20 × 2 = −R$ 320. Dia 2: +1.300 × 0,20 × 2 = +R$ 520. Total: R$ 200, igual a 500 pontos.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Manual de Apreçamento: Futuros](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3).
+- [Futuro de Ibovespa e mini-índice](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3).
+</Sources>
