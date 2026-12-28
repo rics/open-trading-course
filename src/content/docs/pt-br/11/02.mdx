@@ -1,0 +1,49 @@
+---
+title: "Risco de ruína na prática"
+lesson: "11.02"
+question: "Qual é a chance de quebrar a conta?"
+description: "Depende da vantagem e, principalmente, do risco por operação. A mesma regra pode ser segura com 1% e perigosa com 5%."
+level: essential
+minutes: 4
+tags: ["risco", "ruína"]
+synonyms: ["risk of ruin", "risco de quebrar"]
+prerequisites: ["11.01", "05.08"]
+---
+
+import { RuinLab, Mistake, Exercise } from '@lesson';
+
+**Risco de ruína é a chance de a conta cair até um ponto do qual você não volta.** Não precisa ser zero: para a maioria das pessoas, perder metade já é o fim.
+
+## A mesma regra, seis riscos
+
+<RuinLab />
+
+Teste três coisas:
+
+1. Baixe o acerto cinco pontos. A vantagem é mais frágil do que parece.
+2. Veja o salto entre 3% e 10%.
+3. Ache uma regra sem vantagem. Nenhum risco a salva, só a faz morrer devagar.
+
+## Por que dobrar o risco faz mais do que dobrar o perigo
+
+Com 1%, você precisa de umas 70 perdas líquidas para cair à metade. Com 5%, de 14. Com 10%, de 7, e sete perdas seguidas aparecem em um terço das séries de 100 operações com acerto de 50% (aula 05.08).
+
+## O mundo real é pior que a simulação
+
+- As perdas vêm em grupos, porque a fase do mercado muda.
+- Uma perda pode passar de 1R, por gap ou falta de liquidez.
+- Você não sabe o seu acerto. Só tem uma estimativa.
+
+Por isso, use a simulação para **descartar** riscos altos, e não para autorizar.
+
+<Mistake>
+Calcular a ruína com o acerto do melhor mês. Use o número pessimista: o pior trimestre, com custos.
+</Mistake>
+
+<Exercise>
+Com a regra do início, que risco por operação deixaria a chance de perder metade perto de zero? E o que você ganha usando 5%?
+
+<Fragment slot="answer">
+Até perto de 2%. Com 5%, os ganhos crescem mais rápido quando dá certo, e perto de uma conta em seis perde metade no caminho.
+</Fragment>
+</Exercise>

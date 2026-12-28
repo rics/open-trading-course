@@ -1,0 +1,50 @@
+---
+title: "Risk of ruin in practice"
+lesson: "11.02"
+question: "What is the chance of blowing up the account?"
+description: "It depends on the edge and, above all, on the risk per trade. The same rule can be safe at 1% and dangerous at 5%."
+level: essential
+minutes: 4
+tags: ["risk", "ruin"]
+synonyms: ["risk of ruin", "blowing up"]
+prerequisites: ["11.01", "05.08"]
+sourceHash: "f59b47d79a11"
+---
+
+import { RuinLab, Mistake, Exercise } from '@lesson';
+
+**Risk of ruin is the chance of the account falling to a point you do not come back from.** It does not need to be zero: for most people, losing half is already the end.
+
+## The same rule, six risks
+
+<RuinLab />
+
+Test three things:
+
+1. Lower the win rate by five points. The edge is more fragile than it seems.
+2. See the jump between 3% and 10%.
+3. Find a rule with no edge. No risk size saves it, it only makes it die slowly.
+
+## Why doubling the risk does more than double the danger
+
+At 1%, you need about 70 net losses to fall to half. At 5%, 14. At 10%, 7, and seven losses in a row appear in a third of 100-trade series with a 50% win rate (lesson 05.08).
+
+## The real world is worse than the simulation
+
+- Losses come in groups, because the market's phase changes.
+- A loss can exceed 1R, through a gap or lack of liquidity.
+- You do not know your win rate. You only have an estimate.
+
+So use the simulation to **discard** high risks, not to authorize them.
+
+<Mistake>
+Calculating ruin with the win rate of your best month. Use the pessimistic number: the worst quarter, with costs.
+</Mistake>
+
+<Exercise>
+With the starting rule, which risk per trade would keep the chance of losing half close to zero? And what do you gain by using 5%?
+
+<Fragment slot="answer">
+Up to about 2%. With 5%, gains grow faster when things go well, and about one account in six loses half along the way.
+</Fragment>
+</Exercise>
