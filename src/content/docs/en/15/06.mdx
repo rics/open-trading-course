@@ -1,0 +1,65 @@
+---
+title: "Dividends and interest on equity"
+lesson: "15.06"
+question: "Is a dividend free money?"
+description: "No: right after the cut-off date, the stock opens lower by the amount paid. Learn the dates and the effect on the chart."
+level: essential
+minutes: 5
+tags: ["stocks", "dividends"]
+synonyms: ["dividends", "ex-dividend date", "record date", "interest on equity"]
+prerequisites: ["15.01"]
+reviewed: 2026-12-28
+sourceHash: "02eddba239a9"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**No. The money leaves the company's cash, and the stock opens lower by that amount.** Whoever buys only to receive the dividend gains with one hand and loses with the other.
+
+<CalcLab kind="dividend" />
+
+## The dates
+
+| Date | What it means |
+| --- | --- |
+| Last day with the right | Last day to buy and be entitled |
+| Ex-date | From this day, buyers do not receive it |
+| Payment | The money reaches the account, days or months later |
+
+Tax depends on where you live. Many countries withhold part of the dividend before you receive it.
+
+## In Brazil: dividends and JCP
+
+Brazilian companies distribute profit in two ways:
+
+- **Dividends:** exempt for most residents. Since 2026, 10% is withheld when the **same company** pays the same person more than R$50,000 in one month.
+- **Interest on equity (JCP):** 17.5% withheld at source since 2026.
+
+Module 19 gives an overview (lesson 19.07).
+
+## On the chart
+
+A large dividend opens a hole in the chart that is not a real fall. Platforms show an **adjusted** price, which corrects the past. Check which one you are looking at before marking levels: a support in unadjusted prices may not exist.
+
+## And short sellers?
+
+They pay. Whoever borrowed the share gives the dividend amount back to its owner (lesson 15.17).
+
+<Mistake>
+Buying the day before "to catch the dividend" and selling the next day. Price already opens lower, and costs and taxes are what is left.
+</Mistake>
+
+<Exercise>
+A stock closes at $25.00 on the last day with the right and pays a $0.75 dividend. If nothing else happens, where does it open? Your stop was at $24.40. What happens to it?
+
+<Fragment slot="answer">
+It opens near $24.25, below the stop. The stop would be hit without the market having fallen. Before the ex-date, adjust the order or confirm how your broker treats it.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Law 15,270/2025](https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm) (Brazilian government, in Portuguese): 10% withholding above R$50,000 a month.
+- [Circular 026/2025-VPE](https://www.b3.com.br/data/files/0F/23/BA/E4/1117B9105B12E5A9AC094EA8/OC%20026-2025-VPE%20ATUALIZACAO%20NA%20TRIBUTACAO%20DE%20JCP%20DE%20CONTRATOS%20FUTUROS%20E%20OPCOES%20A%20PARTIR%20DE%202026_PT.pdf) (B3, in Portuguese): JCP at 17.5%.
+</Sources>
