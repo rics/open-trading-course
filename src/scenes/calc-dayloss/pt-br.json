@@ -1,0 +1,13 @@
+{
+  "title": "O seu stop do dia, em reais",
+  "ask": "Mini-índice. Quantos stops cheios você aceita antes de desligar?",
+  "account": "Conta",
+  "contracts": "Contratos",
+  "stop": "Stop, em pontos",
+  "losses": "Stops por dia",
+  "accountBar": "Conta",
+  "dayBar": "Limite do dia",
+  "verdict": "<strong>Limite de {day}, ou {pct} da conta. Cada stop custa {each}.</strong> Seriam {days} dias no limite para perder 20%.",
+  "heavy": "<strong>Limite de {day}, ou {pct} da conta. É muito para um dia.</strong> Em {days} dias no limite, 20% da conta some.",
+  "note": "R$ 0,20 por ponto. Deixe uma folga para taxas e slippage."
+}

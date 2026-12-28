@@ -1,0 +1,14 @@
+{
+  "title": "Margin lets you in. Can it take the move?",
+  "ask": "Mini index at 167,000 points. Choose the balance, the contracts and the fall.",
+  "money": "Account balance",
+  "contracts": "Contracts",
+  "fall": "Fall in the index",
+  "needBar": "Minimum margin",
+  "moneyBar": "Your balance",
+  "lossBar": "Loss",
+  "short": "<strong>The balance does not even cover the minimum margin.</strong> The order would be rejected.",
+  "owe": "<strong>You control {size}, {lever} times the balance. The loss is {loss}.</strong> If the broker cannot close in time, you owe {owed}.",
+  "verdict": "<strong>You control {size}, {lever} times the balance. The loss is {loss}, or {pct} of it.</strong>",
+  "note": "A simplified calculation, before tax. B3 minimum day trade margin in December 2026: R$155 per contract."
+}

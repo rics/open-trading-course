@@ -1,0 +1,13 @@
+{
+  "title": "From ATR to the number of contracts in WIN",
+  "ask": "The stop comes from the ATR. The contracts come from the money at risk.",
+  "account": "Account",
+  "risk": "Risk per trade",
+  "atr": "ATR of your chart, in points",
+  "mult": "Stop, in ATRs",
+  "moneyBar": "Money at risk",
+  "eachBar": "Loss per contract at the stop",
+  "verdict": "<strong>A {stop}-point stop: {n} contract(s), with {used} at risk.</strong> What is left over stays out. Do not round up.",
+  "none": "<strong>A {stop}-point stop costs {each} per contract, more than you can risk.</strong> One contract would need an account of {need}. The answer is not to trade with that stop.",
+  "note": "R$0.20 per point. No fees or slippage. The stop is rounded to the tick."
+}

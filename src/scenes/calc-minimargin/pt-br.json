@@ -1,0 +1,14 @@
+{
+  "title": "A margem deixa entrar. Ela aguenta?",
+  "ask": "Mini-índice a 167.000 pontos. Escolha o saldo, os contratos e a queda.",
+  "money": "Saldo na conta",
+  "contracts": "Contratos",
+  "fall": "Queda do índice",
+  "needBar": "Margem mínima",
+  "moneyBar": "Seu saldo",
+  "lossBar": "Perda",
+  "short": "<strong>O saldo não cobre nem a margem mínima.</strong> A ordem seria recusada.",
+  "owe": "<strong>Você controla {size}, {lever} vezes o saldo. A perda é de {loss}.</strong> Se a corretora não conseguir fechar antes, você fica devendo {owed}.",
+  "verdict": "<strong>Você controla {size}, {lever} vezes o saldo. A perda é de {loss}, ou {pct} dele.</strong>",
+  "note": "Conta simplificada, sem imposto. Margem mínima de day trade da B3 em dezembro de 2026: R$ 155 por contrato."
+}

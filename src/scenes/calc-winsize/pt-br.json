@@ -1,0 +1,13 @@
+{
+  "title": "Do ATR ao número de contratos no WIN",
+  "ask": "O stop sai do ATR. Os contratos saem do dinheiro em risco.",
+  "account": "Conta",
+  "risk": "Risco por operação",
+  "atr": "ATR do seu gráfico, em pontos",
+  "mult": "Quantos ATRs de stop",
+  "moneyBar": "Dinheiro em risco",
+  "eachBar": "Perda por contrato no stop",
+  "verdict": "<strong>Stop de {stop} pontos: {n} contrato(s), com {used} em risco.</strong> A sobra fica de fora. Não arredonde para cima.",
+  "none": "<strong>Stop de {stop} pontos custa {each} por contrato, mais do que você pode arriscar.</strong> Um contrato pediria uma conta de {need}. A resposta é não operar com esse stop.",
+  "note": "R$ 0,20 por ponto. Sem taxas nem slippage. O stop é arredondado para o tick."
+}

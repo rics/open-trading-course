@@ -1,0 +1,13 @@
+{
+  "title": "Your daily stop, in reais",
+  "ask": "Mini index. How many full stops do you accept before switching off?",
+  "account": "Account",
+  "contracts": "Contracts",
+  "stop": "Stop, in points",
+  "losses": "Stops per day",
+  "accountBar": "Account",
+  "dayBar": "Daily limit",
+  "verdict": "<strong>A limit of {day}, or {pct} of the account. Each stop costs {each}.</strong> It would take {days} days at the limit to lose 20%.",
+  "heavy": "<strong>A limit of {day}, or {pct} of the account. That is a lot for one day.</strong> In {days} days at the limit, 20% of the account is gone.",
+  "note": "R$0.20 per point. Leave some room for fees and slippage."
+}

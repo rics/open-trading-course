@@ -1,0 +1,14 @@
+{
+  "title": "Três dias comprado em WIN",
+  "ask": "Escolha quanto o preço de ajuste muda em cada dia.",
+  "d1": "Dia 1, em pontos",
+  "d2": "Dia 2, em pontos",
+  "d3": "Dia 3, em pontos",
+  "contracts": "Contratos",
+  "b1": "Ajuste do dia 1",
+  "b2": "Ajuste do dia 2",
+  "b3": "Ajuste do dia 3",
+  "verdict": "<strong>No fim, {total}. No pior momento, a conta teve de cobrir {worst}.</strong> O ajuste sai em dinheiro, mesmo sem fechar a posição.",
+  "smooth": "<strong>No fim, {total}, sem precisar cobrir nada no caminho.</strong>",
+  "note": "Exemplo fictício, sem custos. R$ 0,20 por ponto."
+}

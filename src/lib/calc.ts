@@ -8,6 +8,20 @@ export interface Calc { fields: Field[]; solve: (v: Record<string, number>) => A
 
 const f = (id: string, min: number, max: number, step: number, value: number, unit: Unit): Field => ({ id, min, max, step, value, unit });
 
+/** Position size for a mini contract, from an ATR stop. `atr` is [min, max, step, start]; stops round up to the tick. */
+function minisize(perPoint: number, atr: [number, number, number, number], tick: number): Calc {
+	return {
+		fields: [f('account', 500, 50000, 500, 5000, 'brl0'), f('risk', 0.25, 5, 0.25, 1, 'pct2'), f('atr', ...atr, tick < 1 ? 'dec1' : 'int'), f('mult', 0.5, 4, 0.5, 1.5, 'dec1')],
+		solve: ({ account, risk, atr: range, mult }) => {
+			const stop = Math.ceil((range * mult) / tick) * tick;
+			const money = (account * risk) / 100;
+			const each = stop * perPoint;
+			const n = Math.floor(money / each);
+			return { bars: [{ id: 'moneyBar', amount: [money, 'brl0'], tone: 'level' }, { id: 'eachBar', amount: [each, 'brl0'], tone: 'down' }], text: n < 1 ? 'none' : 'verdict', out: { stop: [stop, tick < 1 ? 'dec1' : 'int'], each: [each, 'brl0'], n: [n, 'int'], used: [n * each, 'brl0'], need: [(100 * each) / risk, 'brl0'] } };
+		},
+	};
+}
+
 export const CALCS: Record<string, Calc> = {
 	/** Split: more shares, lower price, same total. */
 	split: {
@@ -230,6 +244,63 @@ export const CALCS: Record<string, Calc> = {
 			const money = (balance * risk) / 100;
 			const size = (100 * money) / stop;
 			return { bars: [{ id: 'balanceBar', amount: [balance, 'cur0'], tone: 'level' }, { id: 'sizeBar', amount: [size, 'cur0'], tone: 'entry' }], text: size > balance ? 'over' : 'verdict', out: { money: [money, 'cur'], size: [size, 'cur0'], pct: [(100 * size) / balance, 'pct1'], gap: [(size * Math.min(100, stop * 3)) / 100, 'cur'] } };
+		},
+	},
+	/** Mini index: R$ 0.20 per point. The bar shows the smallest day trade margin, R$ 155 per contract. */
+	winpoint: {
+		fields: [f('level', 100000, 250000, 1000, 167000, 'int'), f('points', -5000, 5000, 5, -800, 'int'), f('contracts', 1, 20, 1, 1, 'int')],
+		solve: ({ level, points, contracts }) => {
+			const result = points * 0.2 * contracts;
+			return { bars: [{ id: 'marginBar', amount: [155 * contracts, 'brl0'], tone: 'level' }, { id: 'resultBar', amount: [result, 'brl0'], tone: result < 0 ? 'down' : 'up' }], text: result < 0 && -result > 155 * contracts ? 'past' : 'verdict', out: { size: [level * 0.2 * contracts, 'brl0'], result: [result, 'brl0'], pct: [(100 * points) / level, 'pct2'] } };
+		},
+	},
+	/** What an ordinary fall does to an account with little more than the minimum margin. Mini index at 167,000 points. */
+	minimargin: {
+		fields: [f('money', 200, 20000, 100, 1000, 'brl0'), f('contracts', 1, 20, 1, 3, 'int'), f('fall', 0.1, 6, 0.1, 1.5, 'pct1')],
+		solve: ({ money, contracts, fall }) => {
+			const loss = (contracts * 33400 * fall) / 100;
+			return { bars: [{ id: 'needBar', amount: [155 * contracts, 'brl0'], tone: 'level' }, { id: 'moneyBar', amount: [money, 'brl0'], tone: 'entry' }, { id: 'lossBar', amount: [loss, 'brl0'], tone: 'down' }], text: 155 * contracts > money ? 'short' : loss > money ? 'owe' : 'verdict', out: { size: [contracts * 33400, 'brl0'], lever: [(contracts * 33400) / money, 'int'], loss: [loss, 'brl0'], pct: [(100 * loss) / money, 'pct'], owed: [loss - money, 'brl0'] } };
+		},
+	},
+	/** Daily settlement of a long mini index position over three days. */
+	settlement: {
+		fields: [f('d1', -3000, 3000, 50, -1200, 'int'), f('d2', -3000, 3000, 50, -600, 'int'), f('d3', -3000, 3000, 50, 2400, 'int'), f('contracts', 1, 10, 1, 1, 'int')],
+		solve: ({ d1, d2, d3, contracts }) => {
+			const k = 0.2 * contracts;
+			const worst = Math.min(0, d1 * k, (d1 + d2) * k, (d1 + d2 + d3) * k);
+			const day = (id: string, v: number) => ({ id, amount: [v * k, 'brl0'] as [number, 'brl0'], tone: v < 0 ? ('down' as const) : ('up' as const) });
+			return { bars: [day('b1', d1), day('b2', d2), day('b3', d3)], text: worst < 0 ? 'verdict' : 'smooth', out: { total: [(d1 + d2 + d3) * k, 'brl0'], worst: [-worst, 'brl0'] } };
+		},
+	},
+	/** Monthly cost of day trading the mini index, 20 days. Slippage in points, for the round trip. */
+	minicost: {
+		fields: [f('trades', 1, 50, 1, 10, 'int'), f('contracts', 1, 20, 1, 1, 'int'), f('fee', 0.5, 6, 0.1, 0.5, 'brl'), f('slip', 0, 50, 5, 10, 'int'), f('target', 50, 2000, 50, 200, 'int')],
+		solve: ({ trades, contracts, fee, slip, target }) => {
+			const each = fee + slip * 0.2;
+			const share = (100 * each) / (target * 0.2);
+			return { bars: [{ id: 'targetBar', amount: [target * 0.2, 'brl'], tone: 'up' }, { id: 'eachBar', amount: [each, 'brl'], tone: 'down' }], text: share > 10 ? 'heavy' : 'light', out: { each: [each, 'brl'], share: [share, 'pct1'], month: [each * contracts * trades * 20, 'brl0'] } };
+		},
+	},
+	/** Win rate a scalp needs only to break even, before and after costs. Mini index, R$ 0.20 per point. */
+	scalp: {
+		fields: [f('target', 25, 500, 25, 75, 'int'), f('stop', 25, 500, 25, 75, 'int'), f('fee', 0.5, 6, 0.1, 0.5, 'brl'), f('slip', 0, 50, 5, 10, 'int')],
+		solve: ({ target, stop, fee, slip }) => {
+			const cost = fee / 0.2 + slip;
+			const free = (100 * stop) / (target + stop);
+			const real = Math.min(100, (100 * (stop + cost)) / (target + stop));
+			return { bars: [{ id: 'freeBar', amount: [free, 'pct1'], tone: 'level' }, { id: 'realBar', amount: [real, 'pct1'], tone: 'down' }], text: real >= 65 ? 'hard' : 'verdict', out: { cost: [cost, 'dec1'], real: [real, 'pct1'], extra: [real - free, 'pct1'] } };
+		},
+	},
+	/** Contracts from the ATR stop and the money at risk. */
+	winsize: minisize(0.2, [50, 1500, 10, 250], 5),
+	wdosize: minisize(10, [1, 40, 0.5, 6], 0.5),
+	/** Daily limit in money, for a given number of stops. */
+	dayloss: {
+		fields: [f('account', 500, 50000, 500, 5000, 'brl0'), f('contracts', 1, 20, 1, 1, 'int'), f('stop', 50, 2000, 50, 250, 'int'), f('losses', 1, 6, 1, 3, 'int')],
+		solve: ({ account, contracts, stop, losses }) => {
+			const day = contracts * stop * 0.2 * losses;
+			const pct = (100 * day) / account;
+			return { bars: [{ id: 'accountBar', amount: [account, 'brl0'], tone: 'level' }, { id: 'dayBar', amount: [day, 'brl0'], tone: 'down' }], text: pct > 3 ? 'heavy' : 'verdict', out: { day: [day, 'brl0'], pct: [pct, 'pct1'], each: [contracts * stop * 0.2, 'brl0'], days: [(account * 0.2) / day, 'dec1'] } };
 		},
 	},
 };
