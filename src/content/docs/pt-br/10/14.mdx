@@ -1,0 +1,49 @@
+---
+title: "Operar a favor da tendência (trend following)"
+lesson: "10.14"
+question: "O que é seguir tendência?"
+description: "Entrar com o movimento e sair só quando ele falha. Erra muito, ganha grande de vez em quando e sofre na lateral."
+level: essential
+minutes: 4
+tags: ["estilos", "tendência"]
+synonyms: ["trend following", "seguidor de tendência"]
+prerequisites: ["04.02", "06.25"]
+---
+
+import { RuleLab, Mistake, Exercise } from '@lesson';
+
+**Seguir tendência é aceitar entrar tarde e sair tarde para ficar com o meio de movimentos longos.** Você erra mais do que acerta, e poucas operações pagam todas as outras.
+
+## Siga a regra em três mercados
+
+<RuleLab rule="trend" />
+
+Compare o acerto e a média. **Mesmo no mercado bom para ela, a regra perde na maioria das vezes.** O ganho vem do tamanho dos acertos.
+
+## O que você precisa aceitar
+
+- Sequências longas de perdas pequenas.
+- Devolver uma parte do lucro em toda saída.
+- Nunca comprar no fundo nem vender no topo.
+
+## O que mata o estilo
+
+1. **Realizar cedo.** Se você corta os poucos ganhos grandes, sobra a coleção de perdas.
+2. **Um ativo só.** Tendências longas são raras. Quem vive disso acompanha muitos mercados.
+3. **Desistir no meio da sequência ruim.** A próxima operação pode ser a que paga.
+
+## Combina com
+
+Prazos longos, custo baixo, paciência e saída por trailing (aula 06.29).
+
+<Mistake>
+Pôr um alvo curto em uma regra de tendência para "acertar mais". O acerto sobe e a média cai, porque os ganhos grandes somem.
+</Mistake>
+
+<Exercise>
+Dez operações: sete perdas de 1R, dois ganhos de 1R e um de 8R. Qual é o resultado? E se o de 8R tivesse sido fechado em 2R?
+
+<Fragment slot="answer">
+−7 + 2 + 8 = +3R. Com 2R: −7 + 2 + 2 = −3R. Uma decisão mudou o sinal do mês.
+</Fragment>
+</Exercise>
