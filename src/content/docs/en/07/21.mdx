@@ -1,0 +1,52 @@
+---
+title: "Stochastic"
+lesson: "07.21"
+question: "What does the stochastic measure?"
+description: "Where the close sits within the recent band. Near 100, it closes at the highs. It is fast and noisy."
+level: essential
+minutes: 3
+tags: ["indicators", "momentum"]
+synonyms: ["stochastic oscillator", "%K", "%D", "George Lane"]
+prerequisites: ["07.19"]
+sourceHash: "bf6208b1b058"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**The stochastic says how high within the recent band price closed.** 100 is the top of the last 14 candles, 0 is the bottom. It was spread by **George Lane** from the 1950s on.
+
+## Count the extremes
+
+<IndicatorLab kind="stochastic" />
+
+## The calculation
+
+> %K = (close − low of the period) ÷ (high − low) × 100
+
+**%D** is the 3-period average of %K. The most used version, the "slow" one, already smooths %K, as in the exercise.
+
+## RSI or stochastic?
+
+| | RSI | Stochastic |
+| --- | --- | --- |
+| **Measures** | Size of rises against size of falls | Position in the band |
+| **Speed** | Calmer | More nervous |
+| **Extremes** | 30 and 70 | 20 and 80 |
+
+Choose **one**. They agree almost always, and the agreement adds nothing.
+
+## Where it helps
+
+In an already defined **range**, leaving the 20 zone with price at the lower edge is a reasonable trigger. In a trend, it spends all its time stuck at 80 or 20.
+
+<Mistake>
+Trading every crossing of %K and %D. There are dozens per week, and most happen in the middle of the band.
+</Mistake>
+
+<Exercise>
+High of the period 60, low 50, close 58. What is %K?
+
+<Fragment slot="answer">
+(58 − 50) ÷ 10 × 100 = 80.
+</Fragment>
+</Exercise>
