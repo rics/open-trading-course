@@ -1,0 +1,51 @@
+---
+title: "Stop in points in WIN: sizing it with ATR"
+lesson: "18.29"
+question: "How many points of stop should you use in WIN?"
+description: "The number comes from the chart and the day's ATR, not from a fixed value. Then the contracts adjust to the stop."
+level: essential
+minutes: 4
+tags: ["futures", "stop loss", "ATR"]
+synonyms: ["WIN stop", "ATR", "stop in points"]
+prerequisites: ["05.02", "07.11", "18.07"]
+reviewed: 2026-12-28
+sourceHash: "66780ec5ce68"
+---
+
+import { LessonChart, CalcLab, Mistake, Exercise } from '@lesson';
+
+**Enough to be behind the level and outside the noise, between 1 and 2 ATRs of your chart.** A fixed 200-point stop can be wide on a calm day and useless on a rough one.
+
+<LessonChart scene="win-atr-stop" />
+
+## Calculate
+
+<CalcLab kind="winsize" />
+
+## Step by step
+
+1. Look at the 14-period ATR on **your** timeframe. On 5 minutes it may be 250 points. On 15, 450.
+2. Find the place where the idea dies: behind the low, the level, the candle.
+3. Compare. If that place is less than 1 ATR away, widen it to 1 or 1.5.
+4. If it is more than 2.5 ATRs away, the entry may be late. Pass.
+5. Calculate the contracts last.
+
+## The ATR changes within the day
+
+In the morning it is larger than at lunch. The value on the screen is an average of the last candles, so at 9:15 it still mixes the end of yesterday with the start of today. If in doubt, use the average size of the candles at the same time on recent days.
+
+## If the answer is zero contracts
+
+It is an answer, not a defect. The right stop does not fit your account today. Look for an entry closer to the level, use a smaller timeframe or stay in the simulator.
+
+<Mistake>
+Shortening the stop until 1 contract fits. You only swapped a possible loss for an almost certain one.
+</Mistake>
+
+<Exercise>
+An ATR of 300 points, a stop of 1.5 ATR, an R$10,000 account and 1% risk. How many contracts?
+
+<Fragment slot="answer">
+450 points × R$0.20 = R$90 per contract. R$100 ÷ 90 = 1 contract.
+</Fragment>
+</Exercise>

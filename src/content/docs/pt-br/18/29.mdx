@@ -1,0 +1,50 @@
+---
+title: "Stop em pontos no WIN: dimensionando pelo ATR"
+lesson: "18.29"
+question: "Quantos pontos de stop usar no WIN?"
+description: "O número sai do gráfico e do ATR do dia, e não de um valor fixo. Depois, os contratos se ajustam ao stop."
+level: essential
+minutes: 4
+tags: ["futuros", "stop", "ATR"]
+synonyms: ["stop WIN", "ATR", "stop em pontos"]
+prerequisites: ["05.02", "07.11", "18.07"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, CalcLab, Mistake, Exercise } from '@lesson';
+
+**O suficiente para ficar atrás do nível e fora do ruído, entre 1 e 2 ATRs do seu gráfico.** Um stop fixo de 200 pontos pode ser largo em um dia calmo e inútil em um dia agitado.
+
+<LessonChart scene="win-atr-stop" />
+
+## Calcule
+
+<CalcLab kind="winsize" />
+
+## Passo a passo
+
+1. Olhe o ATR de 14 períodos no **seu** tempo gráfico. Em 5 minutos ele pode ser de 250 pontos. Em 15, de 450.
+2. Ache o lugar em que a ideia morre: atrás do fundo, do nível, do candle.
+3. Compare. Se esse lugar está a menos de 1 ATR, aumente até 1 ou 1,5.
+4. Se está a mais de 2,5 ATRs, talvez a entrada esteja atrasada. Passe.
+5. Calcule os contratos por último.
+
+## O ATR muda no mesmo dia
+
+De manhã ele é maior do que no almoço. O valor da tela é uma média dos últimos candles, então às 9h15 ele ainda mistura o fim de ontem com o começo de hoje. Na dúvida, use o tamanho médio dos candles do mesmo horário nos últimos dias.
+
+## Se der zero contratos
+
+É uma resposta, e não um defeito. O stop certo não cabe na sua conta hoje. Procure uma entrada mais perto do nível, use um tempo gráfico menor ou fique no simulador.
+
+<Mistake>
+Encurtar o stop até caber 1 contrato. Você só trocou uma perda possível por uma quase certa.
+</Mistake>
+
+<Exercise>
+ATR de 300 pontos, stop de 1,5 ATR, conta de R$ 10.000 e risco de 1%. Quantos contratos?
+
+<Fragment slot="answer">
+450 pontos × R$ 0,20 = R$ 90 por contrato. R$ 100 ÷ 90 = 1 contrato.
+</Fragment>
+</Exercise>
