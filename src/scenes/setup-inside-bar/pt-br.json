@@ -1,0 +1,23 @@
+{
+  "title": "Inside bar com e sem tendência",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Tendência de alta com um candle grande até 50 e um inside bar dentro dele. Compra a 50,1, stop em 48,9 e alvo em 52,5, atingido.",
+  "alt.bad": "Tendência de alta com um candle grande até 50 e um inside bar dentro dele. Compra a 50,1. O preço volta e aciona o stop em 48,9.",
+  "alt.skip": "Inside bar no meio de um range. O preço sai por cima, volta e sai por baixo.",
+  "entry": "compra 50,1",
+  "stop": "stop 48,9",
+  "target": "alvo 52,5",
+  "mt": "máxima da mãe",
+  "mb": "mínima da mãe",
+  "s1": "<strong>Contexto.</strong> Tendência de alta. O último candle, a barra-mãe, é grande e a favor.",
+  "s2": "<strong>Sinal.</strong> O candle seguinte cabe inteiro dentro da barra-mãe. O mercado fez uma pausa.",
+  "s3": "<strong>Gatilho.</strong> O preço passa da máxima da barra-mãe, em 50.",
+  "s4": "<strong>Stop abaixo do inside bar, alvo em 2R.</strong> Risco de 1,2 e ganho de 2,4, ou 2R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +2R, menos os custos.",
+  "b5": "<strong>O preço volta por dentro da pausa e aciona o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>Sem tendência.</strong> O preço vai e volta dentro de um range.",
+  "k2": "<strong>Aparece um inside bar.</strong> A pausa não tem movimento nenhum para continuar.",
+  "k3": "<strong>O preço sai por cima, volta e sai por baixo.</strong> No meio do range, os dois lados são armadilha."
+}
