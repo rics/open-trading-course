@@ -1,0 +1,10 @@
+{
+  "title": "The index and its future",
+  "alt.main": "The two lines move together, with the future about 1,500 points higher.",
+  "x": "one day, from 10:00",
+  "i": "Ibovespa",
+  "w": "WIN",
+  "s1": "<strong>The Ibovespa is calculated from stock prices,</strong> in thousands of points.",
+  "s2": "<strong>WIN moves right along, about 1,500 points higher in this example.</strong> That distance is the interest until expiry.",
+  "s3": "<strong>If the distance changes, robots buy one and sell the other.</strong> That is why it hardly changes."
+}

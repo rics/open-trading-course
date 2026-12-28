@@ -1,0 +1,54 @@
+---
+title: "Correlação WIN x Ibovespa à vista"
+lesson: "18.16"
+question: "O WIN segue o Ibovespa ou o contrário?"
+description: "Os dois andam juntos, e o futuro costuma reagir primeiro. O número é diferente por causa dos juros, e não porque um está errado."
+level: essential
+minutes: 4
+tags: ["futuros", "mini-índice"]
+synonyms: ["base", "Ibovespa à vista", "arbitragem"]
+prerequisites: ["18.02"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Os dois andam colados, e nas notícias o futuro costuma se mexer primeiro.** É mais rápido vender um contrato do que dezenas de ações. Em seguida, a arbitragem leva o preço para as ações.
+
+<LessonChart scene="win-and-ibov" />
+
+## Por que o número é diferente
+
+A distância entre os dois se chama **base**. Ela vem dos juros até o vencimento, menos os dividendos do período. Com juros perto de 14% ao ano e 50 dias pela frente, a base fica perto de 1,5% a 2%. Ela encolhe a cada dia e acaba em zero no vencimento.
+
+Não use níveis do Ibovespa direto no WIN. O suporte de 165.000 do índice está em outro número no contrato.
+
+## O que dá para observar
+
+- **Das 9h às 10h**, o WIN negocia sozinho, sem as ações abertas. Os preços dessa hora são mais frágeis.
+- **As ações grandes.** Se o WIN sobe e Vale, Itaú e Petrobras não acompanham, a alta tem pouco apoio.
+- **O calendário das ações.** Em dia de resultado de um peso-pesado, o índice pode andar por uma empresa só.
+
+## O que não dá para ganhar com isso
+
+A diferença entre os dois é disputada por computadores em milésimos de segundo. Uma pessoa não consegue lucrar com ela. Use a relação para entender o contexto, e não como sinal.
+
+<Mistake>
+Dizer que o WIN está "caro" porque está acima do Ibovespa. Os juros explicam a diferença.
+</Mistake>
+
+<Exercise>
+O Ibovespa está a 167.000, e faltam 34 dias úteis para o vencimento. Com juros de 14% ao ano e sem dividendos, onde o WIN deveria estar?
+
+<Fragment slot="answer">
+167.000 × 1,14^(34/252) ≈ 169.980. Perto de 3.000 pontos acima.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Futuro de Ibovespa e mini-índice](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3).
+- [Manual de Apreçamento: Futuros](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3).
+- [Fechamento de 23 de dezembro de 2026](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/) (InfoMoney).
+</Sources>
