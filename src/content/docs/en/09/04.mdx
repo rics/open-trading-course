@@ -1,0 +1,50 @@
+---
+title: "Time & sales: what has already traded"
+lesson: "09.04"
+question: "How do I read time & sales?"
+description: "It is the list of completed trades: time, price, size and who was the aggressor. What is there has happened."
+level: essential
+minutes: 3
+tags: ["order flow", "tape reading"]
+synonyms: ["time and sales", "T&S", "tape"]
+prerequisites: ["09.03"]
+sourceHash: "1f91bdc9ad2b"
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**Time & sales lists every completed trade, from newest to oldest.** Unlike the book, nothing there can be cancelled by someone who changed their mind. It is fact.
+
+## Watch the list
+
+<FlowLab show="tape" />
+
+## What each line carries
+
+- **Price and size.**
+- **Aggressor:** who executed at market. Green for buying, red for selling.
+- **Time**, often with milliseconds.
+
+## What to observe
+
+1. **Rhythm.** Did it speed up on reaching the level?
+2. **Size.** Are trades larger than usual?
+3. **Result.** Did price move with it? It is the most important question, and it leads to lesson 09.07.
+
+## Limits
+
+- A large order appears as **several trades**, one for each order it met.
+- Some platforms merge trades from the same instant, others do not. Always compare on the same one.
+- In fast markets, reading line by line is impossible. You watch the rhythm.
+
+<Mistake>
+Trying to read every line. The eye tires in minutes. Set a size filter and look at the list only when price is at a level.
+</Mistake>
+
+<Exercise>
+Ten lines in a row of buying 5, at the same price and the same instant. Is that ten people?
+
+<Fragment slot="answer">
+It is probably one buy order for 50 that met ten sell orders of 5 in the queue.
+</Fragment>
+</Exercise>
