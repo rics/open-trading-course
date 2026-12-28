@@ -841,5 +841,47 @@
       "term": "Averaging down",
       "definition": "Buying more of a losing position to lower the average purchase price."
     }
+  },
+  {
+    "id": "price-action",
+    "lessons": [
+      "06.01"
+    ],
+    "pt-br": {
+      "term": "Price action",
+      "definition": "Leitura do próprio movimento do preço (direção, lugar e reação) para tomar decisões."
+    },
+    "en": {
+      "term": "Price action",
+      "definition": "Reading the movement of price itself (direction, place and reaction) to make decisions."
+    }
+  },
+  {
+    "id": "zone-of-interest",
+    "lessons": [
+      "06.11"
+    ],
+    "pt-br": {
+      "term": "Zona de interesse",
+      "definition": "Faixa de preço marcada com antecedência em que se aceita procurar uma entrada."
+    },
+    "en": {
+      "term": "Zone of interest",
+      "definition": "A price band marked in advance where you accept looking for an entry."
+    }
+  },
+  {
+    "id": "confluence",
+    "lessons": [
+      "06.16"
+    ],
+    "pt-br": {
+      "term": "Confluência",
+      "definition": "Fatores independentes que apontam para a mesma decisão no mesmo lugar."
+    },
+    "en": {
+      "term": "Confluence",
+      "definition": "Independent factors that point to the same decision in the same place."
+    }
   }
 ]

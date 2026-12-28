@@ -1,0 +1,86 @@
+{
+  "title": "Eight questions on Module 6",
+  "ask": "Each answer points to the lesson to review.",
+  "items": [
+    {
+      "q": "In what order do you read the chart?",
+      "options": [
+        "Candle, place, direction",
+        "Direction, place, reaction",
+        "Place, volume, news"
+      ],
+      "answer": 1,
+      "why": "The candle is the last question. (Lesson 06.01)"
+    },
+    {
+      "q": "A perfect pin bar appears in the middle of a range. What is it worth?",
+      "options": [
+        "A lot, because it is perfect",
+        "Little, because it lacks a place",
+        "It depends on the color"
+      ],
+      "answer": 1,
+      "why": "Without context, it is only a shape. (Lesson 06.03)"
+    },
+    {
+      "q": "Which of these is a trigger?",
+      "options": [
+        "Price reached support",
+        "Price went one tick past the signal candle's high",
+        "The trend is up"
+      ],
+      "answer": 1,
+      "why": "It is the exact event that fills the order. The others are context. (Lesson 06.04)"
+    },
+    {
+      "q": "You were waiting for the pullback, and price rose without returning. What do you do?",
+      "options": [
+        "Buy anyway",
+        "Accept it and write it down",
+        "Sell, because it is expensive"
+      ],
+      "answer": 1,
+      "why": "Missing some moves is part of the rule. (Lesson 06.12)"
+    },
+    {
+      "q": "Where does a good stop go after a rejection at support?",
+      "options": [
+        "Exactly at the candle's low",
+        "Beyond the area and the wick, with slack",
+        "Wherever the loss is $50"
+      ],
+      "answer": 1,
+      "why": "Structure plus slack. Then you calculate the quantity. (Lesson 06.14)"
+    },
+    {
+      "q": "Buy at 50, stop at 48, resistance from 52.5 to 53. The minimum is 1.5R. Do you enter?",
+      "options": [
+        "Yes",
+        "No",
+        "Only with half the size"
+      ],
+      "answer": 1,
+      "why": "The target would go near 52.4: 2.4 of gain for 2 of risk, or 1.2R. (Lesson 06.15)"
+    },
+    {
+      "q": "Which of these is a real confluence?",
+      "options": [
+        "Three oversold oscillators",
+        "An uptrend, a support and a rejection",
+        "Two lines at the same support"
+      ],
+      "answer": 1,
+      "why": "They are three different questions, with independent answers. (Lesson 06.16)"
+    },
+    {
+      "q": "When do you decide between a near and a far target?",
+      "options": [
+        "Before entering",
+        "When price reaches the near target",
+        "After checking the volume"
+      ],
+      "answer": 0,
+      "why": "With the trade open, fear or hope decides. (Lesson 06.31)"
+    }
+  ]
+}
