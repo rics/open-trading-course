@@ -1,0 +1,67 @@
+---
+/** Interactive exercise: slide a band until it catches the lows that form support. */
+import ChartSvg from './ChartSvg.astro';
+import { BAND, LOWS, scene } from '../../scenes/level-finder/scene';
+import { stringsFor } from '../../scenes';
+import { LAYOUTS, scales } from '../../lib/chart';
+import { toLocale, ui } from '../../i18n/ui';
+const { locale: raw, lang } = Astro.locals.starlightRoute;
+const locale = toLocale(raw);
+const t = stringsFor('level-finder', locale);
+const start = 51.5;
+---
+<level-finder class="figure tool not-content" data-band={BAND} data-lows={LOWS.join(' ')} data-text={JSON.stringify([t.v0, t.v1, t.v2, t.v3])}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div role="img" aria-label={t.alt}>
+		{(['wide', 'narrow'] as const).map((layout) => {
+			const L = LAYOUTS[layout];
+			const { y } = scales(scene.range, scene.candles.length, L);
+			return (
+				<ChartSvg scene={scene} t={t} layout={layout} lang={lang}>
+					<rect class="band" x={L.left} width={L.w - L.left - L.right} y={y(start + BAND / 2)} height={y(start) - y(start + BAND)} />
+				</ChartSvg>
+			);
+		})}
+	</div>
+	<label class="field">{t.field}<output>{start.toLocaleString(lang)}</output>
+		<input type="range" min="45.6" max="55.4" step="0.1" value={start} />
+	</label>
+	<p class="verdict" role="status">{t.v0}</p>
+	<p class="fictional">{ui(locale).fictional}</p>
+</level-finder>
+<script>
+	import { priceDrag } from '../../lib/drag';
+	class LevelFinder extends HTMLElement {
+		connectedCallback() {
+			const input = this.querySelector('input')!;
+			const band = Number(this.dataset.band);
+			const lows = this.dataset.lows!.split(' ').map(Number);
+			const texts: string[] = JSON.parse(this.dataset.text!);
+			const verdict = this.querySelector('.verdict')!;
+			const update = () => {
+				const mid = Number(input.value);
+				const caught = lows.filter((p) => Math.abs(p - mid) <= band / 2 + 1e-9).length;
+				this.querySelector('output')!.textContent = mid.toLocaleString(document.documentElement.lang, { minimumFractionDigits: 1 });
+				this.querySelectorAll<SVGSVGElement>('svg.chart').forEach((svg) => {
+					const { min, max, top, bottom } = svg.dataset;
+					const y = (p: number) => Number(top) + ((Number(max) - p) / (Number(max) - Number(min))) * (Number(bottom) - Number(top));
+					const rect = svg.querySelector('.band')!;
+					rect.setAttribute('y', String(y(mid + band / 2)));
+					rect.classList.toggle('found', caught === 3);
+				});
+				const text = texts[Math.min(caught, 3)];
+				if (verdict.textContent !== text) verdict.textContent = text;
+			};
+			input.addEventListener('input', update);
+			priceDrag(this, input);
+			update();
+		}
+	}
+	customElements.define('level-finder', LevelFinder);
+</script>
+<style>
+	.band { fill: var(--otc-accent); fill-opacity: 0.2; stroke: var(--otc-accent); stroke-width: 1.5; }
+	.band:global(.found) { fill: var(--otc-level-fill); fill-opacity: 1; stroke: var(--otc-level); }
+	level-finder :global(.price-tag) { display: none; }
+</style>

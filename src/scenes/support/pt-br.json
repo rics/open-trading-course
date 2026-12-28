@@ -1,0 +1,11 @@
+{
+  "title": "Como um suporte nasce, segura e perde força",
+  "alt.main": "Gráfico de candles. O preço cai de 104 até perto de 95 e sobe. Volta à mesma faixa, entre 94,2 e 95,5, mais duas vezes e sobe de novo. Na quarta visita, atravessa a faixa e continua caindo.",
+  "support": "suporte",
+  "broken": "rompeu",
+  "s1": "<strong>O preço cai.</strong> Quem vende aceita preços cada vez menores.",
+  "s2": "<strong>A queda para perto de 95 e o preço sobe.</strong> Por enquanto é só um fundo. Uma reação sozinha diz pouco.",
+  "s3": "<strong>O preço volta à mesma região e sobe outra vez.</strong> Agora dá para marcar uma faixa: aqui a compra já venceu a venda duas vezes.",
+  "s4": "<strong>Terceira reação.</strong> A faixa fica mais conhecida, mas repare que a subida foi menor do que as anteriores.",
+  "s5": "<strong>O suporte é rompido.</strong> Ele era uma região de interesse, não um piso garantido."
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Where should the stop go?",
+  "alt": "Candlestick chart with support between 100.5 and 101.7, entry at 102.6 and target at 107.6. After the entry, price falls back to 100.8 and then rises to the target.",
+  "ask": "Move the stop and see what changes. The money at risk is always $100.",
+  "field": "Stop",
+  "zone": "support",
+  "entry": "entry 102.6",
+  "target": "target 107.6",
+  "stop": "stop",
+  "hit": "<strong>Stopped out: −1R.</strong> The stop was inside the normal movement around support. Price reached it before rising.",
+  "ok": "<strong>Reached the target: +{r}R.</strong> The stop was below support, where the idea would be wrong.",
+  "far": "<strong>Reached the target, but earned only +{r}R.</strong> The stop is too far from support, so the target pays less for each dollar at risk.",
+  "size": "Risk per unit: {risk}. Position size: {n} units.",
+  "note": "This is a single example, built to show the difference. It does not prove that one distance is better.",
+  "edge": "<strong>Reached the target: +{r}R, but only just.</strong> The stop is still inside the support area. A slightly deeper pullback would have hit it."
+}

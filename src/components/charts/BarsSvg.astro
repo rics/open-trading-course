@@ -1,0 +1,37 @@
+---
+import { LAYOUTS, type BarScene, type Strings } from '../../lib/chart';
+interface Props { scene: BarScene; t: Strings; layout: 'wide' | 'narrow'; lang: string }
+const { scene, t, layout, lang } = Astro.props;
+const base = LAYOUTS[layout];
+const L = { ...base, h: layout === 'wide' ? 370 : 360, bottom: 48 };
+const right = L.w - L.right;
+const y = (v: number) => L.top + (1 - v / scene.max) * (L.h - L.top - L.bottom);
+const slot = (right - L.left) / scene.bars.length;
+const bw = Math.min(110, slot * 0.6);
+const num = (v: number) => v.toLocaleString(lang);
+---
+<svg class={`chart ${layout}`} viewBox={`0 0 ${L.w} ${L.h}`} aria-hidden="true">
+	<g class="grid">
+		{scene.ticks.map((v) => (
+			<Fragment>
+				<line x1={L.left} x2={right} y1={y(v)} y2={y(v)} />
+				<text x={L.w - 2} y={y(v) + 4} text-anchor="end">{num(v)}</text>
+			</Fragment>
+		))}
+	</g>
+	{scene.bars.map((b, i) => {
+		const cx = L.left + (i + 0.5) * slot;
+		return (
+			<g>
+				<text class="bar-name" x={cx} y={L.h - 26} text-anchor="middle">{t[b.label]}</text>
+				<rect class={`mark bar ${b.tone}`} data-step={b.step} x={cx - bw / 2} y={y(b.value)} width={bw} height={y(0) - y(b.value)} />
+				<text class={`mark bar-value ${b.tone}`} data-step={b.step} x={cx} y={y(b.value) + 22} text-anchor="middle">{num(b.value)}</text>
+				<text class={`mark bar-note ${b.tone}`} data-step={b.step} x={cx} y={L.h - 7} text-anchor="middle">{t[b.note]}</text>
+			</g>
+		);
+	})}
+	<g class="mark line level" data-step="1">
+		<line x1={L.left} x2={right} y1={y(scene.limit.value)} y2={y(scene.limit.value)} />
+		<text x={L.left + 2} y={y(scene.limit.value) - 7}>{t[scene.limit.label]}</text>
+	</g>
+</svg>

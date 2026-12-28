@@ -1,0 +1,101 @@
+/* Shared by animated charts and interactive tools. Colours come from tokens.css. */
+.figure { display: block; margin-block: 2rem; padding: 1.1rem 1.2rem 1rem; border: 1.5px solid var(--otc-rule); border-radius: 14px; container-type: inline-size; font-size: 1rem; }
+.figure p, .figure ol { margin: 0; }
+.figure-title { font-family: var(--otc-display); font-weight: 650; font-size: 1.15rem; line-height: 1.3; color: var(--otc-ink); }
+.fictional { margin-top: 0.8rem !important; font-size: 0.8rem; color: var(--otc-muted); }
+
+.chart { display: block; width: 100%; height: auto; margin-top: 0.6rem; font-family: var(--__sl-font); font-variant-numeric: tabular-nums; }
+.chart.wide { display: none; }
+@container (min-width: 34rem) { .chart.wide { display: block; } .chart.narrow { display: none; } }
+
+.chart .grid line { stroke: var(--otc-grid); }
+.chart text { font-size: 13px; font-weight: 600; fill: var(--otc-ink); }
+.chart .grid text { font-size: 11.5px; font-weight: 450; fill: var(--otc-muted); }
+.chart .labels text, .chart .mark.line text { paint-order: stroke; stroke: var(--otc-paper); stroke-width: 4px; stroke-linejoin: round; }
+
+/* Up candles are hollow and down candles are solid, so colour is never the only cue. */
+.candle line { stroke-width: 1.6; }
+.candle rect { stroke-width: 1.6; }
+.candle.up { stroke: var(--otc-up); fill: var(--otc-paper); }
+.candle.down { stroke: var(--otc-down); fill: var(--otc-down); }
+
+.price-tag line { stroke: var(--otc-muted); stroke-dasharray: 2 4; }
+.price-tag rect { fill: var(--otc-ink); }
+.price-tag text { fill: var(--otc-paper); font-size: 11.5px; }
+
+.zone { fill: var(--otc-level-fill); }
+.chart .zone-label { fill: var(--otc-level); }
+.ring { fill: none; stroke: var(--otc-ink); stroke-width: 2; }
+.note line { stroke: var(--otc-ink); stroke-width: 1.5; }
+.line line { stroke-width: 2; }
+.line.level line { stroke: var(--otc-level); }
+.chart .line.level text { fill: var(--otc-level); }
+.line.entry line { stroke: var(--otc-entry); }
+.chart .line.entry text { fill: var(--otc-entry); }
+.line.stop line { stroke: var(--otc-stop); stroke-dasharray: 7 5; }
+.chart .line.stop text { fill: var(--otc-stop); }
+.line.target line { stroke: var(--otc-target); stroke-dasharray: 2 4; stroke-linecap: round; stroke-width: 3; }
+.chart .line.target text { fill: var(--otc-target); }
+.box.risk { fill: var(--otc-stop); opacity: 0.16; }
+.box.reward { fill: var(--otc-target); opacity: 0.16; }
+.chart .box-label.risk { fill: var(--otc-stop); }
+.chart .box-label.reward { fill: var(--otc-target); }
+
+.bar.up { fill: var(--otc-paper); stroke: var(--otc-up); stroke-width: 2.5; }
+.bar.down { fill: var(--otc-down); }
+.chart .bar-value { font-size: 15px; }
+.chart .bar-value.down { fill: var(--otc-paper); }
+.chart .bar-note.up { fill: var(--otc-up); }
+.chart .bar-note.down { fill: var(--otc-down); }
+.chart .bar-name { font-weight: 500; fill: var(--otc-text); }
+
+/* Without JavaScript everything above is visible. With it, steps take over. */
+.live .candle:not(.on), .live .price-tag.off { visibility: hidden; }
+.live .mark { transition: opacity 0.45s ease-out, transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.live .mark:not(.on) { opacity: 0; }
+.live .zone, .live .box { transform-box: fill-box; transform-origin: left; }
+.live .zone:not(.on), .live .box:not(.on) { transform: scaleX(0); }
+.live .bar { transform-box: fill-box; transform-origin: bottom; }
+.live .bar:not(.on) { transform: scaleY(0); }
+.live .ring { transform-box: fill-box; transform-origin: center; }
+.live .ring:not(.on) { transform: scale(2.2); }
+@media (prefers-reduced-motion: reduce) { .live .mark { transition: none; } }
+
+.captions { padding-inline-start: 1.3rem; margin-top: 0.8rem !important; line-height: 1.5; color: var(--otc-text); }
+.captions strong { color: var(--otc-ink); }
+.live .captions { display: grid; padding: 0; list-style: none; }
+.live .captions li { grid-area: 1 / 1; visibility: hidden; }
+.live .captions li.on { visibility: visible; }
+
+.controls { display: none; align-items: center; gap: 0.25rem; margin-top: 0.8rem; }
+.live .controls { display: flex; }
+.controls button { display: inline-flex; align-items: center; justify-content: center; min-width: 2.5rem; height: 2.5rem; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--otc-ink); font: inherit; cursor: pointer; }
+.controls button:hover { background: var(--otc-panel-2); }
+.controls .play { white-space: nowrap; gap: 0.4rem; margin-inline-end: auto; padding-inline: 0.7rem 1rem; background: var(--otc-accent); color: var(--otc-on-accent); font-weight: 600; }
+.controls .play:hover { background: var(--otc-accent); filter: brightness(1.1); }
+@container (max-width: 24rem) {
+	.controls .play { padding-inline: 0.9rem; }
+	.controls .play .label { display: none; }
+}
+.i-play { width: 0; height: 0; margin-inline: 0.2rem; border-block: 0.4rem solid transparent; border-inline-start: 0.65rem solid currentColor; }
+.playing .i-play { width: 0.65rem; height: 0.8rem; border-block: 0; border-inline: 0.22rem solid currentColor; }
+.dots { display: flex; }
+.controls .dots button { min-width: 1.5rem; }
+.dots button::before { content: ''; width: 0.55rem; height: 0.55rem; border-radius: 50%; border: 1.5px solid var(--otc-muted); }
+.dots button[aria-current='step']::before { background: var(--otc-accent); border-color: var(--otc-accent); transform: scale(1.3); }
+
+.tabs { display: none; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.8rem; }
+.live .tabs, .tool .tabs { display: flex; }
+.tabs button { padding: 0.45rem 0.9rem; border: 1.5px solid var(--otc-rule); border-radius: 8px; background: none; color: var(--otc-text); font: inherit; font-size: 0.95rem; cursor: pointer; }
+.tabs button:is([aria-selected='true'], [aria-pressed='true']) { border-color: var(--otc-accent); background: var(--otc-accent-soft); color: var(--otc-ink); font-weight: 600; }
+
+/* Interactive tools */
+.block .tool { margin-block: 1.25rem; padding: 0; border: 0; }
+.block .tool .verdict { background: var(--otc-panel-2); }
+.tool .ask { margin-top: 0.35rem !important; line-height: 1.5; }
+.tool .field { display: block; margin-top: 1rem; font-weight: 500; color: var(--otc-ink); }
+.tool .field output { float: inline-end; font-weight: 700; font-variant-numeric: tabular-nums; }
+.tool input[type='range'] { display: block; width: 100%; height: 2rem; margin: 0; accent-color: var(--otc-accent); cursor: pointer; }
+.tool .verdict { margin-top: 0.9rem !important; padding: 0.9rem 1.1rem; border-radius: var(--otc-radius); background: var(--otc-panel); color: var(--otc-ink); line-height: 1.5; min-height: 5rem; }
+.tool .action { margin-top: 0.9rem; padding: 0.6rem 1rem; border: 0; border-radius: 8px; background: var(--otc-accent); color: var(--otc-on-accent); font: inherit; font-weight: 600; cursor: pointer; }
+.tool svg.drag { cursor: ns-resize; }

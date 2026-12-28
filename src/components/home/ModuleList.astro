@@ -1,0 +1,34 @@
+---
+import { hasPage, lessonEntry, lessons, lessonUrl, modules } from '../../lib/course';
+import { toLocale, ui } from '../../i18n/ui';
+const locale = toLocale(Astro.locals.starlightRoute.locale);
+const t = ui(locale);
+const done = lessons.filter((l) => lessonEntry(locale, l.id)).length;
+---
+<div class="not-content">
+	<p>{t.lessonsWritten(done, lessons.length)}</p>
+	<ol>
+		{modules.map((m) => {
+			const ready = m.lessons.filter((l) => hasPage(locale, l.id));
+			return (
+				<li>
+					<span class="n">{String(m.module).padStart(2, '0')}</span>
+					<div>
+						<strong>{m.title[locale]}</strong>
+						<small>{t.lessonsCount(m.lessons.length, m.lessons.filter((l) => l.core).length)}</small>
+						{ready.map((l) => <a href={lessonUrl(locale, l.id)}>{l.id} {l.title[locale]}</a>)}
+					</div>
+				</li>
+			);
+		})}
+	</ol>
+</div>
+<style>
+	p { margin: 0 0 1rem; color: var(--otc-muted); }
+	ol { margin: 0; padding: 0; list-style: none; }
+	li { display: flex; gap: 1rem; padding-block: 0.8rem; border-top: 1px solid var(--otc-rule); line-height: 1.4; }
+	.n { width: 1.6rem; color: var(--otc-muted); font-variant-numeric: tabular-nums; }
+	strong { display: block; color: var(--otc-ink); }
+	small { color: var(--otc-muted); font-size: 0.9rem; }
+	a { color: var(--otc-accent); display: block; width: fit-content; margin-top: 0.35rem; }
+</style>

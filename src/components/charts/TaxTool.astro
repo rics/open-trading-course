@@ -1,0 +1,69 @@
+---
+/** Interactive exercise: which tax rule applies to one month of regular (non day trade) sales on B3. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const { locale: raw } = Astro.locals.starlightRoute;
+const t = stringsFor('tax-tool', toLocale(raw));
+---
+<tax-tool class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="tabs">
+		<button type="button" data-asset="stocks" aria-pressed="true">{t.stocks}</button>
+		<button type="button" data-asset="etf" aria-pressed="false">{t.etf}</button>
+	</div>
+	<div class="meter" aria-hidden="true"><i /><b>R$ 20 mil</b></div>
+	<label class="field">{t.sold}<output />
+		<input name="sold" type="range" min="0" max="40000" step="500" value="15000" />
+	</label>
+	<label class="field">{t.gain}<output />
+		<input name="gain" type="range" min="0" max="10000" step="100" value="2000" />
+	</label>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</tax-tool>
+<script>
+	const LIMIT = 20000;
+	const RATE = 0.15;
+	class TaxTool extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const [sold, gain] = [...this.querySelectorAll('input')];
+			const buttons = [...this.querySelectorAll<HTMLButtonElement>('[data-asset]')];
+			const verdict = this.querySelector('.verdict')!;
+			const bar = this.querySelector<HTMLElement>('.meter i')!;
+			const money = (v: number) => v.toLocaleString(document.documentElement.lang, { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+			this.querySelector('.meter b')!.textContent = money(LIMIT);
+			let asset = 'stocks';
+			const update = () => {
+				// You cannot gain more than you sold for.
+				if (Number(gain.value) > Number(sold.value)) gain.value = sold.value;
+				const [s, g] = [Number(sold.value), Number(gain.value)];
+				const exempt = asset === 'stocks' && s <= LIMIT;
+				const key = asset === 'etf' ? 'etfTaxed' : exempt ? 'exempt' : 'taxed';
+				[s, g].forEach((v, i) => (this.querySelectorAll('output')[i].textContent = money(v)));
+				bar.style.transform = `scaleX(${s / Number(sold.max)})`;
+				this.classList.toggle('taxed', !exempt);
+				this.classList.toggle('no-limit', asset === 'etf');
+				verdict.innerHTML = t[key].replace('{gain}', money(g)).replace('{tax}', money(g * RATE));
+			};
+			buttons.forEach((b) =>
+				b.addEventListener('click', () => {
+					asset = b.dataset.asset!;
+					buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+					update();
+				}),
+			);
+			[sold, gain].forEach((i) => i.addEventListener('input', update));
+			update();
+		}
+	}
+	customElements.define('tax-tool', TaxTool);
+</script>
+<style>
+	.meter { position: relative; height: 3rem; margin-top: 2.6rem; border-radius: 6px; background: var(--otc-panel-2); }
+	.meter i { position: absolute; inset: 0; border-radius: 6px; background: var(--otc-up); transform-origin: left; transition: transform 0.2s ease-out, background-color 0.2s; }
+	.taxed .meter i { background: var(--otc-down); }
+	.meter b { position: absolute; left: 50%; bottom: 0; height: calc(100% + 1.5rem); padding-inline-start: 0.5rem; border-inline-start: 2.5px solid var(--otc-ink); font-size: 0.9rem; line-height: 1.2; color: var(--otc-ink); white-space: nowrap; }
+	.no-limit .meter b { opacity: 0.35; text-decoration: line-through; }
+</style>

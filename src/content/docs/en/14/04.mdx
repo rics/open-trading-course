@@ -1,0 +1,81 @@
+---
+title: Pullback to support/resistance
+lesson: "14.04"
+question: How do you trade a pullback to a level, with entry, stop and target set in advance?
+description: "Complete rule for the pullback to support or resistance setup: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 7
+tags: [setups, pullback, with the trend, support and resistance]
+synonyms: [retracement, buy the dip, pullback no suporte, retração]
+prerequisites: ["04.06", "04.08", "05.02", "05.03", "14.01"]
+sourceHash: "526ff8c66776"
+---
+
+import { LessonChart, StopLab, Mistake, Exercise } from '@lesson';
+
+This setup aims to **enter with the trend after a pullback**, in a region where price has reacted before. Its advantage is the stop: the level shows clearly where the idea no longer makes sense.
+
+The rule below describes buying at support. To sell at resistance, reverse everything: downtrend, rejection at the top of the area and a stop above it.
+
+## Watch the rule work and fail
+
+<LessonChart scene="pullback-setup" />
+
+## Context where it applies
+
+All three must be present:
+
+1. **An uptrend** on the chart you trade, with higher highs and higher lows.
+2. **Support marked before the pullback**, where price has reacted at least once.
+3. **Room before the next obstacle**: the distance to the last high must be at least 1.5 times the risk.
+
+## Entry trigger
+
+1. A candle enters the support area and closes above it, in the upper half of its own range. This is the **rejection candle**.
+2. Place a buy stop order one tick above its high.
+3. The order is valid **for the next candle only**. If it is not filled, cancel it.
+
+## Stop
+
+The stop goes **below support and below the low of the rejection candle**, with a small buffer. If price gets there, the region has failed and the reason for the trade is gone.
+
+In the example, the entry is 102.6 and the stop is 100.1. The risk is 2.5 points per unit. Position size comes from that number, never the other way around.
+
+## Target
+
+The target goes **just before the last high**, where selling may reappear. In the example, 107.6: that is 5 points of gain for 2.5 of risk, or 2R.
+
+With a 2R target, the break-even point is winning one trade in three, before costs. That is only arithmetic, not an estimate of how often the setup wins.
+
+## When not to trade
+
+- The trend is down, or price is moving sideways.
+- Price reaches the level with large candles and no sign of rejection.
+- The last high is less than 1.5R from the entry.
+- The level was drawn after price reacted.
+- Important news comes out in the next few minutes.
+
+## How to test it
+
+1. Pick one asset and one timeframe, and write the rule above without vague words. For example, define the size of the stop buffer.
+2. Move the chart forward candle by candle and record **every** occurrence, including the ones you would rather not trade.
+3. Write down each result in R, with costs and slippage included.
+4. Collect at least 100 occurrences before drawing conclusions. Then repeat on a period you have not used.
+
+The numbers in this lesson, such as 1.5R and one candle of validity, are starting points for the test. They are not proven values for every market.
+
+<Mistake>
+Tightening the stop until it sits inside support, to improve risk/reward on paper. Price often moves around inside the area before rising, and the short stop gets hit in trades that would have worked.
+</Mistake>
+
+<Exercise>
+In this trade, price still pulls back after the entry. Find the closest stop that survives the pullback, and compare it with a very distant one.
+
+<StopLab />
+
+What happens to position size as the stop moves away?
+
+<Fragment slot="answer">
+The pullback reaches 100.8, so a stop at 100.7 survives, but with no buffer at all. At 100.1, below the whole area, the trade pays 2R. At 98, it pays about 1R. With the risk fixed at $100, the farther the stop, the smaller the position: the maximum planned loss stays the same.
+</Fragment>
+</Exercise>

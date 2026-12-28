@@ -1,0 +1,86 @@
+/*
+ * Design tokens. Every colour in the course comes from here.
+ * The rules for using them are in docs/DESIGN.md.
+ */
+:root,
+:root[data-theme='dark'] {
+	--otc-paper: #10151c;
+	--otc-panel: #171e28;
+	--otc-panel-2: #202936;
+	--otc-rule: #2c3746;
+	--otc-ink: #eef2f6;
+	--otc-text: #c5ced9;
+	--otc-muted: #93a0b0;
+
+	--otc-accent: #9db1ff;
+	--otc-accent-soft: #25305a;
+	--otc-on-accent: #10151c;
+
+	/* Chart meanings */
+	--otc-up: #4fd1b0;
+	--otc-down: #ff8a6b;
+	--otc-level: #ffd45e;
+	--otc-level-fill: rgb(255 212 94 / 0.2);
+	--otc-entry: var(--otc-accent);
+	--otc-stop: var(--otc-down);
+	--otc-target: var(--otc-up);
+	--otc-grid: #242e3b;
+
+	--otc-radius: 10px;
+	--sl-font: 'Figtree Variable';
+	--otc-display: 'Bricolage Grotesque Variable', var(--__sl-font);
+}
+
+:root[data-theme='light'] {
+	--otc-paper: #ffffff;
+	--otc-panel: #f4f6f9;
+	--otc-panel-2: #e8ecf2;
+	--otc-rule: #d5dbe4;
+	--otc-ink: #131a24;
+	--otc-text: #333e4c;
+	--otc-muted: #5b6878;
+
+	--otc-accent: #2b46c8;
+	--otc-accent-soft: #e3e8fc;
+	--otc-on-accent: #ffffff;
+
+	--otc-up: #00775f;
+	--otc-down: #c23a18;
+	--otc-level: #8a6100;
+	--otc-level-fill: rgb(255 201 61 / 0.38);
+	--otc-grid: #e3e7ed;
+}
+
+/* Map the tokens onto Starlight's own variables. */
+:root,
+:root[data-theme='light'],
+:root[data-theme='dark'] {
+	--sl-color-white: var(--otc-ink);
+	--sl-color-gray-1: var(--otc-ink);
+	--sl-color-gray-2: var(--otc-text);
+	--sl-color-gray-3: var(--otc-muted);
+	--sl-color-gray-4: var(--otc-muted);
+	--sl-color-gray-5: var(--otc-rule);
+	--sl-color-gray-6: var(--otc-panel);
+	--sl-color-black: var(--otc-paper);
+	--sl-color-accent: var(--otc-accent);
+	--sl-color-accent-high: var(--otc-accent);
+	--sl-color-accent-low: var(--otc-accent-soft);
+	--sl-color-text: var(--otc-text);
+	--sl-color-text-accent: var(--otc-accent);
+	--sl-color-text-invert: var(--otc-on-accent);
+	--sl-color-bg: var(--otc-paper);
+	--sl-color-bg-nav: var(--otc-paper);
+	--sl-color-bg-sidebar: var(--otc-paper);
+	--sl-color-bg-inline-code: var(--otc-panel-2);
+	--sl-color-hairline: var(--otc-rule);
+	--sl-color-hairline-light: var(--otc-rule);
+	--sl-color-hairline-shade: var(--otc-rule);
+	--sl-sidebar-width: 20rem;
+	--sl-content-width: 46rem;
+	--sl-text-h1: clamp(2rem, 1.5rem + 2.2vw, 2.9rem);
+	--sl-text-h2: 1.6rem;
+	--sl-text-h3: 1.25rem;
+	--sl-text-body: 1.0625rem;
+	--sl-line-height: 1.68;
+}

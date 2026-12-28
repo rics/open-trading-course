@@ -1,0 +1,15 @@
+{
+  "title": "O limite olha para o total vendido, não para o lucro",
+  "alt.main": "Barras com o total de ações vendidas em três meses e uma linha em 20 mil reais. Mês A: 18 mil vendidos, ganho isento. Mês B: 26 mil vendidos, ganho tributado. Mês C: exatamente 20 mil vendidos, ganho isento.",
+  "limit": "limite: R$ 20 mil vendidos no mês",
+  "m1": "Mês A",
+  "m2": "Mês B",
+  "m3": "Mês C",
+  "n1": "isento",
+  "n2": "tributado",
+  "n3": "isento",
+  "s1": "<strong>Mês A: vendas de R$ 18 mil, com ganho de R$ 3 mil.</strong> O total vendido ficou dentro do limite. O ganho é isento.",
+  "s2": "<strong>Mês B: vendas de R$ 26 mil, com ganho de R$ 500.</strong> O ganho é bem menor, mas o total vendido passou do limite. Todo o ganho é tributado.",
+  "s3": "<strong>Mês C: vendas de exatamente R$ 20 mil.</strong> A regra diz “igual ou inferior”, então o ganho continua isento.",
+  "source": "Valores fictícios, em reais. Só ações no mercado à vista, sem day trade."
+}

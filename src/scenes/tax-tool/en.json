@@ -1,0 +1,12 @@
+{
+  "title": "Simulate one month",
+  "ask": "Change the asset, total sales and gain to see which rule applies.",
+  "stocks": "Spot stocks",
+  "etf": "Stock ETF",
+  "sold": "Total sold in the month",
+  "gain": "Gain in the month",
+  "exempt": "<strong>Exempt gain.</strong> Total stock sales were R$20,000 or less. If you file an annual return, you still have to report this gain.",
+  "taxed": "<strong>Taxed gain: 15% of {gain} = {tax}.</strong> Total sales passed R$20,000, and the tax is calculated on the whole gain.",
+  "etfTaxed": "<strong>Taxed gain: 15% of {gain} = {tax}.</strong> The R$20,000 exemption does not cover ETFs, whatever the total sold.",
+  "note": "Simplified: it ignores costs, earlier losses and tax withheld at source. Do not use it to work out your own tax."
+}

@@ -1,0 +1,59 @@
+---
+import { formatDate, hasPage, isBrazilOnly, isOutdated, lessonById, lessonUrl, modules } from '../../lib/course';
+import { levelName, toLocale, ui } from '../../i18n/ui';
+
+const { entry, lang, locale: rawLocale } = Astro.locals.starlightRoute;
+const locale = toLocale(rawLocale);
+const t = ui(locale);
+const d = entry.data;
+const lesson = d.lesson ? lessonById.get(d.lesson) : undefined;
+if (d.lesson && !lesson) throw new Error(`Lesson ${d.lesson} is not in src/data/curriculum.json`);
+const mod = lesson && modules[Number(lesson.id.slice(0, 2))];
+---
+{lesson && mod ? (
+	<header class="lesson">
+		<p class="where" data-pagefind-meta={`module:${t.module} ${mod.module}: ${mod.title[locale]}`}><span class="id">{lesson.id}</span>{t.module} {mod.module}: {mod.title[locale]}</p>
+		<h1 id="_top">{d.title}</h1>
+		{d.question && <p class="question">{d.question}</p>}
+		<ul class="facts">
+			{lesson.core && <li class="core">★ {t.core}</li>}
+			{d.level && <li>{levelName(locale, d.level)}</li>}
+			{d.minutes && <li>{d.minutes} {t.minutes}</li>}
+			{d.reviewed && <li>{t.reviewed} {formatDate(d.reviewed, lang)}</li>}
+			{isBrazilOnly(lesson.id) && locale !== 'pt-br' && <li>{t.brazil}</li>}
+		</ul>
+		{mod.module === 19 && <p class="notice" role="note">{t.taxNotice}</p>}
+		{isOutdated(locale, lesson.id) && <p class="notice" role="note">{t.outdated}</p>}
+		{(d.prerequisites.length > 0 || d.synonyms.length > 0) && (
+			<dl>
+				{d.prerequisites.length > 0 && (
+					<div><dt>{t.before}</dt><dd><ul>
+						{d.prerequisites.map((id) => {
+							const label = `${id} ${lessonById.get(id)?.title[locale]}`;
+							return <li>{hasPage(locale, id) ? <a href={lessonUrl(locale, id)}>{label}</a> : <span>{label} ({t.soon})</span>}</li>;
+						})}
+					</ul></dd></div>
+				)}
+				{d.synonyms.length > 0 && <div><dt>{t.alsoCalled}</dt><dd>{d.synonyms.join(', ')}</dd></div>}
+			</dl>
+		)}
+	</header>
+) : <h1 id="_top">{d.title}</h1>}
+
+<style>
+	h1 { margin: 0; font-size: var(--sl-text-h1); line-height: 1.08; font-weight: 700; color: var(--otc-ink); }
+	.where { display: flex; align-items: center; gap: 0.7rem; margin: 0 0 0.9rem; color: var(--otc-muted); font-size: 0.95rem; }
+	.id { padding: 0.1rem 0.5rem; border-radius: 5px; background: var(--otc-accent); color: var(--otc-on-accent); font-weight: 700; font-variant-numeric: tabular-nums; }
+	.question { margin: 0.9rem 0 0; font-size: 1.25rem; line-height: 1.45; color: var(--otc-text); max-width: 38rem; text-wrap: pretty; }
+	.facts { display: flex; flex-wrap: wrap; gap: 0.3rem 1.25rem; margin: 1.1rem 0 0; padding: 0; list-style: none; font-size: 0.925rem; color: var(--otc-muted); }
+	.core { color: var(--otc-level); font-weight: 600; }
+	.notice { margin: 1.4rem 0 0; padding: 1rem 1.2rem; border-radius: var(--otc-radius); background: var(--otc-level-fill); color: var(--otc-ink); line-height: 1.5; }
+	dl { margin: 1.4rem 0 0; padding-top: 1rem; border-top: 1px solid var(--otc-rule); font-size: 0.925rem; line-height: 1.5; }
+	dl > div { display: grid; grid-template-columns: 10rem 1fr; gap: 1rem; }
+	dl > div + div { margin-top: 0.5rem; }
+	dt { color: var(--otc-muted); }
+	dd { margin: 0; }
+	dd a { color: var(--otc-accent); }
+	dd ul { margin: 0; padding: 0; list-style: none; }
+	@media (max-width: 40rem) { dl > div { grid-template-columns: 1fr; gap: 0; } }
+</style>

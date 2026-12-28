@@ -1,0 +1,11 @@
+{
+  "title": "How support forms, holds and gives way",
+  "alt.main": "Candlestick chart. Price falls from 104 to around 95 and rises. It returns to the same area, between 94.2 and 95.5, two more times and rises again. On the fourth visit it goes through the area and keeps falling.",
+  "support": "support",
+  "broken": "broken",
+  "s1": "<strong>Price falls.</strong> Sellers accept lower and lower prices.",
+  "s2": "<strong>The fall stops near 95 and price rises.</strong> For now this is just one low. A single reaction says little.",
+  "s3": "<strong>Price returns to the same region and rises again.</strong> Now we can mark an area: buyers have beaten sellers here twice.",
+  "s4": "<strong>Third reaction.</strong> The area is better known, but notice that this rise was smaller than the earlier ones.",
+  "s5": "<strong>Support breaks.</strong> It was a region of interest, not a guaranteed floor."
+}

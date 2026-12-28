@@ -1,0 +1,15 @@
+---
+import Pagination from './Pagination.astro';
+import { ui } from '../../i18n/ui';
+const { entry, locale } = Astro.locals.starlightRoute;
+const t = ui(locale);
+---
+<footer>
+	{entry.data.tags?.length > 0 && <p class="tags">{t.tags}: {entry.data.tags.join(', ')}</p>}
+	<Pagination />
+	<p class="disclaimer" data-pagefind-ignore>{t.disclaimer}</p>
+</footer>
+<style>
+	.tags { margin: 2.5rem 0 0; font-size: 0.925rem; color: var(--otc-muted); }
+	.disclaimer { margin: 2.5rem 0 1rem; padding-top: 1.2rem; border-top: 1px solid var(--otc-rule); font-size: 0.9rem; line-height: 1.5; color: var(--otc-muted); }
+</style>

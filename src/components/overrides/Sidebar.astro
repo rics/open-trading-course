@@ -1,0 +1,124 @@
+---
+import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
+import { hasPage, lessonUrl, localeUrl, modules } from '../../lib/course';
+import { toLocale, ui } from '../../i18n/ui';
+
+const route = Astro.locals.starlightRoute;
+const locale = toLocale(route.locale);
+const t = ui(locale);
+const current = route.entry.data.lesson;
+const path = Astro.url.pathname;
+const pad = (n: number) => String(n).padStart(2, '0');
+const pages = [
+	{ href: localeUrl(locale), label: t.home },
+	{ href: localeUrl(locale, 'glossary'), label: t.glossary },
+];
+---
+<course-index data-keywords={`${localeUrl(locale)}keywords.json`}>
+	<form role="search" action={localeUrl(locale, 'search')}>
+		<input type="search" name="q" placeholder={t.filter} aria-label={t.filter} aria-describedby="index-hint" autocomplete="off" />
+		<p id="index-hint" class="hint">{t.filterHint}</p>
+		<p class="none" role="status" hidden>{t.filterNone}</p>
+	</form>
+	<ul class="pages">
+		{pages.map((p) => <li><a href={p.href} aria-current={path === p.href ? 'page' : undefined}>{p.label}</a></li>)}
+	</ul>
+	{modules.map((m) => (
+		<details open={current?.startsWith(`${pad(m.module)}.`)}>
+			<summary><span class="n">{pad(m.module)}</span><span>{m.title[locale]}</span></summary>
+			<ol>
+				{m.lessons.map((l) => {
+					const label = (
+						<Fragment>
+							<span class="n">{l.id.slice(3)}</span>
+							<span>{l.title[locale]}{l.core && <b title={t.core}>★<span class="sr-only"> {t.coreShort}</span></b>}</span>
+						</Fragment>
+					);
+					return (
+						<li data-id={l.id}>
+							{hasPage(locale, l.id)
+								? <a href={lessonUrl(locale, l.id)} aria-current={l.id === current ? 'page' : undefined}>{label}</a>
+								: <span class="soon" title={t.soon}>{label}</span>}
+						</li>
+					);
+				})}
+			</ol>
+		</details>
+	))}
+</course-index>
+<div class="md:sl-hidden"><MobileMenuFooter /></div>
+
+<script>
+	const plain = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+
+	class CourseIndex extends HTMLElement {
+		connectedCallback() {
+			const input = this.querySelector('input')!;
+			const none = this.querySelector<HTMLElement>('.none')!;
+			const groups = [...this.querySelectorAll('details')].map((details) => ({
+				details,
+				wasOpen: details.open,
+				title: plain(details.querySelector('summary')!.textContent!),
+				items: [...details.querySelectorAll('li')].map((li) => ({ li, id: li.dataset.id!, text: plain(li.textContent!) })),
+			}));
+			let keywords: Record<string, string> | undefined;
+
+			const filter = () => {
+				const words = plain(input.value).split(/\s+/).filter(Boolean);
+				let found = 0;
+				for (const g of groups) {
+					let shown = 0;
+					for (const { li, id, text } of g.items) {
+						const all = `${id} ${text} ${keywords?.[id] ?? ''}`;
+						const hit = words.every((w) => all.includes(w));
+						li.hidden = !hit;
+						if (hit) shown++;
+					}
+					g.details.hidden = shown === 0;
+					g.details.open = words.length ? shown > 0 : g.wasOpen;
+					found += shown;
+				}
+				none.hidden = found > 0;
+			};
+
+			input.addEventListener('input', filter);
+			input.addEventListener('focus', async () => {
+				if (keywords) return;
+				keywords = {};
+				try {
+					const res = await fetch(this.dataset.keywords!);
+					if (res.ok) keywords = await res.json();
+				} catch { /* Titles still filter without the extra keywords. */ }
+				if (input.value) filter();
+			});
+
+			// Bring the open lesson into view inside the index, without moving the page.
+			const active = this.querySelector<HTMLElement>('ol [aria-current]');
+			const pane = document.getElementById('starlight__sidebar');
+			if (active && pane) pane.scrollTop = active.offsetTop - pane.clientHeight / 2;
+		}
+	}
+	customElements.define('course-index', CourseIndex);
+</script>
+
+<style>
+	course-index { display: block; font-size: 0.925rem; line-height: 1.35; padding-bottom: 2rem; }
+	form { position: sticky; top: 0; z-index: 1; margin: -1rem -0.5rem 0.75rem; padding: 1rem 0.5rem 0.5rem; background: var(--otc-paper); }
+	input { width: 100%; padding: 0.6rem 0.8rem; border: 1.5px solid var(--otc-rule); border-radius: 8px; background: var(--otc-panel); color: var(--otc-ink); font: inherit; font-size: 1rem; }
+	input::placeholder { color: var(--otc-muted); opacity: 1; }
+	.hint, .none { margin: 0.4rem 0 0; font-size: 0.8rem; color: var(--otc-muted); }
+	ul, ol { list-style: none; padding: 0; margin: 0; }
+	.pages { margin-bottom: 0.75rem; }
+	summary { display: flex; gap: 0.6rem; padding: 0.5rem; border-radius: 6px; cursor: pointer; font-weight: 600; color: var(--otc-ink); }
+	summary::-webkit-details-marker { display: none; }
+	summary:hover, a:hover { background: var(--otc-panel); }
+	.n { flex: none; width: 1.4rem; color: var(--otc-muted); font-weight: 500; font-variant-numeric: tabular-nums; }
+	details ol { margin: 0.1rem 0 0.6rem; }
+	a, .soon { display: flex; gap: 0.6rem; padding: 0.35rem 0.5rem; border-radius: 6px; text-decoration: none; color: var(--otc-text); }
+	.pages a { font-weight: 600; color: var(--otc-ink); }
+	.soon { color: var(--otc-muted); }
+	b { margin-inline-start: 0.35em; font-weight: 400; font-size: 0.8em; color: var(--otc-level); }
+	ol a { font-weight: 600; color: var(--otc-ink); }
+	course-index [aria-current='page'], course-index [aria-current='page']:hover { background: var(--otc-accent); color: var(--otc-on-accent); }
+	course-index [aria-current='page'] :is(.n, b) { color: inherit; }
+</style>

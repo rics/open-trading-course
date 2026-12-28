@@ -1,0 +1,59 @@
+---
+/**
+ * Animated, step-by-step chart. Usage in a lesson: <LessonChart scene="support" />
+ * A scene folder has scene.ts (drawing) and one JSON of text per language.
+ */
+import { Icon } from '@astrojs/starlight/components';
+import ChartSvg from './ChartSvg.astro';
+import BarsSvg from './BarsSvg.astro';
+import { sceneFor } from '../../scenes';
+import { toLocale, ui } from '../../i18n/ui';
+
+interface Props { scene: string }
+const { locale: raw, lang } = Astro.locals.starlightRoute;
+const locale = toLocale(raw);
+const u = ui(locale);
+const { views, t } = sceneFor(Astro.props.scene, locale);
+const uid = `chart-${Astro.props.scene}`;
+const captionId = (key: string) => {
+	if (!t[key]) throw new Error(`Missing chart text "${key}" in ${Astro.props.scene}/${locale}.json`);
+	return t[key];
+};
+---
+<otc-chart class="figure not-content" role="group" aria-label={t.title} data-play={u.play} data-pause={u.pause} data-replay={u.replay}>
+	<p class="figure-title">{t.title}</p>
+	{views.length > 1 && (
+		<div class="tabs" role="tablist" aria-label={t.title}>
+			{views.map((v, i) => (
+				<button type="button" role="tab" id={`${uid}-tab-${v.id}`} aria-controls={`${uid}-${v.id}`} aria-selected={String(i === 0)} tabindex={i ? -1 : 0}>{captionId(`tab.${v.id}`)}</button>
+			))}
+		</div>
+	)}
+	{views.map((v, i) => {
+		const until = v.scene.kind === 'candles' ? v.scene.steps.map((s) => s.until) : v.scene.steps.map(() => -1);
+		return (
+			<div class="view" id={`${uid}-${v.id}`} {...(views.length > 1 ? { role: 'tabpanel', 'aria-labelledby': `${uid}-tab-${v.id}` } : {})} data-until={until.join(' ')} data-first={i === 0 ? '' : undefined}>
+				<div class="stage" role="img" aria-label={captionId(`alt.${v.id}`)}>
+					{(['wide', 'narrow'] as const).map((layout) =>
+						v.scene.kind === 'candles'
+							? <ChartSvg scene={v.scene} t={t} layout={layout} lang={lang} />
+							: <BarsSvg scene={v.scene} t={t} layout={layout} lang={lang} />,
+					)}
+				</div>
+				<ol class="captions">{v.scene.steps.map((s) => <li set:html={captionId(s.text)} />)}</ol>
+				<div class="controls">
+					<button type="button" class="play" aria-label={u.play}><span class="i-play" /><span class="label">{u.play}</span></button>
+					<button type="button" class="prev" aria-label={u.stepPrev}><Icon name="left-arrow" size="1.2rem" /></button>
+					<div class="dots">
+						{v.scene.steps.map((_, k) => <button type="button" aria-label={`${u.step} ${k + 1}`} />)}
+					</div>
+					<button type="button" class="next" aria-label={u.stepNext}><Icon name="right-arrow" size="1.2rem" /></button>
+				</div>
+			</div>
+		);
+	})}
+	<p class="fictional">{t.source ?? u.fictional}</p>
+</otc-chart>
+<script>
+	import '../../lib/player';
+</script>

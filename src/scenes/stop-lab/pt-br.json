@@ -1,0 +1,16 @@
+{
+  "title": "Onde colocar o stop?",
+  "alt": "Gráfico de candles com suporte entre 100,5 e 101,7, entrada em 102,6 e alvo em 107,6. Depois da entrada, o preço recua até 100,8 e então sobe até o alvo.",
+  "ask": "Mova o stop e veja o que muda. O risco em dinheiro é sempre R$ 100.",
+  "field": "Stop",
+  "zone": "suporte",
+  "entry": "entrada 102,6",
+  "target": "alvo 107,6",
+  "stop": "stop",
+  "hit": "<strong>Stop acionado: −1R.</strong> O stop estava dentro da oscilação normal do suporte. O preço o alcançou antes de subir.",
+  "ok": "<strong>Chegou ao alvo: +{r}R.</strong> O stop ficou abaixo do suporte, onde a ideia estaria errada.",
+  "far": "<strong>Chegou ao alvo, mas valeu só +{r}R.</strong> O stop está longe demais do suporte: o alvo paga menos para cada real arriscado.",
+  "size": "Risco por unidade: {risk}. Tamanho da posição: {n} unidades.",
+  "note": "Este é um único exemplo, montado para mostrar a diferença. Não prova que uma distância é melhor.",
+  "edge": "<strong>Chegou ao alvo: +{r}R, por muito pouco.</strong> O stop ainda está dentro da faixa de suporte. Um recuo um pouco maior o teria acionado."
+}

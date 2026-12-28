@@ -1,0 +1,349 @@
+[
+  {
+    "id": "support",
+    "lessons": [
+      "04.08"
+    ],
+    "pt-br": {
+      "term": "Suporte",
+      "definition": "Região de preço onde a queda já parou antes porque a compra venceu a venda."
+    },
+    "en": {
+      "term": "Support",
+      "definition": "Price region where a fall has stopped before because buying beat selling."
+    }
+  },
+  {
+    "id": "resistance",
+    "lessons": [
+      "04.09"
+    ],
+    "pt-br": {
+      "term": "Resistência",
+      "definition": "Região de preço onde a alta já parou antes porque a venda venceu a compra."
+    },
+    "en": {
+      "term": "Resistance",
+      "definition": "Price region where a rise has stopped before because selling beat buying."
+    }
+  },
+  {
+    "id": "swing-low",
+    "lessons": [
+      "04.01"
+    ],
+    "pt-br": {
+      "term": "Fundo",
+      "definition": "Ponto em que o preço parou de cair e virou para cima."
+    },
+    "en": {
+      "term": "Low (swing low)",
+      "definition": "Point where price stopped falling and turned up."
+    }
+  },
+  {
+    "id": "swing-high",
+    "lessons": [
+      "04.01"
+    ],
+    "pt-br": {
+      "term": "Topo",
+      "definition": "Ponto em que o preço parou de subir e virou para baixo."
+    },
+    "en": {
+      "term": "High (swing high)",
+      "definition": "Point where price stopped rising and turned down."
+    }
+  },
+  {
+    "id": "uptrend",
+    "lessons": [
+      "04.02"
+    ],
+    "pt-br": {
+      "term": "Tendência de alta",
+      "definition": "Sequência de topos e fundos cada vez mais altos."
+    },
+    "en": {
+      "term": "Uptrend",
+      "definition": "Sequence of higher highs and higher lows."
+    }
+  },
+  {
+    "id": "downtrend",
+    "lessons": [
+      "04.03"
+    ],
+    "pt-br": {
+      "term": "Tendência de baixa",
+      "definition": "Sequência de topos e fundos cada vez mais baixos."
+    },
+    "en": {
+      "term": "Downtrend",
+      "definition": "Sequence of lower highs and lower lows."
+    }
+  },
+  {
+    "id": "pullback",
+    "lessons": [
+      "04.06",
+      "14.04"
+    ],
+    "pt-br": {
+      "term": "Pullback",
+      "definition": "Recuo temporário do preço contra a tendência. Também chamado de correção ou retração."
+    },
+    "en": {
+      "term": "Pullback",
+      "definition": "Temporary move of price against the trend. Also called a correction or retracement."
+    }
+  },
+  {
+    "id": "breakout",
+    "lessons": [
+      "04.12"
+    ],
+    "pt-br": {
+      "term": "Rompimento",
+      "definition": "Passagem do preço para fora de um nível ou de uma faixa."
+    },
+    "en": {
+      "term": "Breakout",
+      "definition": "Price moving out of a level or an area."
+    }
+  },
+  {
+    "id": "candle",
+    "lessons": [
+      "02.05"
+    ],
+    "pt-br": {
+      "term": "Candle",
+      "definition": "Desenho que resume abertura, máxima, mínima e fechamento de um período. Também chamado de vela."
+    },
+    "en": {
+      "term": "Candle",
+      "definition": "Drawing that summarizes the open, high, low and close of a period."
+    }
+  },
+  {
+    "id": "wick",
+    "lessons": [
+      "02.07"
+    ],
+    "pt-br": {
+      "term": "Pavio",
+      "definition": "Linha fina do candle, que mostra até onde o preço foi antes de voltar. Também chamado de sombra."
+    },
+    "en": {
+      "term": "Wick",
+      "definition": "Thin line of the candle, showing how far price went before coming back. Also called a shadow."
+    }
+  },
+  {
+    "id": "rejection",
+    "lessons": [
+      "02.14",
+      "06.05",
+      "14.04"
+    ],
+    "pt-br": {
+      "term": "Candle de rejeição",
+      "definition": "Candle que testa uma região e fecha longe dela, deixando um pavio longo."
+    },
+    "en": {
+      "term": "Rejection candle",
+      "definition": "Candle that tests a region and closes away from it, leaving a long wick."
+    }
+  },
+  {
+    "id": "trigger",
+    "lessons": [
+      "06.04",
+      "14.01",
+      "14.04"
+    ],
+    "pt-br": {
+      "term": "Gatilho",
+      "definition": "Evento exato que autoriza a entrada."
+    },
+    "en": {
+      "term": "Trigger",
+      "definition": "Exact event that authorizes the entry."
+    }
+  },
+  {
+    "id": "setup",
+    "lessons": [
+      "14.01"
+    ],
+    "pt-br": {
+      "term": "Setup",
+      "definition": "Conjunto completo de regras de uma operação: contexto, gatilho, stop, alvo e invalidação."
+    },
+    "en": {
+      "term": "Setup",
+      "definition": "Complete set of rules for a trade: context, trigger, stop, target and invalidation."
+    }
+  },
+  {
+    "id": "stop",
+    "lessons": [
+      "01.11",
+      "05.02",
+      "14.04"
+    ],
+    "pt-br": {
+      "term": "Stop",
+      "definition": "Ordem que encerra a operação no preço em que a ideia deixa de fazer sentido."
+    },
+    "en": {
+      "term": "Stop",
+      "definition": "Order that closes the trade at the price where the idea no longer makes sense."
+    }
+  },
+  {
+    "id": "target",
+    "lessons": [
+      "01.13",
+      "06.15"
+    ],
+    "pt-br": {
+      "term": "Alvo",
+      "definition": "Preço em que a operação é encerrada com ganho."
+    },
+    "en": {
+      "term": "Target",
+      "definition": "Price at which the trade is closed with a gain."
+    }
+  },
+  {
+    "id": "r",
+    "lessons": [
+      "05.03"
+    ],
+    "pt-br": {
+      "term": "R",
+      "definition": "Valor arriscado em uma operação. Um ganho de 2R é o dobro do que foi arriscado."
+    },
+    "en": {
+      "term": "R",
+      "definition": "Amount risked in a trade. A 2R gain is twice what was risked."
+    }
+  },
+  {
+    "id": "rr",
+    "lessons": [
+      "05.06"
+    ],
+    "pt-br": {
+      "term": "Relação risco/retorno",
+      "definition": "Comparação entre quanto se arrisca e quanto se pode ganhar na mesma operação."
+    },
+    "en": {
+      "term": "Risk/reward ratio",
+      "definition": "Comparison between how much is risked and how much can be gained in the same trade."
+    }
+  },
+  {
+    "id": "size",
+    "lessons": [
+      "05.05"
+    ],
+    "pt-br": {
+      "term": "Tamanho de posição",
+      "definition": "Quantidade negociada, calculada a partir do risco e da distância até o stop."
+    },
+    "en": {
+      "term": "Position size",
+      "definition": "Quantity traded, calculated from the risk and the distance to the stop."
+    }
+  },
+  {
+    "id": "slippage",
+    "lessons": [
+      "01.15"
+    ],
+    "pt-br": {
+      "term": "Slippage",
+      "definition": "Diferença entre o preço esperado e o preço em que a ordem é executada."
+    },
+    "en": {
+      "term": "Slippage",
+      "definition": "Difference between the expected price and the price at which the order is filled."
+    }
+  },
+  {
+    "id": "tick",
+    "lessons": [
+      "18.07",
+      "18.08"
+    ],
+    "pt-br": {
+      "term": "Tick",
+      "definition": "Menor variação de preço permitida em um ativo."
+    },
+    "en": {
+      "term": "Tick",
+      "definition": "Smallest price change allowed in an asset."
+    }
+  },
+  {
+    "id": "timeframe",
+    "lessons": [
+      "02.03"
+    ],
+    "pt-br": {
+      "term": "Timeframe",
+      "definition": "Período que cada candle representa, como 5 minutos ou 1 dia. Também chamado de tempo gráfico."
+    },
+    "en": {
+      "term": "Timeframe",
+      "definition": "Period each candle represents, such as 5 minutes or 1 day."
+    }
+  },
+  {
+    "id": "regular",
+    "lessons": [
+      "19.04"
+    ],
+    "pt-br": {
+      "term": "Operação comum",
+      "definition": "Na tributação brasileira, operação em bolsa que não é day trade."
+    },
+    "en": {
+      "term": "Regular trade",
+      "definition": "In Brazilian taxation, an exchange trade that is not a day trade. In Portuguese: operação comum."
+    }
+  },
+  {
+    "id": "daytrade",
+    "lessons": [
+      "10.02",
+      "19.05"
+    ],
+    "pt-br": {
+      "term": "Day trade",
+      "definition": "Compra e venda do mesmo ativo no mesmo dia."
+    },
+    "en": {
+      "term": "Day trade",
+      "definition": "Buying and selling the same asset on the same day."
+    }
+  },
+  {
+    "id": "darf",
+    "lessons": [
+      "19.03",
+      "19.04"
+    ],
+    "pt-br": {
+      "term": "DARF",
+      "definition": "Documento usado para pagar tributos federais no Brasil."
+    },
+    "en": {
+      "term": "DARF",
+      "definition": "Document used to pay federal taxes in Brazil."
+    }
+  }
+]

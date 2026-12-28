@@ -1,0 +1,76 @@
+---
+/** Interactive exercise: move the stop and see the result, the R multiple and the position size. */
+import ChartSvg from './ChartSvg.astro';
+import { ENTRY, ENTRY_AT, TARGET, ZONE_LOW, scene } from '../../scenes/stop-lab/scene';
+import { stringsFor } from '../../scenes';
+import { LAYOUTS, scales } from '../../lib/chart';
+import { toLocale, ui } from '../../i18n/ui';
+const { locale: raw, lang } = Astro.locals.starlightRoute;
+const locale = toLocale(raw);
+const t = stringsFor('stop-lab', locale);
+const start = 101.5;
+const lowest = Math.min(...scene.candles.slice(ENTRY_AT + 1).map((k) => k.l));
+---
+<stop-lab class="figure tool not-content" data-entry={ENTRY} data-target={TARGET} data-lowest={lowest} data-zone={ZONE_LOW} data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div role="img" aria-label={t.alt}>
+		{(['wide', 'narrow'] as const).map((layout) => {
+			const L = LAYOUTS[layout];
+			const { x, y } = scales(scene.range, scene.candles.length, L);
+			const right = L.w - L.right;
+			return (
+				<ChartSvg scene={scene} t={t} layout={layout} lang={lang}>
+					<g class="line stop labels" data-stop>
+						<rect x={x(ENTRY_AT)} width={right - x(ENTRY_AT)} y={y(ENTRY)} height={y(start) - y(ENTRY)} />
+						<line x1={x(ENTRY_AT)} x2={right} y1={y(start)} y2={y(start)} />
+						<text x={right - 4} y={y(start) + 16} text-anchor="end">{t.stop}</text>
+					</g>
+				</ChartSvg>
+			);
+		})}
+	</div>
+	<label class="field">{t.field}<output>{start.toLocaleString(lang)}</output>
+		<input type="range" min="97.5" max="102.2" step="0.1" value={start} />
+	</label>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note} {ui(locale).fictional}</p>
+</stop-lab>
+<script>
+	import { priceDrag } from '../../lib/drag';
+	class StopLab extends HTMLElement {
+		connectedCallback() {
+			const input = this.querySelector('input')!;
+			const verdict = this.querySelector('.verdict')!;
+			const t = JSON.parse(this.dataset.text!);
+			const [entry, target, lowest, zone] = [this.dataset.entry, this.dataset.target, this.dataset.lowest, this.dataset.zone].map(Number);
+			const num = (v: number, d = 1) => v.toLocaleString(document.documentElement.lang, { minimumFractionDigits: d, maximumFractionDigits: d });
+			const update = () => {
+				const stop = Number(input.value);
+				const risk = entry - stop;
+				const r = (target - entry) / risk;
+				const key = stop >= lowest - 1e-9 ? 'hit' : stop >= zone ? 'edge' : r < 1.5 ? 'far' : 'ok';
+				this.querySelector('output')!.textContent = num(stop);
+				this.querySelectorAll<SVGSVGElement>('svg.chart').forEach((svg) => {
+					const { min, max, top, bottom } = svg.dataset;
+					const y = (p: number) => Number(top) + ((Number(max) - p) / (Number(max) - Number(min))) * (Number(bottom) - Number(top));
+					const g = svg.querySelector('[data-stop]')!;
+					g.querySelector('line')!.setAttribute('y1', String(y(stop)));
+					g.querySelector('line')!.setAttribute('y2', String(y(stop)));
+					g.querySelector('text')!.setAttribute('y', String(y(stop) + 16));
+					g.querySelector('rect')!.setAttribute('height', String(y(stop) - y(entry)));
+				});
+				const size = t.size.replace('{risk}', num(risk)).replace('{n}', num(Math.floor(100 / risk + 1e-9), 0));
+				verdict.innerHTML = `${t[key].replace('{r}', num(r))}<br>${size}`;
+			};
+			input.addEventListener('input', update);
+			priceDrag(this, input);
+			update();
+		}
+	}
+	customElements.define('stop-lab', StopLab);
+</script>
+<style>
+	[data-stop] rect { fill: var(--otc-stop); opacity: 0.14; }
+	stop-lab :global(.price-tag) { display: none; }
+</style>
