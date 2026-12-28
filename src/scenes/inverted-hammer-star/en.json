@@ -1,0 +1,12 @@
+{
+  "title": "Now the wick is on top",
+  "tab.fall": "After a fall",
+  "tab.rise": "After a rise",
+  "alt.fall": "After a fall, a candle with a long upper wick. Price rises next.",
+  "alt.rise": "After a rise, a similar candle. Price falls next.",
+  "shape": "long wick on top",
+  "d1": "<strong>After a fall, it is called an inverted hammer.</strong> Buyers tried and could not hold the rise. It is a weak first sign.",
+  "d2": "<strong>It only gained value with the next candle</strong>, which closed above the body.",
+  "u1": "<strong>After a rise, it is called a shooting star.</strong> The rise was attempted and given back in full.",
+  "u2": "<strong>The story fits the fall that came.</strong> It is the bearish version of the pin bar."
+}
