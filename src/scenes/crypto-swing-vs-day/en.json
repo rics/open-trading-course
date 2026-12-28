@@ -1,0 +1,10 @@
+{
+  "title": "Cost of the month, in R",
+  "alt.main": "Day trading: 48 R of cost in the month. Swing: 0.6 R.",
+  "a": "day trading",
+  "b": "swing",
+  "source": "A made-up example, with a cost of 0.6% per trade. Day trading: 80 trades with a 1% stop. Swing: 6 trades with a 6% stop.",
+  "s1": "<strong>Eighty trades in the month, with a 1% stop.</strong> Each pays 0.6%, or 0.6 R. That is 48 R of cost alone.",
+  "s2": "<strong>Six trades, with a 6% stop.</strong> The same 0.6% becomes 0.1 R in each, or 0.6 R in the month.",
+  "s3": "<strong>The market is the same for both.</strong> What changes is how many times you pay, and against which stop."
+}
