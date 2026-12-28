@@ -1,0 +1,11 @@
+{
+  "title": "A mesma regra em três etapas, em R",
+  "alt.main": "Demo chega a 10R, dinheiro pequeno a 7R e tamanho cheio cedo demais a −3R.",
+  "x": "Semanas",
+  "demo": "demo",
+  "small": "dinheiro pequeno",
+  "full": "tamanho cheio",
+  "s1": "<strong>Na demo, +10R.</strong> As ordens saem sempre no preço, e nada dói.",
+  "s2": "<strong>Com dinheiro pequeno, +7R.</strong> Entram slippage, custos e uma ou outra saída antecipada. É o número verdadeiro.",
+  "s3": "<strong>Quem pula direto para o tamanho cheio</strong> descobre os erros pagando caro por eles."
+}

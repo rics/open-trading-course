@@ -1,0 +1,11 @@
+{
+  "title": "The same rule in three stages, in R",
+  "alt.main": "Demo reaches 10R, small money 7R and full size too early −3R.",
+  "x": "Weeks",
+  "demo": "demo",
+  "small": "small money",
+  "full": "full size",
+  "s1": "<strong>On demo, +10R.</strong> Orders always fill at the price, and nothing hurts.",
+  "s2": "<strong>With small money, +7R.</strong> Slippage, costs and the odd early exit come in. This is the true number.",
+  "s3": "<strong>Whoever jumps straight to full size</strong> discovers the mistakes while paying a lot for them."
+}

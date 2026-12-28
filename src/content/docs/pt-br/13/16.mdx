@@ -1,0 +1,51 @@
+---
+title: "Forward test com dinheiro pequeno"
+lesson: "13.16"
+question: "Por que testar com pouco dinheiro real?"
+description: "Porque a demo não mostra slippage nem medo. O menor tamanho possível revela os dois por um preço baixo."
+level: essential
+minutes: 3
+tags: ["teste", "dinheiro real"]
+synonyms: ["forward test", "small account test"]
+prerequisites: ["13.15", "00.12"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O teste com dinheiro pequeno mede o que a demo não consegue: a execução real e a sua reação.** O objetivo não é lucrar. É pagar pouco para descobrir.
+
+## Três etapas
+
+<LessonChart scene="three-stages" />
+
+## Como fazer
+
+1. **O menor tamanho** que existe: uma ação, um microcontrato, 0,01 lote.
+2. **De 30 a 50 operações**, com a regra congelada.
+3. Anote três coisas a mais: **preço esperado e obtido**, **vontade de mexer** de 1 a 5, **seguiu o plano**.
+4. No fim, compare com a demo.
+
+## Leia a diferença
+
+| O que mudou | O que fazer |
+| --- | --- |
+| Custos e slippage maiores | Refazer o teste com os números reais |
+| Saídas antecipadas | Continuar pequeno. O problema não é a regra |
+| Setups não operados | Tamanho ainda assusta (aula 12.02) |
+| Quase nada | Subir **um** degrau |
+
+## Quando as taxas atrapalham
+
+Com tamanho mínimo, custos fixos pesam demais. Se a corretagem leva 0,5R por operação, avalie o resultado **antes** dos custos fixos e confira à parte se eles cabem no tamanho que você pretende usar.
+
+<Mistake>
+Considerar a etapa perda de tempo porque "o lucro é de centavos". Os centavos são o preço de não errar com milhares.
+</Mistake>
+
+<Exercise>
+Você ganhou +8R na demo e +2R com dinheiro pequeno, seguindo o plano em 60% das vezes. Pode aumentar?
+
+<Fragment slot="answer">
+Não. Separe os 60%: se eles sozinhos se aproximam da demo, a regra vale, e falta execução. Mais 30 operações no mesmo tamanho.
+</Fragment>
+</Exercise>
