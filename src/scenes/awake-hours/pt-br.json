@@ -1,0 +1,11 @@
+{
+  "title": "Acordado x álcool no sangue, em g/L",
+  "alt.main": "Descansado equivale a zero. De 17 a 19 horas acordado, a 0,5 g/L. Mais tempo, a 1 g/L.",
+  "source": "Williamson e Feyer, 2000. Equivalência observada em alguns dos testes de desempenho.",
+  "a": "descansado",
+  "b": "17 a 19 h",
+  "c": "mais tempo",
+  "s1": "<strong>Descansado, o desempenho é o normal.</strong>",
+  "s2": "<strong>Depois de 17 a 19 horas acordado,</strong> alguns testes deram resultado igual ou pior que com 0,5 g/L de álcool no sangue. A resposta ficou até 50% mais lenta.",
+  "s3": "<strong>Com mais tempo ainda, chegou ao nível de 1 g/L.</strong> Você não operaria depois de várias doses."
+}
