@@ -1,0 +1,51 @@
+---
+title: "Validação fora da amostra"
+lesson: "13.11"
+question: "Como saber se a regra funciona fora do teste?"
+description: "Guardando um pedaço do histórico antes de começar e abrindo uma única vez, no fim."
+level: essential
+minutes: 4
+tags: ["teste", "validação"]
+synonyms: ["out-of-sample", "fora da amostra"]
+prerequisites: ["13.07"]
+---
+
+import { OverfitLab, Mistake, Exercise } from '@lesson';
+
+**Validar fora da amostra é testar a regra pronta em um período que não ajudou a criá-la.** É o mais perto do futuro que o passado consegue chegar.
+
+## Abra o cofre
+
+<OverfitLab kind="split" />
+
+## Como fazer
+
+1. **Antes de tudo**, separe os últimos 30% dos dados. Não olhe.
+2. Crie e ajuste a regra nos outros 70%.
+3. Escreva o que aceitaria: por exemplo, "expectativa de pelo menos metade da do teste".
+4. Abra o período guardado **uma vez**.
+5. Passou? Vá para a conta demo. Não passou? A regra acabou.
+
+## Quanto cair é normal?
+
+Alguma queda é esperada, porque todo ajuste carrega um pouco de sorte. Uma regra que sai de +0,30R para +0,18R está viva. De +0,30R para −0,05R, era sorte.
+
+## O cofre só abre uma vez
+
+Se você abre, ajusta a regra e abre de novo, o período guardado virou parte do teste. Para continuar honesto, você precisa de dados novos: os dos próximos meses, ou os de outro ativo.
+
+## Sem tantos dados?
+
+Teste a mesma regra, sem mudar nada, em **outros ativos parecidos**. Se só funciona no original, desconfie.
+
+<Mistake>
+Escolher como período guardado justamente o mais favorável à regra. Decida a data antes de olhar o gráfico.
+</Mistake>
+
+<Exercise>
+Você testou, abriu o período guardado, não gostou, trocou o stop e agora o período guardado deu certo. O que você provou?
+
+<Fragment slot="answer">
+Nada. O segundo resultado já usou o período como treino. Procure dados que ninguém viu.
+</Fragment>
+</Exercise>

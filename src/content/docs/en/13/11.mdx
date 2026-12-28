@@ -1,0 +1,52 @@
+---
+title: "Out-of-sample validation"
+lesson: "13.11"
+question: "How do you know a rule works outside the test?"
+description: "By setting part of the history aside before you start and opening it only once, at the end."
+level: essential
+minutes: 4
+tags: ["testing", "validation"]
+synonyms: ["out-of-sample"]
+prerequisites: ["13.07"]
+sourceHash: "89ee3a00b3b3"
+---
+
+import { OverfitLab, Mistake, Exercise } from '@lesson';
+
+**Out-of-sample validation is testing the finished rule on a period that did not help create it.** It is the closest the past can get to the future.
+
+## Open the safe
+
+<OverfitLab kind="split" />
+
+## How to do it
+
+1. **Before anything**, set aside the last 30% of the data. Do not look.
+2. Create and adjust the rule on the other 70%.
+3. Write down what you would accept: for example, "an expectancy of at least half that of the test".
+4. Open the reserved period **once**.
+5. Did it pass? Go to the demo account. Did it not? The rule is over.
+
+## How much of a fall is normal?
+
+Some fall is expected, because every adjustment carries a little luck. A rule that goes from +0.30R to +0.18R is alive. From +0.30R to −0.05R, it was luck.
+
+## The safe only opens once
+
+If you open it, adjust the rule and open it again, the reserved period became part of the test. To stay honest, you need new data: that of the coming months, or of another asset.
+
+## Not much data?
+
+Test the same rule, changing nothing, on **other similar assets**. If it only works on the original, be suspicious.
+
+<Mistake>
+Choosing as the reserved period exactly the one most favorable to the rule. Decide the date before looking at the chart.
+</Mistake>
+
+<Exercise>
+You tested, opened the reserved period, did not like it, changed the stop and now the reserved period works. What did you prove?
+
+<Fragment slot="answer">
+Nothing. The second result already used the period as training. Look for data nobody has seen.
+</Fragment>
+</Exercise>
