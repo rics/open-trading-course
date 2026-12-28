@@ -1,0 +1,75 @@
+---
+title: "Position: tendência longa com trailing stop"
+lesson: "14.29"
+question: "Como acompanhar uma tendência por meses sem sair cedo demais?"
+description: "Regra completa do position trade com trailing stop: contexto, gatilho, stop, saída, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "position trade", "tendência"]
+synonyms: ["position trade", "trend following", "trailing stop", "seguir tendência"]
+prerequisites: ["06.29", "10.14", "14.15"]
+---
+
+import { LessonChart, ExitLab, Mistake, Exercise } from '@lesson';
+
+Este setup **entra em uma tendência que já existe e fica nela até uma semana fechar abaixo da média**. Você olha o gráfico uma vez por semana. O trabalho difícil é não fazer nada no resto do tempo.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-position" />
+
+## Contexto em que vale
+
+1. **A média de 15 semanas está subindo.**
+2. **O preço fez uma correção** que parou acima do último fundo importante.
+3. **O dinheiro pode ficar parado por meses**, sem fazer falta (aula 05.11).
+
+## Gatilho de entrada
+
+1. Uma semana fecha acima do último topo.
+2. Ordem stop de compra um pouco acima da máxima dela, em 25,0, válida por uma semana.
+
+## Stop
+
+Abaixo da última correção: 21,7, com risco de 3,3. Em porcentagem, são 13% do preço. Com 1% de risco na conta, a posição fica perto de 8% do capital.
+
+## Alvo
+
+Não há alvo. Todo fim de semana, compare o fechamento com a média de 15 semanas:
+
+- fechou acima: não faça nada;
+- fechou abaixo: venda na próxima abertura.
+
+No exemplo, a saída é em 38,5: 13,5 de ganho, ou 4,1R. O topo foi 41,4. A regra devolveu uma parte, e no caminho houve duas quedas de cerca de 2 pontos sem sair.
+
+## Quando não operar
+
+- A média está plana ou caindo.
+- Você precisa do dinheiro nos próximos meses.
+- A posição seria tão grande que uma queda de 13% tiraria o seu sono.
+- Já existem várias posições do mesmo grupo na carteira.
+
+## Mude a saída e veja
+
+A mesma entrada, com três saídas diferentes. Nenhuma ganha sempre.
+
+<ExitLab mode="trail" />
+
+## Como testar
+
+1. Teste a regra em várias classes: ações, índices, moedas e commodities.
+2. Compare a pior queda da estratégia com a pior queda de comprar e segurar.
+3. Conte os impostos e os dividendos, que pesam mais em prazos longos.
+4. Aceite que haverá poucas operações por ativo. Por isso, use muitos ativos.
+
+<Mistake>
+Vender com 2R porque "lucro bom é lucro no bolso". Esse setup perde pequeno muitas vezes e depende dos poucos ganhos grandes. Cortar esses ganhos tira o motivo de ele existir.
+</Mistake>
+
+<Exercise>
+A posição está com 3R de lucro, e o preço caiu 6% em uma semana, fechando ainda acima da média. O jornal fala em crise. O que a regra diz?
+
+<Fragment slot="answer">
+Nada a fazer. A semana fechou acima da média. A regra foi escrita justamente para semanas assim, em que a vontade de sair é maior.
+</Fragment>
+</Exercise>

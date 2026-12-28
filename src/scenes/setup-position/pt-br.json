@@ -1,0 +1,22 @@
+{
+  "title": "Meses dentro da mesma tendência",
+  "tab.good": "Deu lucro",
+  "tab.bad": "Deu prejuízo",
+  "tab.skip": "Não operar",
+  "alt.good": "Gráfico semanal em alta, com a média de 15 semanas subindo. O preço faz uma máxima nova depois de uma correção. Compra a 25,0, stop inicial em 21,7 e saída a 38,5.",
+  "alt.bad": "Gráfico semanal em alta, com a média de 15 semanas subindo. O preço faz uma máxima nova depois de uma correção. Compra a 25,0 e saída a 23,6, no prejuízo.",
+  "alt.skip": "A média de 15 semanas cai, e o preço está abaixo dela.",
+  "entry": "compra 25,0",
+  "stop": "stop 21,7",
+  "exit": "saída",
+  "avg": "média de 15 semanas",
+  "s1": "<strong>Contexto.</strong> Cada candle é uma semana. A média de 15 semanas sobe, e a última correção parou perto dela.",
+  "s2": "<strong>Sinal.</strong> A semana fecha com uma máxima nova.",
+  "s3": "<strong>Gatilho.</strong> Na semana seguinte, o preço passa dessa máxima.",
+  "s4": "<strong>Stop inicial abaixo da última correção. Depois, a saída é a média.</strong> O risco inicial é de 3,3.",
+  "g5": "<strong>Uma semana fecha abaixo da média, e a saída vem na abertura seguinte.</strong> São 13,5 de ganho, ou +4,1R, menos os custos.",
+  "b5": "<strong>A alta não continua, e uma semana fecha abaixo da média. A saída vem antes do stop.</strong> O resultado é −0,4R, mais os custos.",
+  "k1": "<strong>A média cai</strong>, e o preço está abaixo dela.",
+  "k2": "<strong>Uma subida até perto da média.</strong> Em uma tendência de baixa, isso é só uma correção.",
+  "k3": "<strong>A queda continua.</strong> O setup só compra tendências que já existem."
+}
