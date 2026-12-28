@@ -1,0 +1,50 @@
+---
+title: "What a futures contract is"
+lesson: "18.01"
+question: "What is a futures contract?"
+description: "An agreement, traded on an exchange, that sets today the price of something on a later date. You leave collateral and receive or pay the difference every day."
+level: essential
+minutes: 5
+tags: ["futures", "concept"]
+synonyms: ["futures contract", "derivative", "futures market"]
+prerequisites: ["01.01"]
+reviewed: 2026-12-28
+sourceHash: "9ea91aae7a90"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**It is an agreement, traded on an exchange, that sets today the price of something on a later date.** The buyer gains if price rises. The seller gains if it falls. Almost nobody delivers anything: the difference is paid in cash.
+
+<LessonChart scene="future-meets-spot" />
+
+## Why it exists
+
+A company that will receive dollars in March can sell dollar futures now and stop worrying. On the other side there may be a fund, an importer or you. The speculator takes the risk someone wanted to remove.
+
+## What differs from a stock
+
+| | Stock | Future |
+| --- | --- | --- |
+| What you own | Part of a company | A commitment |
+| Money at entry | The full value | Small collateral |
+| Deadline | None | It expires |
+| Result | When you sell | Every day, in cash |
+| Selling first | You need to borrow | The same as buying |
+| Maximum loss | What you paid | **It can exceed what you have** |
+
+## Standardized
+
+Size, expiry and minimum move are the same for everyone. You only choose how many contracts and the price. That is why getting in and out is easy. This module uses the contracts of B3, the Brazilian exchange, but the logic is the same for the micro contracts of other exchanges.
+
+<Mistake>
+Thinking you bought something for the value of the collateral. With R$155 of margin, you control more than R$30,000 of the Ibovespa index, and the result comes from that total.
+</Mistake>
+
+<Exercise>
+You sell a future at 104, and at expiry the spot price is 101.5. Did you win or lose? How much?
+
+<Fragment slot="answer">
+You won 2.5. You sold at 104 something that ended at 101.5.
+</Fragment>
+</Exercise>
