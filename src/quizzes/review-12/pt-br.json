@@ -1,5 +1,5 @@
 {
-  "title": "Oito perguntas sobre o núcleo do Módulo 12",
+  "title": "Doze perguntas sobre o Módulo 12",
   "ask": "Responda pensando em como você age, e não em como gostaria de agir.",
   "items": [
     {
@@ -81,6 +81,45 @@
       ],
       "answer": 1,
       "why": "A aula 12.26 traz os lugares. Pedir cedo facilita. (Aulas 12.25 e 12.26)"
+    },
+    {
+      "q": "Você trava em todo setup válido. O que costuma resolver?",
+      "options": [
+        "Mais coragem",
+        "Um tamanho menor",
+        "Outro indicador"
+      ],
+      "answer": 1,
+      "why": "O medo diminui quando a perda deixa de importar. (Aula 12.02)"
+    },
+    {
+      "q": "Para testar uma ideia, o melhor é procurar",
+      "options": [
+        "Exemplos que a confirmam",
+        "O que a derrubaria"
+      ],
+      "answer": 1,
+      "why": "Só o teste que pode falhar ensina. (Aula 12.07)"
+    },
+    {
+      "q": "Você perdeu cinco vezes seguidas, com resultados independentes. A chance da próxima",
+      "options": [
+        "Aumentou",
+        "Diminuiu",
+        "É a mesma"
+      ],
+      "answer": 2,
+      "why": "A sequência não deixa crédito. (Aula 12.10)"
+    },
+    {
+      "q": "Cinco pessoas mostram lucro no feed. O que falta saber?",
+      "options": [
+        "Quantas tentaram e não mostraram",
+        "O nome da corretora",
+        "O horário das operações"
+      ],
+      "answer": 0,
+      "why": "Você vê uma seleção dos melhores. (Aula 12.17)"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "title": "Eight questions on the core of Module 12",
+  "title": "Twelve questions on Module 12",
   "ask": "Answer for how you act, not for how you would like to act.",
   "items": [
     {
@@ -81,6 +81,45 @@
       ],
       "answer": 1,
       "why": "Lesson 12.26 lists the places. Asking early helps. (Lessons 12.25 and 12.26)"
+    },
+    {
+      "q": "You freeze at every valid setup. What usually solves it?",
+      "options": [
+        "More courage",
+        "A smaller size",
+        "Another indicator"
+      ],
+      "answer": 1,
+      "why": "Fear shrinks when the loss stops mattering. (Lesson 12.02)"
+    },
+    {
+      "q": "To test an idea, it is best to look for",
+      "options": [
+        "Examples that confirm it",
+        "What would knock it down"
+      ],
+      "answer": 1,
+      "why": "Only a test that can fail teaches. (Lesson 12.07)"
+    },
+    {
+      "q": "You lost five times in a row, with independent results. The chance of the next one",
+      "options": [
+        "Went up",
+        "Went down",
+        "Is the same"
+      ],
+      "answer": 2,
+      "why": "The streak leaves no credit. (Lesson 12.10)"
+    },
+    {
+      "q": "Five people show profits in the feed. What is missing?",
+      "options": [
+        "How many tried and did not show it",
+        "The name of the broker",
+        "The time of the trades"
+      ],
+      "answer": 0,
+      "why": "You see a selection of the best. (Lesson 12.17)"
     }
   ]
 }

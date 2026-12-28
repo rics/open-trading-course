@@ -2423,5 +2423,89 @@
       "term": "Kelly criterion",
       "definition": "The fraction of the account that would give the fastest growth if the win rate were known."
     }
+  },
+  {
+    "id": "confirmation-bias",
+    "lessons": [
+      "12.07"
+    ],
+    "pt-br": {
+      "term": "Viés de confirmação",
+      "definition": "Procurar o que concorda com a própria ideia e ignorar o resto."
+    },
+    "en": {
+      "term": "Confirmation bias",
+      "definition": "Looking for what agrees with your own idea and ignoring the rest."
+    }
+  },
+  {
+    "id": "anchoring",
+    "lessons": [
+      "12.08"
+    ],
+    "pt-br": {
+      "term": "Ancoragem",
+      "definition": "Decidir em torno de um número que não importa, como o preço de entrada."
+    },
+    "en": {
+      "term": "Anchoring",
+      "definition": "Deciding around a number that does not matter, such as the entry price."
+    }
+  },
+  {
+    "id": "gamblers-fallacy",
+    "lessons": [
+      "12.10"
+    ],
+    "pt-br": {
+      "term": "Falácia do jogador",
+      "definition": "Achar que uma sequência de perdas aumenta a chance do próximo ganho."
+    },
+    "en": {
+      "term": "Gambler's fallacy",
+      "definition": "Believing that a losing streak raises the chance of the next win."
+    }
+  },
+  {
+    "id": "overconfidence",
+    "lessons": [
+      "12.11"
+    ],
+    "pt-br": {
+      "term": "Excesso de confiança",
+      "definition": "Ter mais certeza do que os próprios acertos justificam."
+    },
+    "en": {
+      "term": "Overconfidence",
+      "definition": "Being more certain than your own hits justify."
+    }
+  },
+  {
+    "id": "tilt",
+    "lessons": [
+      "12.12"
+    ],
+    "pt-br": {
+      "term": "Tilt",
+      "definition": "Estado em que a emoção assume e as decisões pioram em série."
+    },
+    "en": {
+      "term": "Tilt",
+      "definition": "A state in which emotion takes over and decisions get worse in series."
+    }
+  },
+  {
+    "id": "house-money",
+    "lessons": [
+      "12.24"
+    ],
+    "pt-br": {
+      "term": "Dinheiro da casa",
+      "definition": "Tratar o lucro recente como se não fosse dinheiro de verdade."
+    },
+    "en": {
+      "term": "House money effect",
+      "definition": "Treating recent profit as if it were not real money."
+    }
   }
 ]
