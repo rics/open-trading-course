@@ -1,0 +1,14 @@
+{
+  "bidHead": "querem comprar",
+  "askHead": "querem vender",
+  "title": "Bid, ask e o espaço entre eles",
+  "alt.main": "Lista de ofertas com o bid em 10,00, o ask em 10,02 e o spread de 0,02 entre os dois.",
+  "n1": "bid 10,00",
+  "n2": "ask 10,02",
+  "n3": "spread 0,02",
+  "n4": "custo da ida e volta: 0,02",
+  "s1": "<strong>Bid é o maior preço que alguém oferece para comprar.</strong> É onde você vende, se tiver pressa.",
+  "s2": "<strong>Ask é o menor preço que alguém aceita para vender.</strong> É onde você compra, se tiver pressa.",
+  "s3": "<strong>Spread é a distância entre os dois.</strong> Aqui, 0,02.",
+  "s4": "<strong>Quem compra a 10,02 e vende na hora recebe 10,00.</strong> O preço não andou, e a operação já perdeu o spread."
+}

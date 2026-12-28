@@ -1,0 +1,42 @@
+---
+title: "Bid, ask e spread"
+lesson: "01.03"
+question: "Por que existem dois preços ao mesmo tempo?"
+description: "Bid é o melhor preço de compra, ask é o melhor preço de venda, e spread é a distância entre eles: um custo em cada operação."
+level: essential
+minutes: 3
+tags: ["mercado", "ordens", "custos"]
+synonyms: ["compra e venda", "melhor oferta", "diferencial", "bid ask spread"]
+prerequisites: ["01.02"]
+---
+
+import { LessonChart, Mistake, Exercise, Quiz } from '@lesson';
+
+**Bid é o melhor preço de quem quer comprar. Ask é o melhor preço de quem quer vender. O spread é a diferença entre os dois**, e quem tem pressa paga por ela.
+
+## Os dois preços na tela
+
+<LessonChart scene="bid-ask-spread" />
+
+## Para não confundir
+
+| Você quer | Com pressa, negocia no | Que é |
+| --- | --- | --- |
+| Comprar | Ask | O preço mais alto dos dois |
+| Vender | Bid | O preço mais baixo dos dois |
+
+A regra prática: com pressa, você sempre fica com o preço pior.
+
+## Quando o spread aumenta
+
+O spread costuma ser pequeno em ativos muito negociados e grande quando há pouca gente. Ele também abre perto de notícias e fora dos horários de maior movimento.
+
+Uma operação que busca um ganho pequeno sofre mais. Se o alvo é de 0,10 e o spread é de 0,02, um quinto do movimento já foi embora na entrada e na saída.
+
+<Mistake>
+Olhar só o último preço e ignorar o spread. Em um ativo com pouca liquidez, o último negócio pode ter saído a 10,00, com o ask atual em 10,30.
+</Mistake>
+
+<Exercise>
+<Quiz set="spread" />
+</Exercise>
