@@ -1,0 +1,13 @@
+{
+  "title": "A mesma notícia, com e sem surpresa",
+  "tab.expected": "Veio 4,0%",
+  "tab.surprise": "Veio 4,5%",
+  "alt.expected": "A inflação sai em 4,0%, como esperado. O preço oscila por um candle e volta ao mesmo lugar.",
+  "alt.surprise": "A inflação sai em 4,5%, acima do esperado. O preço da bolsa cai e continua mais baixo.",
+  "data": "inflação",
+  "s1": "<strong>Todos esperam inflação de 4,0%.</strong> Essa expectativa já está no preço.",
+  "a2": "<strong>Sai 4,0%.</strong> Há agitação por um instante, mas nada mudou.",
+  "a3": "<strong>O preço volta para onde estava.</strong> A inflação é alta, e a notícia não era nova.",
+  "b2": "<strong>Sai 4,5%.</strong> O mercado passa a esperar juros mais altos.",
+  "b3": "<strong>O preço se ajusta para baixo.</strong> O que move é a diferença para o esperado, e nem sempre na direção que parece óbvia."
+}

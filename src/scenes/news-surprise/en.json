@@ -1,0 +1,13 @@
+{
+  "title": "The same news, with and without a surprise",
+  "tab.expected": "Came in at 4.0%",
+  "tab.surprise": "Came in at 4.5%",
+  "alt.expected": "Inflation comes out at 4.0%, as expected. Price swings for one candle and returns to the same place.",
+  "alt.surprise": "Inflation comes out at 4.5%, above expectations. The stock index falls and stays lower.",
+  "data": "inflation",
+  "s1": "<strong>Everyone expects 4.0% inflation.</strong> That expectation is already in the price.",
+  "a2": "<strong>It comes out at 4.0%.</strong> There is agitation for a moment, but nothing has changed.",
+  "a3": "<strong>Price returns to where it was.</strong> Inflation is high, and the news was not new.",
+  "b2": "<strong>It comes out at 4.5%.</strong> The market starts to expect higher interest rates.",
+  "b3": "<strong>Price adjusts downward.</strong> What moves it is the difference from what was expected, and not always in the direction that seems obvious."
+}
