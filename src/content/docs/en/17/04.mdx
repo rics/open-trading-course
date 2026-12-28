@@ -1,0 +1,64 @@
+---
+title: "Centralized exchange: how it works"
+lesson: "17.04"
+question: "What happens to your bitcoin inside an exchange?"
+description: "It stays with the exchange. What you see is a balance, a promise to deliver. See how it works and what to check."
+level: essential
+minutes: 5
+tags: ["crypto", "exchange", "custody"]
+synonyms: ["crypto exchange", "centralized exchange", "CEX", "proof of reserves"]
+prerequisites: ["17.01"]
+reviewed: 2026-12-28
+sourceHash: "34b553636300"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**It stays with the exchange, and you see a balance.** A centralized exchange is a broker, a marketplace and a vault at the same time. In the stock market, those three functions are separate.
+
+<LessonChart scene="crypto-theft-2026" />
+
+## The path of your money
+
+1. You deposit. The amount enters the company's accounts.
+2. You buy. The exchange changes numbers in an **internal** record. Nothing happens on the blockchain.
+3. You withdraw. Only now is there a real transfer, from its wallets to yours.
+
+Wallets connected to the internet (*hot*) pay withdrawals. Disconnected ones (*cold*) hold the rest. Attacks usually hit the first.
+
+## What can go wrong
+
+- **Attack.** After the one in October 2026, Binance stopped withdrawals and took about four weeks to reopen almost everything. Those who needed to leave that day could not.
+- **Bankruptcy.** In 2022, FTX used clients' money and failed within days.
+- **A block on your account**, for verification or by mistake.
+
+## What to check before depositing
+
+1. Status on the regulator's list (lesson 17.03).
+2. Trading and withdrawal **fees**.
+3. **Proof of reserves**: it shows that there are coins, but it does not show the debts.
+4. A small **test withdrawal** in the first week.
+5. Two-step verification by app, not SMS, and a list of approved addresses.
+
+## A simple rule
+
+Keep on the exchange only what is in a trade or what you accept seeing blocked for a month.
+
+<Mistake>
+Keeping years of savings on the exchange "because it is the largest". The largest in the world was attacked in 2026.
+</Mistake>
+
+<Exercise>
+You have $20,000 in crypto, and trade with $3,000. Where does each part go?
+
+<Fragment slot="answer">
+The $3,000, on the exchange. The other $17,000, outside it, in your own wallet if you know how to look after the key (lesson 17.06), or split across more than one place.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Hackers stole record $10 billion in 2026](https://forklog.com/en/hackers-stole-record-10-billion-in-cryptocurrency-in-2026/) (ForkLog, with Chainalysis data).
+- [Binance restores withdrawals](https://www.tradingview.com/news/cryptobriefing:474a67f1d094b:0-binance-restores-withdrawals-across-nearly-all-networks-four-weeks-after-record-6-3b-hack/) (CryptoBriefing, November 2026).
+</Sources>

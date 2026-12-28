@@ -1,0 +1,63 @@
+---
+title: "Exchange centralizada: como funciona"
+lesson: "17.04"
+question: "O que acontece com o seu bitcoin dentro de uma exchange?"
+description: "Ele fica com ela. O que você vê é um saldo, uma promessa de entrega. Veja como funciona e o que conferir."
+level: essential
+minutes: 5
+tags: ["cripto", "exchange", "custódia"]
+synonyms: ["exchange", "corretora de cripto", "CEX", "proof of reserves"]
+prerequisites: ["17.01"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Ele fica com a exchange, e você vê um saldo.** Uma exchange centralizada é corretora, bolsa e cofre ao mesmo tempo. No mercado de ações, essas três funções são separadas.
+
+<LessonChart scene="crypto-theft-2026" />
+
+## O caminho do seu dinheiro
+
+1. Você deposita. O valor entra em contas da empresa.
+2. Você compra. A exchange muda números em um registro **interno**. Nada acontece na blockchain.
+3. Você saca. Só agora há uma transferência de verdade, das carteiras dela para a sua.
+
+As carteiras ligadas à internet (*hot*) pagam os saques. As desligadas (*cold*) guardam o resto. Os ataques costumam atingir as primeiras.
+
+## O que pode dar errado
+
+- **Ataque.** Depois do de outubro de 2026, a Binance parou os saques e levou cerca de quatro semanas para reabrir quase tudo. Quem precisava sair naquele dia não saiu.
+- **Quebra.** Em 2022, a FTX usou o dinheiro dos clientes e faliu em dias.
+- **Bloqueio da sua conta**, por verificação ou erro.
+
+## O que conferir antes de depositar
+
+1. Situação na lista do regulador (aula 17.03).
+2. **Taxas** de negociação e de saque.
+3. **Prova de reservas**: mostra que há moedas, mas não mostra as dívidas.
+4. Um **saque de teste**, pequeno, na primeira semana.
+5. Verificação em duas etapas por aplicativo, e não por SMS, e lista de endereços aprovados.
+
+## Uma regra simples
+
+Deixe na exchange só o que está em operação ou que você aceita ver bloqueado por um mês.
+
+<Mistake>
+Guardar anos de economia na exchange "porque é a maior". A maior do mundo foi atacada em 2026.
+</Mistake>
+
+<Exercise>
+Você tem R$ 20.000 em cripto, e opera com R$ 3.000. Onde fica cada parte?
+
+<Fragment slot="answer">
+Os R$ 3.000, na exchange. Os outros R$ 17.000, fora dela, em carteira própria se você sabe cuidar da chave (aula 17.06), ou divididos em mais de um lugar.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Hackers stole record $10 billion in 2026](https://forklog.com/en/hackers-stole-record-10-billion-in-cryptocurrency-in-2026/) (ForkLog, com dados da Chainalysis, em inglês).
+- [Binance restores withdrawals](https://www.tradingview.com/news/cryptobriefing:474a67f1d094b:0-binance-restores-withdrawals-across-nearly-all-networks-four-weeks-after-record-6-3b-hack/) (CryptoBriefing, novembro de 2026, em inglês).
+</Sources>
