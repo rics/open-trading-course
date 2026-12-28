@@ -1,0 +1,66 @@
+{
+  "title": "Scam or not?",
+  "ask": "Six messages that really arrive. What do you do with each?",
+  "items": [
+    {
+      "q": "Someone you met on an app shows you a platform where they win every day. You put in $50 and manage to withdraw $65.",
+      "options": [
+        "Put in more",
+        "It is a scam: the small withdrawal is the bait",
+        "Invite friends"
+      ],
+      "answer": 1,
+      "why": "Letting you withdraw once is part of the script. The next deposit does not come back."
+    },
+    {
+      "q": "To release the withdrawal, the site asks for 15% of \"tax\" in advance.",
+      "options": [
+        "Pay, it is the law",
+        "Ask for a discount",
+        "It is a scam: pay nothing more"
+      ],
+      "answer": 2,
+      "why": "You do not pay tax to a platform in order to withdraw."
+    },
+    {
+      "q": "\"Support\" calls to say your account was hacked and everything must move to a safe wallet.",
+      "options": [
+        "Move fast",
+        "Hang up and open the official app",
+        "Give only the code"
+      ],
+      "answer": 1,
+      "why": "The \"safe\" wallet belongs to the scammer."
+    },
+    {
+      "q": "A video of a famous businessperson promises to send back double what you send.",
+      "options": [
+        "Send a little",
+        "A fake video, always",
+        "Wait to see others receive"
+      ],
+      "answer": 1,
+      "why": "Nobody doubles your money. Image and voice are easy to fake."
+    },
+    {
+      "q": "A new coin rose 900% today. In its contract, only the creator can sell.",
+      "options": [
+        "Buy and sell fast",
+        "Stay out: there is no exit",
+        "Buy a little"
+      ],
+      "answer": 1,
+      "why": "This trap is called a honeypot."
+    },
+    {
+      "q": "After the scam, a company promises to recover everything for a fee.",
+      "options": [
+        "Pay",
+        "It is the second scam",
+        "Pay half"
+      ],
+      "answer": 1,
+      "why": "Lists of victims are sold. Go to the police and the exchange."
+    }
+  ]
+}
