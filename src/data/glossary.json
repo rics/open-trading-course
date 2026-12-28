@@ -3123,5 +3123,145 @@
       "term": "Rug pull",
       "definition": "A scam in which the creator of a coin sells everything or removes the liquidity and disappears."
     }
+  },
+  {
+    "id": "future",
+    "lessons": [
+      "18.01"
+    ],
+    "pt-br": {
+      "term": "Contrato futuro",
+      "definition": "Acordo negociado em bolsa que fixa hoje o preço de algo em uma data."
+    },
+    "en": {
+      "term": "Futures contract",
+      "definition": "An agreement traded on an exchange that sets today the price of something on a later date."
+    }
+  },
+  {
+    "id": "win",
+    "lessons": [
+      "18.02"
+    ],
+    "pt-br": {
+      "term": "WIN (mini-índice)",
+      "definition": "Contrato futuro sobre o Ibovespa, com R$ 0,20 por ponto."
+    },
+    "en": {
+      "term": "WIN (mini index)",
+      "definition": "A futures contract on the Ibovespa, worth R$0.20 per point."
+    }
+  },
+  {
+    "id": "wdo",
+    "lessons": [
+      "18.03"
+    ],
+    "pt-br": {
+      "term": "WDO (mini-dólar)",
+      "definition": "Contrato futuro sobre 10 mil dólares, com R$ 10 por ponto."
+    },
+    "en": {
+      "term": "WDO (mini dollar)",
+      "definition": "A futures contract on 10,000 dollars, worth R$10 per point."
+    }
+  },
+  {
+    "id": "rollover",
+    "lessons": [
+      "18.06"
+    ],
+    "pt-br": {
+      "term": "Rolagem",
+      "definition": "Sair do contrato que vence e abrir a mesma posição no seguinte."
+    },
+    "en": {
+      "term": "Rollover",
+      "definition": "Leaving the contract that expires and opening the same position in the next one."
+    }
+  },
+  {
+    "id": "settlement-price",
+    "lessons": [
+      "18.10"
+    ],
+    "pt-br": {
+      "term": "Ajuste diário",
+      "definition": "Preço oficial calculado no fim do dia, usado para pagar ou cobrar a diferença em dinheiro."
+    },
+    "en": {
+      "term": "Daily settlement",
+      "definition": "The official price calculated at the end of the day, used to pay or charge the difference in cash."
+    }
+  },
+  {
+    "id": "forced-close",
+    "lessons": [
+      "18.09"
+    ],
+    "pt-br": {
+      "term": "Zeragem compulsória",
+      "definition": "Fechamento da posição pela corretora, a mercado, quando a perda ou o horário passa do limite."
+    },
+    "en": {
+      "term": "Forced closing",
+      "definition": "Closing of the position by the broker, at market, when the loss or the time goes past the limit."
+    }
+  },
+  {
+    "id": "basis",
+    "lessons": [
+      "18.16"
+    ],
+    "pt-br": {
+      "term": "Base",
+      "definition": "Diferença entre o preço do futuro e o do ativo à vista."
+    },
+    "en": {
+      "term": "Basis",
+      "definition": "The difference between the price of the future and that of the spot asset."
+    }
+  },
+  {
+    "id": "ptax",
+    "lessons": [
+      "18.17"
+    ],
+    "pt-br": {
+      "term": "PTAX",
+      "definition": "Taxa média do dólar calculada pelo Banco Central, usada para liquidar contratos."
+    },
+    "en": {
+      "term": "PTAX",
+      "definition": "The average dollar rate calculated by Brazil’s Central Bank, used to settle contracts."
+    }
+  },
+  {
+    "id": "di",
+    "lessons": [
+      "18.18"
+    ],
+    "pt-br": {
+      "term": "DI futuro",
+      "definition": "Contrato sobre a taxa de juros esperada até uma data."
+    },
+    "en": {
+      "term": "DI futures",
+      "definition": "A contract on the interest rate expected until a date in Brazil."
+    }
+  },
+  {
+    "id": "rlp",
+    "lessons": [
+      "18.21"
+    ],
+    "pt-br": {
+      "term": "RLP",
+      "definition": "Serviço em que a corretora ou um parceiro fica do outro lado da ordem do cliente, pelo preço do livro ou melhor."
+    },
+    "en": {
+      "term": "RLP",
+      "definition": "A service in which the broker or a partner takes the other side of the client’s order, at the book price or better."
+    }
   }
 ]
