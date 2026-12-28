@@ -1,0 +1,19 @@
+{
+  "title": "Três testes no mesmo lugar",
+  "tab.top": "Topo triplo",
+  "tab.bottom": "Fundo triplo que falhou",
+  "alt.top": "Três topos perto de 60, perda da linha e queda até 51,8.",
+  "alt.bottom": "Três fundos perto de 52, rompimento da linha e queda até 50.",
+  "a": "1",
+  "b": "2",
+  "c": "3",
+  "line": "linha",
+  "target": "projeção",
+  "stop": "stop",
+  "t1": "<strong>Três topos na mesma região.</strong> Até aqui, é um range.",
+  "t2": "<strong>A perda dos fundos confirma.</strong>",
+  "t3": "<strong>Desta vez, chegou à projeção.</strong>",
+  "b1": "<strong>Três fundos perto de 52.</strong> Parece um suporte muito forte.",
+  "b2": "<strong>Fechou acima da linha: confirmado.</strong>",
+  "b3": "<strong>E falhou.</strong> Três testes não garantem mais do que dois."
+}

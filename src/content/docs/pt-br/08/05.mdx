@@ -1,0 +1,53 @@
+---
+title: "Topo triplo e fundo triplo"
+lesson: "08.05"
+question: "Três toques deixam o padrão mais forte?"
+description: "Não necessariamente. Um topo ou fundo triplo é um range com outro nome, e o que decide é o lado da saída."
+level: essential
+minutes: 3
+tags: ["padrões", "reversão"]
+synonyms: ["triple top", "triple bottom"]
+prerequisites: ["08.04"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Topo triplo são três paradas na mesma região, com confirmação pela perda dos fundos. Fundo triplo é o contrário.** São raros, e na prática se confundem com um range.
+
+## Um que andou, um que falhou
+
+<LessonChart scene="triple-patterns" />
+
+## Três testes: força ou desgaste?
+
+Há dois argumentos, e os dois fazem sentido:
+
+- **Força:** alguém defendeu aquele preço três vezes.
+- **Desgaste:** a cada teste, parte das ordens é consumida. A quarta tentativa encontra menos resistência (aula 04.09).
+
+Por isso o número de toques não resolve nada sozinho.
+
+## Ficha
+
+| | |
+| --- | --- |
+| **O que define** | Três extremos na mesma região e dois pontos opostos parecidos |
+| **Confirma** | Fechamento além da linha do lado oposto |
+| **Falha** | Volta para dentro e passa dos extremos |
+| **Alvo de referência** | Altura da faixa |
+
+## Trate como range
+
+Antes da saída, valem as regras da aula 06.26: operar as bordas ou esperar. Depois, valem as do rompimento.
+
+<Mistake>
+Aumentar a posição no terceiro toque porque "agora é certeza". O risco é o mesmo, e a perda será maior.
+</Mistake>
+
+<Exercise>
+O preço testou 40 três vezes e, na quarta, fechou em 40,6. O que o topo triplo virou?
+
+<Fragment slot="answer">
+Um rompimento de resistência. O padrão foi invalidado antes de se confirmar.
+</Fragment>
+</Exercise>

@@ -1,0 +1,19 @@
+{
+  "title": "Three tests in the same place",
+  "tab.top": "Triple top",
+  "tab.bottom": "A triple bottom that failed",
+  "alt.top": "Three highs near 60, a loss of the line and a fall to 51.8.",
+  "alt.bottom": "Three lows near 52, a break of the line and a fall to 50.",
+  "a": "1",
+  "b": "2",
+  "c": "3",
+  "line": "line",
+  "target": "projection",
+  "stop": "stop",
+  "t1": "<strong>Three highs in the same area.</strong> So far, it is a range.",
+  "t2": "<strong>The loss of the lows confirms.</strong>",
+  "t3": "<strong>This time, it reached the projection.</strong>",
+  "b1": "<strong>Three lows near 52.</strong> It looks like a very strong support.",
+  "b2": "<strong>It closed above the line: confirmed.</strong>",
+  "b3": "<strong>And it failed.</strong> Three tests guarantee no more than two."
+}
