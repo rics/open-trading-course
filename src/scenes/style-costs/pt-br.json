@@ -1,0 +1,19 @@
+{
+  "title": "O mesmo custo, quatro estilos",
+  "ask": "Mude o custo de entrar e sair, em porcentagem do preço.",
+  "cost": "Custo por operação",
+  "style": "Estilo",
+  "share": "Custo sobre o alvo",
+  "even": "Acerto para empatar",
+  "year": "Custo em um ano",
+  "scalp": "Scalp",
+  "scalpInfo": "alvo de 0,15%",
+  "day": "Day trade",
+  "dayInfo": "alvo de 0,8%",
+  "swing": "Swing trade",
+  "swingInfo": "alvo de 6%",
+  "position": "Position",
+  "positionInfo": "alvo de 25%",
+  "note": "Exemplo com alvo e stop do mesmo tamanho e 200, 40, 5 e 0,5 operações por mês. Os números reais variam.",
+  "verdict": "<strong>No scalp, o custo leva {s} de cada alvo. No swing, {w}.</strong> O custo em um ano é sobre o valor negociado em cada operação."
+}

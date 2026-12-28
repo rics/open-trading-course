@@ -1,0 +1,21 @@
+{
+  "trending": "Trending",
+  "sideways": "Sideways",
+  "random": "No direction",
+  "alt": "A chart with the entries and exits of the rule.",
+  "fresh": "Another chart",
+  "cost": "Cost of each trade",
+  "market": "Many charts",
+  "wins": "Win rate",
+  "average": "Average",
+  "note": "Simulated markets, with behavior clearer than the real thing on purpose. In the actual market, nobody tells you which one you are in.",
+  "verdict": "<strong>On this chart: {w} of {n} trades with a gain, a result of {r} before costs.</strong> The triangle marks the entry, and the circle, the exit.",
+  "title.trend": "Following the trend",
+  "ask.trend": "The rule enters when price crosses the 20 average and exits when it returns. Switch the market.",
+  "title.breakout": "Following the breakout",
+  "ask.breakout": "The rule enters beyond the 20-candle extreme and exits at the opposite 10-candle one. Switch the market.",
+  "title.reversion": "Betting on the return to the average",
+  "ask.reversion": "The rule enters when price moves 1.6 ATR away from the average and exits when it returns. Switch the market.",
+  "title.counter": "Going against the move",
+  "ask.counter": "The rule waits for a distance of 2.6 ATRs, enters against it and exits at the average. Switch the market."
+}
