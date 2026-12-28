@@ -1,0 +1,46 @@
+{
+  "title": "What the record shows, and what it does not",
+  "ask": "Four common readings. Which one is the most careful?",
+  "items": [
+    {
+      "q": "\"A whale sent 5,000 bitcoins to an exchange!\"",
+      "options": [
+        "It will plunge",
+        "It may be a sale, collateral or a change of wallet",
+        "It will rise"
+      ],
+      "answer": 1,
+      "why": "The blockchain shows the movement, not the intention. It may even be the exchange itself."
+    },
+    {
+      "q": "The number of active addresses doubled this month.",
+      "options": [
+        "The number of people doubled",
+        "One person can have a thousand addresses",
+        "Price will double"
+      ],
+      "answer": 1,
+      "why": "An address is not a person, and robots create thousands of them."
+    },
+    {
+      "q": "The bitcoin balance on exchanges has been falling for six months.",
+      "options": [
+        "Long-term context, not a trigger",
+        "A buy signal today",
+        "Proof of a rise"
+      ],
+      "answer": 0,
+      "why": "It may show that people are holding. It may also be coins going to funds or other platforms."
+    },
+    {
+      "q": "A profile sells \"on-chain alerts\" that anticipate the market.",
+      "options": [
+        "Subscribe",
+        "Ask for the result of every alert",
+        "Copy without paying"
+      ],
+      "answer": 1,
+      "why": "The record is public. Whoever sells it should also show the alerts that failed."
+    }
+  ]
+}
