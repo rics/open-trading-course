@@ -1,0 +1,12 @@
+{
+  "title": "Quanto é preciso ganhar para voltar",
+  "alt.main": "Para recuperar uma queda de 10%, é preciso ganhar 11%. De 20%, 25%. De 30%, 43%. De 50%, 100%. De 70%, 233%.",
+  "d10": "−10%",
+  "d20": "−20%",
+  "d30": "−30%",
+  "d50": "−50%",
+  "d70": "−70%",
+  "s1": "<strong>Quedas pequenas quase se pagam com ganhos iguais.</strong> Perdeu 10%, precisa de 11%.",
+  "s2": "<strong>Depois de 30%, a conta fica injusta.</strong> Quem perde metade precisa dobrar o que sobrou.",
+  "s3": "<strong>Perdeu 70%? Precisa ganhar 233%.</strong> Na prática, é começar de novo."
+}

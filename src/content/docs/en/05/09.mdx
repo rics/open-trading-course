@@ -1,0 +1,46 @@
+---
+title: "Drawdown: what it is"
+lesson: "05.09"
+question: "How far has my account fallen from its best moment?"
+description: "Drawdown is the fall from the account's peak to its bottom. See how to measure it and why large falls are so hard to recover."
+level: essential
+minutes: 4
+tags: ["risk", "statistics"]
+synonyms: ["max drawdown", "peak to trough", "account decline", "rebaixamento"]
+prerequisites: ["05.08"]
+sourceHash: "4390edfc6bc1"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Drawdown is the fall of the account from its last peak to the next bottom, as a percentage.** It measures what you had to sit through on the way, not only where you ended up.
+
+## How to measure it
+
+<LessonChart scene="drawdown" />
+
+> Drawdown = (peak − bottom) ÷ peak
+
+## Why avoid the large ones
+
+<LessonChart scene="recovery" />
+
+The math is lopsided: each loss reduces the money that will work on the recovery.
+
+## How to use it
+
+- **Maximum drawdown**: the largest fall in your history. Expect the future to bring a worse one.
+- **Personal limit**: write down a fall at which you **stop and review**. One example is 10%.
+- **Comparison**: a rule that returns 20% with a fall of 8% is very different from one that returns 20% with a fall of 40%.
+
+<Mistake>
+Raising the risk to get out of the hole quickly. It works sometimes, and when it does not, it turns 20% into 50%. During a drawdown, risk stays the same or goes down.
+</Mistake>
+
+<Exercise>
+The account went from 5,000 to 6,400 and then fell to 5,440. What is the drawdown, and how much must you gain to return to the peak?
+
+<Fragment slot="answer">
+The drawdown is 960 ÷ 6,400 = 15%. To return, you must gain 960 on 5,440, or about 17.6%.
+</Fragment>
+</Exercise>

@@ -1,0 +1,10 @@
+{
+  "title": "From the peak to the bottom of the account",
+  "alt.main": "The account rises from 100 to 125, falls to 96 and passes its previous peak only in week 16.",
+  "acc": "balance",
+  "peak": "peak: 125",
+  "x": "weeks",
+  "s1": "<strong>The account rises from 100 to 125 and then falls to 96.</strong> Drawdown is measured from peak to bottom: 29 of 125, or 23%.",
+  "s2": "<strong>Look at the start.</strong> Compared with the initial 100, the account lost only 4%. Drawdown tells the story you lived through, which is a different one.",
+  "s3": "<strong>Only in week 16 is the peak passed.</strong> That is 11 weeks below it. Time weighs too."
+}

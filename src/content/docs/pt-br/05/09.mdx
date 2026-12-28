@@ -1,0 +1,45 @@
+---
+title: "Drawdown: o que é"
+lesson: "05.09"
+question: "Quanto a minha conta já caiu desde o melhor momento?"
+description: "Drawdown é a queda do topo ao fundo da conta. Veja como medir e por que quedas grandes são tão difíceis de recuperar."
+level: essential
+minutes: 4
+tags: ["risco", "estatística"]
+synonyms: ["rebaixamento", "drawdown máximo", "max drawdown", "queda da conta"]
+prerequisites: ["05.08"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Drawdown é a queda da conta desde o último topo até o fundo seguinte, em porcentagem.** Ele mede o que você teve de aguentar no caminho, e não só onde terminou.
+
+## Como se mede
+
+<LessonChart scene="drawdown" />
+
+> Drawdown = (topo − fundo) ÷ topo
+
+## Por que evitar os grandes
+
+<LessonChart scene="recovery" />
+
+A conta é assimétrica: cada perda diminui o dinheiro que vai trabalhar na recuperação.
+
+## Como usar
+
+- **Drawdown máximo**: a maior queda do histórico. Espere que o futuro traga uma pior.
+- **Limite pessoal**: escreva uma queda em que você **para e revisa**. Um exemplo é 10%.
+- **Comparação**: uma regra que rende 20% com queda de 8% é bem diferente de uma que rende 20% com queda de 40%.
+
+<Mistake>
+Aumentar o risco para sair logo do buraco. Funciona às vezes, e quando não funciona transforma 20% em 50%. Durante um drawdown, o risco fica igual ou diminui.
+</Mistake>
+
+<Exercise>
+A conta foi de 5.000 a 6.400 e depois caiu a 5.440. Qual é o drawdown, e quanto é preciso ganhar para voltar ao topo?
+
+<Fragment slot="answer">
+O drawdown é 960 ÷ 6.400 = 15%. Para voltar, é preciso ganhar 960 sobre 5.440, ou cerca de 17,6%.
+</Fragment>
+</Exercise>

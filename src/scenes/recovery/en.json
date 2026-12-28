@@ -1,0 +1,12 @@
+{
+  "title": "How much you must gain to get back",
+  "alt.main": "Recovering from a 10% fall takes a gain of 11%. From 20%, 25%. From 30%, 43%. From 50%, 100%. From 70%, 233%.",
+  "d10": "−10%",
+  "d20": "−20%",
+  "d30": "−30%",
+  "d50": "−50%",
+  "d70": "−70%",
+  "s1": "<strong>Small falls are almost paid back by equal gains.</strong> Lose 10%, and you need 11%.",
+  "s2": "<strong>After 30%, the math turns unfair.</strong> Losing half means doubling what is left.",
+  "s3": "<strong>Lost 70%? You need to gain 233%.</strong> In practice, it means starting over."
+}
