@@ -1,0 +1,50 @@
+---
+title: "MACD"
+lesson: "07.18"
+question: "How do I read MACD?"
+description: "The distance between two averages, with a signal on top. It shows pace and direction, with the delay of both."
+level: essential
+minutes: 4
+tags: ["indicators", "momentum"]
+synonyms: ["MACD", "moving average convergence divergence", "histogram"]
+prerequisites: ["07.08"]
+sourceHash: "9d6e6de37b6d"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**MACD is the distance between a fast and a slow average. When it grows, the move speeds up. When it shrinks, it loses pace.** It was created by **Gerald Appel** in the 1970s.
+
+## The three pieces
+
+<IndicatorLab kind="macd" />
+
+- **MACD line:** 12 EMA minus 26 EMA.
+- **Signal line:** 9 EMA of the MACD line.
+- **Histogram** (the columns): MACD minus signal.
+
+## What each event says
+
+| Event | Reading |
+| --- | --- |
+| MACD crosses zero | The fast average crossed the slow one. It is lesson 07.08 drawn differently |
+| MACD crosses the signal | The pace changed |
+| Columns shrink | The move loses strength, still in the same direction |
+
+## Where it fails
+
+In a sideways market, MACD and signal cross endlessly near zero. Crossings **far** from zero say a little more.
+
+Its value also **does not compare assets**: 2 points is a lot for a stock at 20 and nothing for an index at 7,000.
+
+<Mistake>
+Treating the MACD crossing and the moving average crossover as two signals. MACD is made of those very averages.
+</Mistake>
+
+<Exercise>
+Price makes a new high and the histogram's columns are smaller than at the previous high. What does that show?
+
+<Fragment slot="answer">
+That the second move had less pace. It is a divergence, the subject of lesson 07.20, and not an order to sell.
+</Fragment>
+</Exercise>

@@ -1,0 +1,49 @@
+---
+title: "MACD"
+lesson: "07.18"
+question: "Como ler o MACD?"
+description: "A distância entre duas médias, com um sinal por cima. Mostra ritmo e direção, com atraso dos dois."
+level: essential
+minutes: 4
+tags: ["indicadores", "momentum"]
+synonyms: ["MACD", "moving average convergence divergence", "histograma"]
+prerequisites: ["07.08"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**O MACD é a distância entre uma média rápida e uma lenta. Quando cresce, o movimento acelera. Quando encolhe, perde ritmo.** Foi criado por **Gerald Appel** nos anos 1970.
+
+## As três peças
+
+<IndicatorLab kind="macd" />
+
+- **Linha MACD:** EMA de 12 menos EMA de 26.
+- **Linha de sinal:** EMA de 9 da linha MACD.
+- **Histograma** (as colunas): MACD menos sinal.
+
+## O que cada evento diz
+
+| Evento | Leitura |
+| --- | --- |
+| MACD passa de zero | A média rápida cruzou a lenta. É a aula 07.08 com outro desenho |
+| MACD cruza o sinal | O ritmo mudou |
+| Colunas encolhem | O movimento perde força, ainda na mesma direção |
+
+## Onde falha
+
+Em lateral, MACD e sinal se cruzam sem parar perto de zero. Cruzamentos **longe** de zero dizem um pouco mais.
+
+O valor também **não compara ativos**: 2 pontos é muito em uma ação de 20 e nada em um índice de 180.000.
+
+<Mistake>
+Tratar o cruzamento do MACD e o cruzamento de médias como dois sinais. O MACD é feito das próprias médias.
+</Mistake>
+
+<Exercise>
+O preço faz um topo novo e as colunas do histograma são menores do que no topo anterior. O que isso mostra?
+
+<Fragment slot="answer">
+Que o segundo movimento teve menos ritmo. É uma divergência, assunto da aula 07.20, e não uma ordem de venda.
+</Fragment>
+</Exercise>
