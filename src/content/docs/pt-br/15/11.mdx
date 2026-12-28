@@ -1,0 +1,63 @@
+---
+title: "BDRs: empresas estrangeiras na B3"
+lesson: "15.11"
+question: "Como operar uma empresa estrangeira pela B3?"
+description: "Com um BDR: um certificado, em reais, que representa ações lá de fora. O preço depende da ação e também do dólar."
+level: essential
+minutes: 5
+tags: ["ações", "BDR", "câmbio"]
+synonyms: ["BDR", "recibo de ação", "ADR", "ações estrangeiras"]
+prerequisites: ["15.02"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Com um BDR.** É um certificado negociado em reais na B3, que representa ações de uma empresa estrangeira guardadas lá fora por uma instituição. Você opera pela mesma corretora de sempre.
+
+<CalcLab kind="bdr" />
+
+## Duas forças ao mesmo tempo
+
+O preço do BDR é a ação em dólar, multiplicada pelo câmbio, na proporção do certificado. Você pode acertar a empresa e perder no dólar. Se quer só a empresa, a exposição ao câmbio vem de brinde.
+
+## A paridade
+
+Quase nunca um BDR vale uma ação inteira. Pode ser um vigésimo, ou um centésimo. Por isso, um BDR de R$ 50 não é "mais barato" do que a ação de US$ 200. É um pedaço menor.
+
+## O que muda em relação a uma ação
+
+| | Ação na B3 | BDR não patrocinado |
+| --- | --- | --- |
+| Registro da empresa na CVM | Sim | Não |
+| Informação | Em português, regras daqui | Em geral em inglês, regras de lá |
+| Voto | Em ações ON | Em geral, não |
+| Dividendos | Direto | Chegam com imposto de fora e taxa da instituição |
+
+A maioria dos BDRs é **não patrocinada**: foi criada por um banco, sem a empresa participar. Os códigos terminam em 34, 35 e outros números.
+
+## Para o trader
+
+- **Gaps são comuns.** Os Estados Unidos abrem depois da B3 e soltam resultados com o pregão daqui fechado.
+- **O spread muda com o horário.** Com a bolsa de lá fechada, ele costuma ser maior.
+- **Marque níveis na ação original**, em dólar. No BDR, o câmbio desloca suportes e resistências.
+- Vendas de BDR não têm a isenção mensal das ações (aula 19.04).
+
+<Mistake>
+Achar um suporte no gráfico do BDR e ignorar o câmbio. O nível que os participantes veem está na ação em dólar.
+</Mistake>
+
+<Exercise>
+A ação sobe 10% em dólar, e o dólar cai 10% contra o real. O BDR fica igual?
+
+<Fragment slot="answer">
+Não: 1,10 × 0,90 = 0,99. Ele cai 1%.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [BDR não patrocinado nível I](https://b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/brazilian-depositary-receipts-bdrs-nao-patrocinados-nivel-i.htm) (B3): códigos, lote e alertas ao investidor.
+- [O que é e como funciona um BDR](https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/bdrs/bdr-o-que-e-e-como-funciona/) (B3).
+</Sources>

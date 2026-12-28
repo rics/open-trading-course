@@ -1,0 +1,63 @@
+---
+title: "BDRs: foreign companies on B3"
+lesson: "15.11"
+question: "How do you trade a foreign company on your local exchange?"
+description: "With a depositary receipt: a certificate, in local currency, that represents shares abroad. In Brazil it is called a BDR."
+level: essential
+minutes: 5
+tags: ["stocks", "depositary receipts", "currency"]
+synonyms: ["BDR", "ADR", "depositary receipt", "foreign stocks"]
+prerequisites: ["15.02"]
+reviewed: 2026-12-28
+sourceHash: "6d762d995101"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**With a depositary receipt.** It is a certificate traded locally, in local currency, that represents shares of a foreign company held abroad by an institution. In Brazil it is called a BDR. In the United States, an ADR.
+
+<CalcLab kind="bdr" />
+
+## Two forces at once
+
+The price of a BDR is the share in dollars, multiplied by the exchange rate, in the proportion of the certificate. You can be right about the company and lose on the dollar. If you only want the company, the currency exposure comes along with it.
+
+## The ratio
+
+A receipt is rarely worth one whole share. It may be a twentieth, or a hundredth. So a R$50 BDR is not "cheaper" than a $200 share. It is a smaller piece.
+
+## What differs from a local stock
+
+| | Stock on B3 | Unsponsored BDR |
+| --- | --- | --- |
+| Company registered with the local regulator | Yes | No |
+| Information | Local rules | Rules of the home country |
+| Vote | On common shares | Usually none |
+| Dividends | Direct | Arrive after foreign tax and an institution's fee |
+
+Most BDRs are **unsponsored**: a bank created them, without the company taking part. Their codes end in 34, 35 and other numbers.
+
+## For the trader
+
+- **Gaps are common.** The home market opens at a different time and releases earnings while the local one is closed.
+- **The spread changes with the time of day.** With the home market closed, it is usually wider.
+- **Mark levels on the original share**, in its own currency. On the receipt, the exchange rate shifts supports and resistances.
+
+<Mistake>
+Finding a support on the chart of the receipt and ignoring the currency. The level participants see is on the original share.
+</Mistake>
+
+<Exercise>
+The share rises 10% in dollars, and the dollar falls 10% against the real. Does the BDR stay the same?
+
+<Fragment slot="answer">
+No: 1.10 × 0.90 = 0.99. It falls 1%.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Unsponsored level I BDRs](https://b3.com.br/en_us/products-and-services/trading/equities/unsponsored-brazilian-depositary-receipts-bdrs-level-i.htm) (B3): codes, lot and investor alerts.
+- [What a BDR is and how it works](https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/bdrs/bdr-o-que-e-e-como-funciona/) (B3, in Portuguese).
+</Sources>
