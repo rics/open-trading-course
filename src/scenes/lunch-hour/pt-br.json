@@ -1,0 +1,10 @@
+{
+  "title": "Do meio-dia às 13h30",
+  "alt.main": "Depois de uma manhã de alta, o preço anda de lado em uma faixa estreita, rompe para cima por um candle, volta e cai.",
+  "lunch": "almoço",
+  "fake": "rompe e volta",
+  "s1": "<strong>De manhã, o preço anda com vontade.</strong>",
+  "s2": "<strong>Perto do meio-dia, os candles encolhem.</strong> Bancos e fundos estão com menos gente na mesa.",
+  "s3": "<strong>Um rompimento com pouco volume.</strong> Bastou uma ordem média para furar a faixa. Não havia quem continuasse.",
+  "s4": "<strong>Quando o volume volta, o preço vai para o outro lado.</strong> Neste exemplo. Em outros dias, segue o da manhã."
+}
