@@ -1,0 +1,72 @@
+---
+title: "Order flow scalp: absorption at a level"
+lesson: "14.25"
+question: "How do you turn an absorption into a short trade?"
+description: "Complete rule for the absorption scalp: context, trigger, stop, target, costs, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "scalping", "order flow"]
+synonyms: ["absorption scalp", "absorption", "tape reading", "delta"]
+prerequisites: ["09.07", "10.07", "14.01"]
+sourceHash: "9854758a3773"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **buys when heavy aggressive selling hits an area and price stops falling**. Someone is buying everything sold there, with passive orders.
+
+The prices on the chart are in ticks. Each candle covers a few seconds. You see this in the order book and in time & sales, live.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-absorption" />
+
+## Context where it applies
+
+1. **An area marked on the larger chart.** Absorption in the middle of nowhere says little.
+2. **Aggressive selling well above normal** for the time of day.
+3. **A one-tick spread** and a liquid market.
+
+## Entry trigger
+
+1. Aggressive selling hits the same area in at least three waves.
+2. Price makes no new low, or goes past it by one or two ticks and returns.
+3. Selling fades, and price rises above the area. Buy there, at 45.4.
+
+## Stop
+
+Below the defended area: 43.2, with a risk of 2.2 ticks. If it breaks, whoever was absorbing has left, and the fall can be fast.
+
+## Target
+
+Before the last high of the short chart: 48.7. That is 3.3 ticks, or 1.5R, **before costs**.
+
+## When not to trade
+
+- The area was not marked beforehand.
+- News is about to come out.
+- The round-trip cost is more than a third of the target.
+- You are only seeing resting orders in the book. They can be cancelled (lesson 09.10).
+
+## Cost decides
+
+If getting in and out costs 1 tick, the trade in the example gains 2.3 ticks when right and loses 3.2 when wrong. The 1.5R on the chart becomes 0.7R in practice, and the break-even point rises from 40% to 58% of wins.
+
+## How to test it
+
+1. Order flow data is expensive and hard to test on the past. Record your screen.
+2. Mark the absorptions **before** seeing the outcome and review them later.
+3. Also record the ones that failed. They look the same until the last moment.
+4. Start on a simulator, with at least 100 cases, and deduct one tick per trade.
+
+<Mistake>
+Calling any very negative delta an absorption. What matters is selling without a result. If price falls along with it, it is just selling.
+</Mistake>
+
+<Exercise>
+A huge buy order appears resting in the book, at 44. Almost nothing trades, and price is at 46. Is this absorption?
+
+<Fragment slot="answer">
+No. Absorption is made of completed trades. This order is only an intention, and it can vanish before price gets there.
+</Fragment>
+</Exercise>
