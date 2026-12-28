@@ -1,0 +1,16 @@
+{
+  "title": "Bandeira de alta",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Alta rápida de 48 a 58, canal curto para baixo e nova alta até 64.",
+  "alt.fail": "O mesmo desenho, seguido de queda até 50,4.",
+  "s1": "<strong>Um movimento rápido, o mastro, e um canal curto contra ele.</strong> O recuo devolve pouco.",
+  "s2": "<strong>Fechamento fora do canal, na direção do mastro.</strong> Stop abaixo da bandeira.",
+  "line": "saída",
+  "stop": "stop",
+  "target": "projeção",
+  "flag": "bandeira",
+  "pole": "mastro",
+  "e.ok": "<strong>Andou mais um mastro, contado do fundo da bandeira.</strong>",
+  "e.fail": "<strong>A saída não teve continuação.</strong> O preço perdeu o fundo da bandeira."
+}

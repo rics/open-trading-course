@@ -1,0 +1,16 @@
+{
+  "title": "Bull flag",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "A quick rise from 48 to 58, a short downward channel and another rise to 64.",
+  "alt.fail": "The same drawing, followed by a fall to 50.4.",
+  "s1": "<strong>A quick move, the pole, and a short channel against it.</strong> The pullback gives little back.",
+  "s2": "<strong>A close outside the channel, in the direction of the pole.</strong> Stop below the flag.",
+  "line": "exit",
+  "stop": "stop",
+  "target": "projection",
+  "flag": "flag",
+  "pole": "pole",
+  "e.ok": "<strong>It moved another pole, counted from the bottom of the flag.</strong>",
+  "e.fail": "<strong>The exit had no follow-through.</strong> Price lost the bottom of the flag."
+}
