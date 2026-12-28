@@ -1,0 +1,12 @@
+{
+  "bidHead": "querem comprar",
+  "askHead": "querem vender",
+  "title": "A sua ordem na fila",
+  "alt.main": "Livro de ofertas com compra em 32,10 e venda em 32,12. Uma ordem de compra entra na fila em 32,10 e é executada quando chegam vendedores.",
+  "mine": "500 na frente e 200 seus",
+  "done": "seus 200 executados",
+  "s1": "<strong>Os melhores preços:</strong> alguém compra a 32,10, e alguém vende a 32,12.",
+  "s2": "<strong>Você envia uma ordem limitada de compra de 200, a 32,10.</strong> Ela entra no fim da fila desse preço.",
+  "s3": "<strong>Chega um vendedor com pressa.</strong> Ele vende 500 para quem estava na sua frente.",
+  "s4": "<strong>Outro vende 200, e agora é a sua vez.</strong> A bolsa juntou os dois lados. Você nunca saberá quem vendeu."
+}
