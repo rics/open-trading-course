@@ -1,0 +1,64 @@
+---
+title: "Horário de negociação e por que ele importa"
+lesson: "01.20"
+question: "A hora do dia muda alguma coisa?"
+description: "Muda o volume, o spread e o tamanho dos movimentos. Veja o formato típico do dia e como escolher a sua janela."
+level: essential
+minutes: 4
+tags: ["mercado", "rotina"]
+synonyms: ["trading hours", "horário do pregão", "melhor horário para operar"]
+prerequisites: ["01.04"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**A mesma regra pode funcionar em um horário e falhar em outro, porque o volume muda muito ao longo do dia.** Escolha uma janela e teste a sua regra só nela.
+
+## O formato típico
+
+<LessonChart scene="volume-by-hour" />
+
+## Horários da bolsa brasileira
+
+Para ações no mercado à vista, na data desta aula:
+
+| Fase | Horário de Brasília |
+| --- | --- |
+| Pré-abertura (leilão) | 9h45 às 10h00 |
+| Negociação | 10h00 às 17h55 |
+| Fechamento (leilão) | 17h55 às 18h00 |
+
+Futuros e ETFs têm horários próprios. **A grade muda pelo menos duas vezes por ano**, com o horário de verão dos Estados Unidos. Confira sempre na B3.
+
+## Outros mercados
+
+- **Estados Unidos, ações:** das 9h30 às 16h de Nova York. A abertura de lá costuma mexer com o Brasil.
+- **Câmbio internacional:** 24 horas nos dias úteis, com mais volume quando Londres e Nova York estão abertas juntas.
+- **Cripto:** sem fechamento. A liquidez cai de madrugada e no fim de semana.
+
+## Como escolher a sua janela
+
+1. Veja em que horas você consegue estar **descansado e sem interrupção**.
+2. Entre elas, prefira as de mais volume.
+3. Evite os **primeiros minutos** até ter um teste que mostre que valem a pena.
+4. Marque hora para **parar**.
+
+<Mistake>
+Operar no horário de almoço, por ser o seu tempo livre, com uma regra testada na abertura. São mercados diferentes com o mesmo nome.
+</Mistake>
+
+<Exercise>
+Pegue o seu ativo no gráfico de 30 minutos e olhe dez dias. Em que faixa o volume é maior? E em que faixa você poderia operar?
+
+<Fragment slot="answer">
+Se as duas não se cruzam, o swing no gráfico diário pode combinar mais com você do que mudar a sua vida para caber no pregão.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Horários de negociação no mercado de ações](https://www.b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/horario-de-negociacao/acoes/) (B3).
+- [B3 ajusta horários de negociação](https://www.b3.com.br/pt_br/noticias/b3-ajusta-horarios-de-negociacao-de-acoes-e-derivativos-acompanhando-fim-do-horario-de-verao-nos-eua.htm) (B3).
+</Sources>
