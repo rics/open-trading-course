@@ -1,0 +1,11 @@
+{
+  "title": "As mesmas 60 operações, três custos",
+  "alt.main": "Sem custos, +9R. Com custo de 0,15R por operação, 0R. Com 0,3R, −9R.",
+  "zero": "sem custos",
+  "mid": "0,15R cada",
+  "high": "0,3R cada",
+  "x": "operações",
+  "s1": "<strong>No papel, a regra rende +9R em 60 operações.</strong> É o número que muita gente mostra.",
+  "s2": "<strong>Com 0,15R de custo em cada uma, não sobra nada: 0R.</strong> Foram 9R em taxas, spread e slippage.",
+  "s3": "<strong>Com 0,3R, o resultado é −9R.</strong> A mesma regra passou a perder. Isso acontece quando o stop é curto em relação aos custos."
+}

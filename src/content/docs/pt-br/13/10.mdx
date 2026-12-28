@@ -1,0 +1,51 @@
+---
+title: "Custos e slippage no backtest"
+lesson: "13.10"
+question: "O meu teste inclui o que eu pagaria de verdade?"
+description: "Custos e slippage podem transformar uma regra lucrativa em perdedora. Aprenda a medir em R e a descontar no teste."
+level: essential
+minutes: 4
+tags: ["teste", "custos"]
+synonyms: ["custos no backtest", "transaction costs", "slippage", "teste realista"]
+prerequisites: ["01.19", "13.05"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Um teste sem custos responde a uma pergunta que não existe: quanto a regra renderia de graça.** Desconte de cada operação o que você pagaria de verdade.
+
+## O efeito em 60 operações
+
+<LessonChart scene="costs-on-backtest" />
+
+## Calcule o seu custo em R
+
+> Custo em R = custo total da operação ÷ risco da operação
+
+1. Some corretagem, taxas da bolsa e spread, na **entrada e na saída**.
+2. Acrescente o slippage médio. Sem registro ainda, use pelo menos **um tick em cada ponta** nas ordens a mercado e stop.
+3. Divida pelo dinheiro em risco.
+
+Exemplo: custos de 4 e slippage de 2, com 40 em risco: 6 ÷ 40 = **0,15R**.
+
+## Por que o stop curto sofre mais
+
+O custo em dinheiro quase não muda, e o risco sim. Com um stop da metade do tamanho e a mesma quantidade, o custo em R dobra. É por isso que o scalp é tão sensível (aula 10.01).
+
+## Outros detalhes que inflam o teste
+
+- **Ordem limitada que só encostou no preço.** Conte como não executada, a menos que o preço tenha passado.
+- **Stop com gap.** Use o preço da abertura, e não o do stop.
+- **Stop e alvo no mesmo candle.** Sem saber a ordem, conte o stop.
+
+<Mistake>
+Colocar os custos só no fim, com um valor "aproximado" para o total. Descontar em cada operação muda também a taxa de acerto e a maior queda.
+</Mistake>
+
+<Exercise>
+Uma regra rende +0,10R por operação sem custos. O risco é de 50, e o custo total, de 6. Vale a pena operar?
+
+<Fragment slot="answer">
+O custo é 6 ÷ 50 = 0,12R. O resultado fica em −0,02R. Do jeito que está, não. Um stop maior, com menos operações, ou custos menores poderiam mudar a conta.
+</Fragment>
+</Exercise>
