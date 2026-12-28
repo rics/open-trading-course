@@ -1,0 +1,84 @@
+---
+/** Interactive exercise: random sequences of 100 trades with fixed fractional risk. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { win?: number; pay?: number; risk?: number }
+const { win = 40, pay = 2, risk = 1 } = Astro.props;
+const t = stringsFor('sim-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<sim-lab class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg class="chart" viewBox="0 0 700 260" role="img" aria-label={t.alt}>
+		<g class="old" /><line class="base" x1="0" x2="700" /><text class="base-label" x="4">{t.start}</text><polyline class="now" />
+	</svg>
+	<div class="grid">
+		<label class="field">{t.win}<output /><input type="range" min="20" max="80" step="5" value={win} /></label>
+		<label class="field">{t.pay}<output /><input type="range" min="0.5" max="4" step="0.25" value={pay} /></label>
+		<label class="field">{t.risk}<output /><input type="range" min="0.5" max="10" step="0.5" value={risk} /></label>
+	</div>
+	<button type="button" class="action">{t.draw}</button>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</sim-lab>
+<script>
+	class SimLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const inputs = [...this.querySelectorAll('input')];
+			const lang = document.documentElement.lang;
+			const num = (v: number, d = 1) => v.toLocaleString(lang, { maximumFractionDigits: d });
+			let luck: number[] = [];
+			let history: number[][] = [];
+			const draw = () => (luck = Array.from({ length: 100 }, () => Math.random()));
+			const curve = (l: number[]) => {
+				const [win, pay, risk] = inputs.map((i) => Number(i.value));
+				let e = 100;
+				return [100, ...l.map((v) => (e *= 1 + (risk / 100) * (v < win / 100 ? pay : -1)))];
+			};
+			const update = () => {
+				const [win, pay, risk] = inputs.map((i) => Number(i.value));
+				[`${win}%`, `${num(pay, 2)}R`, `${num(risk)}%`].forEach((v, i) => (this.querySelectorAll('output')[i].textContent = v));
+				const curves = [...history, luck].map(curve);
+				const all = curves.flat();
+				const [lo, hi] = [Math.min(...all, 90), Math.max(...all, 110)];
+				const y = (v: number) => 12 + ((hi - v) / (hi - lo)) * 236;
+				const line = (c: number[]) => c.map((v, i) => `${i * 7},${y(v).toFixed(1)}`).join(' ');
+				this.querySelector('.old')!.innerHTML = curves.slice(0, -1).map((c) => `<polyline points="${line(c)}" />`).join('');
+				const now = curves.at(-1)!;
+				const main = this.querySelector('.now')!;
+				main.setAttribute('points', line(now));
+				main.classList.toggle('down', now.at(-1)! < 100);
+				const base = this.querySelector('.base')!;
+				base.setAttribute('y1', String(y(100)));
+				base.setAttribute('y2', String(y(100)));
+				this.querySelector('.base-label')!.setAttribute('y', String(y(100) > 30 ? y(100) - 6 : y(100) + 17));
+				let [peak, fall, run, worst] = [100, 0, 0, 0];
+				now.forEach((v) => { peak = Math.max(peak, v); fall = Math.max(fall, 1 - v / peak); });
+				luck.forEach((v) => { run = v < win / 100 ? 0 : run + 1; worst = Math.max(worst, run); });
+				const x = (win / 100) * pay - (1 - win / 100);
+				const edge = Math.abs(x) < 1e-9 ? t.even : t.edge.replace('{k}', x > 0 ? t.gains : t.loses).replace('{x}', `${num(Math.abs(x), 2)}R`);
+				this.querySelector('.verdict')!.innerHTML = `${t.result.replace('{e}', `${num(now.at(-1)!, 0)}%`).replace('{s}', worst).replace('{d}', `${num(fall * 100, 0)}%`)} ${edge}`;
+			};
+			inputs.forEach((i) => i.addEventListener('input', update));
+			this.querySelector('button')!.addEventListener('click', () => {
+				history = [...history, luck].slice(-6);
+				draw();
+				update();
+			});
+			draw();
+			update();
+		}
+	}
+	customElements.define('sim-lab', SimLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; }
+	.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0 2rem; }
+	.now { fill: none; stroke: var(--otc-up); stroke-width: 3; stroke-linejoin: round; }
+	.now.down { stroke: var(--otc-down); }
+	.old :global(polyline) { fill: none; stroke: var(--otc-muted); stroke-width: 1.5; opacity: 0.45; }
+	.base { stroke: var(--otc-muted); stroke-dasharray: 3 5; }
+	.base-label { font-size: 14px !important; fill: var(--otc-muted) !important; }
+	@media (max-width: 40rem) { .base-label { font-size: 26px !important; } }
+</style>

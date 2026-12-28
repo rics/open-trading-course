@@ -1,0 +1,86 @@
+{
+  "title": "Eight questions on Module 5",
+  "ask": "This is the most important module in the course. Move on only when you get them all right.",
+  "items": [
+    {
+      "q": "What comes first when planning a trade?",
+      "options": [
+        "The quantity",
+        "The place of the stop",
+        "The leverage"
+      ],
+      "answer": 1,
+      "why": "The chart sets the stop, the account sets the risk, and the quantity comes from the division. (Lessons 05.02 and 05.05)"
+    },
+    {
+      "q": "An account of 20,000, risk of 1%, loss of 4 per unit at the stop. How many units?",
+      "options": [
+        "50",
+        "200",
+        "500"
+      ],
+      "answer": 0,
+      "why": "200 ÷ 4 = 50. (Lesson 05.05)"
+    },
+    {
+      "q": "You risked 80 and gained 200. What was the result in R?",
+      "options": [
+        "+2R",
+        "+2.5R",
+        "+200R"
+      ],
+      "answer": 1,
+      "why": "200 ÷ 80 = 2.5. (Lesson 05.03)"
+    },
+    {
+      "q": "The technical stop is twice as far as usual. What do you do with the position?",
+      "options": [
+        "Leave it as it is",
+        "Cut it in half",
+        "Double it"
+      ],
+      "answer": 1,
+      "why": "The risk in money stays the same. (Lesson 05.04)"
+    },
+    {
+      "q": "With a ratio of 3 to 1, what is the minimum win rate before costs?",
+      "options": [
+        "25%",
+        "33%",
+        "75%"
+      ],
+      "answer": 0,
+      "why": "1 ÷ (1 + 3) = 25%. (Lesson 05.06)"
+    },
+    {
+      "q": "A rule wins 40% of the time. In 100 trades, seven losses in a row are:",
+      "options": [
+        "Almost impossible",
+        "Likely: about a 69% chance",
+        "Proof that the rule broke"
+      ],
+      "answer": 1,
+      "why": "Streaks like this have to fit within your risk. (Lesson 05.08)"
+    },
+    {
+      "q": "The account fell 50%. How much must you gain to get back?",
+      "options": [
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "answer": 2,
+      "why": "You have to double what is left. (Lesson 05.09)"
+    },
+    {
+      "q": "You hit your daily stop at 10:30, and a perfect setup appears. What do you do?",
+      "options": [
+        "Enter with half the size",
+        "Stop and write the setup down in the journal",
+        "Enter, because it is perfect"
+      ],
+      "answer": 1,
+      "why": "The limit exists for the moment when it bothers you. (Lesson 05.10)"
+    }
+  ]
+}

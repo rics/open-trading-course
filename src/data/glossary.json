@@ -771,5 +771,75 @@
       "term": "Polarity change",
       "definition": "When a lost support starts working as resistance, or the reverse."
     }
+  },
+  {
+    "id": "risk-per-trade",
+    "lessons": [
+      "05.01"
+    ],
+    "pt-br": {
+      "term": "Risco por operação",
+      "definition": "Quanto você perde se o stop for atingido, em porcentagem da conta."
+    },
+    "en": {
+      "term": "Risk per trade",
+      "definition": "How much you lose if the stop is hit, as a percentage of the account."
+    }
+  },
+  {
+    "id": "technical-stop",
+    "lessons": [
+      "05.02"
+    ],
+    "pt-br": {
+      "term": "Stop técnico",
+      "definition": "Stop colocado no preço em que o gráfico mostra que a ideia falhou."
+    },
+    "en": {
+      "term": "Technical stop",
+      "definition": "A stop placed at the price where the chart shows the idea has failed."
+    }
+  },
+  {
+    "id": "drawdown",
+    "lessons": [
+      "05.09"
+    ],
+    "pt-br": {
+      "term": "Drawdown",
+      "definition": "Queda da conta desde o último topo até o fundo seguinte, em porcentagem."
+    },
+    "en": {
+      "term": "Drawdown",
+      "definition": "The fall of the account from its last peak to the next bottom, as a percentage."
+    }
+  },
+  {
+    "id": "daily-stop",
+    "lessons": [
+      "05.10"
+    ],
+    "pt-br": {
+      "term": "Stop diário",
+      "definition": "Perda máxima aceita em um dia. Ao atingi-la, as operações do dia acabam."
+    },
+    "en": {
+      "term": "Daily stop",
+      "definition": "The largest loss accepted in one day. Once reached, trading for the day is over."
+    }
+  },
+  {
+    "id": "averaging-down",
+    "lessons": [
+      "05.12"
+    ],
+    "pt-br": {
+      "term": "Preço médio",
+      "definition": "Comprar mais de uma posição que está perdendo, para baixar o preço médio de compra."
+    },
+    "en": {
+      "term": "Averaging down",
+      "definition": "Buying more of a losing position to lower the average purchase price."
+    }
   }
 ]

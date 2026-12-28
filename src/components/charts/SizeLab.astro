@@ -1,0 +1,55 @@
+---
+/** Interactive exercise: position size from account, risk, stop distance and point value. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { account?: number; risk?: number; stop?: number; point?: number }
+const { account = 10000, risk = 1, stop = 2, point = 1 } = Astro.props;
+const locale = toLocale(Astro.locals.starlightRoute.locale);
+const t = stringsFor('size-lab', locale);
+const points = [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50];
+---
+<size-lab class="figure tool not-content" data-text={JSON.stringify(t)} data-points={points.join(' ')} data-currency={locale === 'en' ? 'USD' : 'BRL'}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="grid">
+		<label class="field">{t.account}<output /><input type="range" min="500" max="50000" step="500" value={account} /></label>
+		<label class="field">{t.risk}<output /><input type="range" min="0.25" max="5" step="0.25" value={risk} /></label>
+		<label class="field">{t.stop}<output /><input type="range" min="0.25" max="20" step="0.25" value={stop} /></label>
+		<label class="field">{t.point}<output /><input type="range" min="0" max={points.length - 1} step="1" value={points.indexOf(point)} /></label>
+	</div>
+	<ol class="sum"><li /><li /></ol>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</size-lab>
+<script>
+	class SizeLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const inputs = [...this.querySelectorAll('input')];
+			const points = this.dataset.points!.split(' ').map(Number);
+			const lang = document.documentElement.lang;
+			const money = (v: number) => v.toLocaleString(lang, { style: 'currency', currency: this.dataset.currency, minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 });
+			const num = (v: number) => v.toLocaleString(lang, { maximumFractionDigits: 2 });
+			const update = () => {
+				const [a, r, s] = inputs.map((i) => Number(i.value));
+				const p = points[Number(inputs[3].value)];
+				const risk = (a * r) / 100;
+				const unit = s * p;
+				const n = Math.floor(risk / unit + 1e-9);
+				[money(a), `${num(r)}%`, num(s), money(p)].forEach((v, i) => (this.querySelectorAll('output')[i].textContent = v));
+				const fill = (text: string) => text.replace('{a}', money(a)).replace('{r}', `${num(r)}%`).replace('{m}', money(risk)).replace('{s}', num(s)).replace('{p}', money(p)).replace('{u}', money(unit)).replace('{l}', money(n * unit)).replace('{n}', n === 1 ? t.one : t.many.replace('{n}', num(n)));
+				const rows = this.querySelectorAll('.sum li');
+				rows[0].innerHTML = fill(t.calc);
+				rows[1].innerHTML = fill(t.unit);
+				this.querySelector('.verdict')!.innerHTML = fill(n ? t.ok : t.zero);
+			};
+			inputs.forEach((i) => i.addEventListener('input', update));
+			update();
+		}
+	}
+	customElements.define('size-lab', SizeLab);
+</script>
+<style>
+	.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0 2rem; }
+	.sum { margin: 1rem 0 0; padding: 0; list-style: none; line-height: 1.8; font-variant-numeric: tabular-nums; }
+</style>
