@@ -1,0 +1,76 @@
+{
+  "title": "Sete perguntas sobre o núcleo do Módulo 10",
+  "ask": "Cada resposta aponta a aula para rever.",
+  "items": [
+    {
+      "q": "Qual estilo sofre mais com os custos?",
+      "options": [
+        "Scalp",
+        "Swing trade",
+        "Position trade"
+      ],
+      "answer": 0,
+      "why": "O alvo é pequeno, e o custo leva uma parte grande dele. (Aula 10.01)"
+    },
+    {
+      "q": "O que define um day trade?",
+      "options": [
+        "Usar o gráfico de 5 minutos",
+        "Abrir e encerrar no mesmo dia",
+        "Fazer muitas operações"
+      ],
+      "answer": 1,
+      "why": "Nada fica aberto quando o mercado fecha. (Aula 10.02)"
+    },
+    {
+      "q": "O dia acabou, e a sua operação está perdendo. O plano era de day trade. E agora?",
+      "options": [
+        "Encerrar, como manda a regra",
+        "Virar swing trade",
+        "Dobrar para sair amanhã"
+      ],
+      "answer": 0,
+      "why": "Mudar de estilo para evitar uma perda tira o limite dela. (Aula 10.02)"
+    },
+    {
+      "q": "Que risco o swing trade tem e o day trade não tem?",
+      "options": [
+        "Slippage",
+        "Gap de um dia para o outro",
+        "Spread"
+      ],
+      "answer": 1,
+      "why": "O stop não protege contra uma abertura além dele. (Aula 10.03)"
+    },
+    {
+      "q": "No position trade, o preço faz topo e recua até o seu stop. O que aconteceu?",
+      "options": [
+        "Um erro: era para vender no topo",
+        "O custo normal de seguir a tendência",
+        "Uma violação da regra"
+      ],
+      "answer": 1,
+      "why": "Quem segue a tendência devolve uma parte no fim. (Aula 10.04)"
+    },
+    {
+      "q": "Você tem 20 minutos por noite. Que estilos cabem?",
+      "options": [
+        "Scalp e day trade",
+        "Swing e position trade",
+        "Todos"
+      ],
+      "answer": 1,
+      "why": "As decisões são feitas com o mercado fechado. (Aulas 10.06 e 10.12)"
+    },
+    {
+      "q": "Quantos setups para começar?",
+      "options": [
+        "Um",
+        "Três",
+        "Quantos aparecerem"
+      ],
+      "answer": 0,
+      "why": "Repetição ensina e dá números que dizem algo. (Aula 10.18)"
+    }
+  ]
+}

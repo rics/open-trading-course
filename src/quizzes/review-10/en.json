@@ -1,0 +1,76 @@
+{
+  "title": "Seven questions on the core of Module 10",
+  "ask": "Each answer points to the lesson to review.",
+  "items": [
+    {
+      "q": "Which style suffers most from costs?",
+      "options": [
+        "Scalping",
+        "Swing trading",
+        "Position trading"
+      ],
+      "answer": 0,
+      "why": "The target is small, and the cost takes a large part of it. (Lesson 10.01)"
+    },
+    {
+      "q": "What defines a day trade?",
+      "options": [
+        "Using the 5-minute chart",
+        "Opening and closing on the same day",
+        "Making many trades"
+      ],
+      "answer": 1,
+      "why": "Nothing stays open when the market closes. (Lesson 10.02)"
+    },
+    {
+      "q": "The day is over, and your trade is losing. The plan was a day trade. What now?",
+      "options": [
+        "Close it, as the rule says",
+        "Turn it into a swing trade",
+        "Double it to get out tomorrow"
+      ],
+      "answer": 0,
+      "why": "Changing styles to avoid a loss removes its limit. (Lesson 10.02)"
+    },
+    {
+      "q": "Which risk does swing trading have that day trading does not?",
+      "options": [
+        "Slippage",
+        "Overnight gaps",
+        "Spread"
+      ],
+      "answer": 1,
+      "why": "The stop does not protect you against an open beyond it. (Lesson 10.03)"
+    },
+    {
+      "q": "In a position trade, price tops and falls back to your stop. What happened?",
+      "options": [
+        "A mistake: you should have sold the top",
+        "The normal cost of following the trend",
+        "A break of the rule"
+      ],
+      "answer": 1,
+      "why": "Those who follow the trend give part of it back at the end. (Lesson 10.04)"
+    },
+    {
+      "q": "You have 20 minutes each night. Which styles fit?",
+      "options": [
+        "Scalping and day trading",
+        "Swing and position trading",
+        "All of them"
+      ],
+      "answer": 1,
+      "why": "Decisions are made with the market closed. (Lessons 10.06 and 10.12)"
+    },
+    {
+      "q": "How many setups should you start with?",
+      "options": [
+        "One",
+        "Three",
+        "As many as show up"
+      ],
+      "answer": 0,
+      "why": "Repetition teaches, and gives numbers that say something. (Lesson 10.18)"
+    }
+  ]
+}

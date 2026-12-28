@@ -953,5 +953,47 @@
       "term": "Chart pattern",
       "definition": "A drawing that price often makes and that suggests points of confirmation and failure."
     }
+  },
+  {
+    "id": "scalping",
+    "lessons": [
+      "10.01"
+    ],
+    "pt-br": {
+      "term": "Scalp",
+      "definition": "Estilo que busca movimentos muito pequenos, em segundos ou poucos minutos."
+    },
+    "en": {
+      "term": "Scalping",
+      "definition": "A style that goes after very small moves, in seconds or a few minutes."
+    }
+  },
+  {
+    "id": "swing-trade",
+    "lessons": [
+      "10.03"
+    ],
+    "pt-br": {
+      "term": "Swing trade",
+      "definition": "Operação mantida de alguns dias a algumas semanas."
+    },
+    "en": {
+      "term": "Swing trading",
+      "definition": "A trade held for a few days to a few weeks."
+    }
+  },
+  {
+    "id": "position-trade",
+    "lessons": [
+      "10.04"
+    ],
+    "pt-br": {
+      "term": "Position trade",
+      "definition": "Operação mantida por semanas ou meses, enquanto a tendência grande durar."
+    },
+    "en": {
+      "term": "Position trading",
+      "definition": "A trade held for weeks or months, for as long as the large trend lasts."
+    }
   }
 ]
