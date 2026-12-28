@@ -1,0 +1,57 @@
+---
+title: "Rectangle / rectangular consolidation"
+lesson: "08.15"
+question: "How do I trade a rectangle?"
+description: "It is a range with clear edges. You can trade the edges or wait for the exit, never both at the same time."
+level: essential
+minutes: 4
+tags: ["patterns", "sideways"]
+synonyms: ["rectangle pattern", "consolidation", "range"]
+prerequisites: ["04.15", "06.26"]
+sourceHash: "6188d9843e42"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A rectangle is a sideways band with a well-defined ceiling and floor.** It is the most honest pattern on the list: it suggests no side at all.
+
+## The same pattern, two endings
+
+<LessonChart scene="rectangle" />
+
+## Two different trades
+
+| | Inside the band | At the exit |
+| --- | --- | --- |
+| **Idea** | The edges hold | One edge gives way |
+| **Entry** | Near the edge, with a signal | A close outside or a retest |
+| **Stop** | Just beyond the edge | Inside the band |
+| **Target** | The other edge | The height of the band |
+| **Loses when** | It breaks | It comes back |
+
+One wins when the other loses. Choose beforehand.
+
+## Card for the exit
+
+| | |
+| --- | --- |
+| **What defines it** | Two or more touches at each edge |
+| **Confirms** | A close outside the band |
+| **Fails** | Price returns and passes the middle of the band |
+| **Reference target** | The height of the band |
+
+## Minimum width
+
+If the band is less than about 3 ATRs high, there is no room to trade inside: costs and noise eat the gain. Wait for the exit.
+
+<Mistake>
+Trading in the middle of the band. There, stop and target are at the same distance, and there is no reason for either side.
+</Mistake>
+
+<Exercise>
+A band from 70 to 76, ATR of 1.5. Can you trade inside it? What is the projection for a downward exit?
+
+<Fragment slot="answer">
+The height is 4 ATRs: you can, with care. Projection: 70 − 6 = 64.
+</Fragment>
+</Exercise>
