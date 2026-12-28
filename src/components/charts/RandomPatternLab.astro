@@ -1,0 +1,64 @@
+---
+/** Finds fair value gaps or order blocks in random candles, where no institution could have left them. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { kind: 'gap' | 'block' }
+const { kind } = Astro.props;
+const t = stringsFor('random-pattern-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<random-pattern-lab class="figure tool not-content" data-kind={kind} data-verdict={kind === 'gap' ? t.gap : t.block} data-none={t.none}>
+	<p class="figure-title">{kind === 'gap' ? t.gapTitle : t.blockTitle}</p>
+	<p class="ask">{t.ask}</p>
+	<svg role="img" aria-label={t.alt} />
+	<p class="verdict" role="status" />
+	<button type="button" class="action">{t.fresh}</button>
+	<p class="fictional">{t.note}</p>
+</random-pattern-lab>
+<script>
+	import { candleShape, leftZones, randomTicks, timeBars, type Bar } from '../../lib/chartTypes';
+	const [HEIGHT, COUNT, CHARTS, WITHIN] = [280, 70, 300, 20];
+	class RandomPatternLab extends HTMLElement {
+		#bars: Bar[] = [];
+		#rate = 0;
+		connectedCallback() {
+			const block = this.dataset.kind === 'block';
+			const draw = () => timeBars(randomTicks(COUNT, Math.random));
+			const seen = Array.from({ length: CHARTS }, draw).flatMap((bars) => leftZones(bars, block).filter((z) => z.from < COUNT - WITHIN - 6));
+			this.#rate = Math.round((seen.filter((z) => z.back >= 0 && z.back - z.from <= WITHIN).length / seen.length) * 100);
+			const fresh = () => {
+				this.#bars = draw();
+				this.#draw(block);
+			};
+			this.querySelector('button')!.addEventListener('click', fresh);
+			let width = 0;
+			new ResizeObserver(() => {
+				if (this.clientWidth !== width && this.#bars.length) this.#draw(block);
+				width = this.clientWidth;
+			}).observe(this);
+			fresh();
+		}
+		#draw(block: boolean) {
+			const svg = this.querySelector('svg')!;
+			const slot = (svg.clientWidth || 640) / COUNT;
+			const [lo, hi] = [Math.min(...this.#bars.map((k) => k.l)), Math.max(...this.#bars.map((k) => k.h))];
+			const y = (v: number) => 6 + ((hi - v) / (hi - lo)) * (HEIGHT - 12);
+			const zones = leftZones(this.#bars, block);
+			const boxes = zones.map((z) => `<rect class="zone ${z.back < 0 ? 'open' : ''}" x="${z.from * slot}" y="${y(z.high)}" width="${((z.back < 0 ? COUNT : z.back + 1) - z.from) * slot}" height="${Math.max(2, y(z.low) - y(z.high))}"/>`);
+			svg.innerHTML = boxes.join('') + this.#bars.map((k, i) => candleShape(k, (i + 0.5) * slot, slot * 0.34, y)).join('');
+			this.querySelector('.verdict')!.innerHTML = (zones.length ? this.dataset.verdict! : this.dataset.none!)
+				.replace('{n}', String(zones.length))
+				.replace('{k}', String(zones.filter((z) => z.back >= 0).length))
+				.replace('{p}', String(this.#rate));
+		}
+	}
+	customElements.define('random-pattern-lab', RandomPatternLab);
+</script>
+<style>
+	svg { display: block; width: 100%; height: 280px; margin-top: 1rem; }
+	svg :global(path), svg :global(rect) { fill: none; stroke-width: 1.4; }
+	svg :global(.up) { stroke: var(--otc-up); }
+	svg :global(.down) { stroke: var(--otc-down); }
+	svg :global(.down rect) { fill: var(--otc-down); }
+	svg :global(.zone) { fill: var(--otc-entry); fill-opacity: 0.18; stroke: var(--otc-entry); stroke-width: 1; }
+	svg :global(.zone.open) { stroke-dasharray: 4 3; }
+</style>

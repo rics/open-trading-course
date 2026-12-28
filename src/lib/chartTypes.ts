@@ -154,3 +154,31 @@ export function heikinAshi(candles: Bar[]): Bar[] {
 	}
 	return out;
 }
+
+/** SVG of one candle, `half` a body wide on each side of `x`. */
+export function candleShape(k: Candle, x: number, half: number, y: (v: number) => number): string {
+	const [top, low] = [Math.max(k.o, k.c), Math.min(k.o, k.c)];
+	return `<g class="${k.c >= k.o ? 'up' : 'down'}"><path d="M${x} ${y(k.h)}V${y(top)}M${x} ${y(low)}V${y(k.l)}"/><rect x="${x - half}" y="${y(top)}" width="${half * 2}" height="${Math.max(1, y(low) - y(top))}"/></g>`;
+}
+
+/** A zone left by a fast move, and the first later candle that comes back to it (-1 if none does). */
+export interface LeftZone { from: number; low: number; high: number; up: boolean; back: number }
+
+/** Three-candle gaps: the first and the third candle do not overlap. With `block`, the zone is the last opposite candle before the move. */
+export function leftZones(bars: Bar[], block = false): LeftZone[] {
+	const zones: LeftZone[] = [];
+	for (let i = 1; i < bars.length - 1; i++) {
+		const [a, b] = [bars[i - 1], bars[i + 1]];
+		const up = b.l > a.h;
+		if (!up && b.h >= a.l) continue;
+		let zone = { from: i - 1, low: up ? a.h : b.h, high: up ? b.l : a.l, up, back: -1 };
+		if (block) {
+			const j = [1, 2, 3, 4, 5].map((n) => i - n).find((j) => j >= 0 && bars[j].c < bars[j].o === up);
+			if (j === undefined || zones.some((z) => z.from === j)) continue;
+			zone = { ...zone, from: j, low: bars[j].l, high: bars[j].h };
+		}
+		zone.back = bars.findIndex((k, j) => j > i + 1 && k.l <= zone.high && k.h >= zone.low);
+		zones.push(zone);
+	}
+	return zones;
+}

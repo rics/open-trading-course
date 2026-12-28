@@ -1,0 +1,11 @@
+{
+  "gapTitle": "Fair value gaps em um gráfico sorteado",
+  "blockTitle": "Order blocks em um gráfico sorteado",
+  "ask": "Nenhuma instituição operou aqui. Os candles vieram de um sorteio.",
+  "alt": "Gráfico de candles sorteado, com as zonas encontradas destacadas.",
+  "fresh": "Sortear outro gráfico",
+  "note": "Candles sorteados por computador. Zona tracejada: o preço ainda não voltou.",
+  "none": "<strong>Nenhuma zona neste sorteio.</strong> Sorteie outro.",
+  "gap": "<strong>{n} gaps neste gráfico, e o preço voltou a {k} deles.</strong> Em 300 gráficos sorteados, {p}% foram visitados de novo em até 20 candles.",
+  "block": "<strong>{n} order blocks neste gráfico, e o preço voltou a {k} deles.</strong> Em 300 gráficos sorteados, {p}% foram visitados de novo em até 20 candles."
+}

@@ -1,0 +1,23 @@
+{
+  "ask": "Cada operação arrisca 1R. O preço é sorteado: sobe ou desce com a mesma chance.",
+  "alt": "Caminho sorteado do preço em múltiplos do risco, com o ponto de saída marcado.",
+  "next": "Outra operação",
+  "result": "<strong>Resultado: {r}.</strong> O máximo a favor foi {m}.",
+  "exit": "1.000 operações",
+  "wins": "Acerto",
+  "average": "Média",
+  "best": "Maior",
+  "target": "Alvo fixo",
+  "trail": "Trailing stop",
+  "partial": "Parcial",
+  "targetTitle": "Sair em um alvo fixo",
+  "trailTitle": "Sair com o stop acompanhando",
+  "partialTitle": "Tirar uma parte e deixar a outra",
+  "targetSetting": "Alvo",
+  "trailSetting": "Distância do stop",
+  "partialSetting": "Parte vendida em +1R",
+  "targetVerdict": "<strong>A média fica perto de zero em qualquer alvo.</strong> O alvo muda quantas vezes você ganha e quanto ganha. Ele não cria vantagem.",
+  "trailVerdict": "<strong>Com o trailing, a maioria dos ganhos é pequena e poucos são enormes.</strong> Em um preço sem tendência, a média continua perto de zero.",
+  "partialVerdict": "<strong>A parcial aumenta o acerto e corta o maior ganho.</strong> A média segue perto de zero. O conforto dela é real, a vantagem não.",
+  "note": "Preço sorteado, sem custos. Na parcial, o resto sai em +3R ou na entrada."
+}
