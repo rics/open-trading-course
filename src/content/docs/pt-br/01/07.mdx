@@ -1,0 +1,47 @@
+---
+title: "Operação vendida (short)"
+lesson: "01.07"
+question: "Como ganhar dinheiro quando o preço cai?"
+description: "Operação vendida é vender primeiro e recomprar depois. Veja a conta, o risco sem teto e a diferença para simplesmente vender o que você tem."
+level: essential
+minutes: 4
+tags: ["ordens", "posição", "risco"]
+synonyms: ["short", "posição vendida", "estar vendido", "short selling"]
+prerequisites: ["01.06"]
+---
+
+import { LessonChart, PositionLab, Mistake, Exercise } from '@lesson';
+
+**Estar vendido, ou short, é vender primeiro e recomprar depois.** Você ganha se recomprar mais barato e perde se tiver de recomprar mais caro.
+
+## Do começo ao fim
+
+<LessonChart scene="short-trade" />
+
+## A conta
+
+> Resultado = (preço de venda − preço de recompra) × quantidade − custos
+
+<PositionLab side="short" />
+
+## Vender o que não tenho?
+
+Em contratos futuros, abrir vendido é tão simples quanto abrir comprado. Em ações, é preciso alugar o papel antes, e isso tem custo e regras. A aula 01.08 explica o caminho.
+
+Vender algo que você já tem é outra coisa: é encerrar uma compra, e não abrir uma posição vendida.
+
+## O risco não tem teto
+
+Na compra, o preço pode no máximo ir a zero. Na venda, ele **pode subir sem limite**. Se você vendeu a 20 e o preço foi a 60, a perda é o dobro do valor da venda. Por isso, operar vendido sem stop é mais perigoso do que comprado sem stop.
+
+<Mistake>
+Vender só porque "já subiu demais". Um preço alto pode continuar subindo por muito tempo, e cada nova alta aumenta a perda de quem vendeu.
+</Mistake>
+
+<Exercise>
+Você vendeu 100 unidades a 32,00 e recomprou a 33,50. Qual foi o resultado, sem custos? E se tivesse recomprado a 29,00?
+
+<Fragment slot="answer">
+No primeiro caso, (32,00 − 33,50) × 100 = −150. No segundo, (32,00 − 29,00) × 100 = +300.
+</Fragment>
+</Exercise>

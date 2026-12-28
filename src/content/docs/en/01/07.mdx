@@ -1,0 +1,48 @@
+---
+title: "Going short"
+lesson: "01.07"
+question: "How can you make money when price falls?"
+description: "Going short means selling first and buying back later. See the math, the risk without a ceiling and how it differs from selling what you own."
+level: essential
+minutes: 4
+tags: ["orders", "position", "risk"]
+synonyms: ["short position", "short selling", "bearish position", "vendido"]
+prerequisites: ["01.06"]
+sourceHash: "7a99bfaf79f2"
+---
+
+import { LessonChart, PositionLab, Mistake, Exercise } from '@lesson';
+
+**Being short means selling first and buying back later.** You gain if you buy back cheaper and lose if you have to buy back at a higher price.
+
+## From start to finish
+
+<LessonChart scene="short-trade" />
+
+## The math
+
+> Result = (selling price − buy-back price) × quantity − costs
+
+<PositionLab side="short" />
+
+## Selling something I do not have?
+
+In futures contracts, opening a short position is as simple as opening a long one. In stocks, you must borrow the shares first, which has costs and rules. Lesson 01.08 explains how it works.
+
+Selling something you already own is different: that closes a purchase, and does not open a short position.
+
+## The risk has no ceiling
+
+When you buy, the worst price is zero. When you sell short, price **can rise without limit**. If you sold at 20 and price went to 60, the loss is twice the value of the sale. That is why trading short without a stop is more dangerous than trading long without one.
+
+<Mistake>
+Selling only because "it has already risen too much". A high price can keep rising for a long time, and each new high increases the loss of whoever sold.
+</Mistake>
+
+<Exercise>
+You sold 100 units at 32.00 and bought back at 33.50. What was the result, before costs? And if you had bought back at 29.00?
+
+<Fragment slot="answer">
+In the first case, (32.00 − 33.50) × 100 = −150. In the second, (32.00 − 29.00) × 100 = +300.
+</Fragment>
+</Exercise>

@@ -1,0 +1,11 @@
+{
+  "title": "Uma venda que ganha e depois perde",
+  "alt.main": "Venda em 22,2. O preço cai até 20,0 e depois sobe até 23,6, acima da entrada.",
+  "entry": "venda 22,2",
+  "gain": "+2,2",
+  "loss": "−1,4",
+  "s1": "<strong>O preço está parado, e você espera uma queda.</strong> Dá para operar essa ideia também.",
+  "s2": "<strong>Vende a 22,2. Agora você está vendido.</strong> Ganha se o preço cair e perde se subir.",
+  "s3": "<strong>O preço cai até 20,0.</strong> Recomprar aqui dá 2,2 de ganho: vendeu a 22,2 e pagou 20,0.",
+  "s4": "<strong>Quem não recomprou viu o preço voltar.</strong> A 23,6, recomprar custa 1,4 a mais do que a venda rendeu."
+}
