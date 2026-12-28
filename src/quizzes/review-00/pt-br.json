@@ -1,0 +1,86 @@
+{
+  "title": "Oito perguntas sobre o Módulo 0",
+  "ask": "Se errar mais de duas, releia as aulas indicadas antes de seguir.",
+  "items": [
+    {
+      "q": "Qual destas pessoas está fazendo trading, e não investindo?",
+      "options": [
+        "Quem compra ações para receber dividendos por dez anos",
+        "Quem compra hoje com alvo e stop, esperando sair em poucos dias",
+        "Quem guarda dinheiro todo mês em um fundo"
+      ],
+      "answer": 1,
+      "why": "Trading busca um movimento de preço em um prazo definido. (Aula 00.02)"
+    },
+    {
+      "q": "O que transforma uma operação em aposta?",
+      "options": [
+        "Terminar em prejuízo",
+        "Entrar sem motivo nem limite de perda",
+        "Durar poucos minutos"
+      ],
+      "answer": 1,
+      "why": "O resultado não define. O que define é a conduta antes e durante a operação. (Aula 00.03)"
+    },
+    {
+      "q": "No estudo sobre futuros no Brasil, quantos dos que insistiram por 300 dias perderam dinheiro?",
+      "options": [
+        "Cerca de metade",
+        "70%",
+        "97%"
+      ],
+      "answer": 2,
+      "why": "Só 3% não perderam, e 0,4% ganhou mais do que um caixa de banco. (Aula 00.05)"
+    },
+    {
+      "q": "Uma regra acerta 40%, ganha 2R e perde 1R. Qual é a expectativa, antes dos custos?",
+      "options": [
+        "+0,2R por operação",
+        "−0,2R por operação",
+        "+0,8R por operação"
+      ],
+      "answer": 0,
+      "why": "(40% × 2R) − (60% × 1R) = 0,2R. (Aula 00.06)"
+    },
+    {
+      "q": "Uma regra acerta 90%. O que falta para saber se ela ganha dinheiro?",
+      "options": [
+        "Nada, 90% já basta",
+        "O tamanho médio dos ganhos e das perdas",
+        "O nome de quem criou"
+      ],
+      "answer": 1,
+      "why": "Uma perda grande pode apagar muitos ganhos pequenos. (Aula 00.07)"
+    },
+    {
+      "q": "O stop da menor posição possível custa R$ 40, e você aceita 1% de risco. Qual é a conta mínima?",
+      "options": [
+        "R$ 400",
+        "R$ 4.000",
+        "R$ 40.000"
+      ],
+      "answer": 1,
+      "why": "R$ 40 ÷ 0,01 = R$ 4.000. (Aula 00.10)"
+    },
+    {
+      "q": "O que a conta demo não consegue treinar?",
+      "options": [
+        "O uso da plataforma",
+        "O envio de ordens com stop",
+        "A reação a perder dinheiro de verdade"
+      ],
+      "answer": 2,
+      "why": "Por isso a passagem para o dinheiro real começa com o menor tamanho possível. (Aula 00.12)"
+    },
+    {
+      "q": "Um anúncio promete 8% fixos ao mês com day trade. O que fazer?",
+      "options": [
+        "Testar com pouco dinheiro",
+        "Recusar",
+        "Pedir um print de resultados"
+      ],
+      "answer": 1,
+      "why": "Lucro garantido não existe em trading. Mesmo que o primeiro saque funcione, pode ser golpe. (Aula 00.16)"
+    }
+  ]
+}

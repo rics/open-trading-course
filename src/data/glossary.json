@@ -345,5 +345,108 @@
       "term": "DARF",
       "definition": "Document used to pay federal taxes in Brazil."
     }
+  },
+  {
+    "id": "expectancy",
+    "lessons": [
+      "00.06",
+      "11.01"
+    ],
+    "pt-br": {
+      "term": "Expectativa matemática",
+      "definition": "Resultado médio por operação, contando ganhos e perdas."
+    },
+    "en": {
+      "term": "Expectancy",
+      "definition": "Average result per trade, counting wins and losses."
+    }
+  },
+  {
+    "id": "win-rate",
+    "lessons": [
+      "00.07"
+    ],
+    "pt-br": {
+      "term": "Taxa de acerto",
+      "definition": "Porcentagem de operações que terminam com ganho."
+    },
+    "en": {
+      "term": "Win rate",
+      "definition": "Percentage of trades that end in a gain."
+    }
+  },
+  {
+    "id": "payoff",
+    "lessons": [
+      "00.07",
+      "11.01"
+    ],
+    "pt-br": {
+      "term": "Payoff",
+      "definition": "Ganho médio dividido pela perda média."
+    },
+    "en": {
+      "term": "Payoff",
+      "definition": "Average gain divided by average loss."
+    }
+  },
+  {
+    "id": "demo",
+    "lessons": [
+      "00.11",
+      "00.12"
+    ],
+    "pt-br": {
+      "term": "Conta demo",
+      "definition": "Simulador que segue os preços do mercado com dinheiro fictício."
+    },
+    "en": {
+      "term": "Demo account",
+      "definition": "Simulator that follows market prices with money that is not real."
+    }
+  },
+  {
+    "id": "margin",
+    "lessons": [
+      "01.18",
+      "00.10"
+    ],
+    "pt-br": {
+      "term": "Margem",
+      "definition": "Garantia exigida para abrir e manter uma posição alavancada."
+    },
+    "en": {
+      "term": "Margin",
+      "definition": "Guarantee required to open and keep a leveraged position."
+    }
+  },
+  {
+    "id": "martingale",
+    "lessons": [
+      "00.03",
+      "11.06"
+    ],
+    "pt-br": {
+      "term": "Martingale",
+      "definition": "Dobrar o tamanho depois de cada perda para tentar recuperar tudo de uma vez."
+    },
+    "en": {
+      "term": "Martingale",
+      "definition": "Doubling the size after each loss to try to win everything back at once."
+    }
+  },
+  {
+    "id": "pyramid",
+    "lessons": [
+      "00.16"
+    ],
+    "pt-br": {
+      "term": "Pirâmide financeira",
+      "definition": "Esquema que paga quem já está dentro com o dinheiro de quem entra."
+    },
+    "en": {
+      "term": "Pyramid scheme",
+      "definition": "Scheme that pays existing members with money from newcomers."
+    }
   }
 ]

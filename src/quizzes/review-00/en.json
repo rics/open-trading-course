@@ -1,0 +1,86 @@
+{
+  "title": "Eight questions on Module 0",
+  "ask": "If you miss more than two, reread the lessons shown before moving on.",
+  "items": [
+    {
+      "q": "Which of these people is trading, not investing?",
+      "options": [
+        "Someone buying stocks to receive dividends for ten years",
+        "Someone buying today with a target and a stop, expecting to leave in a few days",
+        "Someone putting money into a fund every month"
+      ],
+      "answer": 1,
+      "why": "Trading seeks a price move within a defined period. (Lesson 00.02)"
+    },
+    {
+      "q": "What turns a trade into a bet?",
+      "options": [
+        "Ending in a loss",
+        "Entering with no reason and no loss limit",
+        "Lasting only a few minutes"
+      ],
+      "answer": 1,
+      "why": "The result does not define it. What defines it is the behavior before and during the trade. (Lesson 00.03)"
+    },
+    {
+      "q": "In the study on Brazilian futures, how many of those who kept at it for 300 days lost money?",
+      "options": [
+        "About half",
+        "70%",
+        "97%"
+      ],
+      "answer": 2,
+      "why": "Only 3% did not lose, and 0.4% earned more than a bank teller. (Lesson 00.05)"
+    },
+    {
+      "q": "A rule wins 40%, gains 2R and loses 1R. What is its expectancy, before costs?",
+      "options": [
+        "+0.2R per trade",
+        "−0.2R per trade",
+        "+0.8R per trade"
+      ],
+      "answer": 0,
+      "why": "(40% × 2R) − (60% × 1R) = 0.2R. (Lesson 00.06)"
+    },
+    {
+      "q": "A rule wins 90% of the time. What is missing to know whether it makes money?",
+      "options": [
+        "Nothing, 90% is enough",
+        "The average size of gains and losses",
+        "The name of its creator"
+      ],
+      "answer": 1,
+      "why": "One large loss can wipe out many small gains. (Lesson 00.07)"
+    },
+    {
+      "q": "The stop on the smallest possible position costs $40, and you accept 1% risk. What is the minimum account?",
+      "options": [
+        "$400",
+        "$4,000",
+        "$40,000"
+      ],
+      "answer": 1,
+      "why": "$40 ÷ 0.01 = $4,000. (Lesson 00.10)"
+    },
+    {
+      "q": "What can a demo account not train?",
+      "options": [
+        "Using the platform",
+        "Sending orders with a stop",
+        "Reacting to losing real money"
+      ],
+      "answer": 2,
+      "why": "That is why moving to real money starts with the smallest possible size. (Lesson 00.12)"
+    },
+    {
+      "q": "An ad promises a fixed 8% a month from day trading. What should you do?",
+      "options": [
+        "Test it with a little money",
+        "Turn it down",
+        "Ask for a screenshot of results"
+      ],
+      "answer": 1,
+      "why": "Guaranteed profit does not exist in trading. Even if the first withdrawal works, it can be a scam. (Lesson 00.16)"
+    }
+  ]
+}
