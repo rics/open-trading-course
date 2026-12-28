@@ -883,5 +883,75 @@
       "term": "Confluence",
       "definition": "Independent factors that point to the same decision in the same place."
     }
+  },
+  {
+    "id": "indicator",
+    "lessons": [
+      "07.02"
+    ],
+    "pt-br": {
+      "term": "Indicador",
+      "definition": "Conta feita com preços ou volumes passados, mostrada no gráfico."
+    },
+    "en": {
+      "term": "Indicator",
+      "definition": "A calculation made from past prices or volumes, shown on the chart."
+    }
+  },
+  {
+    "id": "moving-average",
+    "lessons": [
+      "07.06"
+    ],
+    "pt-br": {
+      "term": "Média móvel",
+      "definition": "Média dos últimos fechamentos, recalculada a cada candle."
+    },
+    "en": {
+      "term": "Moving average",
+      "definition": "The average of the last closes, recalculated on every candle."
+    }
+  },
+  {
+    "id": "volume",
+    "lessons": [
+      "07.10"
+    ],
+    "pt-br": {
+      "term": "Volume",
+      "definition": "Quantidade negociada em cada candle."
+    },
+    "en": {
+      "term": "Volume",
+      "definition": "The quantity traded in each candle."
+    }
+  },
+  {
+    "id": "atr",
+    "lessons": [
+      "07.11"
+    ],
+    "pt-br": {
+      "term": "ATR",
+      "definition": "Average True Range: tamanho médio dos últimos candles, em pontos, incluindo gaps."
+    },
+    "en": {
+      "term": "ATR",
+      "definition": "Average True Range: the average size of the last candles, in points, including gaps."
+    }
+  },
+  {
+    "id": "chart-pattern",
+    "lessons": [
+      "08.01"
+    ],
+    "pt-br": {
+      "term": "Padrão gráfico",
+      "definition": "Desenho que o preço forma com frequência e que sugere pontos de confirmação e de falha."
+    },
+    "en": {
+      "term": "Chart pattern",
+      "definition": "A drawing that price often makes and that suggests points of confirmation and failure."
+    }
   }
 ]

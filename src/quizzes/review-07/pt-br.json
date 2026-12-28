@@ -1,0 +1,86 @@
+{
+  "title": "Oito perguntas sobre o núcleo do Módulo 7",
+  "ask": "Cada resposta aponta a aula para rever.",
+  "items": [
+    {
+      "q": "O que um indicador faz?",
+      "options": [
+        "Prevê o próximo candle",
+        "Resume preços ou volumes passados",
+        "Mostra o que os grandes estão comprando"
+      ],
+      "answer": 1,
+      "why": "É uma conta com dados que já existem. (Aula 07.02)"
+    },
+    {
+      "q": "RSI, estocástico e momentum estão sobrevendidos. Quantas evidências você tem?",
+      "options": [
+        "Três",
+        "Uma",
+        "Nenhuma"
+      ],
+      "answer": 1,
+      "why": "São da mesma família e usam os mesmos preços. (Aula 07.04)"
+    },
+    {
+      "q": "Os fechamentos são 4, 6 e 8. A média de 3 é 6. O próximo fecha em 10. E agora?",
+      "options": [
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "why": "(6 + 8 + 10) ÷ 3 = 8. O 4 saiu da conta. (Aula 07.06)"
+    },
+    {
+      "q": "Aumentar o período da média faz o quê?",
+      "options": [
+        "Suaviza e atrasa",
+        "Suaviza e antecipa",
+        "Só muda a cor"
+      ],
+      "answer": 0,
+      "why": "Toda suavidade custa atraso. (Aula 07.06)"
+    },
+    {
+      "q": "O preço está acima da média, e a média está reta. O filtro diz:",
+      "options": [
+        "Compre",
+        "Venda",
+        "Nada"
+      ],
+      "answer": 2,
+      "why": "Sem inclinação, o filtro não se aplica. (Aula 07.09)"
+    },
+    {
+      "q": "O volume dobrou em um candle de queda. O que se sabe?",
+      "options": [
+        "Que o preço vai subir",
+        "Que muita gente negociou ali",
+        "Que só havia vendedores"
+      ],
+      "answer": 1,
+      "why": "Volume é participação. Em todo negócio há os dois lados. (Aula 07.10)"
+    },
+    {
+      "q": "O ATR subiu de 1 para 2. O que ele prevê?",
+      "options": [
+        "Alta",
+        "Queda",
+        "Nada sobre a direção"
+      ],
+      "answer": 2,
+      "why": "Ele mede tamanho, não direção. (Aula 07.11)"
+    },
+    {
+      "q": "Com o ATR em dobro e o stop em dobro, o que fazer com a posição?",
+      "options": [
+        "Cortar pela metade",
+        "Manter",
+        "Dobrar"
+      ],
+      "answer": 0,
+      "why": "O risco em dinheiro continua o mesmo. (Aula 07.11)"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+---
+/** Interactive exercise: how the period of a simple moving average trades smoothness for delay. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+import { closes, walk } from '../../lib/chart';
+interface Props { period?: number }
+const { period = 10 } = Astro.props;
+const t = stringsFor('average-lab', toLocale(Astro.locals.starlightRoute.locale));
+const prices = closes(walk(46, [[10, 49], [10, 47], [12, 56], [6, 53], [12, 66], [14, 54], [6, 57.5], [10, 51]], { seed: 4, wick: 0.4, noise: 0.5 }));
+---
+<average-lab class="figure tool not-content" data-text={JSON.stringify(t)} data-prices={prices.join(' ')}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg class="chart" viewBox="0 0 700 280" role="img" aria-label={t.alt}><polyline class="price" /><polyline class="average" /></svg>
+	<p class="key"><span class="k-price">{t.price}</span><span class="k-average">{t.average}</span></p>
+	<label class="field">{t.period}<output /><input type="range" min="2" max="40" step="1" value={period} /></label>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</average-lab>
+<script>
+	import { sma } from '../../lib/chart';
+	class AverageLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const prices = this.dataset.prices!.split(' ').map(Number);
+			const input = this.querySelector('input')!;
+			const [lo, hi] = [Math.min(...prices), Math.max(...prices)];
+			const point = (v: number, i: number) => `${((i / (prices.length - 1)) * 700).toFixed(1)},${(10 + ((hi - v) / (hi - lo)) * 260).toFixed(1)}`;
+			this.querySelector('.price')!.setAttribute('points', prices.map(point).join(' '));
+			const update = () => {
+				const n = Number(input.value);
+				const average = sma(prices, n);
+				this.querySelector('output')!.textContent = String(n);
+				this.querySelector('.average')!.setAttribute('points', average.flatMap((v, i) => (v === null ? [] : [point(v, i)])).join(' '));
+				const top = (list: (number | null)[]) => list.reduce<number>((best, v, i) => ((v ?? 0) > (list[best] ?? 0) ? i : best), 0);
+				const late = top(average) - top(prices);
+				const sides = average.flatMap((v, i) => (v === null || v === prices[i] ? [] : [prices[i] > v]));
+				const crossed = sides.filter((s, i) => i > 0 && s !== sides[i - 1]).length;
+				this.querySelector('.verdict')!.innerHTML = t.verdict
+					.replace('{n}', n)
+					.replace('{k}', late === 1 ? t.one : t.many.replace('{n}', late))
+					.replace('{c}', crossed === 1 ? t.once : t.times.replace('{n}', crossed));
+			};
+			input.addEventListener('input', update);
+			update();
+		}
+	}
+	customElements.define('average-lab', AverageLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; }
+	polyline { fill: none; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+	.price { stroke: var(--otc-muted); stroke-width: 1.75; }
+	.average { stroke: var(--otc-entry); stroke-width: 3; }
+	.key { display: flex; gap: 1.25rem; margin: 0.5rem 0 1rem; font-size: 0.875rem; }
+	.key span::before { content: ''; display: inline-block; width: 1.25rem; margin-inline-end: 0.4rem; vertical-align: middle; border-top: 2px solid var(--otc-muted); }
+	.key .k-average::before { border-top: 3px solid var(--otc-entry); }
+</style>

@@ -186,3 +186,7 @@ export function scales(range: [number, number], count: number, l: Layout) {
 		y: (p: number) => r(l.top + ((range[1] - p) / (range[1] - range[0])) * plotH),
 	};
 }
+/** Average true range: simple average of the last `n` ranges, counting the gap from the previous close. */
+export function atr(candles: Candle[], n: number): (number | null)[] {
+	return sma(candles.map((k, i) => Math.max(k.h, candles[i - 1]?.c ?? k.h) - Math.min(k.l, candles[i - 1]?.c ?? k.l)), n);
+}
