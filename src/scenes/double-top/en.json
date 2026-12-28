@@ -1,0 +1,16 @@
+{
+  "title": "Double top",
+  "tab.ok": "Confirmed and moved",
+  "tab.fail": "Confirmed and failed",
+  "alt.ok": "Two highs near 60, a loss of 55.6 and a fall to 50.6.",
+  "alt.fail": "The same drawing, followed by a rise to 62.",
+  "s1": "<strong>Two highs in the same area, with a low between them.</strong>",
+  "s2": "<strong>The close below the middle low confirms.</strong> Stop above the highs. Target: the height of the pattern, downward.",
+  "line": "line",
+  "stop": "stop",
+  "target": "projection",
+  "a": "high 1",
+  "b": "high 2",
+  "e.ok": "<strong>The line held the retest from outside, and price reached the projection.</strong>",
+  "e.fail": "<strong>It went back inside and passed the highs.</strong> The same pattern, with the same confirmation."
+}

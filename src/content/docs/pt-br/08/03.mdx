@@ -1,0 +1,50 @@
+---
+title: "Topo duplo"
+lesson: "08.03"
+question: "Como operar um topo duplo sem se antecipar?"
+description: "Dois topos na mesma região não bastam. A confirmação é a perda do fundo entre eles."
+level: essential
+minutes: 4
+tags: ["padrões", "reversão"]
+synonyms: ["double top", "padrão M"]
+prerequisites: ["08.02", "04.09"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Topo duplo são duas tentativas de alta que param na mesma região, seguidas da perda do fundo entre elas.** Sem essa perda, é só uma resistência testada duas vezes.
+
+## O mesmo padrão, dois finais
+
+<LessonChart scene="double-top" />
+
+## Ficha
+
+| | |
+| --- | --- |
+| **O que define** | Dois topos na mesma região, com um fundo claro no meio, depois de uma alta |
+| **Confirma** | Fechamento abaixo do fundo do meio |
+| **Falha** | Volta para dentro e passa dos topos |
+| **Alvo de referência** | Altura do padrão, projetada a partir da linha |
+
+## Quão parecidos os topos precisam ser?
+
+Não existe número oficial. Uma regra prática é aceitar uma diferença de até meio ATR. O segundo pode passar um pouco do primeiro e voltar: é a varredura da aula 06.19.
+
+## O que pesa no contexto
+
+- Topos em uma **resistência do gráfico maior** contam mais.
+- É preciso ter **o que reverter**. Um "M" no meio de uma lateral não é reversão de nada.
+- Topos muito próximos, com três ou quatro candles entre eles, são uma pausa, e não um padrão.
+
+<Mistake>
+Vender no segundo topo chamando de topo duplo. Isso é operar uma resistência, o que pode ser válido, com outro stop e outro alvo. Só não é o padrão.
+</Mistake>
+
+<Exercise>
+Topos em 84 e 84,3, fundo do meio em 80. Onde confirma, e qual é a projeção?
+
+<Fragment slot="answer">
+Confirma com fechamento abaixo de 80. A altura é cerca de 4,2, e a projeção, 75,8.
+</Fragment>
+</Exercise>

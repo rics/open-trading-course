@@ -1,0 +1,16 @@
+{
+  "title": "Topo duplo",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Dois topos perto de 60, perda de 55,6 e queda até 50,6.",
+  "alt.fail": "O mesmo desenho, seguido de alta até 62.",
+  "s1": "<strong>Dois topos na mesma região, com um fundo entre eles.</strong>",
+  "s2": "<strong>O fechamento abaixo do fundo do meio confirma.</strong> Stop acima dos topos. Alvo: a altura do padrão, para baixo.",
+  "line": "linha",
+  "stop": "stop",
+  "target": "projeção",
+  "a": "topo 1",
+  "b": "topo 2",
+  "e.ok": "<strong>A linha segurou o reteste por fora, e o preço chegou à projeção.</strong>",
+  "e.fail": "<strong>Voltou para dentro e passou dos topos.</strong> O mesmo padrão, com a mesma confirmação."
+}
