@@ -1,0 +1,43 @@
+---
+title: "Technical stop: where the idea is wrong, a first look"
+lesson: "05.02"
+question: "At what price is my idea wrong?"
+description: "A technical stop goes where the chart shows the idea has failed, not where the loss feels comfortable."
+level: essential
+minutes: 4
+tags: ["risk", "stop"]
+synonyms: ["invalidation", "technical stop", "stop placement", "stop técnico"]
+prerequisites: ["05.01", "04.10"]
+sourceHash: "7645415859e7"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A technical stop goes at the price where your idea stops making sense.** First the chart says where. Then you calculate how much you can buy.
+
+## Two ways to choose
+
+<LessonChart scene="stop-placement" />
+
+## How to find it
+
+1. Write the idea in one sentence: "support will hold".
+2. Ask: **which price would show that it failed?** Here, a price below the band.
+3. Leave some **slack**, so you do not leave because of any wick. The average candle size helps you measure it.
+4. Only then calculate the position size (lesson 05.05).
+
+If the stop ended up too far for your account, the answer is a smaller position or no trade. Moving the stop closer does not reduce risk. It only makes it more likely that you leave for nothing.
+
+Lesson 06.14 covers slack in detail.
+
+<Mistake>
+Moving the stop away when price gets close. The idea already had a point of failure, chosen calmly. Changing it now means trading a plan for a hope.
+</Mistake>
+
+<Exercise>
+You want to buy the breakout of a resistance that goes from 74 to 75. Price closed at 75.8. Where would the idea be wrong?
+
+<Fragment slot="answer">
+If price came back and closed below the band. A stop slightly below 74, for example at 73.7, respects the idea. One at 75.5 would be hit on the first retest.
+</Fragment>
+</Exercise>

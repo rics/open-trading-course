@@ -1,0 +1,19 @@
+{
+  "title": "O mesmo trade, dois stops",
+  "tab.money": "Pelo dinheiro",
+  "tab.chart": "Pelo gráfico",
+  "alt.money": "Stop em 55,8, dentro da oscilação normal, é atingido antes da subida.",
+  "alt.chart": "Stop em 54,2, abaixo do suporte, não é atingido e o preço sobe.",
+  "zone": "suporte",
+  "entry": "compra 56,4",
+  "tight": "stop 55,8",
+  "tech": "stop 54,2",
+  "a1": "<strong>Compra a 56,4, depois de uma reação no suporte.</strong> Onde sair, se der errado?",
+  "a2": "<strong>\"Só quero perder 0,6.\"</strong> O stop vai para 55,8, um preço que não significa nada no gráfico.",
+  "a3": "<strong>Uma oscilação comum chega a 55,05 e tira você.</strong> O suporte continua de pé.",
+  "a4": "<strong>A ideia estava certa, e a operação perdeu.</strong> O stop media o seu bolso, e não a ideia.",
+  "b1": "<strong>A mesma compra a 56,4.</strong> A ideia é: o suporte vai segurar.",
+  "b2": "<strong>Qual preço provaria o contrário?</strong> Algo abaixo da faixa. O stop vai para 54,2.",
+  "b3": "<strong>O preço oscila, e nada mudou.</strong> O suporte segura.",
+  "b4": "<strong>Neste exemplo, funcionou.</strong> Se o preço perdesse 54,2, sair seria a decisão certa. A posição precisa ser menor, para o risco em dinheiro ficar igual."
+}
