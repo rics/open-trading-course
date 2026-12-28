@@ -1,0 +1,47 @@
+---
+title: "Exponential moving average (EMA)"
+lesson: "07.07"
+question: "EMA or SMA?"
+description: "The exponential one gives more weight to recent candles and turns earlier. The price is more false signals."
+level: essential
+minutes: 4
+tags: ["indicators", "averages"]
+synonyms: ["EMA", "exponential moving average"]
+prerequisites: ["07.06"]
+sourceHash: "2b05f03aebca"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**The exponential moving average (EMA) gives more weight to recent prices. That is why it reacts before the simple one (SMA) of the same period.** Reacting earlier also means being fooled more often.
+
+## Compare the two
+
+<IndicatorLab kind="ema" />
+
+## The difference in the calculation
+
+In a 20 SMA, each candle counts for 5%, and the one that leaves weighs as much as the one that enters. In a 20 EMA, the last one counts for about **9.5%**, and the weight of old ones shrinks little by little, never reaching zero.
+
+> weight of the last = 2 ÷ (period + 1)
+
+## Which to use
+
+There is no winner. Choose by what you need:
+
+- **SMA** to see the trend and levels many people look at, such as the 200.
+- **EMA** when fast reaction matters more, as in day trading.
+
+A 20 EMA behaves more or less like a slightly shorter SMA. Switching the type is similar to switching the period.
+
+<Mistake>
+Testing both every week and keeping the one that "would have worked". Next week it will be the other. Choose one and stay with it.
+</Mistake>
+
+<Exercise>
+What weight does the 9 EMA give to the last candle?
+
+<Fragment slot="answer">
+2 ÷ 10 = 20%. The 9 SMA would give 11%.
+</Fragment>
+</Exercise>

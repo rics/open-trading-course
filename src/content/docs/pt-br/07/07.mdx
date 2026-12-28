@@ -1,0 +1,46 @@
+---
+title: "Média móvel exponencial (EMA)"
+lesson: "07.07"
+question: "EMA ou SMA?"
+description: "A exponencial dá mais peso aos candles recentes e vira antes. O preço disso são mais sinais falsos."
+level: essential
+minutes: 4
+tags: ["indicadores", "médias"]
+synonyms: ["EMA", "exponential moving average", "média exponencial"]
+prerequisites: ["07.06"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**A média móvel exponencial (EMA) dá mais peso aos preços recentes. Por isso reage antes da simples (SMA) com o mesmo período.** Reagir antes também quer dizer se enganar mais.
+
+## Compare as duas
+
+<IndicatorLab kind="ema" />
+
+## A diferença na conta
+
+Na SMA de 20, cada candle vale 5%, e o que sai pesa tanto quanto o que entra. Na EMA de 20, o último vale cerca de **9,5%**, e o peso dos antigos diminui aos poucos, sem nunca chegar a zero.
+
+> peso do último = 2 ÷ (período + 1)
+
+## Qual usar
+
+Não há vencedora. Escolha pelo que você precisa:
+
+- **SMA** para ver a tendência e níveis que muita gente olha, como a de 200.
+- **EMA** quando a reação rápida importa mais, como em day trade.
+
+Uma EMA de 20 se comporta mais ou menos como uma SMA um pouco menor. Trocar o tipo é parecido com trocar o período.
+
+<Mistake>
+Testar as duas toda semana e ficar com a que "teria funcionado". Na semana seguinte, será a outra. Escolha uma e mantenha.
+</Mistake>
+
+<Exercise>
+A EMA de 9 dá que peso ao último candle?
+
+<Fragment slot="answer">
+2 ÷ 10 = 20%. A SMA de 9 daria 11%.
+</Fragment>
+</Exercise>
