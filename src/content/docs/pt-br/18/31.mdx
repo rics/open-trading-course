@@ -1,0 +1,59 @@
+---
+title: "Quantos contratos: tamanho de posição nos minis"
+lesson: "18.31"
+question: "Quantos minicontratos eu posso operar?"
+description: "Dinheiro em risco dividido pela perda por contrato no stop. Arredonde para baixo. A margem não entra nessa conta."
+level: essential
+minutes: 5
+tags: ["futuros", "tamanho de posição", "risco"]
+synonyms: ["número de contratos", "tamanho de posição", "mão"]
+prerequisites: ["05.05", "18.29", "18.30"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, CalcLab, Mistake, Exercise } from '@lesson';
+
+**Risco em reais ÷ (stop em pontos × valor do ponto).** Arredonde sempre para baixo. É a fórmula da aula 05.05, com os números dos minis.
+
+<LessonChart scene="contracts-three-days" />
+
+## As duas versões
+
+- **WIN:** risco ÷ (pontos × 0,20)
+- **WDO:** risco ÷ (pontos × 10)
+
+<CalcLab kind="winsize" />
+
+## Tabela rápida: conta de R$ 5.000 a 1% (R$ 50)
+
+| Stop | WIN | | Stop | WDO |
+| --- | --- | --- | --- | --- |
+| 100 pontos | 2 | | 2 pontos | 2 |
+| 200 pontos | 1 | | 4 pontos | 1 |
+| 300 pontos | 0 | | 6 pontos | 0 |
+
+A tabela mostra por que uma conta pequena sofre. Com R$ 5.000, os stops mais comuns do WDO já não cabem.
+
+## Deixe espaço para o custo
+
+Taxas, spread e slippage entram na perda. Some de 5 a 10 pontos ao stop do WIN e 1 ponto ao do WDO antes de dividir.
+
+## WIN e WDO ao mesmo tempo
+
+Comprado em WIN e vendido em WDO é, muitas vezes, **a mesma aposta**: a de que o medo vai diminuir. Divida o risco entre os dois. Não use 1% em cada.
+
+## Quando aumentar
+
+Quando a conta crescer, e não a confiança. Com 1% fixo, passar de 1 para 2 contratos exige que a conta quase dobre.
+
+<Mistake>
+Aumentar os contratos depois de três ganhos seguidos. O stop seguinte apaga os três.
+</Mistake>
+
+<Exercise>
+Conta de R$ 15.000, risco de 1%, stop de 280 pontos no WIN mais 10 de custo. Quantos contratos? E se a corretora deixar 40?
+
+<Fragment slot="answer">
+R$ 150 ÷ (290 × 0,20 = 58) = 2 contratos. O limite da corretora não muda a conta.
+</Fragment>
+</Exercise>

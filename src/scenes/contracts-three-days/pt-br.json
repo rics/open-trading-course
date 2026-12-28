@@ -1,0 +1,10 @@
+{
+  "title": "Contratos de WIN para o mesmo risco de R$ 100",
+  "alt.main": "Quatro contratos com stop de 120 pontos, dois com 250 e um com 480.",
+  "a": "stop de 120",
+  "b": "stop de 250",
+  "c": "stop de 480",
+  "s1": "<strong>Dia calmo, stop de 120 pontos: R$ 24 por contrato.</strong> Cabem 4.",
+  "s2": "<strong>Dia comum, 250 pontos: R$ 50.</strong> Cabem 2.",
+  "s3": "<strong>Dia agitado, 480 pontos: R$ 96.</strong> Cabe 1. O risco em dinheiro nunca passou de R$ 100."
+}
