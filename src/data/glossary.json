@@ -1961,5 +1961,117 @@
       "term": "Distribution",
       "definition": "In the Wyckoff method, a sideways range in which large sellers would unwind a position."
     }
+  },
+  {
+    "id": "neckline",
+    "lessons": [
+      "08.06"
+    ],
+    "pt-br": {
+      "term": "Linha de pescoço",
+      "definition": "Linha que une os fundos (ou topos) de um padrão e serve de confirmação."
+    },
+    "en": {
+      "term": "Neckline",
+      "definition": "The line that joins the lows (or highs) of a pattern and serves as confirmation."
+    }
+  },
+  {
+    "id": "double-top",
+    "lessons": [
+      "08.03"
+    ],
+    "pt-br": {
+      "term": "Topo duplo",
+      "definition": "Dois topos na mesma região, confirmados pela perda do fundo entre eles."
+    },
+    "en": {
+      "term": "Double top",
+      "definition": "Two highs in the same area, confirmed by the loss of the low between them."
+    }
+  },
+  {
+    "id": "head-and-shoulders",
+    "lessons": [
+      "08.06"
+    ],
+    "pt-br": {
+      "term": "Ombro-cabeça-ombro",
+      "definition": "Três topos, com o do meio mais alto, confirmados pela perda da linha de pescoço."
+    },
+    "en": {
+      "term": "Head and shoulders",
+      "definition": "Three highs, with the middle one highest, confirmed by the loss of the neckline."
+    }
+  },
+  {
+    "id": "triangle",
+    "lessons": [
+      "08.10"
+    ],
+    "pt-br": {
+      "term": "Triângulo",
+      "definition": "Faixa de preço que encolhe entre duas linhas que se aproximam."
+    },
+    "en": {
+      "term": "Triangle",
+      "definition": "A price band that shrinks between two converging lines."
+    }
+  },
+  {
+    "id": "flag",
+    "lessons": [
+      "08.11"
+    ],
+    "pt-br": {
+      "term": "Bandeira",
+      "definition": "Pausa curta, em canal, depois de um movimento forte."
+    },
+    "en": {
+      "term": "Flag",
+      "definition": "A short, channel-shaped pause after a strong move."
+    }
+  },
+  {
+    "id": "wedge",
+    "lessons": [
+      "08.13"
+    ],
+    "pt-br": {
+      "term": "Cunha",
+      "definition": "Duas linhas inclinadas para o mesmo lado que se aproximam."
+    },
+    "en": {
+      "term": "Wedge",
+      "definition": "Two lines sloping the same way that converge."
+    }
+  },
+  {
+    "id": "cup-and-handle",
+    "lessons": [
+      "08.16"
+    ],
+    "pt-br": {
+      "term": "Xícara com alça",
+      "definition": "Curva larga seguida de um recuo pequeno perto da borda."
+    },
+    "en": {
+      "term": "Cup and handle",
+      "definition": "A wide curve followed by a small pullback near the rim."
+    }
+  },
+  {
+    "id": "measured-move",
+    "lessons": [
+      "08.21"
+    ],
+    "pt-br": {
+      "term": "Projeção do padrão",
+      "definition": "Altura do padrão somada a partir do rompimento, usada como alvo de referência."
+    },
+    "en": {
+      "term": "Measured move",
+      "definition": "The height of the pattern added from the breakout, used as a reference target."
+    }
   }
 ]
