@@ -1,0 +1,103 @@
+---
+/**
+ * Quiz made of charts. Usage: <ChartQuiz scene="trend-reading" />
+ * The first step of each view is the question; the last one appears after the answer.
+ * scene.ts also exports `answers` (view id → option index, from 0). Text: title, ask, opt.0…, why.<id>, alt.<id>.
+ */
+import ChartSvg from './ChartSvg.astro';
+import { sceneFor } from '../../scenes';
+import { toLocale, ui } from '../../i18n/ui';
+interface Props { scene: string }
+const { locale: raw, lang } = Astro.locals.starlightRoute;
+const locale = toLocale(raw);
+const u = ui(locale);
+const { views, answers, t } = sceneFor(Astro.props.scene, locale);
+const need = (key: string) => {
+	if (!t[key]) throw new Error(`Missing chart text "${key}" in ${Astro.props.scene}/${locale}.json`);
+	return t[key];
+};
+const options = Object.keys(t).filter((k) => k.startsWith('opt.')).map((k) => t[k]);
+const words = locale === 'en'
+	? { next: 'Next chart', right: 'Right.', wrong: 'Not this time.', of: 'Chart {i} of {n}', end: 'You got {k} of {n} right.', again: 'Start over' }
+	: { next: 'Próximo gráfico', right: 'Certo.', wrong: 'Desta vez, não.', of: 'Gráfico {i} de {n}', end: 'Você acertou {k} de {n}.', again: 'Recomeçar' };
+---
+<chart-quiz class="figure tool live not-content" data-words={JSON.stringify(words)}>
+	<p class="figure-title">{need('title')}</p>
+	<p class="ask">{need('ask')}</p>
+	{views.map((v, i) => {
+		if (v.scene.kind !== 'candles') throw new Error('ChartQuiz only takes candle scenes');
+		if (answers?.[v.id] === undefined) throw new Error(`No answer for "${v.id}" in ${Astro.props.scene}`);
+		const scene = v.scene;
+		return (
+			<div class="sheet" hidden={i > 0} data-until={scene.steps[0].until} data-answer={answers[v.id]}>
+				<p class="count">{words.of.replace('{i}', String(i + 1)).replace('{n}', String(views.length))}</p>
+				<div role="img" aria-label={need(`alt.${v.id}`)}>
+					{(['wide', 'narrow'] as const).map((layout) => <ChartSvg scene={scene} t={t} layout={layout} lang={lang} />)}
+				</div>
+				<p class="why" hidden set:html={need(`why.${v.id}`)} />
+			</div>
+		);
+	})}
+	<div class="tabs options">{options.map((o, i) => <button type="button" data-option={i}>{o}</button>)}</div>
+	<div class="verdict" role="status" />
+	<button type="button" class="action" hidden>{words.next}</button>
+	<p class="fictional">{u.fictional}</p>
+</chart-quiz>
+<script>
+	class ChartQuiz extends HTMLElement {
+		connectedCallback() {
+			const words = JSON.parse(this.dataset.words!);
+			const sheets = [...this.querySelectorAll<HTMLElement>('.sheet')];
+			const options = [...this.querySelectorAll<HTMLButtonElement>('[data-option]')];
+			const verdict = this.querySelector('.verdict')!;
+			const next = this.querySelector<HTMLButtonElement>('.action')!;
+			let at = 0;
+			let right = 0;
+			const show = (answered: boolean) => {
+				const sheet = sheets[at];
+				sheets.forEach((s, i) => (s.hidden = i !== at));
+				const until = answered ? Infinity : Number(sheet.dataset.until);
+				sheet.querySelectorAll<SVGSVGElement>('svg.chart').forEach((svg) => {
+					svg.querySelectorAll('.candle').forEach((k, i) => k.classList.toggle('on', i <= until));
+					svg.querySelectorAll<SVGElement>('[data-follow]').forEach((k) => k.classList.toggle('on', Number(k.dataset.follow) <= until));
+					svg.querySelectorAll<SVGElement>('.mark').forEach((m) => m.classList.toggle('on', answered ? !m.dataset.hide : m.dataset.step === '1'));
+					svg.querySelector('.price-tag')?.classList.toggle('off', !answered && until < svg.querySelectorAll('.candle').length - 1);
+				});
+				options.forEach((o) => {
+					o.disabled = answered;
+					if (!answered) o.removeAttribute('data-state');
+				});
+				next.hidden = !answered;
+			};
+			options.forEach((o, i) => o.addEventListener('click', () => {
+				const answer = Number(sheets[at].dataset.answer);
+				const ok = i === answer;
+				right += ok ? 1 : 0;
+				show(true);
+				options[answer].dataset.state = 'right';
+				if (!ok) o.dataset.state = 'wrong';
+				const last = at === sheets.length - 1;
+				verdict.innerHTML = `<strong>${ok ? words.right : words.wrong}</strong> ${sheets[at].querySelector('.why')!.innerHTML}${last ? `<br /><br />${words.end.replace('{k}', right).replace('{n}', sheets.length)}` : ''}`;
+				next.textContent = last ? words.again : words.next;
+			}));
+			next.addEventListener('click', () => {
+				if (at === sheets.length - 1) right = 0;
+				at = (at + 1) % sheets.length;
+				verdict.textContent = '';
+				show(false);
+				options[0].focus({ preventScroll: true });
+			});
+			show(false);
+		}
+	}
+	customElements.define('chart-quiz', ChartQuiz);
+</script>
+<style>
+	.count { margin-top: 0.6rem !important; font-size: 0.9rem; color: var(--otc-muted); }
+	.options button:disabled { cursor: default; opacity: 1; }
+	.options [data-state='right'] { border-color: var(--otc-up); box-shadow: inset 0 0 0 1px var(--otc-up); font-weight: 650; color: var(--otc-ink); }
+	.options [data-state='right']::before { content: '✓ '; }
+	.options [data-state='wrong'] { border-color: var(--otc-down); color: var(--otc-down); }
+	.options [data-state='wrong']::before { content: '✗ '; }
+	.verdict:empty { min-height: 0; padding: 0; }
+</style>

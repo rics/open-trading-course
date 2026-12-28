@@ -63,14 +63,18 @@ export function placeLabels(scene: CandleScene, l: Layout, text: (key: string) =
 		const spots: (Spot & { cost: number })[] = [];
 		const across = (from: number, to: number, y: number, extra: number, start = from) => {
 			const end = Math.max(from, Math.min(to, right) - width);
-			for (let px = from; px <= end + 0.1; px += Math.max(4, (end - from) / 24)) spots.push({ x: px, y, cost: extra + Math.abs(px - start) * 0.05 });
+			// A mark that begins near the right edge pushes its label to the left.
+			const first = Math.min(from, right - width);
+			for (let px = first; px <= Math.max(first, end) + 0.1; px += Math.max(4, (end - first) / 24)) spots.push({ x: px, y, cost: extra + Math.abs(px - start) * 0.05 });
 		};
 		if (m.type === 'trend') {
 			// Follow the slope, a little above or below it.
 			const [x1, y1] = [x(m.from[0]), y(m.from[1])];
 			const slope = (y(m.to[1]) - y1) / (x(m.to[0]) - x1);
 			const end = (m.extend ? right : x(m.to[0])) - width;
-			for (let px = Math.min(x1, end); px <= end + 0.1; px += Math.max(4, (end - x1) / 24)) {
+			const first = Math.max(l.left, Math.min(x1, end));
+			const stop = Math.max(first, end);
+			for (let px = first; px <= stop + 0.1; px += Math.max(4, (stop - first) / 24)) {
 				const ys = [y1 + slope * (px - x1), y1 + slope * (px + width - x1)];
 				for (const gap of [0, 10, 20]) {
 					spots.push({ x: px, y: Math.min(...ys) - 7 - gap, cost: gap + (m.labelAt === 'below' ? 12 : 0) + (end - px) * 0.05 });
@@ -91,13 +95,14 @@ export function placeLabels(scene: CandleScene, l: Layout, text: (key: string) =
 			const above = (zone ? y(m.high) : y(m.price)) - 7;
 			const below = (zone ? y(m.low) : y(m.price)) + 16;
 			const wantsBelow = zone ? m.labelAt !== 'above' : m.labelAt === 'below';
-			across(from, Math.max(to, from + width), above, wantsBelow ? 12 : 0);
-			across(from, Math.max(to, from + width), below, wantsBelow ? 0 : 12);
+			const reach = Math.min(right, Math.max(to, from + width));
+			across(from, reach, above, wantsBelow ? 12 : 0);
+			across(from, reach, below, wantsBelow ? 0 : 12);
 			if (zone && y(m.low) - y(m.high) > 24) across(from, to, (y(m.low) + y(m.high)) / 2 + 5, 18);
 		}
 		for (const s of spots) {
 			const b = box(s.x, s.y, width);
-			if (b.y1 < 0 || b.y2 > l.h) s.cost += 1000;
+			if (b.y1 < 0 || b.y2 > l.h || b.x1 < -2 || b.x2 > right + 6) s.cost += 1000;
 			for (const t of taken) if (t.step < time.hide && time.step < t.hide) s.cost += overlap(b, t) * t.weight;
 		}
 		const best = spots.reduce((a, b) => (b.cost < a.cost ? b : a));
