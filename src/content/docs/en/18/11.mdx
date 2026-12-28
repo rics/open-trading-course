@@ -1,0 +1,64 @@
+---
+title: "Session hours and liquidity windows"
+lesson: "18.11"
+question: "What time should you trade WIN and WDO?"
+description: "The session starts at 9:00 in Brasília. The windows with more orders are the morning and mid-afternoon. The schedule changes with US daylight saving time."
+level: essential
+minutes: 5
+tags: ["futures", "routine", "Brazil"]
+synonyms: ["trading hours", "WIN hours", "WDO hours"]
+prerequisites: ["01.20"]
+reviewed: 2026-12-28
+sourceHash: "854d192856d8"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**The best windows are usually the morning, after the first minutes, and mid-afternoon.** The session is longer than that, but not every minute has enough orders.
+
+<LessonChart scene="win-volume-hours" />
+
+## The schedule in December 2026
+
+| Brasília time | What happens |
+| --- | --- |
+| 8:55 | Pre-open of the index |
+| **9:00** | WIN and WDO open |
+| 10:00 | The stock market opens |
+| 10:30 | Time of the main US figures |
+| 11:30 | New York opens |
+| 15:50 to 16:00 | Dollar settlement window |
+| 17:55 to 18:00 | Closing auction of stocks |
+| **18:25** | WIN closes |
+| **18:30** | WDO closes |
+
+This schedule has been in force since 3 November 2026. When the United States moves to daylight saving time, on **14 March 2027**, New York starts opening at 10:30 in Brasília, and B3 usually changes its hours too. Check with B3.
+
+## Choose a window
+
+1. Look at your last 30 days of records, real or simulated.
+2. Split the result by hour.
+3. Keep a window of up to two hours and close the platform for the rest.
+
+The **expiry** day of the index is different: the expiring contract stops at 18:00, and the afternoon can behave strangely.
+
+<Mistake>
+Staying at the screen from 9:00 to 18:00 because the market is open. Attention does not last nine hours, and the worst trades often come from tiredness.
+</Mistake>
+
+<Exercise>
+In April 2027, at what time in Brasília does a US figure of 8:30 New York time come out? And when does the exchange there open?
+
+<Fragment slot="answer">
+The figure at 9:30, and the exchange at 10:30, because the United States will be on daylight saving time.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Circular 055/2026: new trading hours](https://www.b3.com.br/data/files/BE/16/C1/59/2F881A10F75B881AAC094EA8/OC%20055-2026-VNC%20NOVOS%20HORARIOS%20DE%20NEGOCIACAO_PT.pdf) (B3, in Portuguese).
+- [Exchange hours in December 2026](https://www.traderbrasil.com/blog/horario-bolsa-de-valores-b3-que-horas-abre-e-fecha.php) (Trader Brasil, in Portuguese).
+- [Pricing manual: futures](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3, in Portuguese).
+- [Daylight saving time in 2027](https://timeanddate.com/time/dst/2027.html) (timeanddate).
+</Sources>
