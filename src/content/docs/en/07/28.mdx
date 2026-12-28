@@ -1,0 +1,53 @@
+---
+title: "Pivot points"
+lesson: "07.28"
+question: "What are pivot points for?"
+description: "Five levels calculated from the previous day. Objective, and useful because many people see the same ones."
+level: essential
+minutes: 3
+tags: ["indicators", "day trade"]
+synonyms: ["pivot points", "floor pivots", "R1", "S1"]
+prerequisites: ["04.24"]
+sourceHash: "9201b73bd69e"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**Pivot points are levels calculated from the previous day's high, low and close.** They stay fixed all day. They were used by floor traders, who needed a quick calculation.
+
+## Three sessions
+
+<IndicatorLab kind="pivots" />
+
+## The calculation
+
+> P = (high + low + close) ÷ 3
+
+| Level | Formula |
+| --- | --- |
+| **R1** | 2 × P − low |
+| **S1** | 2 × P − high |
+| **R2** | P + (high − low) |
+| **S2** | P − (high − low) |
+
+There are other versions, such as Camarilla and Woodie, with different formulas. If you compare with someone, confirm that you use the same one.
+
+## How to use them
+
+- **P** works as a dividing line for the day, similar to the open (lesson 04.25).
+- **R1 and S1** serve as targets or areas to watch.
+- They gain value when they **coincide** with a level on the chart. Alone, they are a calculation.
+
+"Pivot" is also used for a high or low on the chart. Those are different things.
+
+<Mistake>
+Buying at S1 only because it is S1. On a day trending down, price goes through S1 and S2 without stopping.
+</Mistake>
+
+<Exercise>
+Yesterday: high 104, low 98, close 101. Calculate P, R1 and S1.
+
+<Fragment slot="answer">
+P = 101. R1 = 202 − 98 = 104. S1 = 202 − 104 = 98.
+</Fragment>
+</Exercise>
