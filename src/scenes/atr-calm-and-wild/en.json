@@ -1,0 +1,11 @@
+{
+  "title": "The same asset, two speeds",
+  "alt.main": "The ATR stays near 0.75 in the calm part and rises to 2.5 when the candles grow.",
+  "atr": "10-period ATR",
+  "calm": "1.5 ATR = 1.1",
+  "wild": "1.5 ATR = 3.7",
+  "s1": "<strong>The ATR is the average size of the last candles.</strong> Here, each one covers about 0.7.",
+  "s2": "<strong>A calm market: an ATR of 0.75.</strong> A stop of 1.5 ATR sits 1.1 away.",
+  "s3": "<strong>The candles grow, and the ATR rises with them.</strong> It does not say whether price will rise or fall.",
+  "s4": "<strong>Now the ATR is 2.5.</strong> The same 1.5 ATR stop sits 3.7 away. With the old stop, any candle would take you out."
+}

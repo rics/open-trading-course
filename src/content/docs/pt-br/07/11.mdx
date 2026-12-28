@@ -1,0 +1,52 @@
+---
+title: "ATR: medindo volatilidade para dimensionar stop"
+lesson: "07.11"
+question: "Como saber se o meu stop está perto demais?"
+description: "O ATR mede o tamanho médio dos candles. Use-o para dar folga ao stop e ajustar a posição quando o mercado acelera."
+level: essential
+minutes: 4
+tags: ["indicadores", "risco", "stop"]
+synonyms: ["average true range", "volatilidade", "stop por ATR", "tamanho do candle"]
+prerequisites: ["06.14", "05.05"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O ATR (Average True Range) é o tamanho médio dos últimos candles, em pontos.** Ele foi apresentado por J. Welles Wilder em 1978 e responde a uma pergunta só: quanto este ativo costuma andar?
+
+## Veja a velocidade mudar
+
+<LessonChart scene="atr-calm-and-wild" />
+
+## Como é calculado
+
+O **alcance real** de um candle é a distância da mínima à máxima, incluindo o gap desde o fechamento anterior. O ATR é a média desses alcances, em geral dos últimos 14 candles. O exemplo usa 10, para caber no gráfico.
+
+## Três usos
+
+1. **Folga do stop.** Estrutura mais 0,25 a 0,5 ATR (aula 06.14).
+2. **Teste do stop.** Um stop a menos de 1 ATR da entrada está dentro da oscilação de um único candle.
+3. **Tamanho da posição.** Com o risco de 100 do exemplo:
+
+| Mercado | Stop de 1,5 ATR | Posição |
+| --- | --- | --- |
+| Calmo, ATR 0,75 | 1,1 | 90 unidades |
+| Agitado, ATR 2,5 | 3,7 | 27 unidades |
+
+A posição encolhe quando o mercado acelera, e o risco em dinheiro fica igual.
+
+## Um limite importante
+
+O ATR olha para trás. Antes de uma notícia, ele mostra a calma que acabou, e não o salto que pode vir.
+
+<Mistake>
+Usar só o ATR para escolher o stop, sem olhar a estrutura. "1,5 ATR abaixo da entrada" pode cair no meio de lugar nenhum. O ATR mede a folga, e o gráfico define o lugar.
+</Mistake>
+
+<Exercise>
+O ATR de 14 é 0,80. O suporte está em 42,00 e a entrada é 43,00. Com folga de 0,5 ATR, onde fica o stop? Ele está a mais de 1 ATR da entrada?
+
+<Fragment slot="answer">
+A folga é 0,40, e o stop fica em 41,60. A distância é 1,40, ou 1,75 ATR. Está fora da oscilação de um candle comum.
+</Fragment>
+</Exercise>

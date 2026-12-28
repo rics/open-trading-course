@@ -1,0 +1,53 @@
+---
+title: "ATR: measuring volatility to size your stop"
+lesson: "07.11"
+question: "How do I know if my stop is too close?"
+description: "The ATR measures the average size of candles. Use it to give the stop some slack and adjust the position when the market speeds up."
+level: essential
+minutes: 4
+tags: ["indicators", "risk", "stop"]
+synonyms: ["average true range", "volatility", "ATR stop", "candle size"]
+prerequisites: ["06.14", "05.05"]
+sourceHash: "febda49c087f"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**The ATR (Average True Range) is the average size of the last candles, in points.** It was introduced by J. Welles Wilder in 1978 and answers a single question: how far does this asset usually travel?
+
+## Watch the speed change
+
+<LessonChart scene="atr-calm-and-wild" />
+
+## How it is calculated
+
+The **true range** of a candle is the distance from its low to its high, including any gap from the previous close. The ATR is the average of those ranges, usually over the last 14 candles. The example uses 10, to fit the chart.
+
+## Three uses
+
+1. **Slack for the stop.** Structure plus 0.25 to 0.5 ATR (lesson 06.14).
+2. **Testing the stop.** A stop less than 1 ATR from the entry is within the swing of a single candle.
+3. **Position size.** With a risk of 100 in the example:
+
+| Market | Stop of 1.5 ATR | Position |
+| --- | --- | --- |
+| Calm, ATR 0.75 | 1.1 | 90 units |
+| Restless, ATR 2.5 | 3.7 | 27 units |
+
+The position shrinks when the market speeds up, and the risk in money stays the same.
+
+## An important limit
+
+The ATR looks back. Before a news release, it shows the calm that is ending, not the jump that may come.
+
+<Mistake>
+Using only the ATR to choose the stop, without looking at structure. "1.5 ATR below the entry" may land in the middle of nowhere. The ATR measures the slack, and the chart sets the place.
+</Mistake>
+
+<Exercise>
+The 14-period ATR is 0.80. Support is at 42.00 and the entry is 43.00. With slack of 0.5 ATR, where does the stop go? Is it more than 1 ATR from the entry?
+
+<Fragment slot="answer">
+The slack is 0.40, and the stop goes at 41.60. The distance is 1.40, or 1.75 ATR. It is outside the swing of an ordinary candle.
+</Fragment>
+</Exercise>
