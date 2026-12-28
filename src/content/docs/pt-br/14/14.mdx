@@ -1,0 +1,73 @@
+---
+title: "Cruzamento de médias com filtro de tendência"
+lesson: "14.14"
+question: "Como usar o cruzamento de médias sem entrar em todo cruzamento?"
+description: "Regra completa do cruzamento de médias com filtro de tendência: contexto, gatilho, stop, saída, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "médias móveis", "tendência"]
+synonyms: ["cruzamento de médias", "golden cross", "moving average crossover"]
+prerequisites: ["07.08", "07.09", "14.05"]
+---
+
+import { LessonChart, RuleLab, Mistake, Exercise } from '@lesson';
+
+Este setup **usa duas médias curtas para dar o sinal e uma média longa para dizer se ele vale**. É uma regra inteira de números, então qualquer planilha consegue testar.
+
+Para a venda, inverta.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-crossover" />
+
+## Contexto em que vale
+
+1. **O preço está acima da média de 30.**
+2. **A média de 30 está subindo**: o valor de hoje é maior do que o de cinco candles atrás.
+3. **As duas médias curtas estavam cruzadas para baixo** antes. O sinal nasce de uma correção.
+
+## Gatilho de entrada
+
+1. A média de 5 fecha acima da média de 12.
+2. Compre na abertura do candle seguinte. No exemplo, 48,6.
+
+## Stop
+
+Abaixo do último fundo: 45,4. O risco inicial é de 3,2. Esse stop protege contra uma queda rápida. Na maior parte das vezes, a saída vem antes, pelas médias.
+
+## Alvo
+
+Não há alvo. A operação termina quando a média de 5 fecha abaixo da média de 12, e a saída é na abertura seguinte. No exemplo, 55,0: 6,4 de ganho, ou 2R.
+
+Repare no topo, perto de 58. A regra devolveu cerca de 3 pontos antes de sair. É o preço de não tentar adivinhar o fim.
+
+## Quando não operar
+
+- O preço está abaixo da média de 30, ou ela está plana.
+- As médias se cruzaram três vezes nos últimos vinte candles.
+- A abertura seguinte salta para longe, e o stop fica com o dobro do tamanho.
+
+## O que o filtro faz e o que não faz
+
+Ele elimina cruzamentos contra a tendência maior. Em troca, atrasa as primeiras entradas de cada tendência nova. No segundo gráfico, ele aprovou uma operação que perdeu. Filtro diminui o número de operações, e só um teste diz se diminuiu as certas.
+
+<RuleLab rule="trend" />
+
+## Como testar
+
+1. Teste o cruzamento sem filtro e com filtro no mesmo período.
+2. Compare o número de operações, a média em R e a pior queda.
+3. Não procure a melhor combinação entre centenas. Veja se os números vizinhos dão resultado parecido (aula 13.07).
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Entrar no meio do candle, quando as médias "já vão cruzar". Até o fechamento, a média de 5 muda a cada negócio e pode descruzar.
+</Mistake>
+
+<Exercise>
+No segundo gráfico, a compra foi a 48,6, com stop em 45,4, e a saída pelo cruzamento foi a 46,2. Quanto isso dá em R? Foi melhor ou pior do que esperar o stop?
+
+<Fragment slot="answer">
+A perda é de 2,4 sobre um risco de 3,2: −0,75R, em vez de −1R. Desta vez a saída pelas médias economizou um pouco. Em outras, ela sai logo antes de a alta voltar.
+</Fragment>
+</Exercise>
