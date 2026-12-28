@@ -1,0 +1,51 @@
+---
+title: "Heikin Ashi"
+lesson: "03.05"
+question: "O que o Heikin Ashi faz com o preço?"
+description: "Ele tira a média dos candles e deixa a tendência mais lisa. O custo: os preços mostrados não são os reais."
+level: essential
+minutes: 4
+tags: ["gráficos", "tendência"]
+synonyms: ["Heiken Ashi", "average bar", "candle médio"]
+prerequisites: ["02.05"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**O Heikin Ashi mostra médias, não os preços negociados.** O nome quer dizer "barra média" em japonês. A cor muda menos vezes, e a tendência fica mais fácil de ver.
+
+## Compare as cores
+
+<ChartTypeLab type="heikin" />
+
+## A conta
+
+- **Fechamento** = média de abertura, máxima, mínima e fechamento do candle real.
+- **Abertura** = meio do corpo do candle Heikin Ashi anterior.
+- **Máxima e mínima** = os extremos entre o candle real e esses dois valores.
+
+Como a abertura depende do candle anterior, cada um carrega um pouco do passado. Daí a suavidade, e daí o atraso.
+
+## Como costuma ser lido
+
+- Corpos grandes **sem pavio de baixo**: alta firme.
+- Corpos grandes **sem pavio de cima**: queda firme.
+- Corpos pequenos com pavios dos dois lados: pausa ou possível virada.
+
+## Onde falha
+
+- Em mercado lateral, as cores continuam trocando.
+- A virada aparece alguns candles depois.
+- **Gaps somem** do desenho.
+
+<Mistake>
+Colocar ordens nos preços do Heikin Ashi. O "fechamento" dele pode nem ter sido negociado. Tire entrada, stop e alvo sempre do gráfico de candles.
+</Mistake>
+
+<Exercise>
+Um candle real abriu em 20, fez máxima de 24, mínima de 19 e fechou em 23. Qual é o fechamento no Heikin Ashi?
+
+<Fragment slot="answer">
+(20 + 24 + 19 + 23) ÷ 4 = 21,5. O preço de verdade é 23.
+</Fragment>
+</Exercise>
