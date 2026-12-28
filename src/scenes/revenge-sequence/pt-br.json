@@ -1,0 +1,14 @@
+{
+  "title": "Uma tarde em quatro operações",
+  "alt.main": "Perdas de 1R, 1R, 2R e 4R. As duas primeiras seguiam o plano, as duas últimas foram vingança.",
+  "t1": "1ª",
+  "t2": "2ª",
+  "t3": "3ª",
+  "t4": "4ª",
+  "n1": "no plano",
+  "n2": "2 vezes",
+  "n4": "4 vezes",
+  "s1": "<strong>Duas perdas dentro do plano.</strong> O dia está em −2R. É ruim e comum.",
+  "s2": "<strong>\"Agora eu recupero.\"</strong> A terceira entra com o dobro do tamanho, um minuto depois da segunda, sem sinal nenhum.",
+  "s3": "<strong>A quarta, com quatro vezes o tamanho, fecha a conta em −8R.</strong> Seis dos oito vieram depois da frase \"agora eu recupero\"."
+}
