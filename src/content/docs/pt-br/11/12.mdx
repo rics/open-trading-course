@@ -1,0 +1,51 @@
+---
+title: "Risco de gap e de notícia"
+lesson: "11.12"
+question: "O stop protege de um gap?"
+description: "Não. Ele vira ordem no primeiro preço disponível, que pode estar longe. O que protege é o tamanho e o calendário."
+level: essential
+minutes: 4
+tags: ["risco", "gap", "notícias"]
+synonyms: ["gap risk", "news risk", "risco overnight"]
+prerequisites: ["01.16", "11.11"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O stop é um pedido para sair, e não uma garantia de preço.** Se o mercado pula de 53 para 47, você sai em 47.
+
+## Um exemplo
+
+<LessonChart scene="gap-over-stop" />
+
+## Quando os saltos acontecem
+
+- **Entre dois pregões:** noites, fins de semana, feriados.
+- **Balanços de empresas**, em geral fora do pregão.
+- **Decisões de juros e dados de inflação**, em segundos, com o mercado aberto.
+- **Surpresas:** política, guerra, um defeito em um avião. Não estão em calendário nenhum.
+
+## Como se proteger
+
+1. **Calendário** na rotina da manhã. Saiba o que sai hoje e amanhã.
+2. **Menos exposição** antes de eventos marcados, ou zerar.
+3. **Tamanho pensado para o salto.** Se essa ação já abriu 12% abaixo, calcule com 12%.
+4. **Opções de proteção**, que custam dinheiro e têm preço garantido (Módulo 16).
+
+Algumas corretoras vendem um **stop garantido**. Ele existe principalmente em CFDs, tem custo e regras próprias.
+
+## E operar a notícia?
+
+Nos primeiros segundos, o spread abre e as ordens saem longe. O preço costuma ir para os dois lados. Esperar o primeiro candle grande fechar custa uma parte do movimento e evita o pior dele.
+
+<Mistake>
+Olhar o calendário depois da perda. A data do balanço é pública com semanas de antecedência.
+</Mistake>
+
+<Exercise>
+Pegue uma ação que você acompanha e olhe os últimos oito balanços. Qual foi o maior salto na abertura seguinte? Com esse salto, quanto a sua posição normal perderia?
+
+<Fragment slot="answer">
+Se passar de 3R, você tem duas escolhas honestas: reduzir ou não atravessar o balanço.
+</Fragment>
+</Exercise>

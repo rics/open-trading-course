@@ -1,0 +1,11 @@
+{
+  "title": "The stop was at 51, the exit was at 47.60",
+  "alt.main": "A buy at 52.20 with a stop at 51. Price opens at 47.60 the next day.",
+  "in": "buy",
+  "stop": "stop",
+  "plan": "risk",
+  "jump": "nobody traded here",
+  "s1": "<strong>A buy at 52.20, a stop at 51.</strong> The planned risk is 1.20 per share, or 1R.",
+  "s2": "<strong>Company earnings after the close. It opens at 47.60.</strong> The stop order fills at the first available price.",
+  "s3": "<strong>The loss is 4.60 per share, almost 4R.</strong> It was not a mistake by the broker or the stop. There was no buyer before that."
+}

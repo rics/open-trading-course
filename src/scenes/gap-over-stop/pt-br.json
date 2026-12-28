@@ -1,0 +1,11 @@
+{
+  "title": "O stop estava em 51, a saída foi em 47,60",
+  "alt.main": "Compra a 52,20 com stop em 51. O preço abre em 47,60 no dia seguinte.",
+  "in": "compra",
+  "stop": "stop",
+  "plan": "risco",
+  "jump": "ninguém negociou aqui",
+  "s1": "<strong>Compra a 52,20, stop em 51.</strong> O risco planejado é 1,20 por ação, ou 1R.",
+  "s2": "<strong>Resultado da empresa depois do fechamento. Abre em 47,60.</strong> A ordem stop é executada no primeiro preço disponível.",
+  "s3": "<strong>A perda é 4,60 por ação, quase 4R.</strong> Não foi erro da corretora nem do stop. Não havia comprador antes."
+}
