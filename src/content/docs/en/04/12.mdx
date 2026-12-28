@@ -1,0 +1,50 @@
+---
+title: "Breakout"
+lesson: "04.12"
+question: "How do you know a level has really been broken?"
+description: "A breakout is when price goes past an area and closes on the other side. See what to look at and what waiting costs."
+level: essential
+minutes: 4
+tags: ["structure", "breakout"]
+synonyms: ["break of resistance", "new high", "rompimento"]
+prerequisites: ["04.09", "04.10"]
+sourceHash: "f660ce4d2204"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A breakout happens when price goes past an important area and manages to stay on the other side.** Going through for a moment is not enough. The minimum criterion in this course is a **candle close outside the band**.
+
+## Compare
+
+<LessonChart scene="breakout" />
+
+## What to look at
+
+1. A **close** clearly outside, not resting on the edge.
+2. A **body** larger than those of the last candles.
+3. **Volume** above average, when the asset has reliable volume.
+4. **Room** to the next obstacle.
+
+None of these guarantees the move will go on. They only rule out the weakest cases.
+
+## The price of waiting
+
+| Entering during the candle | Waiting for the close |
+| --- | --- |
+| A better price when it works | A worse price, sometimes much worse |
+| Catches every wick that comes back | Avoids many of them |
+
+There is no free option. The retest, in lesson 04.14, is a third way out, which also misses some moves.
+
+<Mistake>
+Buying every pass above the last high. If the high is small and sits in the middle of a range, breaking it does not change the structure.
+</Mistake>
+
+<Exercise>
+Resistance goes from 71.0 to 71.8. A candle opens at 70.6, reaches 73.0 and closes at 71.6. Was there a breakout by the rule?
+
+<Fragment slot="answer">
+No. The close, at 71.6, is still inside the band. The 1.4 wick above it shows that price did not hold.
+</Fragment>
+</Exercise>

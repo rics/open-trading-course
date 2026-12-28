@@ -1,0 +1,49 @@
+---
+title: "Rompimento (breakout)"
+lesson: "04.12"
+question: "Como saber se um nível foi mesmo rompido?"
+description: "Rompimento é quando o preço passa de uma região e fecha do outro lado. Veja o que observar e quanto custa esperar."
+level: essential
+minutes: 4
+tags: ["estrutura", "rompimento"]
+synonyms: ["breakout", "rompimento de resistência", "romper topo"]
+prerequisites: ["04.09", "04.10"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Rompimento acontece quando o preço passa de uma região importante e consegue ficar do outro lado.** Passar por um instante não basta. O critério mínimo deste curso é o **fechamento do candle fora da faixa**.
+
+## Compare
+
+<LessonChart scene="breakout" />
+
+## O que observar
+
+1. **Fechamento** claramente fora, e não encostado na borda.
+2. **Corpo** maior que o dos últimos candles.
+3. **Volume** acima da média, quando o ativo tem um volume confiável.
+4. **Espaço** até o próximo obstáculo.
+
+Nenhum desses itens garante a continuação. Eles só descartam os casos mais fracos.
+
+## O preço de esperar
+
+| Entrar durante o candle | Esperar o fechamento |
+| --- | --- |
+| Preço melhor quando dá certo | Preço pior, às vezes muito pior |
+| Pega todos os pavios que voltam | Evita boa parte deles |
+
+Não há opção grátis. O reteste, da aula 04.14, é uma terceira saída, que também perde alguns movimentos.
+
+<Mistake>
+Comprar qualquer passagem do último topo. Se o topo é pequeno e está no meio de uma lateral, romper ali não muda a estrutura.
+</Mistake>
+
+<Exercise>
+A resistência vai de 71,0 a 71,8. Um candle abre em 70,6, chega a 73,0 e fecha em 71,6. Houve rompimento pela regra?
+
+<Fragment slot="answer">
+Não. O fechamento, em 71,6, ainda está dentro da faixa. O pavio de 1,4 acima dele mostra que o preço não se manteve.
+</Fragment>
+</Exercise>

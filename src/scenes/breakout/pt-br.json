@@ -1,0 +1,16 @@
+{
+  "title": "Passar não é o mesmo que ficar",
+  "tab.close": "Fechou do outro lado",
+  "tab.wick": "Só o pavio passou",
+  "alt.close": "O preço fecha em 25,6, acima da resistência em 24,5, e continua até 27,4.",
+  "alt.wick": "O preço chega a 25,4, fecha em 23,9 e cai até 21,5.",
+  "zone": "resistência",
+  "close": "fechou em 25,6",
+  "wick": "foi a 25,4 e voltou",
+  "a1": "<strong>Duas vezes, a alta parou perto de 24.</strong> O preço chega pela terceira vez.",
+  "a2": "<strong>Um corpo grande fecha em 25,6.</strong> O preço passou da região e ficou lá.",
+  "a3": "<strong>Neste exemplo, o movimento seguiu.</strong> A resistência ficou para trás.",
+  "b1": "<strong>A mesma situação.</strong> Terceira chegada à resistência.",
+  "b2": "<strong>No meio do candle, parecia um rompimento.</strong> O preço foi a 25,4, mas fechou em 23,9.",
+  "b3": "<strong>Quem comprou no pavio ficou preso no topo.</strong> Esperar o fechamento evitaria esta entrada."
+}
