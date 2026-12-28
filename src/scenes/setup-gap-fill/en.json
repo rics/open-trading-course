@@ -1,0 +1,22 @@
+{
+  "title": "A gap that fills and a gap that does not",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "Yesterday's close at 51 and today's open at 54.5. Price breaks the low of the first candles. Sell at 53.8, stop at 55.1 and target at 51.2, which is reached.",
+  "alt.bad": "Yesterday's close at 51 and today's open at 54.5. Price breaks the low of the first candles. Sell at 53.8. Price turns back and hits the stop at 55.1.",
+  "alt.skip": "The same gap, but price rises from the first candle and never returns.",
+  "entry": "sell 53.8",
+  "stop": "stop 55.1",
+  "target": "target 51.2",
+  "yc": "yesterday's close",
+  "s1": "<strong>Context.</strong> Price opens far from yesterday's close, with no news, and cannot keep rising.",
+  "s2": "<strong>Signal.</strong> A candle closes below the low of the first candles of the day.",
+  "s3": "<strong>Trigger.</strong> The next candle passes the low of the signal. The sale happens there.",
+  "s4": "<strong>Stop above the high of the day, target near yesterday's close.</strong> Risk of 1.3 and gain of 2.6, or 2R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +2R, minus costs.",
+  "b5": "<strong>Buyers return, make a new high and hit the stop.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>Yesterday ended at 51.</strong> Today will open at 54.5.",
+  "k2": "<strong>The first candle already rises with strength.</strong> There is no sign that the gap is being rejected.",
+  "k3": "<strong>Price does not return.</strong> No rule forces a gap to fill on the same day."
+}

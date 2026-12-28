@@ -1,0 +1,68 @@
+---
+title: "Gap: gap fill"
+lesson: "14.22"
+question: "How do you trade price returning to yesterday's close?"
+description: "Complete rule for the gap fill: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "day trading", "gap"]
+synonyms: ["gap fill", "fade the gap", "gap fade"]
+prerequisites: ["01.16", "08.19", "14.21"]
+sourceHash: "10423d84dc55"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **sells an up gap that has lost strength, aiming for yesterday's close**. For a down gap, flip it.
+
+"Every gap gets filled" is a saying, not a rule. Many do fill some day, and that can take weeks. Here, only what fits in today's session matters.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-gap-fill" />
+
+## Context where it applies
+
+1. **A gap without news from the company itself or the market.** Earnings, mergers and rate decisions are reasons for price to change place.
+2. **A medium size**: near half of the daily ATR. Very large ones fill less often on the same day.
+3. **The open fell inside the range of the last few days**, not beyond it.
+
+## Entry trigger
+
+1. Wait for at least three 5-minute candles.
+2. One of them closes below the low of the previous ones.
+3. Sell stop order one tick below its low, at 53.8.
+
+## Stop
+
+Above the high of the day: 55.1, with a risk of 1.3.
+
+## Target
+
+A little before yesterday's close: 51.2. That is 2.6 of gain, or 2R. Half of the gap, at 52.8, is a good stop for a partial exit.
+
+## When not to trade
+
+- There is news that explains the gap.
+- The first candle continued in the direction of the gap, with high volume.
+- Price opened beyond an important high on the daily chart.
+- Less than two hours of the session are left.
+
+## How to test it
+
+1. Separate the gaps into small, medium and large, in ATR.
+2. For each one, note whether it filled the same day and how far it went against you first.
+3. Separate those that had news. The difference is often the most useful result of this test.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Selling right at the open, because "gaps get filled". Without a sign of rejection, the sale goes against the strongest move of the day.
+</Mistake>
+
+<Exercise>
+A stock opens with an 8% gap after reporting record earnings. It stops rising for three candles. Is the setup valid?
+
+<Fragment slot="answer">
+No. The gap has its own reason, and the first context item rejects it. Price may have moved to a new level.
+</Fragment>
+</Exercise>
