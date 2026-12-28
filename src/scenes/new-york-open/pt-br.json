@@ -1,0 +1,15 @@
+{
+  "title": "A manhã do WIN, com Nova York às 11h30",
+  "tab.turn": "Vira",
+  "tab.go": "Continua",
+  "alt.turn": "Depois de subir de manhã, o preço dá uma última alta na abertura de Nova York e cai.",
+  "alt.go": "Depois de subir de manhã, o preço recua um pouco na abertura de Nova York e segue subindo.",
+  "ny": "abre Nova York",
+  "up": "último empurrão",
+  "a1": "<strong>O WIN sobe de manhã.</strong>",
+  "a2": "<strong>Às 11h30, chega muita ordem nova.</strong> Os candles crescem.",
+  "a3": "<strong>Os índices de lá abrem em queda, e o WIN vira junto.</strong> A manhã não garantia nada.",
+  "b1": "<strong>A mesma manhã.</strong>",
+  "b2": "<strong>A abertura chacoalha o preço.</strong>",
+  "b3": "<strong>Desta vez, ele segue.</strong> Você só sabe depois. Decida o que fazer com a sua posição antes do horário."
+}
