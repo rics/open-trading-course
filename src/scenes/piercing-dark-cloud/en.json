@@ -1,0 +1,12 @@
+{
+  "title": "The second candle goes past the middle of the first",
+  "tab.piercing": "Piercing line",
+  "tab.cloud": "Dark cloud cover",
+  "alt.piercing": "After a fall, a bearish candle from 51.6 to 48.6. The next opens at 47.6 and closes at 50.6, above the middle.",
+  "alt.cloud": "After a rise, a candle from 52.4 to 55.4. The next opens at 56.4 and closes at 53.4, below the middle.",
+  "half": "middle of the body",
+  "p1": "<strong>It opens below the low and closes above the middle of the previous body.</strong> Those who sold at the open are already losing.",
+  "p2": "<strong>Here, the fall ended.</strong> A close below the middle would have been an ordinary reaction.",
+  "c1": "<strong>It opens above the high and closes below the middle.</strong> It is the same pattern, upside down.",
+  "c2": "<strong>Here, the fall came.</strong> The stop for a sale would go above 56.8, far from the entry."
+}
