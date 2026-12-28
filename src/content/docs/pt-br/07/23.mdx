@@ -1,0 +1,52 @@
+---
+title: "ADX e DMI: força da tendência"
+lesson: "07.23"
+question: "Como saber se há tendência com o ADX?"
+description: "O ADX mede força sem dizer o lado. Acima de 25, costuma haver tendência. E ele avisa tarde."
+level: essential
+minutes: 4
+tags: ["indicadores", "tendência"]
+synonyms: ["ADX", "DMI", "average directional index", "índice direcional"]
+prerequisites: ["07.03", "04.04"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**O ADX mede quanto o mercado está andando em uma direção, de 0 a 100. Não diz qual direção.** Quem diz são as linhas +DI e −DI. Tudo vem de **J. Welles Wilder**, 1978.
+
+## As três linhas
+
+<IndicatorLab kind="adx" />
+
+## Como ler
+
+| ADX | Leitura usual |
+| --- | --- |
+| Abaixo de 20 | Sem tendência |
+| 20 a 25 | Dúvida |
+| Acima de 25 | Tendência |
+| Subindo | A tendência ganha força |
+| Caindo de um valor alto | Perde força, sem ter virado |
+
+- **+DI acima de −DI:** as altas dominam.
+- **−DI acima de +DI:** as quedas dominam.
+
+## Uma surpresa
+
+No exercício, o preço é sorteado, e o ADX passa de 25 muitas vezes. Sorteios também criam trechos que **parecem** tendência. O ADX confirma que o preço andou, e não que vai continuar.
+
+## O melhor uso
+
+Escolher a **ferramenta**: com ADX baixo, regras de range. Com ADX alto e subindo, recuos a favor. É um filtro, e não uma entrada.
+
+<Mistake>
+Ler ADX subindo como alta do preço. Em uma queda forte, o ADX também sobe.
+</Mistake>
+
+<Exercise>
+ADX em 38, −DI em 30 e +DI em 12. O que o mercado está fazendo?
+
+<Fragment slot="answer">
+Caindo com força. O lado vem de −DI estar acima de +DI.
+</Fragment>
+</Exercise>
