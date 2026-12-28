@@ -1,0 +1,12 @@
+{
+  "x": "Dezenas de operações",
+  "title": "O resultado saiu da faixa esperada?",
+  "alt.main": "Linha do teste em alta, resultado real que cai abaixo do limite esperado.",
+  "test": "teste",
+  "real": "real",
+  "floor": "pior caso do teste",
+  "s1": "<strong>O teste no histórico sobe aos poucos.</strong> Cada passo são dez operações, em R.",
+  "s2": "<strong>O resultado real acompanha e depois cai.</strong> Só com isso, ainda não dá para dizer nada.",
+  "s3": "<strong>Este é o pior caso que o teste mostrou.</strong> Até aqui, cair faz parte.",
+  "s4": "<strong>O resultado cruzou o pior caso.</strong> É a hora de parar e rever, combinada antes."
+}
