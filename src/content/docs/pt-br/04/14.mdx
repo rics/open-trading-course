@@ -1,0 +1,45 @@
+---
+title: "Reteste de nível rompido"
+lesson: "04.14"
+question: "Vale esperar o preço voltar depois do rompimento?"
+description: "Reteste é a volta do preço à região rompida. Ele melhora a entrada e filtra alguns rompimentos falsos, mas perde outros movimentos."
+level: essential
+minutes: 5
+tags: ["estrutura", "rompimento"]
+synonyms: ["retest", "reteste", "pullback no rompimento", "throwback"]
+prerequisites: ["04.11", "04.12"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Reteste é a volta do preço à região que ele acabou de romper.** A antiga resistência é testada como suporte, ou o contrário. Se segura, o rompimento ganha mais uma evidência.
+
+## Três caminhos possíveis
+
+<LessonChart scene="retest" />
+
+## Por que esperar
+
+- **Stop mais curto.** Ele fica logo do outro lado da faixa.
+- **Um filtro a mais.** Parte dos rompimentos falsos aparece nessa volta.
+- **Tempo para pensar.** Você não precisa correr atrás do candle.
+
+## Como ler a volta
+
+1. A volta deve ser **mais lenta** que o rompimento.
+2. O preço pode **entrar um pouco** na faixa. O que importa é não fechar do outro lado.
+3. Espere um **gatilho**: um candle que mostre reação e a passagem da máxima dele.
+
+O custo é claro: os movimentos mais fortes podem não voltar, e você fica de fora justamente deles.
+
+<Mistake>
+Deixar uma ordem limitada na região e tratar o toque como confirmação. No reteste que falha, a ordem executa do mesmo jeito.
+</Mistake>
+
+<Exercise>
+Rompimento com fechamento em 88,4 e faixa de 85,6 a 86,6. Compare o risco por unidade de entrar em 88,4 e de entrar em 87,2, no reteste, com stop em 85,3 nos dois casos.
+
+<Fragment slot="answer">
+No rompimento, 88,4 − 85,3 = 3,1. No reteste, 87,2 − 85,3 = 1,9. É quase 40% menos risco, ou uma posição maior com o mesmo dinheiro em jogo.
+</Fragment>
+</Exercise>

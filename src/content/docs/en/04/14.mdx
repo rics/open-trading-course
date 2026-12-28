@@ -1,0 +1,46 @@
+---
+title: "Retest of a broken level"
+lesson: "04.14"
+question: "Is it worth waiting for price to come back after a breakout?"
+description: "A retest is the return of price to the broken area. It improves the entry and filters some false breakouts, but misses other moves."
+level: essential
+minutes: 5
+tags: ["structure", "breakout"]
+synonyms: ["throwback", "pullback after breakout", "reteste"]
+prerequisites: ["04.11", "04.12"]
+sourceHash: "2e13d798bcbc"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A retest is the return of price to the area it has just broken.** The former resistance is tested as support, or the reverse. If it holds, the breakout gains one more piece of evidence.
+
+## Three possible paths
+
+<LessonChart scene="retest" />
+
+## Why wait
+
+- **A tighter stop.** It goes just on the other side of the band.
+- **One more filter.** Some false breakouts show up in this return.
+- **Time to think.** You do not have to run after the candle.
+
+## How to read the return
+
+1. The return should be **slower** than the breakout.
+2. Price may **enter the band a little**. What matters is not closing on the other side.
+3. Wait for a **trigger**: a candle that shows a reaction, and a pass above its high.
+
+The cost is clear: the strongest moves may not come back, and those are the ones you miss.
+
+<Mistake>
+Leaving a limit order in the area and treating the touch as confirmation. In a retest that fails, the order is filled all the same.
+</Mistake>
+
+<Exercise>
+A breakout closes at 88.4, and the band goes from 85.6 to 86.6. Compare the risk per unit of entering at 88.4 and of entering at 87.2, on the retest, with the stop at 85.3 in both cases.
+
+<Fragment slot="answer">
+On the breakout, 88.4 − 85.3 = 3.1. On the retest, 87.2 − 85.3 = 1.9. That is almost 40% less risk, or a larger position with the same money at stake.
+</Fragment>
+</Exercise>
