@@ -1,0 +1,22 @@
+{
+  "title": "A bearish engulfing at resistance",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "Resistance between 60 and 60.8. A down candle engulfs the body of the previous one and closes at 59.2. Sell at 59.0, stop at 61.0 and target at 55.6, which is reached.",
+  "alt.bad": "Resistance between 60 and 60.8. A down candle engulfs the body of the previous one and closes at 59.2. Sell at 59.0. Price turns back and hits the stop at 61.0.",
+  "alt.skip": "A bearish engulfing shows up at 57.8, halfway. Price keeps rising to resistance.",
+  "entry": "sell 59.0",
+  "stop": "stop 61.0",
+  "target": "target 55.6",
+  "zone": "resistance",
+  "s1": "<strong>Context.</strong> Price returns to the resistance that held it before, and the last up candle enters the zone.",
+  "s2": "<strong>Signal.</strong> The down candle has a body that covers the entire previous body, and it closes below the zone.",
+  "s3": "<strong>Trigger.</strong> The next candle passes the low of the engulfing. The sale happens there.",
+  "s4": "<strong>Stop above the zone, target before the last low.</strong> Risk of 2.0 and gain of 3.4, or 1.7R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.7R, minus costs.",
+  "b5": "<strong>Buyers return, go beyond the zone and hit the stop.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>Price is rising</strong> and still halfway.",
+  "k2": "<strong>A bearish engulfing, far from resistance.</strong> There is no reason for sellers to show up here.",
+  "k3": "<strong>The rise continues to resistance.</strong> The engulfing was only a pause."
+}

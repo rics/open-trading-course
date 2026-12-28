@@ -1,0 +1,22 @@
+{
+  "title": "Engolfo de baixa na resistência",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Resistência entre 60 e 60,8. Um candle de baixa engole o corpo do anterior e fecha em 59,2. Venda a 59,0, stop em 61,0 e alvo em 55,6, atingido.",
+  "alt.bad": "Resistência entre 60 e 60,8. Um candle de baixa engole o corpo do anterior e fecha em 59,2. Venda a 59,0. O preço volta e aciona o stop em 61,0.",
+  "alt.skip": "Um engolfo de baixa aparece em 57,8, no meio do caminho. O preço segue subindo até a resistência.",
+  "entry": "venda 59,0",
+  "stop": "stop 61,0",
+  "target": "alvo 55,6",
+  "zone": "resistência",
+  "s1": "<strong>Contexto.</strong> O preço volta à resistência que já o segurou, e o último candle de alta entra na faixa.",
+  "s2": "<strong>Sinal.</strong> O candle de baixa tem um corpo que cobre todo o corpo anterior e fecha abaixo da faixa.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da mínima do engolfo. A venda acontece ali.",
+  "s4": "<strong>Stop acima da faixa, alvo antes do último fundo.</strong> Risco de 2,0 e ganho de 3,4, ou 1,7R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +1,7R, menos os custos.",
+  "b5": "<strong>Os compradores voltam, passam da faixa e acionam o stop.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>O preço sobe</strong> e ainda está no meio do caminho.",
+  "k2": "<strong>Um engolfo de baixa, longe da resistência.</strong> Não há motivo para os vendedores aparecerem aqui.",
+  "k3": "<strong>A subida continua até a resistência.</strong> O engolfo era só uma pausa."
+}
