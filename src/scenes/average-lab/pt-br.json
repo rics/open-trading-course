@@ -1,0 +1,14 @@
+{
+  "title": "Mude o período da média",
+  "ask": "Arraste e veja a troca: mais suave ou mais rápida.",
+  "period": "Candles na média",
+  "price": "preço",
+  "average": "média",
+  "verdict": "<strong>Média de {n}.</strong> Ela virou {k} depois do topo do preço e foi cruzada {c}.",
+  "one": "1 candle",
+  "many": "{n} candles",
+  "once": "1 vez",
+  "times": "{n} vezes",
+  "alt": "Linha de fechamentos com uma média móvel que muda de período.",
+  "note": "Dados fictícios, criados para esta aula. O gráfico mostra só os fechamentos."
+}

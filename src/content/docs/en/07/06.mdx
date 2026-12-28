@@ -1,0 +1,46 @@
+---
+title: "Simple moving average (SMA)"
+lesson: "07.06"
+question: "What does a moving average show?"
+description: "A simple moving average adds up the last closes and divides by how many there are. Change the period and watch the line react."
+level: essential
+minutes: 4
+tags: ["indicators", "averages"]
+synonyms: ["SMA", "MA20", "arithmetic average", "média móvel"]
+prerequisites: ["07.02"]
+sourceHash: "171fdfda4cc2"
+---
+
+import { LessonChart, AverageLab, Mistake, Exercise } from '@lesson';
+
+**A simple moving average (SMA) is the average of the last closes, recalculated on every candle.** With a period of 20, it uses the 20 most recent ones, all with the same weight.
+
+## How it moves
+
+<LessonChart scene="moving-average" />
+
+## Test the period
+
+<AverageLab />
+
+Notice that no setting is free. Short periods turn early and are crossed all the time. Long periods ignore the noise and warn you late.
+
+## What it shows
+
+- **Slope:** the average is rising, falling or almost flat.
+- **Distance:** how stretched price is from its own average.
+- **Side:** whether price is above or below it (lesson 07.09).
+
+Periods such as 9, 20, 50 and 200 are a **habit**, not special numbers. Using one of them has the advantage of being comparable with what other people see.
+
+<Mistake>
+Searching for the perfect period. There is always one that would have worked better last month, and it is hardly ever the best one for the next.
+</Mistake>
+
+<Exercise>
+The last five closes are 10, 11, 12, 11 and 13. What is the 5-period average? The next candle closes at 15. What is the new average?
+
+<Fragment slot="answer">
+The sum is 57, and the average is 11.4. With the 15, the oldest 10 leaves: 62 ÷ 5 = 12.4.
+</Fragment>
+</Exercise>
