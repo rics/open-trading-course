@@ -1,0 +1,35 @@
+{
+  "title": "O computador consegue testar?",
+  "ask": "Uma regra só pode ser programada se duas pessoas chegariam sempre à mesma resposta.",
+  "options": [
+    "Consegue",
+    "Ainda não"
+  ],
+  "items": [
+    {
+      "q": "Comprar quando o fechamento passa da máxima dos últimos 20 dias.",
+      "answer": 0,
+      "why": "Tudo é número. Dá para escrever em uma linha."
+    },
+    {
+      "q": "Comprar em um suporte forte.",
+      "answer": 1,
+      "why": "O que é forte? Falta uma medida, como \"três toques em 60 dias, em uma faixa de 0,5 ATR\"."
+    },
+    {
+      "q": "Sair quando o preço cai 2 ATR desde a entrada.",
+      "answer": 0,
+      "why": "O ATR tem fórmula, e o preço também."
+    },
+    {
+      "q": "Não operar quando o mercado está estranho.",
+      "answer": 1,
+      "why": "Troque por algo medido, como o ATR acima do dobro da média."
+    },
+    {
+      "q": "Vender no terceiro candle seguido de queda.",
+      "answer": 0,
+      "why": "Contagem simples."
+    }
+  ]
+}

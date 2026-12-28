@@ -1,0 +1,35 @@
+{
+  "title": "Can the computer test it?",
+  "ask": "A rule can only be programmed if two people would always reach the same answer.",
+  "options": [
+    "It can",
+    "Not yet"
+  ],
+  "items": [
+    {
+      "q": "Buy when the close passes the high of the last 20 days.",
+      "answer": 0,
+      "why": "Everything is a number. It fits in one line."
+    },
+    {
+      "q": "Buy at a strong support.",
+      "answer": 1,
+      "why": "What is strong? A measure is missing, such as \"three touches in 60 days, within a 0.5 ATR band\"."
+    },
+    {
+      "q": "Exit when price falls 2 ATR from the entry.",
+      "answer": 0,
+      "why": "ATR has a formula, and so does price."
+    },
+    {
+      "q": "Do not trade when the market is strange.",
+      "answer": 1,
+      "why": "Replace it with something measured, such as ATR above twice its average."
+    },
+    {
+      "q": "Sell on the third falling candle in a row.",
+      "answer": 0,
+      "why": "A simple count."
+    }
+  ]
+}

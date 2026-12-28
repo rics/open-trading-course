@@ -1,0 +1,62 @@
+---
+title: "Backtest automatizado: o que é"
+lesson: "13.06"
+question: "O que é um backtest automatizado?"
+description: "O computador aplica a regra a anos de dados em segundos. Ele obedece ao que foi escrito, inclusive aos erros."
+level: essential
+minutes: 4
+tags: ["teste", "backtest"]
+synonyms: ["automated backtest", "backtest automático"]
+prerequisites: ["13.05"]
+---
+
+import { Quiz, Mistake, Exercise } from '@lesson';
+
+**No backtest automatizado, você escreve a regra em código e o computador a aplica a anos de preços.** Ele não cansa e não escolhe casos. Também não avisa quando a sua ideia está errada.
+
+## A sua regra pode ser programada?
+
+<Quiz set="codeable" />
+
+## Como é uma regra em código
+
+Este é o rompimento de 20 dias, em pseudocódigo:
+
+```text
+para cada dia:
+    topo = maior máxima dos 20 dias anteriores
+    se sem posição e fechamento > topo:
+        comprar na abertura do dia seguinte
+        stop = entrada - 2 × ATR
+    se comprado e fechamento < menor mínima de 10 dias:
+        vender na abertura do dia seguinte
+```
+
+Repare em **"dia seguinte"**. Sem isso, o teste compra a um preço que já passou (aula 13.09).
+
+## Manual ou automatizado?
+
+| | Manual | Automatizado |
+| --- | --- | --- |
+| **Regras** | Aceita algum julgamento | Só o que tem medida |
+| **Velocidade** | 50 casos por tarde | Milhares por minuto |
+| **Ensina a ler o gráfico** | Sim | Não |
+| **Erro típico** | Olhar à frente | Ajustar demais (aula 13.07) |
+
+Faça o manual primeiro. Depois automatize, se a regra permitir.
+
+## Onde fazer
+
+Plataformas de gráfico costumam ter uma linguagem própria, e Python tem bibliotecas gratuitas. Confira a qualidade dos dados: dividendos, desdobramentos e contratos que vencem distorcem preços antigos.
+
+<Mistake>
+Confiar no número final sem abrir as operações. Confira dez no gráfico, uma por uma. É onde os erros de código aparecem.
+</Mistake>
+
+<Exercise>
+Reescreva "comprar no pullback" de um jeito que um computador entenda.
+
+<Fragment slot="answer">
+Um exemplo: fechamento acima da média de 50, mínima do dia tocando a média de 20, e o dia seguinte passando da máxima de hoje.
+</Fragment>
+</Exercise>
