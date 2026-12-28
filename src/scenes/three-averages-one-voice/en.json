@@ -1,0 +1,13 @@
+{
+  "title": "Three averages, one opinion",
+  "alt.main": "A price line and three averages that almost overlap.",
+  "x": "candles",
+  "price": "price",
+  "a": "average of 9",
+  "b": " ",
+  "c": "average of 13",
+  "s1": "<strong>Price.</strong> It is the only real information here.",
+  "s2": "<strong>An average of it.</strong> It summarizes the recent past.",
+  "s3": "<strong>A second average, of 11, almost identical.</strong> It can only agree: it came from the same prices.",
+  "s4": "<strong>The third one agrees too.</strong> They look like three confirmations. It is the same one, repeated."
+}

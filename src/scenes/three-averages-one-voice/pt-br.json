@@ -1,0 +1,13 @@
+{
+  "title": "Três médias, uma opinião",
+  "alt.main": "Uma linha de preço e três médias quase sobrepostas.",
+  "x": "candles",
+  "price": "preço",
+  "a": "média de 9",
+  "b": " ",
+  "c": "média de 13",
+  "s1": "<strong>O preço.</strong> É a única informação de verdade aqui.",
+  "s2": "<strong>Uma média dele.</strong> Resume o passado recente.",
+  "s3": "<strong>Uma segunda média, de 11, quase igual.</strong> Ela só pode concordar: veio dos mesmos preços.",
+  "s4": "<strong>A terceira também concorda.</strong> Parecem três confirmações. É a mesma, repetida."
+}
