@@ -1,0 +1,46 @@
+---
+title: "Kagi"
+lesson: "03.11"
+question: "O que as linhas grossas e finas do Kagi querem dizer?"
+description: "A linha engrossa ao passar do último topo e afina ao perder o último fundo. O tempo fica de fora."
+level: essential
+minutes: 3
+tags: ["gráficos", "tendência"]
+synonyms: ["kagi chart", "linha yang", "linha yin"]
+prerequisites: ["04.02", "03.10"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**O Kagi é uma linha só, que muda de direção depois de um recuo mínimo e muda de grossura quando passa do último topo ou fundo.** Nasceu no Japão, no fim do século 19.
+
+## Mude a reversão
+
+<ChartTypeLab type="kagi" />
+
+## Duas regras
+
+1. **Direção.** A linha segue o preço. Só vira quando ele volta pelo menos o valor escolhido, contado do último extremo.
+2. **Grossura.** Passou do topo anterior, fica **grossa** (yang): compradores no comando. Perdeu o fundo anterior, fica **fina** (yin): vendedores no comando.
+
+As linhas horizontais só ligam um trecho ao outro. Elas não medem tempo.
+
+## O que ele ensina
+
+A grossura é a definição de tendência do Módulo 4, desenhada: topo mais alto de um lado, fundo mais baixo do outro. Por isso o Kagi é um bom exercício, mesmo que você nunca opere por ele.
+
+## Onde falha
+
+Em mercado lateral, a linha engrossa e afina em sequência, e cada troca seria uma operação perdedora.
+
+<Mistake>
+Tomar a troca de grossura como sinal de entrada automático. Ela só diz que um topo ou fundo foi passado, o que também acontece em um rompimento falso (aula 04.13).
+</Mistake>
+
+<Exercise>
+Reversão de 2. A linha sobe até 40, o preço cai a 38,5 e vai a 41. A linha virou?
+
+<Fragment slot="answer">
+Não. O recuo foi de 1,5, menor do que 2. A mesma linha continua até 41.
+</Fragment>
+</Exercise>
