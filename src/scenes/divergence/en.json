@@ -1,0 +1,15 @@
+{
+  "title": "The same divergence, two endings",
+  "tab.turned": "It turned",
+  "tab.kept": "It continued",
+  "alt.turned": "Price with a higher high, RSI with a lower high and a fall to 53.",
+  "alt.kept": "The same divergence, followed by a rise to 65.",
+  "rsi": "14 RSI",
+  "price": "rising highs",
+  "weak": "lower RSI",
+  "s1": "<strong>First high, with RSI quite high.</strong> The move was fast.",
+  "s2": "<strong>Second high: higher price, lower RSI.</strong> It rose further with less pace. That is a bearish divergence.",
+  "a3": "<strong>This time, price fell.</strong>",
+  "b1": "<strong>The same highs, the same divergence.</strong>",
+  "b2": "<strong>And price rested and rose another 5 points.</strong> In a strong trend, that is common."
+}
