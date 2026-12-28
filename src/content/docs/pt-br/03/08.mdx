@@ -1,0 +1,45 @@
+---
+title: "Tick chart"
+lesson: "03.08"
+question: "Para que serve um tick chart?"
+description: "Cada barra junta um número fixo de negócios. O gráfico acelera quando o mercado acelera."
+level: essential
+minutes: 4
+tags: ["gráficos", "day trade"]
+synonyms: ["gráfico de ticks", "gráfico de negócios", "tick bars"]
+prerequisites: ["02.03"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**No tick chart, cada barra junta um número fixo de negócios.** Aqui, "tick" quer dizer um negócio fechado, e não a menor variação de preço (aula 18.07).
+
+## Mude o número de negócios
+
+<ChartTypeLab type="tick" />
+
+## O que muda
+
+- Na abertura, quando há muito negócio, nascem **muitas barras**.
+- No almoço, nascem **poucas**. O trecho parado ocupa menos tela.
+- Cada barra tem uma quantidade parecida de decisões dentro.
+
+Por isso, quem opera intradiário em futuros muito líquidos costuma usá-lo.
+
+## Os limites
+
+- Um negócio de 1 contrato conta **igual** a um de 500.
+- Corretoras e plataformas podem **juntar negócios** de formas diferentes. O seu gráfico talvez não seja igual ao de outra pessoa.
+- O histórico pede dados detalhados, que costumam ser pagos ou curtos.
+
+<Mistake>
+Copiar o número de negócios de outra pessoa, como 2.000 ou 512. Ele depende do mercado e da fonte de dados. Ajuste até a tela ter um ritmo que você consiga acompanhar.
+</Mistake>
+
+<Exercise>
+Em um tick chart de 500, dez barras nasceram em 5 minutos e depois só uma nos 5 minutos seguintes. O que aconteceu?
+
+<Fragment slot="answer">
+A atividade caiu de cerca de 5.000 para 500 negócios. O gráfico mostra ritmo, não direção.
+</Fragment>
+</Exercise>
