@@ -1,0 +1,17 @@
+{
+  "title": "The same gap, two kinds of stop",
+  "tab.stop": "Stop market",
+  "tab.limit": "Stop-limit",
+  "alt.stop": "A stop at 50.8. Price opens at 48.9, and the order fills there.",
+  "alt.limit": "A trigger at 50.8 and a limit at 50.2. Price opens at 48.9, the order sits still and the fall continues to 46.1.",
+  "trig": "trigger 50.8",
+  "limit": "limit 50.2",
+  "fill": "out at 48.9",
+  "open": "still long",
+  "a1": "<strong>Long, with a stop at 50.8.</strong> When triggered, it becomes a market order.",
+  "a2": "<strong>The market opens at 48.9, below the stop.</strong>",
+  "a3": "<strong>The order fills near 48.9.</strong> It was worse than planned, but the position is over.",
+  "b1": "<strong>Long, with a trigger at 50.8 and a limit at 50.2.</strong> When triggered, it becomes a limit order: sell at 50.2 or better.",
+  "b2": "<strong>The market opens at 48.9.</strong> The trigger fires, but nobody buys at 50.2.",
+  "b3": "<strong>The order waits, and price keeps falling.</strong> At 46.1, the position is still open and unprotected."
+}

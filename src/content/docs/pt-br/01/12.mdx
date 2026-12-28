@@ -1,0 +1,45 @@
+---
+title: "Ordem stop-limit"
+lesson: "01.12"
+question: "Stop-limit protege melhor do que o stop comum?"
+description: "Ele controla o preço, mas pode não executar. Veja o mesmo gap com os dois tipos e saiba quando usar cada um."
+level: essential
+minutes: 4
+tags: ["ordens"]
+synonyms: ["stop limit", "stop com limite", "stop limitado"]
+prerequisites: ["01.10", "01.11", "01.16"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A ordem stop-limit tem dois preços: o gatilho, que a ativa, e o limite, o pior preço que você aceita.** Ela evita uma execução ruim, com o risco de não haver execução nenhuma.
+
+## O mesmo gap, dois resultados
+
+<LessonChart scene="stop-limit" />
+
+## Qual usar
+
+| Situação | Melhor escolha |
+| --- | --- |
+| Sair de uma perda (stop loss) | **Stop a mercado.** Sair importa mais do que o preço |
+| Entrar em um rompimento | **Stop-limit.** Se o preço pular longe, você não entra caro |
+| Ativo com pouca liquidez | Nenhum resolve bem. Reduza a posição ou evite |
+
+## A folga entre os dois preços
+
+Se a plataforma só oferece stop-limit, deixe uma **folga grande** entre o gatilho e o limite. Um limite igual ao gatilho falha até em movimentos comuns. Uma folga de vários ticks funciona no dia a dia, e nenhuma folga cobre um gap de verdade.
+
+Confira qual é o padrão da sua corretora. Em muitas, a ordem chamada de "stop" é, na verdade, um stop-limit.
+
+<Mistake>
+Escolher o stop-limit para "não ser executado em um preço ruim" e esquecer a ordem. Se ela não executar, você tem uma perda aberta e nenhuma proteção.
+</Mistake>
+
+<Exercise>
+Você quer comprar o rompimento de 30,0 e não aceita pagar mais do que 30,2. Quais são os dois preços da ordem? E o que acontece se o ativo abrir a 30,6?
+
+<Fragment slot="answer">
+Gatilho em 30,0 (ou um tick acima) e limite em 30,2. Se abrir a 30,6, o gatilho dispara e a ordem fica parada em 30,2. Você só compra se o preço voltar.
+</Fragment>
+</Exercise>
