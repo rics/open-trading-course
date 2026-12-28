@@ -1,0 +1,74 @@
+---
+title: "Paying monthly vs reporting yearly: DARF and the annual return"
+lesson: "19.03"
+question: "Does paying the DARF each month settle your income tax?"
+description: "No. Paying and reporting are different things. See what is due every month, what is annual and what it costs to be late."
+level: specialization
+minutes: 5
+tags: ["taxes", "DARF", "tax return"]
+synonyms: ["DARF 6015", "annual tax return Brazil", "late DARF fine"]
+prerequisites: ["19.02"]
+reviewed: 2026-12-28
+sourceHash: "81973fcd3e4c"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**No. In Brazil, you pay every month and report once a year.** They are two obligations, and meeting one does not excuse the other. The broker does neither for you. The payment slip is called a **DARF**.
+
+## What is due every month
+
+| Gain | DARF code | Deadline |
+| --- | --- | --- |
+| Exchange, regular or day trade | 6015 | Last business day of the following month |
+| Crypto in Brazil, above the limit | 4600 | Last business day of the following month |
+
+The DARF can be issued in **Sicalc**, on the tax authority's website. Amounts below R$10 are not paid on their own: they add up until they get there.
+
+Gains abroad have no monthly DARF. They are paid with the annual return.
+
+## If you are late
+
+<CalcLab kind="latefine" />
+
+Selic interest is added to the fine. Paying on your own, before the tax authority charges you, costs much less than waiting for the charge.
+
+## What is annual
+
+In the return, you report what has already happened:
+
+- **Month by month**, your exchange results, losses included, in the variable income statement.
+- **What you held on 31 December**, at purchase cost, not at market value.
+- **What you received**: dividends, interest on equity and exempt gains.
+
+## Who has to file?
+
+The limits change every year. For the 2026 return, **one** of these situations was enough for a trader:
+
+- exchange sales above R$40,000 in the year;
+- **any** net exchange gain subject to tax;
+- a financial investment abroad with income, or with a loss to offset;
+- assets above R$800,000 on 31 December.
+
+The 2027 rules had not been published by 28 December 2026. In 2026 the deadline was 29 May.
+
+<Mistake>
+Thinking that a loss excuses you from filing. If you do not report the loss, you cannot use it to offset future gains.
+</Mistake>
+
+<Exercise>
+You had a taxable profit in February and losses in every other month. For the year, you are negative. What should you do?
+
+<Fragment slot="answer">
+Pay February's DARF by the last business day of March, because the calculation is monthly and a later loss does not go back in time. And file the return, with the gain and the losses, which are carried forward.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026. All sources are in Portuguese:
+
+- [Income tax Q&A 2026, questions 1, 653, 729, 730 and 731](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Calculating and paying the tax](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/calculo-e-pagamento-do-imposto) (Receita Federal).
+- [Offsetting losses](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/compensacoes) (Receita Federal).
+- [Income tax 2027: what changes for investors](https://blog.grana.capital/imposto-de-renda/imposto-de-renda-2027/) (Grana Capital).
+</Sources>

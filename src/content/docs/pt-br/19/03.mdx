@@ -1,0 +1,73 @@
+---
+title: "Pagar no mês x declarar no ano: DARF e declaração anual"
+lesson: "19.03"
+question: "Pagar o DARF todo mês já resolve o imposto de renda?"
+description: "Não. Pagar e declarar são coisas diferentes. Veja o que vence todo mês, o que é anual e quanto custa atrasar."
+level: specialization
+minutes: 5
+tags: ["tributação", "DARF", "declaração"]
+synonyms: ["DARF 6015", "declaração de ajuste anual", "multa de DARF atrasado", "carnê"]
+prerequisites: ["19.02"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Não. Pagar é todo mês. Declarar é uma vez por ano.** São duas obrigações, e cumprir uma não dispensa a outra. A corretora não faz nenhuma das duas por você.
+
+## O que vence todo mês
+
+| Ganho | Código do DARF | Prazo |
+| --- | --- | --- |
+| Bolsa, comum ou day trade | 6015 | Último dia útil do mês seguinte |
+| Cripto no Brasil, acima do limite | 4600 | Último dia útil do mês seguinte |
+
+O DARF pode ser emitido no **Sicalc**, no site da Receita. Valores abaixo de R$ 10 não são pagos sozinhos: vão se somando até chegar lá.
+
+O ganho no exterior não tem DARF mensal. Ele é pago junto com a declaração anual.
+
+## Se atrasar
+
+<CalcLab kind="latefine" />
+
+Os juros da Selic somam à multa. Pagar por conta própria, antes de a Receita cobrar, custa muito menos do que esperar a cobrança.
+
+## O que é anual
+
+Na declaração, você informa o que já aconteceu:
+
+- **Mês a mês**, os resultados na bolsa, inclusive os prejuízos, no Demonstrativo de Renda Variável.
+- **O que você tinha em 31 de dezembro**, pelo custo de compra, e não pelo valor de mercado.
+- **O que recebeu**: dividendos, JCP e ganhos isentos.
+
+## Quem precisa declarar?
+
+Os limites mudam a cada ano. Na declaração de 2026, bastava **uma** destas situações para quem opera:
+
+- vendas em bolsa acima de R$ 40 mil no ano;
+- **qualquer** ganho líquido em bolsa sujeito a imposto;
+- aplicação financeira no exterior com rendimento, ou perda a compensar;
+- bens acima de R$ 800 mil em 31 de dezembro.
+
+As regras de 2027 ainda não tinham saído em 28 de dezembro de 2026. Em 2026, o prazo terminou em 29 de maio.
+
+<Mistake>
+Achar que o prejuízo dispensa a declaração. Sem declarar a perda, você não consegue usá-la para abater ganhos futuros.
+</Mistake>
+
+<Exercise>
+Você teve lucro tributável em fevereiro e prejuízo em todos os outros meses. No ano, está no negativo. O que deve fazer?
+
+<Fragment slot="answer">
+Pagar o DARF de fevereiro até o último dia útil de março, porque a conta é mensal e a perda depois não volta no tempo. E entregar a declaração, com o ganho e com os prejuízos, que ficam guardados.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Perguntas e Respostas IRPF 2026, perguntas 1, 653, 729, 730 e 731](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Cálculo e pagamento do imposto](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/calculo-e-pagamento-do-imposto) (Receita Federal).
+- [Compensações](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/compensacoes) (Receita Federal).
+- [Imposto de Renda 2027: o que muda para quem investe](https://blog.grana.capital/imposto-de-renda/imposto-de-renda-2027/) (Grana Capital).
+</Sources>
