@@ -1,0 +1,74 @@
+---
+title: "Pullback to the moving average"
+lesson: "14.05"
+question: "How do you join the trend when price comes back to the average?"
+description: "Complete rule for the moving average pullback: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "moving averages", "pullback"]
+synonyms: ["moving average pullback", "bounce off the moving average"]
+prerequisites: ["07.06", "07.09", "14.04"]
+sourceHash: "089c3d864b6a"
+---
+
+import { LessonChart, RuleLab, Mistake, Exercise } from '@lesson';
+
+This setup uses the average as **a ruler for how far the correction has come back**. The average does not hold price. It lets every pullback be measured the same way.
+
+To sell in a downtrend, flip it.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-average-pullback" />
+
+## Context where it applies
+
+1. **The average has been rising** for at least ten candles.
+2. **Price made a new high** before the correction.
+3. **The correction has smaller candles** than the rise.
+
+## Entry trigger
+
+1. A candle touches the 10-period average and **closes above it**.
+2. Buy stop order one tick above its high, at 50.5, valid for the next candle.
+3. Only the **first or second** touch since the trend began counts.
+
+## Stop
+
+Below the low of the signal candle, with a buffer: 49.1. The risk is 1.4. Do not use the average itself as the stop: it moves with every candle.
+
+## Target
+
+2R, at 53.3. The last high, at 51.3, is on the way and would pay only 0.6R. So this setup depends on the trend making a new high. If you expect less than that, the numbers do not add up.
+
+## When not to trade
+
+- The average is flat, or price has crossed it several times in a row.
+- It is the fourth or fifth touch in the same leg.
+- The correction came with larger candles than the rise.
+- There is resistance on the larger chart before 1.5R.
+
+## 9, 20 or 21?
+
+There is no magic period. Short averages give more signals and more noise. Long averages ask for larger corrections. Choose by the size of the corrections in your asset and test the neighbors: if only 21 works, and 20 and 22 do not, it was luck (lesson 13.07).
+
+<RuleLab rule="trend" />
+
+## How to test it
+
+1. Define "rising average" as a number: for example, higher than ten candles ago.
+2. Number the touches since the trend began and compare the first with the fourth.
+3. Repeat with neighboring periods, such as 8, 10 and 12.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Changing the period of the average until it touches the low of every correction. In the past, there is always a number that fits.
+</Mistake>
+
+<Exercise>
+The average is rising, and price touches it for the fifth time in the same leg. The highs are getting closer and closer together. Would you enter?
+
+<Fragment slot="answer">
+The rule says no: only the first two touches count. Highs that advance less and less also show a trend losing pace.
+</Fragment>
+</Exercise>

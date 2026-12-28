@@ -1,0 +1,22 @@
+{
+  "title": "Pullback na média, em tendência e em range",
+  "tab.good": "Chegou ao alvo",
+  "tab.bad": "Parou no stop",
+  "tab.skip": "Não operar",
+  "alt.good": "Tendência de alta acima da média de 10. O preço toca a média e fecha em 50,3, acima dela. Compra a 50,5, stop em 49,1 e alvo em 53,3, atingido.",
+  "alt.bad": "Tendência de alta acima da média de 10. O preço toca a média e fecha em 50,3, acima dela. Compra a 50,5. O preço volta e aciona o stop em 49,1.",
+  "alt.skip": "Preço lateral cruza uma média de 10 quase plana. Um toque com fechamento acima dela não leva a nada.",
+  "entry": "compra 50,5",
+  "stop": "stop 49,1",
+  "target": "alvo 53,3",
+  "avg": "média de 10",
+  "s1": "<strong>Contexto.</strong> A média de 10 sobe, e o preço passa a maior parte do tempo acima dela.",
+  "s2": "<strong>Sinal.</strong> A correção chega à média. O candle fura por dentro e fecha acima.",
+  "s3": "<strong>Gatilho.</strong> O candle seguinte passa da máxima do sinal.",
+  "s4": "<strong>Stop abaixo do candle de sinal, alvo em 2R.</strong> Risco de 1,4 e ganho de 2,8, ou 2R.",
+  "g5": "<strong>O preço chega ao alvo.</strong> O resultado é +2R, menos os custos.",
+  "b5": "<strong>A correção era mais funda do que parecia, e o stop é acionado.</strong> O resultado é −1R, mais os custos.",
+  "k1": "<strong>Mercado lateral.</strong> A média está quase plana, e o preço a cruza a toda hora.",
+  "k2": "<strong>O mesmo sinal aparece:</strong> toque na média e fechamento acima dela.",
+  "k3": "<strong>O preço cruza de novo.</strong> Em um range, a média passa pelo meio. Tocar nela não quer dizer nada."
+}
