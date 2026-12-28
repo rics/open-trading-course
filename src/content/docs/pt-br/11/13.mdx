@@ -1,0 +1,54 @@
+---
+title: "Risco de liquidez: não conseguir sair"
+lesson: "11.13"
+question: "E se eu não conseguir sair?"
+description: "Em ativos pouco negociados, o preço na tela não vale para a sua posição inteira. Meça a saída antes de entrar."
+level: essential
+minutes: 4
+tags: ["risco", "liquidez"]
+synonyms: ["liquidity risk", "ativo sem liquidez"]
+prerequisites: ["01.21", "11.12"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Risco de liquidez é não achar quem compre na hora em que você precisa vender.** Entrar é fácil: todos estão animados. A saída é que mostra o tamanho da porta.
+
+## Quanto tempo para sair?
+
+A conta supõe que você seja no máximo um décimo do que é negociado:
+
+<LessonChart scene="days-to-exit" />
+
+## Sinais de pouca liquidez
+
+- **Spread largo.** Se passa de 0,5% do preço, você começa bem atrás.
+- **Book vazio** nos primeiros níveis.
+- **Candles com buracos**, ou sem nenhum negócio.
+- **Volume que aparece só de vez em quando.**
+
+## Quando some até onde existia
+
+- Pânico: o book esvazia quando todos querem o mesmo lado.
+- Circuit breaker e leilões, que travam a negociação.
+- Limite de oscilação em futuros: o preço para e não há negócio.
+- Fora do horário principal.
+
+## Regras
+
+1. A sua posição deve ser no máximo **1% do volume médio** diário.
+2. Meça o volume do **seu horário**, e não o do dia.
+3. Opere os contratos e ações mais negociados enquanto aprende.
+4. Conte dois spreads no custo de um ativo fraco.
+
+<Mistake>
+Escolher uma ação de centavos porque "pode subir 300%". Ela pode, e você pode não achar comprador no topo nem na volta.
+</Mistake>
+
+<Exercise>
+Uma ação negocia 40.000 por dia em dinheiro, e a sua posição é de 12.000. É um problema?
+
+<Fragment slot="answer">
+É 30% do volume de um dia. Pela regra do décimo, três pregões para sair. Com 1% do volume, o máximo seria 400.
+</Fragment>
+</Exercise>
