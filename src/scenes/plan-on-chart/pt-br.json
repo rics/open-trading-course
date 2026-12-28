@@ -1,0 +1,15 @@
+{
+  "title": "Cada linha do plano aparece no gráfico",
+  "alt.main": "Gráfico de velas em alta. O preço volta a uma região de suporte, forma um candle de alta, e o plano marca a entrada em 105,3, o stop em 103,3 e o alvo em 109,3.",
+  "zone": "contexto",
+  "entry": "gatilho 105,3",
+  "stop": "stop 103,3",
+  "target": "alvo 109,3",
+  "risk": "1R",
+  "reward": "2R",
+  "s1": "<strong>Contexto: tendência de alta, e o preço voltou à região marcada.</strong> Sem isso, nada do resto vale.",
+  "s2": "<strong>Gatilho: um candle fechou acima da máxima do anterior.</strong> O plano diz qual candle conta.",
+  "s3": "<strong>Stop: abaixo da região.</strong> A distância define a quantidade.",
+  "s4": "<strong>Alvo: duas vezes o risco.</strong> Já estava escrito antes da entrada.",
+  "s5": "<strong>O alvo foi atingido.</strong> Com o mesmo plano, a próxima pode bater no stop, e as duas estariam certas."
+}

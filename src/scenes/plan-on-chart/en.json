@@ -1,0 +1,15 @@
+{
+  "title": "Every line of the plan shows up on the chart",
+  "alt.main": "Rising candlestick chart. Price returns to a support area, forms a bullish candle, and the plan marks the entry at 105.3, the stop at 103.3 and the target at 109.3.",
+  "zone": "context",
+  "entry": "trigger 105.3",
+  "stop": "stop 103.3",
+  "target": "target 109.3",
+  "risk": "1R",
+  "reward": "2R",
+  "s1": "<strong>Context: an uptrend, and price returned to the marked area.</strong> Without this, nothing else counts.",
+  "s2": "<strong>Trigger: a candle closed above the previous high.</strong> The plan says which candle counts.",
+  "s3": "<strong>Stop: below the area.</strong> The distance sets the quantity.",
+  "s4": "<strong>Target: twice the risk.</strong> It was written before the entry.",
+  "s5": "<strong>The target was reached.</strong> With the same plan, the next one may hit the stop, and both would be right."
+}
