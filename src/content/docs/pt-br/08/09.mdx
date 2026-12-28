@@ -1,0 +1,48 @@
+---
+title: "Triângulo descendente"
+lesson: "08.09"
+question: "Como ler um triângulo descendente?"
+description: "Um suporte fixo com topos cada vez mais baixos. A pressão é de venda, até alguém mostrar o contrário."
+level: essential
+minutes: 3
+tags: ["padrões", "rompimento"]
+synonyms: ["descending triangle"]
+prerequisites: ["08.08"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O triângulo descendente tem um piso na mesma altura e topos cada vez mais baixos.** Os compradores defendem um preço, e a cada reação os vendedores voltam mais cedo.
+
+## O mesmo padrão, dois finais
+
+<LessonChart scene="descending-triangle" />
+
+## Ficha
+
+| | |
+| --- | --- |
+| **O que define** | Pelo menos dois toques no piso e dois topos descendentes |
+| **Confirma** | Fechamento abaixo do piso |
+| **Falha** | Passa do último topo |
+| **Alvo de referência** | Altura da parte mais larga, para baixo |
+
+## O suporte que parece forte
+
+Muitos veem só o piso: "segurou três vezes, vou comprar". Olhe também os topos. **Cada reação sobe menos.** O suporte está sendo testado com frequência crescente, o que costuma ser desgaste.
+
+## Para quem só compra
+
+O padrão ainda serve como **aviso**: não comprar nesse suporte e proteger uma posição que já existe. Vender a descoberto tem custos e riscos próprios (aula 02.15).
+
+<Mistake>
+Comprar no piso pela quarta vez porque deu certo nas três anteriores, com o stop colado. Se o piso cede, há muitos stops no mesmo lugar, e a execução pode ser pior.
+</Mistake>
+
+<Exercise>
+Os topos foram 48, 46 e 44, com piso em 42. Quanto rendeu cada reação? O que isso conta?
+
+<Fragment slot="answer">
+6, 4 e 2 pontos. Os compradores têm cada vez menos força, no mesmo preço.
+</Fragment>
+</Exercise>
