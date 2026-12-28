@@ -1,0 +1,70 @@
+---
+title: "B3, day trade: definição fiscal, alíquota e ausência de isenção"
+lesson: "19.05"
+question: "Quanto de imposto paga um day trade na B3?"
+description: "20% sobre o ganho líquido do mês, sem isenção e com 1% retido na fonte. Veja o que a Receita chama de day trade e como a conta fecha."
+level: specialization
+minutes: 4
+tags: ["tributação", "day trade", "B3"]
+synonyms: ["imposto day trade", "20%", "dedo-duro", "IRRF day trade", "imposto mini-índice"]
+prerequisites: ["19.02", "19.03"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Paga 20% sobre o ganho líquido do mês, sem nenhuma isenção.** Vale para ações, minis, opções, ETFs, e para R$ 50 ou R$ 50 mil.
+
+## O que a Receita chama de day trade
+
+Três condições ao mesmo tempo:
+
+1. Começou e terminou no **mesmo dia**.
+2. Foi com o **mesmo ativo**.
+3. Passou pela **mesma corretora**.
+
+A ordem não importa: vender primeiro e comprar depois também é day trade. As operações do dia são casadas em sequência, a primeira compra com a primeira venda.
+
+Há um caso que surpreende. Você já tinha 100 ações, vende as 100 de manhã e **recompra à tarde**, na mesma corretora. Isso é day trade.
+
+## A conta do mês
+
+<CalcLab kind="daytax" />
+
+O caminho é este:
+
+1. Some todos os ganhos e perdas de day trade do mês, já com os custos.
+2. Tire os prejuízos de **day trade** de meses anteriores.
+3. Calcule 20% do que sobrou.
+4. Desconte o que a corretora já reteve.
+5. Pague o resto por DARF, código 6015, até o último dia útil do mês seguinte.
+
+## O 1% retido
+
+A corretora retém **1% do resultado positivo de cada dia**. É um adiantamento, que também avisa a Receita de que você opera. Daí o apelido "dedo-duro".
+
+Esse 1% pode ser descontado do imposto do mês ou dos meses seguintes, **até dezembro do mesmo ano**. Se sobrar, dá para pedir a restituição.
+
+## Teve ganho? Tem declaração
+
+Segundo a Receita, um ganho líquido em day trade, de **qualquer valor**, obriga a entregar a declaração anual.
+
+<Mistake>
+Achar que o 1% retido é o imposto. Ele é só um adiantamento. Faltam os outros 19%, e quem precisa calcular e pagar é você.
+</Mistake>
+
+<Exercise>
+No mês, você teve dias positivos que somam R$ 2.000 e dias negativos que somam R$ 1.200, já com custos. Não há prejuízo anterior. Quanto foi retido e quanto falta pagar?
+
+<Fragment slot="answer">
+A retenção foi de 1% dos dias positivos: R$ 20. O ganho líquido é de R$ 800, e 20% dele são R$ 160. Falta pagar R$ 140.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Perguntas e Respostas IRPF 2026, perguntas 705, 706, 707 e 712 a 715](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Retenções](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/retencoes) (Receita Federal).
+- [Compensações](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/compensacoes) (Receita Federal).
+</Sources>

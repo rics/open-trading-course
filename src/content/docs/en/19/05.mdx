@@ -1,0 +1,71 @@
+---
+title: "B3, day trades: tax definition, rate and no exemption"
+lesson: "19.05"
+question: "How much tax does a day trade on B3 pay?"
+description: "20% of the month's net gain, with no exemption and 1% withheld at source. See what the tax authority calls a day trade and how the calculation closes."
+level: specialization
+minutes: 4
+tags: ["taxes", "day trading", "B3"]
+synonyms: ["day trade tax Brazil", "20%", "withholding tax day trade", "mini index tax"]
+prerequisites: ["19.02", "19.03"]
+reviewed: 2026-12-28
+sourceHash: "32760615c225"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**On the Brazilian exchange, it pays 20% of the month's net gain, with no exemption.** That goes for stocks, minis, options and ETFs, and for R$50 or R$50,000.
+
+## What the tax authority calls a day trade
+
+Three conditions at the same time:
+
+1. It started and ended on the **same day**.
+2. It was in the **same asset**.
+3. It went through the **same broker**.
+
+The order does not matter: selling first and buying later is also a day trade. The day's trades are matched in sequence, the first purchase with the first sale.
+
+One case surprises people. You already had 100 shares, sell all 100 in the morning and **buy them back in the afternoon**, at the same broker. That is a day trade.
+
+## The month's calculation
+
+<CalcLab kind="daytax" />
+
+The path is this:
+
+1. Add up all day trade gains and losses of the month, costs included.
+2. Take off **day trade** losses from earlier months.
+3. Calculate 20% of what is left.
+4. Deduct what the broker already withheld.
+5. Pay the rest with a DARF, code 6015, by the last business day of the following month.
+
+## The 1% withheld
+
+The broker withholds **1% of each day's positive result**. It is an advance that also tells the tax authority that you trade. In Brazil it is nicknamed "dedo-duro", the snitch.
+
+This 1% can be deducted from the tax of the month or of the following months, **until December of the same year**. If something is left, you can ask for a refund.
+
+## A gain means a tax return
+
+According to the tax authority, a net day trade gain of **any amount** obliges you to file the annual return.
+
+<Mistake>
+Thinking that the 1% withheld is the tax. It is only an advance. The other 19% is missing, and you are the one who has to calculate and pay it.
+</Mistake>
+
+<Exercise>
+In the month, your positive days add up to R$2,000 and your negative days to R$1,200, costs included. There are no earlier losses. How much was withheld, and how much is left to pay?
+
+<Fragment slot="answer">
+The withholding was 1% of the positive days: R$20. The net gain is R$800, and 20% of it is R$160. There is R$140 left to pay.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026. All sources are in Portuguese:
+
+- [Income tax Q&A 2026, questions 705, 706, 707 and 712 to 715](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Withholding](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/retencoes) (Receita Federal).
+- [Offsetting losses](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/compensacoes) (Receita Federal).
+</Sources>
