@@ -1,0 +1,17 @@
+{
+  "title": "Who is in control?",
+  "ask": "Compare the bodies, the wicks and how far each side manages to go.",
+  "q": " ",
+  "opt.0": "Buyers, comfortably",
+  "opt.1": "Sellers, comfortably",
+  "opt.2": "Buyers, tiring",
+  "opt.3": "Nobody",
+  "alt.a": "Large bullish candles and small pullbacks.",
+  "alt.b": "Bullish candles with shrinking bodies and growing upper wicks.",
+  "alt.c": "Alternating candles, with wicks on both sides, always between 24 and 27.",
+  "alt.d": "Large bearish candles and small reactions.",
+  "why.a": "Bullish bodies are large, and pullbacks give back little.",
+  "why.b": "Price is still rising, but bodies shrink and upper wicks grow. Each step costs more.",
+  "why.c": "Each candle undoes the previous one. There is no direction to follow.",
+  "why.d": "Each fall goes further than the reaction after it."
+}

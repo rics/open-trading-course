@@ -1,0 +1,17 @@
+{
+  "title": "Quem está no controle?",
+  "ask": "Compare os corpos, os pavios e quanto cada lado consegue andar.",
+  "q": " ",
+  "opt.0": "Compradores, com folga",
+  "opt.1": "Vendedores, com folga",
+  "opt.2": "Compradores, cansando",
+  "opt.3": "Ninguém",
+  "alt.a": "Candles de alta grandes e recuos pequenos.",
+  "alt.b": "Candles de alta com corpos cada vez menores e pavios superiores cada vez maiores.",
+  "alt.c": "Candles alternados, com pavios dos dois lados, sempre entre 24 e 27.",
+  "alt.d": "Candles de baixa grandes e reações pequenas.",
+  "why.a": "Os corpos de alta são grandes, e os recuos devolvem pouco.",
+  "why.b": "O preço ainda sobe, mas os corpos encolhem e os pavios de cima crescem. Cada passo custa mais.",
+  "why.c": "Cada candle desfaz o anterior. Não há direção para acompanhar.",
+  "why.d": "Cada queda anda mais do que a reação seguinte."
+}
