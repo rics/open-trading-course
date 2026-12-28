@@ -1,0 +1,74 @@
+---
+/** Generic calculator: sliders, bars and a sentence. The maths is in `src/lib/calc.ts`. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+import { CALCS } from '../../lib/calc';
+interface Props {
+	kind: string;
+	/** Starting values that differ from the default, such as `start={{ days: 90 }}`. */
+	start?: Record<string, number>;
+}
+const { kind, start = {} } = Astro.props;
+const calc = CALCS[kind];
+if (!calc) throw new Error(`Unknown calculator: ${kind}`);
+const t = stringsFor(`calc-${kind}`, toLocale(Astro.locals.starlightRoute.locale));
+---
+<calc-lab class="figure tool not-content" data-kind={kind} data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="grid">
+		{calc.fields.map((f) => <label class="field">{t[f.id]}<output /><input type="range" name={f.id} min={f.min} max={f.max} step={f.step} value={start[f.id] ?? f.value} /></label>)}
+	</div>
+	<dl />
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</calc-lab>
+<script>
+	import { CALCS, type Amount } from '../../lib/calc';
+	import { formatAmount } from '../../lib/money';
+	class CalcLab extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const calc = CALCS[this.dataset.kind!];
+			const inputs = [...this.querySelectorAll('input')];
+			const show = (a: Amount) => formatAmount(a, document.documentElement.lang);
+			const list = this.querySelector('dl')!;
+			const draw = () => {
+				const values = Object.fromEntries(inputs.map((i) => [i.name, i.valueAsNumber]));
+				inputs.forEach((input, i) => (input.previousElementSibling!.textContent = show([input.valueAsNumber, calc.fields[i].unit])));
+				const { bars, text, out } = calc.solve(values);
+				if (list.children.length !== bars.length) list.innerHTML = bars.map(() => '<div><dt></dt><dd></dd><i><b></b></i></div>').join('');
+				bars.forEach((bar, i) => {
+					const row = list.children[i];
+					const same = bars.filter((b) => b.group === bar.group).map((b) => b.amount[0]);
+					const [low, high] = [Math.min(0, ...same), Math.max(0, ...same)];
+					const size = high - low || 1;
+					row.querySelector('dt')!.textContent = t[bar.id];
+					row.querySelector('dd')!.textContent = show(bar.amount);
+					const fill = row.querySelector('b')!;
+					fill.dataset.tone = bar.tone;
+					fill.style.insetInlineStart = `${(100 * (Math.min(0, bar.amount[0]) - low)) / size}%`;
+					fill.style.width = `${(100 * Math.abs(bar.amount[0])) / size}%`;
+				});
+				this.querySelector('.verdict')!.innerHTML = t[text].replace(/\{(\w+)\}/g, (_, k) => (out[k] ? show(out[k]) : show([values[k], calc.fields.find((f) => f.id === k)!.unit])));
+			};
+			inputs.forEach((i) => i.addEventListener('input', draw));
+			draw();
+		}
+	}
+	customElements.define('calc-lab', CalcLab);
+</script>
+<style>
+	.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0 2rem; }
+	dl { margin: 1.2rem 0 0; display: grid; gap: 0.7rem; }
+	dl :global(div) { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 1rem; line-height: 1.35; }
+	dl :global(dt) { color: var(--otc-text); }
+	dl :global(dd) { margin: 0; color: var(--otc-ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+	dl :global(i) { grid-column: 1 / -1; position: relative; height: 0.8rem; border-radius: 4px; background: var(--otc-panel); overflow: hidden; }
+	dl :global(b) { position: absolute; inset-block: 0; min-width: 2px; border-radius: 4px; transition: width 0.25s, inset-inline-start 0.25s; }
+	dl :global([data-tone='up']) { background: var(--otc-up); }
+	dl :global([data-tone='down']) { background: var(--otc-down); }
+	dl :global([data-tone='entry']) { background: var(--otc-entry); }
+	dl :global([data-tone='level']) { background: var(--otc-level); }
+	@media (prefers-reduced-motion: reduce) { dl :global(b) { transition: none; } }
+</style>

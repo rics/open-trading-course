@@ -1,0 +1,12 @@
+{
+  "title": "Two pockets",
+  "ask": "Choose how much of your money goes into the trading account and how much it loses.",
+  "all": "Everything you have saved",
+  "share": "Part in the trading account",
+  "loss": "Loss in the trading account",
+  "kept": "What is still saved",
+  "lost": "What was lost",
+  "safe": "<strong>The loss is {pct} of the total.</strong> It hurts, and the rest of your life stays the same.",
+  "hurt": "<strong>The loss is {pct} of the total. To get back, what is left has to gain {back}.</strong> The long-term pocket joined the trade.",
+  "note": "An example with made-up numbers."
+}

@@ -1,0 +1,11 @@
+{
+  "title": "O dia em que a ação fica ex",
+  "ask": "Mova o preço e o valor pago.",
+  "price": "Preço no último dia com direito",
+  "paid": "Dividendo por ação",
+  "before": "Ação, antes",
+  "after": "Ação, na abertura seguinte",
+  "cash": "Dinheiro a receber",
+  "verdict": "<strong>{after} em ação mais {paid} a receber somam os mesmos {sum}.</strong> O dividendo é {pct} do preço. Ele saiu do caixa da empresa, e o preço de abertura já desconta isso.",
+  "note": "Exemplo fictício. No pregão de verdade, o preço também se move por outros motivos."
+}

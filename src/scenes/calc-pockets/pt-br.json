@@ -1,0 +1,12 @@
+{
+  "title": "Dois bolsos",
+  "ask": "Escolha quanto do seu dinheiro vai para a conta de trading e quanto ela perde.",
+  "all": "Tudo o que você tem guardado",
+  "share": "Parte na conta de trading",
+  "loss": "Perda da conta de trading",
+  "kept": "O que continua guardado",
+  "lost": "O que se perdeu",
+  "safe": "<strong>A perda é de {pct} do total.</strong> Dói, e o resto da sua vida segue igual.",
+  "hurt": "<strong>A perda é de {pct} do total. Para voltar, o que sobrou precisa render {back}.</strong> O bolso do longo prazo entrou na operação.",
+  "note": "Exemplo com números fictícios."
+}

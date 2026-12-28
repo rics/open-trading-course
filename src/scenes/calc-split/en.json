@@ -1,0 +1,14 @@
+{
+  "title": "More slices, same cake",
+  "ask": "You own 100 shares. Choose the split.",
+  "factor": "Each share becomes",
+  "price": "Price before",
+  "sharesBefore": "Shares before",
+  "sharesAfter": "Shares after",
+  "priceBefore": "Price before",
+  "priceAfter": "Price after",
+  "totalBefore": "Total before",
+  "totalAfter": "Total after",
+  "verdict": "<strong>The total is still {total}.</strong> An unadjusted chart would show a fall of {fall} that never happened.",
+  "note": "An example with made-up numbers."
+}

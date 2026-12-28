@@ -1,0 +1,18 @@
+{
+  "title": "An index of five companies",
+  "ask": "Change how much each one moves. The weight is in the name.",
+  "a": "Miner, weight 35%",
+  "b": "Bank, weight 25%",
+  "c": "Oil, weight 18%",
+  "d": "Power, weight 12%",
+  "e": "Retail, weight 10%",
+  "aBar": "Miner, in percentage points",
+  "bBar": "Bank",
+  "cBar": "Oil",
+  "dBar": "Power",
+  "eBar": "Retail",
+  "verdict": "<strong>The index moves {total}, with {rose} of the five rising.</strong>",
+  "against": "<strong>The index moves {total}, even with {rose} of the five rising.</strong> The ones that fell weigh more.",
+  "flat": "<strong>The index stays where it is.</strong> Rises and falls cancelled out, with {rose} of the five rising.",
+  "note": "A made-up index. In the Ibovespa, weights change with price and are reset every four months."
+}

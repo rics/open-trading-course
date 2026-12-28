@@ -1,0 +1,14 @@
+{
+  "title": "Mais fatias, mesmo bolo",
+  "ask": "Você tem 100 ações. Escolha o desdobramento.",
+  "factor": "Cada ação vira",
+  "price": "Preço antes",
+  "sharesBefore": "Ações antes",
+  "sharesAfter": "Ações depois",
+  "priceBefore": "Preço antes",
+  "priceAfter": "Preço depois",
+  "totalBefore": "Total antes",
+  "totalAfter": "Total depois",
+  "verdict": "<strong>O total continua {total}.</strong> Um gráfico sem ajuste mostraria uma queda de {fall} que nunca aconteceu.",
+  "note": "Exemplo com números fictícios."
+}

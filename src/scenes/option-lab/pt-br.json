@@ -1,0 +1,19 @@
+{
+  "title": "O resultado no vencimento",
+  "ask": "Ação a 50, exercício a 50, prêmio de 2 por ação, 100 ações. Escolha a posição e mova o preço final.",
+  "call": "Comprar call",
+  "put": "Comprar put",
+  "covered": "Venda coberta",
+  "naked": "Venda descoberta",
+  "price": "Preço da ação no vencimento",
+  "strike": "exercício",
+  "alt": "Resultado da posição para cada preço da ação no vencimento.",
+  "win": "Ganho de {v}.",
+  "lose": "Perda de {v}.",
+  "zero": "Empate.",
+  "call.text": "A perda máxima é o prêmio. Para ganhar, a ação precisa passar de 52, e não só de 50.",
+  "put.text": "Ganha quando a ação cai abaixo de 48. A perda máxima é o prêmio.",
+  "covered.text": "Você tem as ações e vendeu a call. O ganho para de crescer em 50, e a queda continua toda sua, menos o prêmio.",
+  "naked.text": "Você vendeu a call sem ter as ações. O ganho máximo é o prêmio, e a perda não tem limite.",
+  "note": "Exemplo fictício, sem custos. Antes do vencimento, o preço da opção também muda com o tempo e com a volatilidade."
+}

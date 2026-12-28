@@ -1,0 +1,13 @@
+{
+  "title": "Two forces in one price",
+  "ask": "A $200 share, with the dollar at R$5. Each BDR is worth one twentieth of it: R$50.",
+  "share": "The share abroad",
+  "fx": "Dollar against the real",
+  "shareBar": "Effect of the share",
+  "fxBar": "Effect of the dollar",
+  "bdrBar": "BDR, in reais",
+  "verdict": "<strong>The BDR moves {change} and goes to {price}.</strong>",
+  "eaten": "<strong>The share rose, and the BDR moved {change}, to {price}.</strong> The falling dollar ate the gain.",
+  "saved": "<strong>The share fell, and the BDR moved {change}, to {price}.</strong> The rising dollar covered the loss.",
+  "note": "A made-up example, without costs. The ratio differs from one BDR to another."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "The result at expiration",
+  "ask": "Stock at 50, strike at 50, premium of 2 per share, 100 shares. Choose the position and move the final price.",
+  "call": "Buy a call",
+  "put": "Buy a put",
+  "covered": "Covered call",
+  "naked": "Naked call",
+  "price": "Stock price at expiration",
+  "strike": "strike",
+  "alt": "The result of the position for each stock price at expiration.",
+  "win": "A gain of {v}.",
+  "lose": "A loss of {v}.",
+  "zero": "Break-even.",
+  "call.text": "The maximum loss is the premium. To gain, the stock has to go past 52, not just 50.",
+  "put.text": "It gains when the stock falls below 48. The maximum loss is the premium.",
+  "covered.text": "You own the shares and sold the call. The gain stops growing at 50, and the fall is all yours, minus the premium.",
+  "naked.text": "You sold the call without owning the shares. The maximum gain is the premium, and the loss has no limit.",
+  "note": "A made-up example, without costs. Before expiration, the option price also changes with time and volatility."
+}

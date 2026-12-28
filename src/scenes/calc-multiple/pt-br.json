@@ -1,0 +1,13 @@
+{
+  "title": "Lucro vezes múltiplo",
+  "ask": "O preço de hoje é o lucro por ação vezes o múltiplo que o mercado paga. Mude o ano que vem.",
+  "profit": "Lucro por ação hoje",
+  "multiple": "Múltiplo hoje (P/L)",
+  "growth": "Crescimento do lucro",
+  "next": "Múltiplo no ano que vem",
+  "now": "Preço hoje",
+  "later": "Preço no ano que vem",
+  "verdict": "<strong>De {now} para {later}: {change}.</strong> Parte veio do lucro, e parte do quanto as pessoas pagam por ele.",
+  "against": "<strong>O lucro cresceu {growth}, e o preço variou {change}.</strong> O mercado passou a pagar menos por cada real de lucro.",
+  "note": "Exemplo com números fictícios."
+}

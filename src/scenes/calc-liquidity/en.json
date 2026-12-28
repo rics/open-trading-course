@@ -1,0 +1,13 @@
+{
+  "title": "Does your order fit this stock?",
+  "ask": "Compare the order with 1% of what the stock trades in a day.",
+  "order": "Your order",
+  "volume": "Money traded per day",
+  "spread": "Spread",
+  "orderBar": "Your order",
+  "limitBar": "1% of the day’s volume",
+  "costBar": "Spread cost, round trip",
+  "fits": "<strong>It fits: the order is {share} of the day’s volume.</strong> The spread takes {cost} round trip.",
+  "heavy": "<strong>Too heavy: the order is {share} of the day’s volume.</strong> To stay within 1%, getting out would take {days} days. The spread takes {cost}.",
+  "note": "The 1% limit is a starting point for beginners, not an exchange rule."
+}

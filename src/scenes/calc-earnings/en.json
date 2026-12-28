@@ -1,0 +1,12 @@
+{
+  "title": "The stop on earnings night",
+  "ask": "Move the jump against you.",
+  "position": "Position",
+  "stop": "Distance to the stop",
+  "gap": "Jump against you at the open",
+  "planned": "Planned loss",
+  "real": "Actual loss",
+  "held": "<strong>The jump fit within the stop.</strong> The loss stays at {real}.",
+  "jumped": "<strong>The stock opens beyond the stop. The loss is {real}, or {times} times the planned one.</strong> The stop becomes an order filled at the opening price.",
+  "note": "A made-up example, without costs or extra slippage."
+}

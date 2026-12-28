@@ -1,0 +1,12 @@
+{
+  "title": "O stop na noite do resultado",
+  "ask": "Mova o salto contra você.",
+  "position": "Posição",
+  "stop": "Distância do stop",
+  "gap": "Salto contra você na abertura",
+  "planned": "Perda planejada",
+  "real": "Perda de verdade",
+  "held": "<strong>O salto coube no stop.</strong> A perda fica em {real}.",
+  "jumped": "<strong>A ação abre além do stop. A perda é {real}, ou {times} vezes a planejada.</strong> O stop vira uma ordem executada no preço de abertura.",
+  "note": "Exemplo fictício, sem custos nem slippage extra."
+}
