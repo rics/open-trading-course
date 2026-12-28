@@ -1,0 +1,50 @@
+---
+title: "Projeção de alvo pelo tamanho do padrão"
+lesson: "08.21"
+question: "Até onde um padrão pode levar o preço?"
+description: "A regra comum projeta a altura do padrão. Veja com que frequência cada alvo é atingido em preços sorteados."
+level: essential
+minutes: 4
+tags: ["padrões", "alvo"]
+synonyms: ["measured move", "projeção de alvo", "price target pattern"]
+prerequisites: ["08.03", "06.15"]
+---
+
+import { MeasureLab, Mistake, Exercise } from '@lesson';
+
+**A regra é simples: meça a altura do padrão e some a partir do rompimento.** Ela serve para saber se a operação tem espaço. Não diz que o preço vai chegar lá.
+
+## Meça, projete e conte
+
+<MeasureLab />
+
+Compare um alvo de 50% com um de 200%. O acerto cai, o ganho por acerto cresce, e a **média quase não muda**. Em preços sorteados, nenhum alvo é melhor. Para um padrão valer a pena no mercado real, ele precisa mostrar números acima destes.
+
+## Como medir cada um
+
+| Padrão | Altura |
+| --- | --- |
+| Topo ou fundo duplo | Do extremo à linha |
+| Ombro-cabeça-ombro | Da cabeça à linha |
+| Triângulo | Parte mais larga |
+| Bandeira e flâmula | O mastro |
+| Retângulo | Teto menos piso |
+
+## A ordem certa
+
+1. Procure o **próximo nível** do gráfico.
+2. Calcule a projeção.
+3. Use **o que estiver mais perto**.
+4. Confira quantos R isso dá. Se for pouco, não há operação.
+
+<Mistake>
+Aumentar o alvo porque o preço "está indo bem". Se quer deixar correr, use uma regra de saída definida antes (aula 06.29).
+</Mistake>
+
+<Exercise>
+Retângulo de 50 a 54, rompido em 54,2. Há resistência semanal em 56. Qual alvo usar?
+
+<Fragment slot="answer">
+A projeção é 58, mas a resistência vem antes. Alvo pouco abaixo de 56. Com stop em 52, são cerca de 0,8R: provavelmente não vale.
+</Fragment>
+</Exercise>
