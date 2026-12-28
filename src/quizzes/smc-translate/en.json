@@ -1,0 +1,38 @@
+{
+  "title": "Translate it into what you already know",
+  "ask": "Each new term has a familiar one. Which?",
+  "options": [
+    "Higher high",
+    "False breakout",
+    "Origin of the move",
+    "Loss of the last low",
+    "Pullback to a zone"
+  ],
+  "items": [
+    {
+      "q": "BOS in a rise",
+      "answer": 0,
+      "why": "Lesson 04.02: the trend continues while it makes higher highs."
+    },
+    {
+      "q": "Liquidity sweep",
+      "answer": 1,
+      "why": "Lesson 04.13: it went past the level and closed back."
+    },
+    {
+      "q": "Order block",
+      "answer": 2,
+      "why": "Lesson 06.10: the place price left with force."
+    },
+    {
+      "q": "CHoCH in a rise",
+      "answer": 3,
+      "why": "Lesson 04.02: the end of the sequence of higher lows."
+    },
+    {
+      "q": "Mitigation of an order block",
+      "answer": 4,
+      "why": "Lesson 06.11: price returns to the area it left."
+    }
+  ]
+}
