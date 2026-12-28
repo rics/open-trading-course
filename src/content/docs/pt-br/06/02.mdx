@@ -1,0 +1,47 @@
+---
+title: "Leilão de preço: compradores e vendedores disputando valor"
+lesson: "06.02"
+question: "Por que o preço anda?"
+description: "O mercado é um leilão contínuo: o preço sobe até achar vendedores e cai até achar compradores. Veja o ciclo."
+level: essential
+minutes: 4
+tags: ["price action", "estrutura"]
+synonyms: ["auction theory", "teoria do leilão", "market auction", "equilíbrio e desequilíbrio"]
+prerequisites: ["01.02", "06.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O preço sobe até encontrar vendedores e cai até encontrar compradores.** O gráfico é o registro dessa procura, e quase todo movimento cabe em duas fases.
+
+## As duas fases
+
+<LessonChart scene="auction-price-action" />
+
+- **Equilíbrio:** o preço gira em uma faixa. Os dois lados acham o valor razoável.
+- **Desequilíbrio:** o preço anda em uma direção. Um dos lados sumiu ou ficou com pressa.
+
+Esse modo de ver o mercado vem da **teoria do leilão**, ligada ao Market Profile de Peter Steidlmayer (Módulo 9).
+
+## Uma correção útil
+
+"Subiu porque havia mais compradores" não é exato. Para cada compra há uma venda. O preço sobe quando os compradores têm **mais pressa** e aceitam pagar o próximo preço, e o próximo.
+
+## O que muda na prática
+
+1. Pergunte em que fase o mercado está **antes** de procurar um sinal.
+2. No equilíbrio, as bordas interessam (aula 04.15).
+3. No desequilíbrio, interessa o recuo a favor (aula 06.11).
+4. Na passagem de uma fase para a outra, há rompimentos, e muitos falham.
+
+<Mistake>
+Tratar o preço atual como "errado", caro ou barato. No leilão, ele é o último valor em que alguém aceitou comprar e alguém aceitou vender. Só isso.
+</Mistake>
+
+<Exercise>
+O preço girou duas horas entre 30 e 31 e, em três candles, foi a 33. Em que fase está agora?
+
+<Fragment slot="answer">
+Em desequilíbrio, saindo de um equilíbrio. A pergunta seguinte é onde ele vai voltar a girar. Ninguém sabe antes.
+</Fragment>
+</Exercise>
