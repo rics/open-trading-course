@@ -1,0 +1,12 @@
+{
+  "title": "A trade that changed its name twice",
+  "alt.main": "A buy at 50.80 with a stop at 50.20, ignored, and a fall to 45.80.",
+  "in": "buy",
+  "stop": "stop",
+  "swing": "now it is a swing",
+  "invest": "now it is long term",
+  "s1": "<strong>A day trade: a buy at 50.80, a stop at 50.20.</strong> A risk of 0.60.",
+  "s2": "<strong>Price passes the stop, and the person does not leave.</strong> \"The daily chart still looks good.\"",
+  "s3": "<strong>Days later, it became a swing.</strong> The loss is already twice what was planned.",
+  "s4": "<strong>Weeks later, it became an investment.</strong> The loss reaches 5, more than 8 times the risk in the plan."
+}

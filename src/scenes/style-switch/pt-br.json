@@ -1,0 +1,12 @@
+{
+  "title": "Um trade que mudou de nome duas vezes",
+  "alt.main": "Compra a 50,80 com stop em 50,20, ignorado, e queda até 45,80.",
+  "in": "compra",
+  "stop": "stop",
+  "swing": "agora é swing",
+  "invest": "agora é longo prazo",
+  "s1": "<strong>Um day trade: compra a 50,80, stop em 50,20.</strong> Risco de 0,60.",
+  "s2": "<strong>O preço passa do stop, e a pessoa não sai.</strong> \"O diário ainda está bom.\"",
+  "s3": "<strong>Dias depois, virou swing.</strong> A perda já é o dobro da planejada.",
+  "s4": "<strong>Semanas depois, virou investimento.</strong> A perda chega a 5, mais de 8 vezes o risco do plano."
+}
