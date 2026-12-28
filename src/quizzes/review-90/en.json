@@ -1,0 +1,36 @@
+{
+  "title": "Ninety days later: what do you do?",
+  "ask": "Each case gives three facts: execution, result and comparison with the test.",
+  "options": [
+    "Continue",
+    "Adjust",
+    "Switch or stop"
+  ],
+  "items": [
+    {
+      "q": "92% within the rule. −3R in 45 trades. The largest fall is within the test.",
+      "answer": 0,
+      "why": "Good execution and a normal fall. There are too few trades to judge the rule."
+    },
+    {
+      "q": "58% within the rule. +11R.",
+      "answer": 1,
+      "why": "The profit hides the problem. Adjust the execution, not the setup."
+    },
+    {
+      "q": "90% within the rule. Real costs are double the test, and the result is zero.",
+      "answer": 1,
+      "why": "Redo the test with the real cost, or change the asset or the time of day."
+    },
+    {
+      "q": "95% within the rule. The fall is twice the worst in the test, over 110 trades.",
+      "answer": 2,
+      "why": "Good execution, a fair sample and a fall beyond what was expected. Stop with money and go back to demo."
+    },
+    {
+      "q": "Broke the daily limit five times and used the rent money.",
+      "answer": 2,
+      "why": "Stop trading. The problem is not the method."
+    }
+  ]
+}
