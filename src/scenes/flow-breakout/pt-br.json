@@ -1,0 +1,15 @@
+{
+  "title": "O que o fluxo mostra no rompimento",
+  "tab.real": "Com resultado",
+  "tab.trap": "Sem resultado",
+  "alt.real": "Rompimento da resistência com delta alto e avanço até 61.",
+  "alt.trap": "Rompimento com delta alto e pouco avanço, seguido de queda até 52,6.",
+  "line": "resistência",
+  "delta": "delta",
+  "s1": "<strong>Antes do nível, a agressão é misturada.</strong>",
+  "a2": "<strong>Compra agressiva forte, e o preço avança com folga.</strong> Os vendedores passivos foram consumidos.",
+  "a3": "<strong>No recuo, a venda foi fraca.</strong> Isso também conta a favor.",
+  "b2": "<strong>A mesma compra agressiva, com avanço bem menor.</strong>",
+  "b3": "<strong>Mais três candles de muita compra, e o preço não anda.</strong> Alguém está vendendo tudo o que pedem.",
+  "b4": "<strong>Quem comprou acima ficou preso.</strong> A saída deles virou venda agressiva."
+}
