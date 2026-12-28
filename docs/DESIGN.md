@@ -39,6 +39,10 @@ Scene kinds: `candles`, `bars` (comparisons and results by trade) and `lines` (a
 
 Scene marks for candles: `zone`, `line` (entry, stop, target, level), `note`, `ring` and `box` (risk, reward). For new kinds of drawing, extend `src/lib/chart.ts` and `ChartSvg.astro` instead of making a one-off.
 
+## Building candle scenes
+
+`walk(start, [[candles, target], ...])` draws a price path through its turning points, and `series` sets each candle by hand. `aggregate` builds a larger timeframe from the same candles. `overlays` adds averages (`sma`, `ema`) and `panel` adds volume or an oscillator below the price.
+
 ## Chart labels
 
 `src/lib/labels.ts` moves line, zone and box labels to a clear spot, away from candles. `labelAt` is only a preference. Notes stay at their candle.

@@ -17,6 +17,8 @@ export type Mark = Timed &
 		| { type: 'line'; tone: 'entry' | 'stop' | 'target' | 'level'; price: number; from?: number; to?: number; label?: string; labelAt?: 'above' | 'below' }
 		| { type: 'note'; at: number; price: number; label: string; place: 'above' | 'below' }
 		| { type: 'ring'; at: number; price: number }
+		/** Sloped line between two points, such as a trend line. `extend` carries it to the right edge. */
+		| { type: 'trend'; tone: 'entry' | 'stop' | 'target' | 'level'; from: [at: number, price: number]; to: [at: number, price: number]; extend?: boolean; label?: string; labelAt?: 'above' | 'below' }
 		| { type: 'box'; tone: 'risk' | 'reward'; from: number; to: number; p1: number; p2: number; label?: string }
 	);
 
@@ -28,8 +30,24 @@ export interface CandleScene {
 	/** Price labels on the axis. */
 	ticks: number[];
 	marks: Mark[];
+	/** Lines drawn over the candles, such as moving averages. One value per candle; null leaves a hole. */
+	overlays?: { values: (number | null)[]; label: string; tone: Tone; step?: number; hide?: number }[];
+	/** Smaller chart below the price: volume (bars) or an oscillator (lines). */
+	panel?: Panel;
 	/** Each step reveals candles up to `until` (index, inclusive) and shows its caption. */
 	steps: { until: number; text: string }[];
+}
+export type Tone = 'up' | 'down' | 'entry' | 'level';
+export interface Panel {
+	min?: number;
+	max: number;
+	label: string;
+	step?: number;
+	/** One value per candle. Bars take the colour of their candle. */
+	bars?: (number | null)[];
+	lines?: { values: (number | null)[]; tone: Tone }[];
+	/** Horizontal references, such as 30 and 70 in the RSI. */
+	levels?: number[];
 }
 /** How axis and value numbers are written. */
 export type NumberStyle = 'plain' | 'percent' | 'signed' | 'signedR';
@@ -92,6 +110,56 @@ export function series(start: number, rows: [close: number, up?: number, down?: 
 		o = c;
 		return candle;
 	});
+}
+
+/** Repeatable pseudo-random numbers from 0 to 1, so a chart is the same in every build. */
+function random(seed: number) {
+	let s = seed * 7919 + 17;
+	return () => (s = (s * 16807) % 2147483647) / 2147483647;
+}
+/**
+ * Candles that travel through turning points: walk(100, [[8, 110], [5, 106]]) rises to 110 in 8 candles
+ * and pulls back to 106 in 5. The last candle of each leg closes at its target and holds the extreme of the leg.
+ */
+export function walk(start: number, legs: [count: number, to: number][], { seed = 1, wick = 0.4, noise = 0.5 } = {}): Candle[] {
+	const next = random(seed);
+	const out: Candle[] = [];
+	let from = start;
+	for (const [count, to] of legs) {
+		const [low, high] = [Math.min(from, to), Math.max(from, to)];
+		const pace = Math.max(Math.abs(to - from) / count, wick / 2);
+		let o = from;
+		for (let i = 1; i <= count; i++) {
+			const straight = from + ((to - from) * i) / count;
+			const c = i === count ? to : Math.min(high - pace * 0.15, Math.max(low + pace * 0.15, straight + (next() - 0.5) * 2 * noise * pace * 2));
+			const [up, down] = i === count ? [wick, wick] : [wick * (0.2 + 0.7 * next()), wick * (0.2 + 0.7 * next())];
+			const limit = i === count ? wick : wick * 0.8;
+			const round = (v: number) => Math.round(v * 100) / 100;
+			out.push({ o: round(o), c: round(c), h: round(Math.max(o, c, Math.min(high + limit, Math.max(o, c) + up))), l: round(Math.min(o, c, Math.max(low - limit, Math.min(o, c) - down))) });
+			o = c;
+		}
+		from = to;
+	}
+	return out;
+}
+/** Joins every `n` candles into one, as when changing to a larger timeframe. */
+export function aggregate(candles: Candle[], n: number): Candle[] {
+	const out: Candle[] = [];
+	for (let i = 0; i < candles.length; i += n) {
+		const g = candles.slice(i, i + n);
+		out.push({ o: g[0].o, c: g.at(-1)!.c, h: Math.max(...g.map((k) => k.h)), l: Math.min(...g.map((k) => k.l)) });
+	}
+	return out;
+}
+export const closes = (candles: Candle[]) => candles.map((k) => k.c);
+/** Simple moving average. The first `n - 1` values do not exist. */
+export const sma = (values: number[], n: number): (number | null)[] =>
+	values.map((_, i) => (i < n - 1 ? null : values.slice(i - n + 1, i + 1).reduce((a, b) => a + b, 0) / n));
+/** Exponential moving average, started with the simple average of the first `n` values. */
+export function ema(values: number[], n: number): (number | null)[] {
+	const k = 2 / (n + 1);
+	let last = values.slice(0, n).reduce((a, b) => a + b, 0) / n;
+	return values.map((v, i) => (i < n - 1 ? null : i === n - 1 ? last : (last = v * k + last * (1 - k))));
 }
 
 export interface Layout {

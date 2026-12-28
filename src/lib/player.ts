@@ -29,6 +29,7 @@ class View {
 	private shown: number;
 	private charts: { candles: CandleEl[]; tag: SVGGElement | null; tagText: SVGTextElement | null; svg: SVGSVGElement }[];
 	private marks: SVGElement[];
+	private followers: { el: SVGElement; at: number }[];
 	private values: SVGElement[];
 	private captions: HTMLElement[];
 	private dots: HTMLButtonElement[];
@@ -50,6 +51,7 @@ class View {
 			}),
 		}));
 		this.marks = [...root.querySelectorAll<SVGElement>('.mark')];
+		this.followers = [...root.querySelectorAll<SVGElement>('[data-follow]')].map((el) => ({ el, at: Number(el.dataset.follow) }));
 		this.values = [...root.querySelectorAll<SVGElement>('[data-v]')];
 		this.captions = [...root.querySelectorAll<HTMLElement>('.captions li')];
 		this.dots = [...root.querySelectorAll<HTMLButtonElement>('.dots button')];
@@ -142,6 +144,8 @@ class View {
 		this.paint();
 	}
 	private settleCandles(last: number) {
+		// Averages, volume and oscillators appear when their candle closes.
+		for (const f of this.followers) f.el.classList.toggle('on', f.at <= last);
 		for (const c of this.charts) {
 			c.candles.forEach((k, i) => {
 				k.el.classList.toggle('on', i <= last);

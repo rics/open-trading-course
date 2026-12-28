@@ -17,7 +17,7 @@ const box = (x: number, y: number, width: number): Box => ({ x1: x - 2, x2: x + 
 /** Centre of a note's text, kept inside the drawing whatever the candle's position. */
 export function noteSpot(at: number, price: number, place: 'above' | 'below', label: string, x: (i: number) => number, y: (p: number) => number, l: Layout): Spot {
 	const half = label.length * 3.6;
-	return { x: Math.min(Math.max(x(at), l.left + half), l.w - l.right - half), y: y(price) + (place === 'above' ? -34 : 42) };
+	return { x: Math.min(Math.max(x(at), l.left + half), l.w - l.right - half), y: Math.min(Math.max(y(price) + (place === 'above' ? -34 : 42), 13), l.h - 5) };
 }
 
 export function placeLabels(scene: CandleScene, l: Layout, text: (key: string) => string): (Spot | undefined)[] {
@@ -32,7 +32,22 @@ export function placeLabels(scene: CandleScene, l: Layout, text: (key: string) =
 		taken.push({ x1: x(i) - half, x2: x(i) + half, y1: top, y2: Math.max(bottom, top + 2), weight: 1, ...always });
 		taken.push({ x1: x(i) - 2, x2: x(i) + 2, y1: y(c.h), y2: y(c.l), weight: 1.5, ...always });
 	});
+	for (const o of scene.overlays ?? []) {
+		o.values.forEach((v, i) => {
+			if (v !== null) taken.push({ x1: x(i) - slot / 2, x2: x(i) + slot / 2, y1: y(v) - 2, y2: y(v) + 2, weight: 1, ...when(o) });
+		});
+	}
 	for (const m of scene.marks) {
+		if (m.type === 'trend') {
+			const parts = 24;
+			const end = m.extend ? right : x(m.to[0]);
+			const slope = (y(m.to[1]) - y(m.from[1])) / (x(m.to[0]) - x(m.from[0]));
+			for (let k = 0; k < parts; k++) {
+				const px = x(m.from[0]) + ((end - x(m.from[0])) * k) / parts;
+				const py = y(m.from[1]) + slope * (px - x(m.from[0]));
+				taken.push({ x1: px, x2: px + (end - x(m.from[0])) / parts, y1: py - 2, y2: py + 2, weight: 1.5, ...when(m) });
+			}
+		}
 		if (m.type === 'line') taken.push({ x1: x(m.from ?? 0), x2: m.to === undefined ? right : x(m.to), y1: y(m.price) - 1.5, y2: y(m.price) + 1.5, weight: 1.5, ...when(m) });
 		if (m.type === 'ring') taken.push({ x1: x(m.at) - 11, x2: x(m.at) + 11, y1: y(m.price) - 11, y2: y(m.price) + 11, weight: 2, ...when(m) });
 		if (m.type === 'note') {
@@ -50,7 +65,19 @@ export function placeLabels(scene: CandleScene, l: Layout, text: (key: string) =
 			const end = Math.max(from, Math.min(to, right) - width);
 			for (let px = from; px <= end + 0.1; px += Math.max(4, (end - from) / 24)) spots.push({ x: px, y, cost: extra + Math.abs(px - start) * 0.05 });
 		};
-		if (m.type === 'box') {
+		if (m.type === 'trend') {
+			// Follow the slope, a little above or below it.
+			const [x1, y1] = [x(m.from[0]), y(m.from[1])];
+			const slope = (y(m.to[1]) - y1) / (x(m.to[0]) - x1);
+			const end = (m.extend ? right : x(m.to[0])) - width;
+			for (let px = Math.min(x1, end); px <= end + 0.1; px += Math.max(4, (end - x1) / 24)) {
+				const ys = [y1 + slope * (px - x1), y1 + slope * (px + width - x1)];
+				for (const gap of [0, 10, 20]) {
+					spots.push({ x: px, y: Math.min(...ys) - 7 - gap, cost: gap + (m.labelAt === 'below' ? 12 : 0) + (end - px) * 0.05 });
+					spots.push({ x: px, y: Math.max(...ys) + 16 + gap, cost: gap + (m.labelAt === 'below' ? 0 : 12) + (end - px) * 0.05 });
+				}
+			}
+		} else if (m.type === 'box') {
 			const [from, to] = [x(m.from), x(m.to)];
 			const [top, bottom] = [Math.min(y(m.p1), y(m.p2)), Math.max(y(m.p1), y(m.p2))];
 			const centre = (from + to - width) / 2;

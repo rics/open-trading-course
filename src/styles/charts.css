@@ -63,8 +63,23 @@
 .chart .bar-note.down { fill: var(--otc-down); }
 .chart .bar-name { font-weight: 500; fill: var(--otc-text); }
 
+/* Averages over the candles, and the lower panel */
+.overlay line { stroke-width: 2.4; stroke-linecap: round; stroke: currentColor; }
+.overlay.up { color: var(--otc-up); }
+.overlay.down { color: var(--otc-down); }
+.overlay.entry { color: var(--otc-entry); }
+.overlay.level { color: var(--otc-level); }
+.chart .overlay text { fill: currentColor; paint-order: stroke; stroke: var(--otc-paper); stroke-width: 4px; stroke-linejoin: round; }
+.panel .edge { stroke: var(--otc-muted); stroke-width: 1; }
+.panel .ref { stroke: var(--otc-muted); stroke-width: 1; stroke-dasharray: 3 5; }
+.panel rect { stroke-width: 1.4; }
+.panel rect.up { fill: var(--otc-paper); stroke: var(--otc-up); }
+.panel rect.down { fill: var(--otc-down); stroke: var(--otc-down); }
+.chart .panel-label { fill: var(--otc-text); }
+.chart .panel .scale { font-size: 11.5px; font-weight: 450; fill: var(--otc-muted); }
+
 /* Without JavaScript everything above is visible. With it, steps take over. */
-.live .candle:not(.on), .live .price-tag.off { visibility: hidden; }
+.live .candle:not(.on), .live [data-follow]:not(.on), .live .price-tag.off { visibility: hidden; }
 .live .mark { transition: opacity 0.45s ease-out, transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .live .mark:not(.on) { opacity: 0; }
 .live .zone, .live .box { transform-box: fill-box; transform-origin: left; }

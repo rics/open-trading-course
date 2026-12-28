@@ -12,5 +12,6 @@ export { default as OrderLab } from '../charts/OrderLab.astro';
 export { default as PositionLab } from '../charts/PositionLab.astro';
 export { default as LeverageLab } from '../charts/LeverageLab.astro';
 export { default as CostLab } from '../charts/CostLab.astro';
+export { default as CandleLab } from '../charts/CandleLab.astro';
 export { default as Quiz } from './Quiz.astro';
 export { default as Checklist } from './Checklist.astro';

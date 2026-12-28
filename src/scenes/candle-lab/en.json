@@ -1,0 +1,21 @@
+{
+  "title": "Build a candle",
+  "ask": "Move the four prices and watch the drawing change.",
+  "o": "Open",
+  "h": "High",
+  "l": "Low",
+  "c": "Close",
+  "body": "body",
+  "size": "The body takes up {b} of the range, the upper wick {u} and the lower wick {d}.",
+  "none": "<strong>Price went nowhere.</strong> Open, high, low and close are the same.",
+  "strong": "<strong>Strong {dir} candle.</strong>",
+  "lower": "<strong>Rejection from below.</strong> Price fell and came back.",
+  "upper": "<strong>Rejection from above.</strong> Price rose and came back.",
+  "doubt": "<strong>Indecision candle.</strong> Open and close ended up near each other.",
+  "plain": "<strong>A {dir} candle, with no special shape.</strong>",
+  "up": "bullish",
+  "down": "bearish",
+  "sup": "bullish",
+  "sdown": "bearish",
+  "note": "The limits between shapes are a convention of this course, not a rule of the market."
+}

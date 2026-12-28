@@ -1,0 +1,21 @@
+{
+  "title": "Monte um candle",
+  "ask": "Mova os quatro preços e veja o desenho mudar.",
+  "o": "Abertura",
+  "h": "Máxima",
+  "l": "Mínima",
+  "c": "Fechamento",
+  "body": "corpo",
+  "size": "O corpo ocupa {b} da amplitude, o pavio de cima {u} e o de baixo {d}.",
+  "none": "<strong>O preço não saiu do lugar.</strong> Abertura, máxima, mínima e fechamento são iguais.",
+  "strong": "<strong>Candle de força {dir}.</strong>",
+  "lower": "<strong>Rejeição de baixo.</strong> O preço caiu e voltou.",
+  "upper": "<strong>Rejeição de cima.</strong> O preço subiu e voltou.",
+  "doubt": "<strong>Candle de indecisão.</strong> Abertura e fechamento ficaram próximos.",
+  "plain": "<strong>Candle de {dir}, sem forma especial.</strong>",
+  "up": "alta",
+  "down": "baixa",
+  "sup": "de alta",
+  "sdown": "de baixa",
+  "note": "Os limites entre as formas são uma convenção deste curso, não uma regra do mercado."
+}
