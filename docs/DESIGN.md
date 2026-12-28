@@ -38,3 +38,7 @@ Colour is never the only cue: every line has a label and its own stroke.
 Scene kinds: `candles`, `bars` (comparisons and results by trade) and `lines` (account curves and growth).
 
 Scene marks for candles: `zone`, `line` (entry, stop, target, level), `note`, `ring` and `box` (risk, reward). For new kinds of drawing, extend `src/lib/chart.ts` and `ChartSvg.astro` instead of making a one-off.
+
+## Chart labels
+
+`src/lib/labels.ts` moves line, zone and box labels to a clear spot, away from candles. `labelAt` is only a preference. Notes stay at their candle.
