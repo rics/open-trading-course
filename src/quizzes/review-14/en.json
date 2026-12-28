@@ -1,5 +1,5 @@
 {
-  "title": "Five questions on the core of Module 14",
+  "title": "Eleven questions on Module 14",
   "ask": "Each answer points to the lesson to review.",
   "items": [
     {
@@ -51,6 +51,60 @@
       ],
       "answer": 1,
       "why": "One case is luck. Judge the list by many recorded discards. (Lesson 14.30)"
+    },
+    {
+      "q": "A candle pierces resistance and closes back inside the zone. For the direct breakout, that is",
+      "options": [
+        "A signal",
+        "No signal"
+      ],
+      "answer": 1,
+      "why": "The close has to be beyond the zone. (Lesson 14.02)"
+    },
+    {
+      "q": "The average is flat, and price crosses it all the time. The pullback to the average",
+      "options": [
+        "Is just as valid",
+        "Is not valid"
+      ],
+      "answer": 1,
+      "why": "Without a trend, the average runs through the middle of the range. (Lesson 14.05)"
+    },
+    {
+      "q": "In the Bollinger reversion, the target at the average pays about 1R. That requires",
+      "options": [
+        "Winning more often",
+        "A shorter stop"
+      ],
+      "answer": 0,
+      "why": "Whoever gains little per win needs to win more. (Lesson 14.16)"
+    },
+    {
+      "q": "What best separates a gap that fills from a gap that continues?",
+      "options": [
+        "The size of the candle",
+        "The news and what price does right after the open"
+      ],
+      "answer": 1,
+      "why": "A gap with a new reason and firm price calls for a different rule. (Lessons 14.22 and 14.23)"
+    },
+    {
+      "q": "A scalp pays 3 ticks and risks 2, with 1 tick of cost. The real risk/reward is",
+      "options": [
+        "1.5",
+        "About 0.7"
+      ],
+      "answer": 1,
+      "why": "The gain falls to 2, and the loss rises to 3. (Lesson 14.25)"
+    },
+    {
+      "q": "The stock opens below your stop. The exit happens",
+      "options": [
+        "At the stop price",
+        "Near the opening price"
+      ],
+      "answer": 1,
+      "why": "A stop cannot hold a gap. (Lesson 14.27)"
     }
   ]
 }

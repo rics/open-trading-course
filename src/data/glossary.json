@@ -2591,5 +2591,75 @@
       "term": "Copy trading",
       "definition": "A service in which your account copies another person's orders."
     }
+  },
+  {
+    "id": "fakey",
+    "lessons": [
+      "14.08"
+    ],
+    "pt-br": {
+      "term": "Rompimento falso do inside bar (fakey)",
+      "definition": "Inside bar que rompe para um lado, volta e segue para o outro."
+    },
+    "en": {
+      "term": "False breakout of the inside bar (fakey)",
+      "definition": "An inside bar that breaks one way, returns and goes the other way."
+    }
+  },
+  {
+    "id": "opening-range-breakout",
+    "lessons": [
+      "14.21"
+    ],
+    "pt-br": {
+      "term": "Rompimento do range de abertura (ORB)",
+      "definition": "Setup que entra no lado em que o preço sai da faixa dos primeiros minutos."
+    },
+    "en": {
+      "term": "Opening range breakout (ORB)",
+      "definition": "A setup that enters on the side where price leaves the range of the first minutes."
+    }
+  },
+  {
+    "id": "gap-fill",
+    "lessons": [
+      "14.22"
+    ],
+    "pt-br": {
+      "term": "Fechamento de gap",
+      "definition": "Volta do preço até o fechamento anterior ao gap."
+    },
+    "en": {
+      "term": "Gap fill",
+      "definition": "Price returning to the close before the gap."
+    }
+  },
+  {
+    "id": "gap-and-go",
+    "lessons": [
+      "14.23"
+    ],
+    "pt-br": {
+      "term": "Gap and go",
+      "definition": "Setup que compra a continuação de um gap com notícia."
+    },
+    "en": {
+      "term": "Gap and go",
+      "definition": "A setup that buys the continuation of a gap with news."
+    }
+  },
+  {
+    "id": "squeeze",
+    "lessons": [
+      "14.17"
+    ],
+    "pt-br": {
+      "term": "Aperto das bandas (squeeze)",
+      "definition": "Período em que as bandas ficam muito estreitas porque o preço quase não oscila."
+    },
+    "en": {
+      "term": "Squeeze",
+      "definition": "A period when the bands become very narrow because price barely swings."
+    }
   }
 ]
