@@ -1,0 +1,10 @@
+{
+  "title": "Quantas contas perdem metade?",
+  "ask": "Uma regra, seis riscos por operação. Mude a regra e veja as barras.",
+  "win": "Acerto",
+  "pay": "Ganho médio, em R",
+  "axis": "Risco por operação e parte das contas que caiu 50% em algum momento",
+  "verdict": "<strong>A regra ganha {x} por operação, em média.</strong> Com risco de 1%, {a} das contas perderam metade. Com 5%, {b}.",
+  "lost": "<strong>A média é {x} por operação: não há vantagem.</strong> Risco pequeno só faz a conta durar mais.",
+  "note": "Simulação de 1.200 contas com 300 operações cada, perdas de 1R e resultados independentes. O mercado real é pior: as perdas costumam vir juntas."
+}

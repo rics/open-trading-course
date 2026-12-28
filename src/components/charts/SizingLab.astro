@@ -1,0 +1,87 @@
+---
+/** The same sequence of results with a fixed risk and with a rule that changes the size. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+import type { Scheme } from '../../lib/risk';
+interface Props { scheme: Scheme; win?: number; pay?: number }
+const { scheme, win = 50, pay = 1 } = Astro.props;
+const t = stringsFor('sizing-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<sizing-lab class="figure tool not-content" data-scheme={scheme} data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t[`title.${scheme}`]}</p>
+	<p class="ask">{t[`ask.${scheme}`]}</p>
+	<p class="legend"><span class="plain">{t.fixed}</span><span class="other">{t[scheme]}</span></p>
+	<svg viewBox="0 0 700 260" role="img" aria-label={t.alt}><line x1="0" x2="700" /><path class="plain" /><path class="other" /></svg>
+	<button type="button" class="action">{t.draw}</button>
+	<p class="verdict" role="status" />
+	<div class="grid">
+		<label class="field">{t.win}<output /><input type="range" min="30" max="70" step="5" value={win} /></label>
+		<label class="field">{t.pay}<output /><input type="range" min="0.5" max="3" step="0.25" value={pay} /></label>
+	</div>
+	<table>
+		<thead><tr><th>{t.many}</th><th>{t.fixed}</th><th>{t[scheme]}</th></tr></thead>
+		<tbody>{['middle', 'half', 'fall', 'trades'].map((k) => <tr><th scope="row">{t[k]}</th><td /><td /></tr>)}</tbody>
+	</table>
+	<p class="fictional">{t.note}</p>
+</sizing-lab>
+<script>
+	import { account, luck, median, type Account, type Scheme } from '../../lib/risk';
+	class SizingLab extends HTMLElement {
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const scheme = this.dataset.scheme as Scheme;
+			const lang = document.documentElement.lang;
+			const num = (v: number, d = 0) => v.toLocaleString(lang, { maximumFractionDigits: d });
+			const inputs = [...this.querySelectorAll('input')];
+			const many = Array.from({ length: 1500 }, () => luck(200));
+			let now = luck(200);
+			const both = (l: number[]) => {
+				const [win, pay] = inputs.map((i) => i.valueAsNumber);
+				return [account(l, win / 100, pay, 0.01), account(l, win / 100, pay, 0.01, scheme)];
+			};
+			const draw = () => {
+				const pair = both(now);
+				const all = pair.flatMap((a) => a.curve);
+				const [low, high] = [Math.min(...all, 0.9), Math.max(...all, 1.1)];
+				const y = (v: number) => (250 - ((v - low) / (high - low)) * 240).toFixed(1);
+				pair.forEach((a, i) => this.querySelectorAll('svg path')[i].setAttribute('d', `M${a.curve.map((v, k) => `${k * 3.5} ${y(v)}`).join('L')}`));
+				const base = this.querySelector('svg line')!;
+				['y1', 'y2'].forEach((k) => base.setAttribute(k, y(1)));
+				const [a, b] = pair.map((p) => `${num(p.curve.at(-1)! * 100)}%`);
+				this.querySelector('.verdict')!.innerHTML = t.verdict.replace('{a}', a).replace('{b}', b).replace('{s}', t[scheme]);
+			};
+			const table = () => {
+				const [win, pay] = inputs.map((i) => i.valueAsNumber);
+				[`${win}%`, `${num(pay, 2)}R`].forEach((v, i) => (this.querySelectorAll('output')[i].textContent = v));
+				const runs = many.map(both);
+				const rows: ((list: Account[]) => string)[] = [
+					(list) => `${num(median(list.map((a) => a.curve.at(-1)!)) * 100)}%`,
+					(list) => `${num((list.filter((a) => Math.min(...a.curve) <= 0.5).length / list.length) * 100, 1)}%`,
+					(list) => `${num(median(list.map((a) => a.fall)) * 100)}%`,
+					(list) => num(median(list.map((a) => a.trades))),
+				];
+				rows.forEach((row, r) => this.querySelectorAll('tbody tr')[r].querySelectorAll('td').forEach((td, c) => (td.textContent = row(runs.map((pair) => pair[c])))));
+			};
+			inputs.forEach((i) => i.addEventListener('input', () => { draw(); table(); }));
+			this.querySelector('button')!.addEventListener('click', () => { now = luck(200); draw(); });
+			draw();
+			table();
+		}
+	}
+	customElements.define('sizing-lab', SizingLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 0.4rem; }
+	svg path { fill: none; stroke-width: 3; stroke-linejoin: round; }
+	svg .plain { stroke: var(--otc-muted); }
+	svg .other { stroke: var(--otc-entry); }
+	line { stroke: var(--otc-muted); stroke-dasharray: 3 5; }
+	.legend { display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; margin: 0.8rem 0 0; color: var(--otc-ink); }
+	.legend span::before { content: ''; display: inline-block; width: 1.4rem; height: 3px; margin-inline-end: 0.5rem; vertical-align: middle; background: var(--otc-muted); }
+	.legend .other::before { background: var(--otc-entry); }
+	.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0 2rem; }
+	table { width: 100%; margin-top: 0.6rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+	th, td { padding: 0.45rem 0.4rem; border-bottom: 1px solid var(--otc-rule); text-align: end; color: var(--otc-ink); font-weight: 500; line-height: 1.35; }
+	th:first-child { text-align: start; }
+	thead th { color: var(--otc-muted); font-size: 0.9rem; font-weight: 400; vertical-align: bottom; }
+</style>

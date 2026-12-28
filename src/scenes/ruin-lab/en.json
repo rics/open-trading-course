@@ -1,0 +1,10 @@
+{
+  "title": "How many accounts lose half?",
+  "ask": "One rule, six risks per trade. Change the rule and watch the bars.",
+  "win": "Win rate",
+  "pay": "Average gain, in R",
+  "axis": "Risk per trade and share of accounts that fell 50% at some point",
+  "verdict": "<strong>The rule gains {x} per trade, on average.</strong> With a 1% risk, {a} of the accounts lost half. With 5%, {b}.",
+  "lost": "<strong>The average is {x} per trade: there is no edge.</strong> A small risk only makes the account last longer.",
+  "note": "A simulation of 1,200 accounts with 300 trades each, 1R losses and independent results. The real market is worse: losses tend to come together."
+}

@@ -1,0 +1,23 @@
+{
+  "title.martingale": "Doubling after each loss",
+  "ask.martingale": "The luck is the same on both lines. Only size changes. Draw several times.",
+  "title.afterWin": "Tripling after two wins",
+  "ask.afterWin": "The luck is the same on both lines. Only size changes. Draw several times.",
+  "title.goal": "Stopping the day at a 2R gain",
+  "ask.goal": "That is 40 days of up to 5 trades. The blue line stops the day when it reaches +2R.",
+  "fixed": "Fixed 1% risk",
+  "martingale": "Doubling",
+  "afterWin": "Tripling",
+  "goal": "With a goal",
+  "win": "Win rate",
+  "pay": "Average gain, in R",
+  "draw": "Draw again",
+  "many": "1,500 accounts, 200 trades",
+  "middle": "Account at the end (median)",
+  "half": "Accounts that lost half",
+  "fall": "Typical largest fall",
+  "trades": "Trades made",
+  "alt": "Two account curves with the same sequence of results.",
+  "verdict": "<strong>With a fixed risk, the account ended at {a}. {s}, at {b}.</strong> The dashed line is the start.",
+  "note": "A simulation with independent results and 1R losses, with no costs. The real market guarantees none of these numbers."
+}

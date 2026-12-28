@@ -1,0 +1,23 @@
+{
+  "title.martingale": "Dobrar depois de cada perda",
+  "ask.martingale": "A sorte é a mesma nas duas linhas. Só o tamanho muda. Sorteie várias vezes.",
+  "title.afterWin": "Triplicar depois de duas vitórias",
+  "ask.afterWin": "A sorte é a mesma nas duas linhas. Só o tamanho muda. Sorteie várias vezes.",
+  "title.goal": "Parar o dia ao ganhar 2R",
+  "ask.goal": "São 40 dias de até 5 operações. A linha azul para o dia quando chega a +2R.",
+  "fixed": "Risco fixo de 1%",
+  "martingale": "Dobrando",
+  "afterWin": "Triplicando",
+  "goal": "Com meta",
+  "win": "Acerto",
+  "pay": "Ganho médio, em R",
+  "draw": "Sortear de novo",
+  "many": "1.500 contas, 200 operações",
+  "middle": "Conta no fim (mediana)",
+  "half": "Contas que perderam metade",
+  "fall": "Maior queda típica",
+  "trades": "Operações feitas",
+  "alt": "Duas curvas de conta com a mesma sequência de resultados.",
+  "verdict": "<strong>Com risco fixo, a conta terminou em {a}. {s}, em {b}.</strong> A linha tracejada é o começo.",
+  "note": "Simulação com resultados independentes e perdas de 1R, sem custos. O mercado real não garante nenhum destes números."
+}

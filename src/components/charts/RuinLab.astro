@@ -1,0 +1,62 @@
+---
+/** The chance of losing half the account, for several risks per trade with the same rule. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { win?: number; pay?: number }
+const { win = 45, pay = 1.5 } = Astro.props;
+const t = stringsFor('ruin-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<ruin-lab class="figure tool not-content" data-verdict={t.verdict} data-lost={t.lost} data-edge={t.edge}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<div class="grid">
+		<label class="field">{t.win}<output /><input type="range" min="30" max="70" step="5" value={win} /></label>
+		<label class="field">{t.pay}<output /><input type="range" min="0.5" max="3" step="0.25" value={pay} /></label>
+	</div>
+	<p class="axis">{t.axis}</p>
+	<div class="rows">{[0.5, 1, 2, 3, 5, 10].map((r) => <p data-risk={r}><span>{r.toLocaleString(Astro.locals.starlightRoute.lang)}%</span><i><b /></i><strong /></p>)}</div>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</ruin-lab>
+<script>
+	import { luck } from '../../lib/risk';
+	const [ACCOUNTS, TRADES] = [1200, 300];
+	class RuinLab extends HTMLElement {
+		connectedCallback() {
+			const inputs = [...this.querySelectorAll('input')];
+			const lang = document.documentElement.lang;
+			const num = (v: number, d = 0) => v.toLocaleString(lang, { maximumFractionDigits: d });
+			const runs = Array.from({ length: ACCOUNTS }, () => luck(TRADES));
+			const show = () => {
+				const [win, pay] = inputs.map((i) => i.valueAsNumber);
+				[`${win}%`, `${num(pay, 2)}R`].forEach((v, i) => (this.querySelectorAll('output')[i].textContent = v));
+				const edge = (win / 100) * (pay + 1) - 1;
+				const chances = [...this.querySelectorAll<HTMLElement>('[data-risk]')].map((row) => {
+					const risk = Number(row.dataset.risk) / 100;
+					const limit = Math.log(0.5);
+					const [up, down] = [Math.log(1 + risk * pay), Math.log(1 - risk)];
+					const broken = runs.filter((run) => {
+						let sum = 0;
+						return run.some((v) => (sum += v < win / 100 ? up : down) <= limit);
+					}).length / ACCOUNTS;
+					row.querySelector('b')!.style.width = `${broken * 100}%`;
+					row.querySelector('strong')!.textContent = broken > 0 && broken < 0.01 ? `<\u00a01%` : `${num(broken * 100)}%`;
+					return broken;
+				});
+				const text = edge <= 0.001 ? this.dataset.lost! : this.dataset.verdict!;
+				this.querySelector('.verdict')!.innerHTML = text.replace('{x}', `${num(edge, 2).replace('-', '\u2212')}R`).replace('{a}', `${num(chances[1] * 100)}%`).replace('{b}', `${num(chances[4] * 100)}%`);
+			};
+			inputs.forEach((i) => i.addEventListener('input', show));
+			show();
+		}
+	}
+	customElements.define('ruin-lab', RuinLab);
+</script>
+<style>
+	.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0 2rem; }
+	.axis { margin: 0.8rem 0 0.4rem; color: var(--otc-muted); }
+	.rows p { display: grid; grid-template-columns: 3.4rem 1fr 3.4rem; align-items: center; gap: 0.6rem; margin: 0.35rem 0; color: var(--otc-ink); font-variant-numeric: tabular-nums; }
+	.rows i { height: 1.5rem; border-radius: 4px; background: var(--otc-panel-2); overflow: hidden; }
+	.rows b { display: block; height: 100%; background: var(--otc-down); transition: width 0.3s; }
+	.rows strong { text-align: end; }
+</style>

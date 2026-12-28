@@ -1,0 +1,14 @@
+{
+  "title": "Two assets, how many risks?",
+  "ask": "Change the correlation and watch both lines and the risk of the positions together.",
+  "a": "Asset A",
+  "b": "Asset B",
+  "alt": "Two assets with the chosen correlation.",
+  "correlation": "Correlation",
+  "axis": "Total risk of two buys with 1% each",
+  "high": "<strong>It is almost the same trade.</strong> You think you are risking 1% on two ideas, and are risking close to 2% on one.",
+  "some": "<strong>There is some relief, and it is small.</strong> Both still tend to fall on the same days.",
+  "none": "<strong>These are independent ideas.</strong> The combined risk stays near 1.4%, not 2%.",
+  "inverse": "<strong>One offsets the other.</strong> Risk falls, and so does the gain: in part, you are long and short the same idea.",
+  "note": "Simulated prices. Real correlation changes over time and tends to rise in crises, when diversification would be most needed."
+}

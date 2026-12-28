@@ -1,0 +1,14 @@
+{
+  "title": "A curva de Kelly",
+  "ask": "Mova o risco e veja a conta típica depois de 100 operações.",
+  "win": "Acerto",
+  "pay": "Ganho médio, em R",
+  "risk": "Risco por operação",
+  "kelly": "Kelly cheio",
+  "quarter": "um quarto",
+  "alt": "Curva do crescimento típico da conta para cada risco por operação.",
+  "verdict": "<strong>A conta típica termina em {g}, com uma queda de {d} no caminho.</strong> O Kelly cheio desta regra é {k}.",
+  "over": "<strong>Passou do Kelly cheio, que é {k}. A conta típica termina em {g}, com uma queda de {d} no caminho.</strong> Mais risco agora traz menos resultado.",
+  "none": "<strong>Esta regra não tem vantagem. O Kelly é zero.</strong> Nenhum tamanho transforma uma média negativa em ganho.",
+  "note": "Conta teórica, sem custos, supondo que o acerto e o ganho são conhecidos e não mudam. Na área vermelha, a conta típica encolhe."
+}

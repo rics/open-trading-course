@@ -1,0 +1,143 @@
+---
+/** Adding to a position along a price path: averaging down, a grid, or a pyramid. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { mode: 'down' | 'grid' | 'up' }
+const { mode } = Astro.props;
+const t = stringsFor('add-lab', toLocale(Astro.locals.starlightRoute.locale));
+const paths = mode === 'up' ? ['runs', 'returns'] : ['returns', 'falls'];
+---
+<add-lab class="figure tool not-content" data-mode={mode} data-path={paths[0]} data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t[`title.${mode}`]}</p>
+	<p class="ask">{t[`ask.${mode}`]}</p>
+	<div class="tabs">{paths.map((p, i) => <button type="button" data-tab={p} aria-pressed={String(i === 0)}>{t[`${mode}.${p}`]}</button>)}</div>
+	<svg viewBox="0 0 700 300" role="img" aria-label={t.alt} />
+	<label class="field">{t.time}<output /><input type="range" min="0" max="60" step="1" value="12" /></label>
+	<button type="button" class="action">{t.play}</button>
+	<table>
+		<thead><tr><th /><th>{t.single}</th><th>{t[mode]}</th></tr></thead>
+		<tbody>{['size', 'average', 'open', ...(mode === 'grid' ? ['closed'] : []), 'worst'].map((k) => <tr data-row={k}><th scope="row">{t[k]}</th><td /><td /></tr>)}</tbody>
+	</table>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</add-lab>
+<script>
+	import { walk, closes } from '../../lib/chart';
+	type Path = 'returns' | 'falls' | 'runs';
+	/** Closing prices from 100, always 61 of them. */
+	const PATHS: Record<string, [number, number][]> = {
+		'down.returns': [[14, 95.4], [8, 97], [14, 91.2], [25, 103]],
+		'down.falls': [[14, 95.4], [8, 97], [14, 91.2], [6, 93], [19, 78]],
+		'grid.returns': [[8, 95.5], [8, 99.5], [9, 93.5], [9, 98], [9, 94.5], [18, 101]],
+		'grid.falls': [[8, 95.5], [8, 99.5], [9, 93.5], [9, 97.6], [27, 76]],
+		'up.runs': [[10, 105], [6, 103], [12, 111], [7, 108.5], [14, 118], [12, 124]],
+		'up.returns': [[10, 105], [6, 103], [12, 111], [7, 108.5], [8, 112.5], [18, 98]],
+	};
+	interface State { size: number; average: number; open: number; closed: number; worst: number; buys: [number, number][]; sells: [number, number][]; out: boolean }
+	class AddLab extends HTMLElement {
+		#timer = 0;
+		connectedCallback() {
+			const t: Record<string, string> = JSON.parse(this.dataset.text!);
+			const input = this.querySelector('input')!;
+			const lang = document.documentElement.lang;
+			const num = (v: number, d = 1) => v.toLocaleString(lang, { minimumFractionDigits: d, maximumFractionDigits: d }).replace('-', '\u2212');
+			const mode = this.dataset.mode as 'down' | 'grid' | 'up';
+			const stop = () => { clearInterval(this.#timer); this.#timer = 0; };
+			const prices = () => closes(walk(100, PATHS[`${mode}.${this.dataset.path as Path}`], { seed: 12, wick: 0.1, noise: 0.35 }));
+			/** One unit at the start only, or the additions of the mode. */
+			const follow = (list: number[], adds: boolean): State => {
+				let lots = [100];
+				const s: State = { size: 1, average: 100, open: 0, closed: 0, worst: 0, buys: [[0, 100]], sells: [], out: false };
+				const step = mode === 'up' ? 5 : 2;
+				let next = mode === 'up' ? 105 : 98;
+				list.forEach((p, i) => {
+					if (s.out) return;
+					if (adds) {
+						while (mode === 'up' ? p >= next && lots.length < 4 : p <= next) {
+							lots.push(next);
+							s.buys.push([i, next]);
+							next += mode === 'up' ? step : -step;
+						}
+						if (mode === 'grid') {
+							// Each lot is sold one step above its purchase. The first one is the original position.
+							while (lots.length > 1 && p >= lots.at(-1)! + step) {
+								const lot = lots.pop()!;
+								s.closed += step;
+								s.sells.push([i, lot + step]);
+								next = lot;
+							}
+						}
+						// The pyramid protects everything one step below its last addition.
+						if (mode === 'up' && lots.length > 1 && p <= lots.at(-1)! - step) {
+							s.closed = lots.reduce((sum, l) => sum + p - l, 0);
+							s.sells.push([i, p]);
+							s.out = true;
+						}
+					}
+					s.size = s.out ? 0 : lots.length;
+					s.average = lots.reduce((a, b) => a + b, 0) / lots.length;
+					s.open = s.out ? 0 : lots.reduce((sum, l) => sum + p - l, 0);
+					s.worst = Math.min(s.worst, s.open + s.closed);
+				});
+				return s;
+			};
+			const draw = () => {
+				const all = prices();
+				const n = input.valueAsNumber;
+				const seen = all.slice(0, n + 1);
+				const [single, added] = [follow(seen, false), follow(seen, true)];
+				this.querySelector('output')!.textContent = num(seen.at(-1)!);
+				const [low, high] = [Math.min(...all) - 2, Math.max(...all, 100) + 2];
+				const [x, y] = [(i: number) => 14 + i * 11, (p: number) => 290 - ((p - low) / (high - low)) * 280];
+				const tri = ([i, p]: [number, number], up: boolean) => `<path class="${up ? 'buy' : 'sell'}" d="M${x(i) - 8} ${y(p) + (up ? 16 : -16)}h16l-8 ${up ? -14 : 14}z"/>`;
+				this.querySelector('svg')!.innerHTML = `<path class="base" d="M14 ${y(100)}H674"/>${added.out ? '' : `<path class="average" d="M14 ${y(added.average)}H674"/><text x="686" y="${y(added.average) - 8}">${t.averageLabel}</text>`}<path class="price" d="M${seen.map((p, i) => `${x(i)} ${y(p)}`).join('L')}"/>${added.buys.map((b) => tri(b, true)).join('')}${added.sells.map((b) => tri(b, false)).join('')}<circle cx="${x(n)}" cy="${y(seen.at(-1)!)}" r="6"/>`;
+				const rows: Record<string, (s: State) => string> = { size: (s) => num(s.size, 0), average: (s) => num(s.average), open: (s) => num(s.open), closed: (s) => num(s.closed), worst: (s) => num(s.worst) };
+				this.querySelectorAll<HTMLElement>('[data-row]').forEach((row) => {
+					row.querySelectorAll('td').forEach((td, i) => (td.textContent = rows[row.dataset.row!]([single, added][i])));
+				});
+				const total = (s: State) => num(s.open + s.closed);
+				const text = n < 60 ? t.running : t[`end.${mode}.${this.dataset.path}`];
+				this.querySelector('.verdict')!.innerHTML = text.replace('{a}', total(single)).replace('{b}', total(added)).replace('{n}', String(added.size));
+			};
+			this.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) => b.addEventListener('click', () => {
+				stop();
+				this.dataset.path = b.dataset.tab;
+				this.querySelectorAll('[data-tab]').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+				input.value = matchMedia('(prefers-reduced-motion: reduce)').matches ? '60' : '0';
+				draw();
+				if (input.value === '0') play();
+			}));
+			const play = () => {
+				stop();
+				if (input.valueAsNumber >= 60) input.value = '0';
+				this.#timer = window.setInterval(() => {
+					input.value = String(input.valueAsNumber + 1);
+					draw();
+					if (input.valueAsNumber >= 60) stop();
+				}, 90);
+			};
+			input.addEventListener('input', () => { stop(); draw(); });
+			this.querySelector('.action')!.addEventListener('click', play);
+			if (matchMedia('(prefers-reduced-motion: reduce)').matches) input.value = '60';
+			draw();
+		}
+		disconnectedCallback() { clearInterval(this.#timer); }
+	}
+	customElements.define('add-lab', AddLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; }
+	svg :global(path) { fill: none; }
+	svg :global(.price) { stroke: var(--otc-ink); stroke-width: 2.5; stroke-linejoin: round; }
+	svg :global(.average) { stroke: var(--otc-entry); stroke-width: 2; }
+	svg :global(.base) { stroke: var(--otc-muted); stroke-dasharray: 3 5; }
+	svg :global(.buy) { fill: var(--otc-up); }
+	svg :global(.sell) { fill: var(--otc-down); }
+	svg :global(circle) { fill: var(--otc-ink); stroke: var(--otc-paper); stroke-width: 2; }
+	svg :global(text) { fill: var(--otc-entry); font-size: 15px; text-anchor: end; paint-order: stroke; stroke: var(--otc-paper); stroke-width: 4; }
+	@media (max-width: 40rem) { svg :global(text) { font-size: 24px; } }
+	table { width: 100%; margin-top: 0.8rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+	th, td { padding: 0.4rem; border-bottom: 1px solid var(--otc-rule); text-align: end; color: var(--otc-ink); font-weight: 500; line-height: 1.35; }
+	th:first-child { text-align: start; }
+	thead th { color: var(--otc-muted); font-size: 0.9rem; font-weight: 400; }
+</style>
