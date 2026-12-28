@@ -1,0 +1,51 @@
+---
+title: "Sobreposição de sessões e liquidez"
+lesson: "16.14"
+question: "Qual é a melhor janela do dia no Forex?"
+description: "A sobreposição de Londres e Nova York, de quatro a cinco horas, costuma juntar mais movimento e menos spread."
+level: essential
+minutes: 4
+tags: ["forex", "horários", "liquidez"]
+synonyms: ["overlap", "sobreposição", "liquidez forex", "melhor horário forex"]
+prerequisites: ["16.13"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**As horas em que Londres e Nova York trabalham juntas.** Os dois maiores centros abertos ao mesmo tempo trazem mais ordens, spread menor e movimentos maiores.
+
+<LessonChart scene="overlap-range" />
+
+Em Brasília, a janela vai das 10h às 14h em janeiro e das 9h às 13h em julho (aula 16.15).
+
+## Mais movimento não é mais lucro
+
+Na mesma janela saem as notícias dos Estados Unidos, em geral às 8h30 de Nova York. O preço anda mais, para os **dois** lados. O que melhora de verdade é a relação entre custo e movimento:
+
+| Bloco | Spread | Movimento | Custo |
+| --- | --- | --- | --- |
+| Ásia | 1,2 pip | 14 pips | 9% |
+| Sobreposição | 0,7 pip | 46 pips | 1,5% |
+
+## Outras sobreposições
+
+- **Tóquio e Londres:** curta, de uma a duas horas. Vale para pares com iene.
+- **Sydney e Tóquio:** calma, para o dólar australiano.
+
+## Dois momentos de cuidado
+
+1. **A troca do dia**, às 17h de Nova York. O spread abre por alguns minutos.
+2. **O fechamento de Londres**, perto do meio-dia de Nova York. Os fundos ajustam posições pela taxa das 16h de Londres, e movimentos do dia podem se desfazer.
+
+<Mistake>
+Usar o mesmo stop e o mesmo alvo o dia inteiro. Um stop de 12 pips é folgado na Ásia e fica dentro do barulho na sobreposição.
+</Mistake>
+
+<Exercise>
+A sua regra tem alvo de 30 pips e dura no máximo duas horas. Em que blocos do gráfico ela faz sentido?
+
+<Fragment slot="answer">
+Só na manhã de Londres e na sobreposição. Nos outros, o par não costuma andar 30 pips em quatro horas.
+</Fragment>
+</Exercise>

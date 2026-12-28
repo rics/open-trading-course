@@ -1,0 +1,12 @@
+{
+  "title": "How far EUR/USD moves in each four-hour block",
+  "alt.main": "14 pips in Asia, 38 in the London morning, 46 in the overlap and 17 in the New York afternoon.",
+  "a": "Asia",
+  "b": "London a.m.",
+  "c": "both",
+  "d": "NY p.m.",
+  "s1": "<strong>In Asia, 14 pips.</strong> A 20-pip target has almost no chance.",
+  "s2": "<strong>In the London morning, 38.</strong>",
+  "s3": "<strong>With both cities open, 46.</strong> The spread also tends to be the smallest of the day.",
+  "s4": "<strong>In the New York afternoon, 17.</strong> London has gone home."
+}
