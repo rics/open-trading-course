@@ -1,0 +1,12 @@
+{
+  "title": "O mesmo ativo, no mesmo momento",
+  "tab.short": "5 minutos",
+  "tab.mid": "20 minutos",
+  "tab.long": "1 hora",
+  "alt.short": "Trinta candles em queda, de 58 a 54.",
+  "alt.mid": "Trinta candles: alta, recuo, nova alta e recuo.",
+  "alt.long": "Dez candles: alta de 40 a 57, com recuos de um ou dois candles.",
+  "short": "<strong>No gráfico de 5 minutos, o preço está caindo.</strong> Você vê só as últimas duas horas e meia.",
+  "mid": "<strong>No de 20 minutos, é o segundo recuo de uma alta.</strong> A queda de antes virou um pedaço da história.",
+  "long": "<strong>No de 1 hora, o ativo está subindo.</strong> Cada recuo virou só um ou dois candles. Os três gráficos estão certos."
+}
