@@ -1,0 +1,58 @@
+---
+title: "Spoofing: what it is and why it is manipulation"
+lesson: "09.10"
+question: "What is spoofing?"
+description: "Placing large orders with no intention of executing them, to fool those who read the book. It is manipulation, with fines and even prison."
+level: essential
+minutes: 5
+tags: ["order flow", "regulation"]
+synonyms: ["spoofing", "layering", "market manipulation"]
+prerequisites: ["09.03"]
+reviewed: 2026-12-28
+sourceHash: "d785a19368a6"
+---
+
+import { FlowLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Spoofing is placing orders with the intent to cancel them before execution, to make others believe in demand that does not exist.** It is market manipulation, in the United States and in Brazil.
+
+## Watch the order vanish
+
+<FlowLab scene="spoof" />
+
+The typical trick: a huge bid attracts other buyers, price rises, the manipulator **sells** what they already had and cancels the false bid. When there are several orders at consecutive prices, it is called *layering*.
+
+## What the rules say
+
+- **United States:** the 2010 law names spoofing explicitly. The CFTC defines it as bidding or offering with the intent to cancel before execution.
+- **Brazil:** CVM Resolution 62, from 2022, prohibits creating artificial conditions of demand, supply or price and manipulating prices. In 2023, the CVM fined two investors in a case with large orders entered without the purpose of trading.
+
+## Cancelling is not a crime
+
+What defines the practice is **intent**. Changing your mind, adjusting the price or cancelling the rest of a partially filled order is normal.
+
+## How to protect yourself
+
+1. Do not trade because of a large order sitting far from price.
+2. Give more weight to what has been **traded**.
+3. Be suspicious of a queue that moves along with price and never executes.
+
+<Mistake>
+Thinking you can identify the manipulator and trade alongside. From outside, a false order and a genuine order that was cancelled look the same.
+</Mistake>
+
+<Exercise>
+Someone buys 100 lots, places a bid for 5,000 further down, waits for price to rise, sells the 100 and cancels the 5,000. What is this?
+
+<Fragment slot="answer">
+The typical spoofing script: the order for 5,000 only served to attract buyers.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Antidisruptive Practices Authority](https://www.cftc.gov/LawRegulation/FederalRegister/finalrules/2013-12365.html) (CFTC, 2013).
+- [CVM fines defendants for price manipulation and spoofing](https://www.gov.br/cvm/pt-br/assuntos/noticias/2023/cvm-condena-e-aplica-multas-a-acusados-de-manipulacao-de-precos-spoofing-e-irregularidades-informacionais-ao-mercado) (CVM, 2023, in Portuguese).
+- [CVM Resolution 62 and the fight against unlawful behavior in the capital markets](https://www.machadomeyer.com.br/en/legal-intelligence/capital-markets/cvm-resolution-62-replacing-cvm-instruction-8-79-and-the-fight-against-unlawful-behavior-in-the-capital-markets) (Machado Meyer, 2022).
+</Sources>

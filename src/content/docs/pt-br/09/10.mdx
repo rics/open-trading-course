@@ -1,0 +1,57 @@
+---
+title: "Spoofing: o que é e por que é manipulação"
+lesson: "09.10"
+question: "O que é spoofing?"
+description: "Pôr ordens grandes sem intenção de executar, para enganar quem lê o book. É manipulação, com multa e até crime."
+level: essential
+minutes: 5
+tags: ["fluxo", "regulação"]
+synonyms: ["spoofing", "layering", "manipulação de mercado"]
+prerequisites: ["09.03"]
+reviewed: 2026-12-28
+---
+
+import { FlowLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Spoofing é colocar ordens com a intenção de cancelá-las antes da execução, para fazer os outros acreditarem em uma demanda que não existe.** É manipulação de mercado, no Brasil e nos Estados Unidos.
+
+## Veja a ordem sumir
+
+<FlowLab scene="spoof" />
+
+O golpe típico: uma compra enorme atrai outros compradores, o preço sobe, o manipulador **vende** o que já tinha e cancela a compra falsa. Quando são várias ordens em preços seguidos, chama-se *layering*.
+
+## O que as regras dizem
+
+- **Brasil:** a Resolução CVM 62, de 2022, proíbe criar condições artificiais de demanda, oferta ou preço e manipular preços. Em 2023, a CVM multou dois investidores em um caso com ordens de lotes expressivos "sem o propósito de fechar negócio".
+- **Estados Unidos:** a lei de 2010 cita o spoofing pelo nome. A CFTC o define como oferecer com a intenção de cancelar antes da execução.
+
+## Cancelar não é crime
+
+O que define a prática é a **intenção**. Mudar de ideia, ajustar o preço ou cancelar o resto de uma ordem executada em parte é normal.
+
+## Como se proteger
+
+1. Não opere por causa de uma ordem grande parada longe do preço.
+2. Dê mais peso ao que foi **negociado**.
+3. Desconfie da fila que anda junto com o preço e nunca executa.
+
+<Mistake>
+Achar que dá para identificar o manipulador e operar junto. De fora, uma ordem falsa e uma ordem verdadeira cancelada são iguais.
+</Mistake>
+
+<Exercise>
+Alguém compra 100 lotes, põe uma compra de 5.000 mais abaixo, espera o preço subir, vende os 100 e cancela a de 5.000. O que é isso?
+
+<Fragment slot="answer">
+O roteiro típico de spoofing: a ordem de 5.000 só servia para atrair compradores.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultados em 28 de dezembro de 2026:
+
+- [CVM condena e aplica multas a acusados de manipulação de preços, spoofing e irregularidades informacionais](https://www.gov.br/cvm/pt-br/assuntos/noticias/2023/cvm-condena-e-aplica-multas-a-acusados-de-manipulacao-de-precos-spoofing-e-irregularidades-informacionais-ao-mercado) (CVM, 2023).
+- [A Resolução CVM 62 e o combate aos ilícitos no mercado de capitais](https://www.machadomeyer.com.br/inteligencia-juridica/mercado-de-capitais/a-resolucao-cvm-62-substituicao-da-instrucao-cvm-8-79-e-o-combate-aos-ilicitos-no-mercado-de-capitais) (Machado Meyer, 2022).
+- [Antidisruptive Practices Authority](https://www.cftc.gov/LawRegulation/FederalRegister/finalrules/2013-12365.html) (CFTC, 2013).
+</Sources>
