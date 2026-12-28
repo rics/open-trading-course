@@ -1,0 +1,43 @@
+---
+title: "Comprador, vendedor e o encontro dos dois"
+lesson: "01.02"
+question: "Como um negócio acontece no mercado?"
+description: "Todo negócio tem um comprador e um vendedor que concordam no preço. Veja como esse encontro forma o preço do gráfico."
+level: essential
+minutes: 3
+tags: ["mercado", "ordens"]
+synonyms: ["negócio", "formação de preço", "oferta e demanda", "trade execution"]
+prerequisites: ["00.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Um negócio acontece quando um comprador e um vendedor aceitam o mesmo preço.** Cada ponto do gráfico é um desses encontros.
+
+## Veja o encontro
+
+<LessonChart scene="buyer-meets-seller" />
+
+## O que move o preço
+
+Toda compra é também uma venda. Por isso, "o preço subiu porque havia mais compradores" não explica bem: em cada negócio, as quantidades são iguais.
+
+O que muda é **a pressa**. Quando quem compra tem pressa, aceita preços cada vez mais altos para não esperar, e o preço sobe. Quando a pressa está com quem vende, ele aceita preços menores, e o preço cai.
+
+## O que isso muda para você
+
+- Sempre existe alguém do outro lado, com uma opinião ou uma necessidade diferente da sua.
+- O preço do gráfico é o do **último negócio**. O próximo pode sair em outro valor.
+- Sem ninguém do outro lado, você não compra nem vende, qualquer que seja o preço na tela.
+
+<Mistake>
+Achar que o preço na tela está garantido. Ele já aconteceu. A sua ordem vai depender das ofertas que existirem quando ela chegar.
+</Mistake>
+
+<Exercise>
+Na primeira etapa da animação, qual é o menor preço de venda e o maior preço de compra? O que precisaria acontecer para sair um negócio a 10,00?
+
+<Fragment slot="answer">
+O menor preço de venda é 10,02, e o maior de compra é 10,00. Para sair um negócio a 10,00, algum vendedor teria de aceitar o preço de quem está comprando, em vez de esperar.
+</Fragment>
+</Exercise>
