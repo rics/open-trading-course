@@ -1,0 +1,44 @@
+---
+title: "Gap: when price jumps without trading in between"
+lesson: "01.16"
+question: "What happens when price opens far from the last close?"
+description: "A gap is a jump between two prices with no trades in between. It can leap over your stop and increase the loss."
+level: essential
+minutes: 4
+tags: ["market", "risk"]
+synonyms: ["opening gap", "price jump", "overnight risk", "gap de abertura"]
+prerequisites: ["01.11", "01.15"]
+sourceHash: "f42263305bff"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A gap is a jump in price: between one trade and the next, nobody traded at the values in between.** On the chart, it shows up as an empty space between two candles.
+
+## When the jump catches your stop
+
+<LessonChart scene="gap" />
+
+## Why it happens
+
+While the market is closed, news keeps coming out. At the open, buyers and sellers already start from another price. Company results, interest rate decisions and weekends are the usual cases.
+
+Markets that never stop, such as crypto, have fewer gaps, but they also jump when liquidity vanishes.
+
+## What this changes in your risk
+
+- **A stop does not protect against a gap.** It limits the loss only while there are trades along the way.
+- **Holding a position overnight** is a risk decision, not a detail. Closing on the same day avoids the overnight gap.
+- **Position size** is the defense that still works in a jump. Ask yourself: if it opens 5% against me, can the account take it?
+
+<Mistake>
+Believing that "every gap gets filled" and holding a loss while waiting for the return. Some fill on the same day, some take years, and some never do.
+</Mistake>
+
+<Exercise>
+You bought 100 units at 52.0 with a stop at 51.0. The market opened at 49.6 and the stop was filled at that price. What was the planned loss, and what was the actual one?
+
+<Fragment slot="answer">
+The planned loss was 100. The actual loss was (52.0 − 49.6) × 100 = 240, or 2.4 times the risk.
+</Fragment>
+</Exercise>
