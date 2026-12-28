@@ -1,0 +1,47 @@
+---
+title: "MFI"
+lesson: "07.25"
+question: "How is MFI different from RSI?"
+description: "It is an RSI weighted by volume. Moves with more money count for more. It only works with reliable volume."
+level: essential
+minutes: 3
+tags: ["indicators", "volume"]
+synonyms: ["Money Flow Index", "MFI"]
+prerequisites: ["07.19", "07.24"]
+sourceHash: "cfa96cebd487"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**MFI does the RSI calculation, but each move weighs according to the money traded.** It runs from 0 to 100, with extremes at 20 and 80. It is credited to Gene Quong and Avrum Soudack.
+
+## Count the extremes
+
+<IndicatorLab kind="mfi" />
+
+## The calculation in three steps
+
+1. **Typical price:** the average of high, low and close.
+2. **The candle's flow:** typical price × volume. Positive if the typical price rose, negative if it fell.
+3. **MFI:** the positive part divided by the total, times 100.
+
+## When it adds something
+
+Compare it with the RSI of the same period. If both are together, volume did not change the story. If RSI is at 75 and MFI at 55, the rise came on **little volume**.
+
+## When not to use it
+
+- In spot forex and small cryptocurrencies, where volume is incomplete or doubtful.
+- Together with RSI, as if they were two independent pieces of evidence. Half the information is the same.
+
+<Mistake>
+Calling MFI "money coming in". It is a historical name. The calculation does not know who bought.
+</Mistake>
+
+<Exercise>
+In the exercise, how often does MFI reach the extremes? Compare it with the RSI in lesson 07.19.
+
+<Fragment slot="answer">
+It usually varies more than RSI, because a high-volume candle weighs a lot. More visits, with the same prediction problem.
+</Fragment>
+</Exercise>

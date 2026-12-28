@@ -1,0 +1,46 @@
+---
+title: "MFI"
+lesson: "07.25"
+question: "Em que o MFI é diferente do RSI?"
+description: "É um RSI pesado pelo volume. Movimentos com mais dinheiro contam mais. Só serve com volume confiável."
+level: essential
+minutes: 3
+tags: ["indicadores", "volume"]
+synonyms: ["Money Flow Index", "MFI"]
+prerequisites: ["07.19", "07.24"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**O MFI faz a conta do RSI, mas cada movimento pesa conforme o dinheiro negociado.** Vai de 0 a 100, com extremos em 20 e 80. É atribuído a Gene Quong e Avrum Soudack.
+
+## Conte os extremos
+
+<IndicatorLab kind="mfi" />
+
+## A conta em três passos
+
+1. **Preço típico:** média de máxima, mínima e fechamento.
+2. **Fluxo do candle:** preço típico × volume. Positivo se o preço típico subiu, negativo se caiu.
+3. **MFI:** parte positiva dividida pelo total, vezes 100.
+
+## Quando acrescenta algo
+
+Compare com o RSI do mesmo período. Se os dois estão juntos, o volume não mudou a história. Se o RSI está em 75 e o MFI em 55, a alta veio com **pouco volume**.
+
+## Quando não usar
+
+- Em forex à vista e em criptomoedas pequenas, em que o volume é incompleto ou duvidoso.
+- Junto com o RSI, como se fossem duas provas independentes. Metade da informação é a mesma.
+
+<Mistake>
+Chamar o MFI de "entrada de dinheiro". É um nome histórico. A conta não sabe quem comprou.
+</Mistake>
+
+<Exercise>
+No exercício, o MFI chega aos extremos com que frequência? Compare com o RSI da aula 07.19.
+
+<Fragment slot="answer">
+Costuma variar mais que o RSI, porque um candle de volume alto pesa muito. Mais visitas, com o mesmo problema de previsão.
+</Fragment>
+</Exercise>
