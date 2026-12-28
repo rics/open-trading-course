@@ -1,0 +1,46 @@
+---
+title: "Parabolic SAR"
+lesson: "07.27"
+question: "Can Parabolic SAR serve as a stop?"
+description: "The dots follow price and speed up. As a trailing stop in a trend, it helps. As a complete system, it switches sides too often."
+level: essential
+minutes: 3
+tags: ["indicators", "exit"]
+synonyms: ["Parabolic SAR", "stop and reverse", "PSAR"]
+prerequisites: ["06.29", "07.11"]
+sourceHash: "c8c4f78b057d"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**Parabolic SAR draws dots that follow price and get closer faster and faster.** SAR means *stop and reverse*. When price touches the dot, it moves to the other side. It is by **J. Welles Wilder**, 1978.
+
+## Change the acceleration
+
+<IndicatorLab kind="sar" />
+
+## How it works
+
+- In a rise, the dots stay **below** and only go up.
+- With each new high, the acceleration increases by 0.02, up to a limit of 0.20.
+- So a move that **stops making highs** ends up being caught.
+
+## Using it as an exit
+
+This is where it serves best: a trailing stop with a fixed rule, with no room to negotiate with yourself (lesson 06.29). Enter for another reason and exit at the dot.
+
+## Using it as a system
+
+The original rule is **always in the market**, long or short. In the exercise, see how many switches happen in 90 candles. Each one pays costs. In a sideways market, it fails in series.
+
+<Mistake>
+Increasing the acceleration to "protect more". The dots stick to price, and you leave at the first normal pullback.
+</Mistake>
+
+<Exercise>
+Move the acceleration from 0.02 to 0.08. What changes in the number of switches?
+
+<Fragment slot="answer">
+It increases. The dot reaches price sooner, and ordinary pullbacks become reversals.
+</Fragment>
+</Exercise>
