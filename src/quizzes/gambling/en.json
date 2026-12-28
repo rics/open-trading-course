@@ -1,0 +1,30 @@
+{
+  "title": "Trading or gambling?",
+  "ask": "Choose what each situation describes.",
+  "options": [
+    "Trading with a rule",
+    "Gambling"
+  ],
+  "items": [
+    {
+      "q": "I entered because price broke the level I marked yesterday. If it goes back below it, I leave with a loss of 1% of the account.",
+      "answer": 0,
+      "why": "There is a reason, an exit point and a limited loss. It can go wrong, but the risk was known."
+    },
+    {
+      "q": "I lost three in a row. Now I will go in with double to win it all back.",
+      "answer": 1,
+      "why": "The size came from the urge to win it back, not from a rule."
+    },
+    {
+      "q": "A group told me to buy. I am not sure why, but they are usually right.",
+      "answer": 1,
+      "why": "If you do not know the reason, you cannot know when the idea stopped being valid."
+    },
+    {
+      "q": "I made a lot in one day, with no stop and almost all the money in the account.",
+      "answer": 1,
+      "why": "The profit does not change the behavior. Done the same way, one bad trade takes almost everything."
+    }
+  ]
+}

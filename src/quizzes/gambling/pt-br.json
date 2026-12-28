@@ -1,0 +1,30 @@
+{
+  "title": "Trading ou aposta?",
+  "ask": "Escolha o que cada situação descreve.",
+  "options": [
+    "Trading com regra",
+    "Aposta"
+  ],
+  "items": [
+    {
+      "q": "Entrei porque o preço rompeu o nível que marquei ontem. Se voltar abaixo dele, saio com perda de 1% da conta.",
+      "answer": 0,
+      "why": "Há motivo, ponto de saída e perda limitada. Pode dar errado, mas o risco era conhecido."
+    },
+    {
+      "q": "Perdi três seguidas. Agora vou entrar com o dobro para recuperar tudo.",
+      "answer": 1,
+      "why": "O tamanho veio da vontade de recuperar, e não de uma regra."
+    },
+    {
+      "q": "Um grupo mandou comprar. Não sei bem por quê, mas eles costumam acertar.",
+      "answer": 1,
+      "why": "Sem saber o motivo, você também não sabe quando a ideia deixou de valer."
+    },
+    {
+      "q": "Ganhei muito em um dia, sem stop e com quase todo o dinheiro da conta.",
+      "answer": 1,
+      "why": "O lucro não muda a conduta. Com o mesmo comportamento, uma única operação ruim leva quase tudo."
+    }
+  ]
+}
