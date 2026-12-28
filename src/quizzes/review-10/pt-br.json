@@ -1,5 +1,5 @@
 {
-  "title": "Sete perguntas sobre o núcleo do Módulo 10",
+  "title": "Onze perguntas sobre o Módulo 10",
   "ask": "Cada resposta aponta a aula para rever.",
   "items": [
     {
@@ -71,6 +71,45 @@
       ],
       "answer": 0,
       "why": "Repetição ensina e dá números que dizem algo. (Aula 10.18)"
+    },
+    {
+      "q": "O day trade passou do stop, e você decide \"virar swing\". O que mudou?",
+      "options": [
+        "O risco, que ficou sem limite",
+        "Nada, é flexibilidade",
+        "O timeframe, só isso"
+      ],
+      "answer": 0,
+      "why": "O tamanho foi calculado para o stop antigo. (Aula 10.13)"
+    },
+    {
+      "q": "Uma regra de tendência acerta 30%. Ela pode dar lucro?",
+      "options": [
+        "Não",
+        "Sim, se os ganhos forem bem maiores que as perdas"
+      ],
+      "answer": 1,
+      "why": "Poucos ganhos grandes pagam as perdas pequenas. (Aula 10.14)"
+    },
+    {
+      "q": "Reversão à média costuma perder muito quando",
+      "options": [
+        "O mercado fica de lado",
+        "Começa uma tendência forte",
+        "O volume cai"
+      ],
+      "answer": 1,
+      "why": "O centro se move junto com o preço. (Aula 10.16)"
+    },
+    {
+      "q": "Para arriscar o mesmo 1%, qual stop pede a maior posição?",
+      "options": [
+        "O de 0,2%",
+        "O de 5%",
+        "O de 15%"
+      ],
+      "answer": 0,
+      "why": "Stop curto pede posição grande, em geral alavancada. (Aula 10.11)"
     }
   ]
 }

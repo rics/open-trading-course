@@ -2297,5 +2297,61 @@
       "term": "Theoretical price",
       "definition": "The price at which the auction would close with the orders of the moment."
     }
+  },
+  {
+    "id": "buy-and-hold",
+    "lessons": [
+      "10.05"
+    ],
+    "pt-br": {
+      "term": "Buy and hold",
+      "definition": "Comprar e manter por anos, com foco no negócio, e não no preço de curto prazo."
+    },
+    "en": {
+      "term": "Buy and hold",
+      "definition": "Buying and keeping for years, focused on the business rather than on short-term price."
+    }
+  },
+  {
+    "id": "trend-following",
+    "lessons": [
+      "10.14"
+    ],
+    "pt-br": {
+      "term": "Seguir tendência",
+      "definition": "Estilo que entra a favor do movimento e sai só quando ele falha."
+    },
+    "en": {
+      "term": "Trend following",
+      "definition": "A style that enters with the move and leaves only when it fails."
+    }
+  },
+  {
+    "id": "countertrend",
+    "lessons": [
+      "10.15"
+    ],
+    "pt-br": {
+      "term": "Contratendência",
+      "definition": "Operar contra o movimento atual, esperando uma devolução."
+    },
+    "en": {
+      "term": "Countertrend",
+      "definition": "Trading against the current move, expecting part of it to be given back."
+    }
+  },
+  {
+    "id": "mean-reversion",
+    "lessons": [
+      "10.16"
+    ],
+    "pt-br": {
+      "term": "Reversão à média",
+      "definition": "Estilo que aposta na volta do preço ao centro de uma faixa."
+    },
+    "en": {
+      "term": "Mean reversion",
+      "definition": "A style that bets on price returning to the center of a band."
+    }
   }
 ]
