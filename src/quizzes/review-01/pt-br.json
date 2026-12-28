@@ -1,5 +1,5 @@
 {
-  "title": "Oito perguntas sobre o Módulo 1",
+  "title": "Doze perguntas sobre o Módulo 1",
   "ask": "Se errar mais de duas, releia as aulas indicadas antes de seguir.",
   "items": [
     {
@@ -81,6 +81,46 @@
       ],
       "answer": 1,
       "why": "Com média negativa, volume e tamanho só aumentam a perda. (Aula 01.19)"
+    },
+    {
+      "q": "Qual o risco de usar stop-limit para sair de uma perda?",
+      "options": [
+        "Pagar mais corretagem",
+        "A ordem não executar em um gap",
+        "Executar rápido demais"
+      ],
+      "answer": 1,
+      "why": "O limite evita um preço ruim, mas pode deixar você na posição. (Aula 01.12)"
+    },
+    {
+      "q": "O alvo executou e o stop ficou ativo, sem OCO. O que pode acontecer?",
+      "options": [
+        "Nada",
+        "O stop abrir uma posição contrária",
+        "O lucro dobrar"
+      ],
+      "answer": 1,
+      "why": "Ordens soltas não sabem que a operação acabou. (Aula 01.14)"
+    },
+    {
+      "q": "A que preço executam as ordens em um leilão?",
+      "options": [
+        "Cada uma no seu preço",
+        "Todas no mesmo preço",
+        "No último preço de ontem"
+      ],
+      "answer": 1,
+      "why": "O preço que negocia a maior quantidade vale para todos. (Aula 01.21)"
+    },
+    {
+      "q": "A inflação saiu alta, exatamente como esperado. O que costuma acontecer?",
+      "options": [
+        "O preço cai muito",
+        "Pouca mudança depois da agitação inicial",
+        "A bolsa fecha"
+      ],
+      "answer": 1,
+      "why": "O que move é a surpresa. (Aula 01.26)"
     }
   ]
 }

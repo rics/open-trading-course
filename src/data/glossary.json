@@ -1177,5 +1177,103 @@
       "term": "Survivorship bias",
       "definition": "The error of judging only by those who remain, without seeing those who disappeared."
     }
+  },
+  {
+    "id": "stop-limit",
+    "lessons": [
+      "01.12"
+    ],
+    "pt-br": {
+      "term": "Ordem stop-limit",
+      "definition": "Ordem com um preço de gatilho e um limite, que pode não executar se o preço passar direto."
+    },
+    "en": {
+      "term": "Stop-limit order",
+      "definition": "An order with a trigger price and a limit, which may not fill if price goes straight through."
+    }
+  },
+  {
+    "id": "oco",
+    "lessons": [
+      "01.14"
+    ],
+    "pt-br": {
+      "term": "Ordem OCO",
+      "definition": "Par de ordens, em geral stop e alvo, em que uma cancela a outra ao executar."
+    },
+    "en": {
+      "term": "OCO order",
+      "definition": "A pair of orders, usually stop and target, in which one cancels the other when filled."
+    }
+  },
+  {
+    "id": "auction",
+    "lessons": [
+      "01.21"
+    ],
+    "pt-br": {
+      "term": "Leilão",
+      "definition": "Período em que as ordens se acumulam e executam todas juntas, a um só preço."
+    },
+    "en": {
+      "term": "Auction",
+      "definition": "A period in which orders gather and all fill together, at a single price."
+    }
+  },
+  {
+    "id": "circuit-breaker",
+    "lessons": [
+      "01.22"
+    ],
+    "pt-br": {
+      "term": "Circuit breaker",
+      "definition": "Pausa obrigatória da bolsa quando o índice cai muito em um dia."
+    },
+    "en": {
+      "term": "Circuit breaker",
+      "definition": "A mandatory halt of the exchange when the index falls a lot in one day."
+    }
+  },
+  {
+    "id": "derivative",
+    "lessons": [
+      "01.23"
+    ],
+    "pt-br": {
+      "term": "Derivativo",
+      "definition": "Contrato cujo preço depende de outro ativo."
+    },
+    "en": {
+      "term": "Derivative",
+      "definition": "A contract whose price depends on another asset."
+    }
+  },
+  {
+    "id": "option",
+    "lessons": [
+      "01.24"
+    ],
+    "pt-br": {
+      "term": "Opção",
+      "definition": "Direito, e não obrigação, de comprar ou vender um ativo a um preço até uma data."
+    },
+    "en": {
+      "term": "Option",
+      "definition": "The right, not the obligation, to buy or sell an asset at a price until a date."
+    }
+  },
+  {
+    "id": "economic-calendar",
+    "lessons": [
+      "01.25"
+    ],
+    "pt-br": {
+      "term": "Calendário econômico",
+      "definition": "Lista de anúncios econômicos com data e hora marcadas."
+    },
+    "en": {
+      "term": "Economic calendar",
+      "definition": "A list of economic announcements with a set date and time."
+    }
   }
 ]

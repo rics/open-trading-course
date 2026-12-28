@@ -1,5 +1,5 @@
 {
-  "title": "Eight questions on Module 1",
+  "title": "Twelve questions on Module 1",
   "ask": "If you miss more than two, reread the lessons shown before moving on.",
   "items": [
     {
@@ -81,6 +81,46 @@
       ],
       "answer": 1,
       "why": "With a negative average, more trades and more size only increase the loss. (Lesson 01.19)"
+    },
+    {
+      "q": "What is the risk of using a stop-limit to leave a loss?",
+      "options": [
+        "Paying more commission",
+        "The order not filling in a gap",
+        "Filling too fast"
+      ],
+      "answer": 1,
+      "why": "The limit avoids a bad price but can leave you in the position. (Lesson 01.12)"
+    },
+    {
+      "q": "The target filled and the stop stayed active, without OCO. What can happen?",
+      "options": [
+        "Nothing",
+        "The stop opens an opposite position",
+        "The profit doubles"
+      ],
+      "answer": 1,
+      "why": "Loose orders do not know the trade is over. (Lesson 01.14)"
+    },
+    {
+      "q": "At what price do orders fill in an auction?",
+      "options": [
+        "Each at its own price",
+        "All at the same price",
+        "At yesterday's last price"
+      ],
+      "answer": 1,
+      "why": "The price that trades the largest quantity applies to everyone. (Lesson 01.21)"
+    },
+    {
+      "q": "Inflation came out high, exactly as expected. What usually happens?",
+      "options": [
+        "Price falls a lot",
+        "Little change after the first agitation",
+        "The exchange closes"
+      ],
+      "answer": 1,
+      "why": "What moves price is the surprise. (Lesson 01.26)"
     }
   ]
 }
