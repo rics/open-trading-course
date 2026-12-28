@@ -1,0 +1,64 @@
+---
+title: "B3: the Brazilian stock market"
+lesson: "15.03"
+question: "What is B3 and what trades on it?"
+description: "B3 handles almost all stock trading in Brazil. See what it does, what a session looks like and where the liquidity is."
+level: essential
+minutes: 4
+tags: ["stocks", "Brazil", "B3"]
+synonyms: ["B3", "Bovespa", "Brazilian stock exchange"]
+prerequisites: ["15.02"]
+reviewed: 2026-12-28
+sourceHash: "4ddb3e7ee948"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**B3 is the main Brazilian exchange.** It was created in 2017, when BM&FBovespa merged with Cetip. Stocks, ETFs, BDRs, real estate funds, options and futures trade on it.
+
+<LessonChart scene="ibov-share" />
+
+## What B3 does
+
+The same company handles all three stages: **trading**, **settlement** and **custody** of the assets. In other countries, they are often separate companies. The market is supervised by the CVM, the Brazilian securities regulator. There is already BEE4, for smaller companies, and other exchanges plan to open in 2027.
+
+## The day of a stock
+
+| Brasília time | What happens |
+| --- | --- |
+| 9:45 to 10:00 | Opening auction |
+| 10:00 to 17:55 | Continuous trading |
+| 17:55 to 18:00 | Closing auction |
+
+These hours have applied since 3 November 2026. They change when the United States enters or leaves daylight saving time, so check the B3 page at each change.
+
+## A concentrated market
+
+Hundreds of stocks are listed, but volume gathers in a few. Banks, oil, mining and power weigh heavily. This has two consequences:
+
+- trading outside the most active ones costs more (lesson 15.12);
+- several positions in Brazilian stocks tend to fall together (lesson 11.10).
+
+## If the broker has problems
+
+Shares are registered in your name. In addition, a mechanism called MRP, run by B3, can compensate up to R$200,000 per event when the broker fails. It **does not cover** losses from falling prices.
+
+<Mistake>
+Copying hours from an old article. B3 adjusts its schedule more than once a year, and an auction at the wrong time changes your fill.
+</Mistake>
+
+<Exercise>
+Pick three Brazilian stocks you have heard of. How many are in the Ibovespa? Look up the average money traded by each one.
+
+<Fragment slot="answer">
+The ones in the index often trade tens or hundreds of times more. That difference shows up in the spread you pay.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Trading hours for stocks](https://www.b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/horario-de-negociacao/acoes/) (B3, in Portuguese).
+- [Ibovespa B3](https://b3.com.br/pt_br/market-data-e-indices/indices/indices-amplos/ibovespa-b3.htm) (B3, in Portuguese): share of volume.
+- [Is the end of the B3 monopoly near?](https://finsidersbrasil.com.br/reportagem-exclusiva-fintechs/novas-bolsas-desafiam-a-b3-e-miram-2027/) (Finsiders Brasil, 2026, in Portuguese): rival exchanges in preparation.
+</Sources>
