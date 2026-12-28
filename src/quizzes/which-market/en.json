@@ -1,0 +1,36 @@
+{
+  "title": "Which market suits each person?",
+  "ask": "Think of hours, capital and risk. More than one market may work, and one of them is usually better to start with.",
+  "items": [
+    {
+      "q": "Works from 9 to 6, has little capital and 30 minutes at night.",
+      "options": [
+        "Stocks or ETFs, on the daily chart",
+        "Mini futures, on the 1-minute chart",
+        "Perpetuals at 20x, in the middle of the night"
+      ],
+      "answer": 0,
+      "why": "Swing trading on the daily chart fits into the evening, and quantities are small. The others demand screen time or leverage."
+    },
+    {
+      "q": "Free from 9 to 11, has made 100 demo trades with one rule and has capital set aside.",
+      "options": [
+        "Mini futures, if one contract fits the risk",
+        "Ten markets, to get more signals",
+        "A CFD advertised on social media"
+      ],
+      "answer": 0,
+      "why": "The hours allow it, and the deciding question is whether the smallest position fits the risk."
+    },
+    {
+      "q": "Wants crypto because \"it runs 24 hours and you can trade at any moment\".",
+      "options": [
+        "Perpetuals, during work breaks",
+        "The spot market, with fixed hours and a stop",
+        "Any small coin that is rising"
+      ],
+      "answer": 1,
+      "why": "A market that never closes calls for even clearer hours of your own. Spot has no forced liquidation."
+    }
+  ]
+}
