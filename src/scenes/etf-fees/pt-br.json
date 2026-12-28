@@ -1,0 +1,11 @@
+{
+  "title": "Mil reais por vinte anos",
+  "alt.main": "Com o índice rendendo 10% ao ano, mil viram 6.727. Com taxa de 0,3%, 6.335. Com taxa de 2%, 4.491.",
+  "x": "anos",
+  "a": "índice",
+  "b": "taxa de 0,3%",
+  "c": "taxa de 2%",
+  "s1": "<strong>O índice deste exemplo rende 10% ao ano.</strong> Em vinte anos, R$ 1.000 viram R$ 6.727.",
+  "s2": "<strong>Um ETF com taxa de 0,3% ao ano entrega R$ 6.335.</strong> Perto, mas nunca igual.",
+  "s3": "<strong>Com 2% ao ano, sobram R$ 4.491.</strong> A taxa levou um terço do total."
+}

@@ -1,0 +1,11 @@
+{
+  "title": "A thousand dollars for twenty years",
+  "alt.main": "With the index returning 10% a year, a thousand becomes 6,727. With a 0.3% fee, 6,335. With a 2% fee, 4,491.",
+  "x": "years",
+  "a": "index",
+  "b": "0.3% fee",
+  "c": "2% fee",
+  "s1": "<strong>The index in this example returns 10% a year.</strong> In twenty years, $1,000 becomes $6,727.",
+  "s2": "<strong>An ETF with a 0.3% annual fee delivers $6,335.</strong> Close, but never equal.",
+  "s3": "<strong>With 2% a year, $4,491 is left.</strong> The fee took a third of the total."
+}
