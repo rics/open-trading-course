@@ -1,0 +1,49 @@
+---
+title: "Win rate is not profit"
+lesson: "00.07"
+question: "Is being right often the same as making money?"
+description: "Why a rule that wins 90% can lose money and one that wins 40% can make it: the role of the size of gains and losses."
+level: essential
+minutes: 4
+tags: ["statistics", "risk"]
+synonyms: ["hit rate", "payoff", "accuracy", "taxa de acerto"]
+prerequisites: ["00.06"]
+sourceHash: "a31b2e565d99"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**No. Profit depends on the win rate and also on the size of the gains and losses.** That is why "I win 90% of the time" is incomplete information.
+
+## Two rules, forty trades
+
+<LessonChart scene="win-rate" />
+
+## The minimum win rate to break even
+
+For each relation between gain and loss, there is a win rate that only breaks even, before costs:
+
+| Average gain, for each 1R lost | Win rate to break even |
+| --- | --- |
+| 0.5R | 67% |
+| 1R | 50% |
+| 2R | 33% |
+| 3R | 25% |
+
+The math is 1 ÷ (1 + average gain). The larger the gain compared with the loss, the less often you need to be right.
+
+## The price of each side
+
+Winning seldom has a cost too: losing streaks are longer and harder to bear. A rule that wins 40% often goes through five or six losses in a row. Lesson 05.08 shows how many to expect.
+
+<Mistake>
+Chasing a high win rate by holding on to losses. Someone closes every small gain and lets the loss run until it "comes back". The win rate goes up, until the day one loss wipes out dozens of gains.
+</Mistake>
+
+<Exercise>
+Someone advertises a signal room with "87% accuracy". What question do you need to ask before any other?
+
+<Fragment slot="answer">
+"What are the average gain and the average loss?" With an 87% win rate, an average loss seven times the average gain is enough to make the result negative. Then ask how the number was measured and who can check it.
+</Fragment>
+</Exercise>

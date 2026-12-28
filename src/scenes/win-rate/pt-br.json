@@ -1,0 +1,10 @@
+{
+  "title": "Quem acerta mais ganha mais?",
+  "alt.main": "Resultado acumulado de duas regras em 40 operações. A que acerta 90% sobe devagar, cai 10R de uma vez a cada ciclo e termina em menos 4R. A que acerta 40% termina em mais 8R.",
+  "x": "operações",
+  "often": "acerta 90%",
+  "seldom": "acerta 40%",
+  "s1": "<strong>Esta regra acerta 90% das vezes.</strong> Ganha 1R em cada acerto e perde 10R quando erra. Depois de 40 operações, está em −4R.",
+  "s2": "<strong>Esta acerta só 40%.</strong> Ganha 2R em cada acerto e perde 1R quando erra. Termina em +8R.",
+  "s3": "<strong>A taxa de acerto sozinha não diz nada sobre o lucro.</strong> Falta saber quanto se ganha e quanto se perde."
+}

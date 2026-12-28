@@ -1,0 +1,48 @@
+---
+title: "Taxa de acerto não é lucro"
+lesson: "00.07"
+question: "Acertar muito é o mesmo que ganhar dinheiro?"
+description: "Por que uma regra que acerta 90% pode perder dinheiro e outra que acerta 40% pode ganhar: o papel do tamanho de ganhos e perdas."
+level: essential
+minutes: 4
+tags: ["estatística", "risco"]
+synonyms: ["win rate", "percentual de acerto", "payoff", "assertividade"]
+prerequisites: ["00.06"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Não. O lucro depende da taxa de acerto e também do tamanho dos ganhos e das perdas.** Por isso, "acerto 90%" é uma informação incompleta.
+
+## Duas regras, quarenta operações
+
+<LessonChart scene="win-rate" />
+
+## O acerto mínimo para empatar
+
+Para cada relação entre ganho e perda, existe uma taxa de acerto que só empata, antes dos custos:
+
+| Ganho médio, para cada 1R de perda | Acerto para empatar |
+| --- | --- |
+| 0,5R | 67% |
+| 1R | 50% |
+| 2R | 33% |
+| 3R | 25% |
+
+A conta é 1 ÷ (1 + ganho médio). Quanto maior o ganho em relação à perda, menos vezes você precisa acertar.
+
+## O preço de cada lado
+
+Acertar pouco também tem custo: as sequências de perda são mais longas e mais difíceis de aguentar. Uma regra que acerta 40% passa com frequência por cinco ou seis perdas seguidas. A aula 05.08 mostra quantas esperar.
+
+<Mistake>
+Buscar acerto alto segurando as perdas. A pessoa fecha qualquer ganho pequeno e deixa o prejuízo correr até "voltar". A taxa de acerto sobe, até o dia em que uma perda apaga dezenas de ganhos.
+</Mistake>
+
+<Exercise>
+Alguém anuncia uma sala de sinais com "87% de acerto". Que pergunta você precisa fazer antes de qualquer outra?
+
+<Fragment slot="answer">
+"Qual é o ganho médio e qual é a perda média?" Com 87% de acerto, basta que a perda média seja sete vezes o ganho médio para o resultado ser negativo. Depois, pergunte como o número foi medido e quem pode conferir.
+</Fragment>
+</Exercise>

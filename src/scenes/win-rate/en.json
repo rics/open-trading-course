@@ -1,0 +1,10 @@
+{
+  "title": "Does winning more often mean making more?",
+  "alt.main": "Cumulative result of two rules over 40 trades. The one that wins 90% rises slowly, drops 10R at once in each cycle and ends at minus 4R. The one that wins 40% ends at plus 8R.",
+  "x": "trades",
+  "often": "wins 90%",
+  "seldom": "wins 40%",
+  "s1": "<strong>This rule wins 90% of the time.</strong> It gains 1R on each win and loses 10R when it is wrong. After 40 trades, it stands at −4R.",
+  "s2": "<strong>This one wins only 40%.</strong> It gains 2R on each win and loses 1R when it is wrong. It ends at +8R.",
+  "s3": "<strong>Win rate alone says nothing about profit.</strong> You also need to know how much is won and how much is lost."
+}
