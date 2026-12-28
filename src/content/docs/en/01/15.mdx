@@ -1,0 +1,48 @@
+---
+title: "Slippage: why you get filled at a different price"
+lesson: "01.15"
+question: "Why was my order filled at a different price?"
+description: "Slippage is the difference between the expected price and the fill. See where it comes from, how to measure it and how to reduce it."
+level: essential
+minutes: 4
+tags: ["execution", "costs"]
+synonyms: ["price slip", "bad fill", "execution price", "derrapagem"]
+prerequisites: ["01.09", "01.11"]
+sourceHash: "6c955cd3de68"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Slippage is the difference between the price you expected and the price your order was filled at.** It is not a platform error: usually there was not enough quantity at the price you wanted, or price moved while the order travelled.
+
+## A stop that slips
+
+<LessonChart scene="slippage" />
+
+## Where it shows up most
+
+- In **market orders and stops**, which accept the available price.
+- In **news and market opens**, with price moving fast.
+- In **assets with little liquidity** or with a large quantity.
+
+Slippage can go in your favor, but in stops it usually goes against you: many people are leaving on the same side at the same time.
+
+## How to deal with it
+
+1. **Measure it.** In your journal, write down the planned and the filled price of each trade.
+2. **Include it.** If the average is 0.02 per unit, use that number in your risk and in your tests.
+3. **Reduce it.** Prefer liquid assets, smaller quantities and busier hours.
+
+A limit order keeps you from paying beyond the limit, but it may not be filled. When ending a loss, being stuck in the position is usually worse than slippage.
+
+<Mistake>
+Testing a strategy as if every stop were filled at the exact price. On paper it wins. In the account, slippage can use up the entire edge.
+</Mistake>
+
+<Exercise>
+You planned to buy at 22.00 with a stop at 21.50. The buy was filled at 22.04, and the stop at 21.45. What was the planned risk per unit, and what was the actual loss?
+
+<Fragment slot="answer">
+The planned risk was 0.50. The loss was 22.04 − 21.45 = 0.59, or 18% more.
+</Fragment>
+</Exercise>

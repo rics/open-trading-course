@@ -1,0 +1,14 @@
+{
+  "bidHead": "want to buy",
+  "askHead": "want to sell",
+  "title": "A stop for 400 units at 10.00",
+  "alt.main": "A sell stop at 10.00 triggers. There are 100 units at 10.00, 100 at 9.99 and 200 at 9.97. The average price is 9.9825.",
+  "n1": "sell stop triggered",
+  "n2": "100 sold at 10.00",
+  "n3": "300 sold lower",
+  "n4": "average price: 9.9825",
+  "s1": "<strong>Price reaches 10.00, and the stop triggers.</strong> There are 400 units to sell.",
+  "s2": "<strong>Only 100 units are being bought at 10.00.</strong> They are gone at once.",
+  "s3": "<strong>The rest looks for the next buyers.</strong> That is 100 at 9.99 and 200 at 9.97.",
+  "s4": "<strong>The average was 9.9825.</strong> The slippage was 0.0175 per unit, or 7.00 in total."
+}

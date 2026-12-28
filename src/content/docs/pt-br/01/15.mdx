@@ -1,0 +1,47 @@
+---
+title: "Slippage: por que você executa num preço diferente"
+lesson: "01.15"
+question: "Por que minha ordem saiu em um preço diferente?"
+description: "Slippage é a diferença entre o preço esperado e o executado. Veja de onde vem, como medir e como reduzir."
+level: essential
+minutes: 4
+tags: ["execução", "custos"]
+synonyms: ["slippage", "derrapagem", "escorregamento", "deslize"]
+prerequisites: ["01.09", "01.11"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Slippage é a diferença entre o preço que você esperava e o preço em que a ordem executou.** Não é erro da plataforma: em geral, faltou quantidade no preço que você queria, ou o preço andou enquanto a ordem viajava.
+
+## Um stop que escorrega
+
+<LessonChart scene="slippage" />
+
+## Onde ele aparece mais
+
+- Em **ordens a mercado e stops**, que aceitam o preço disponível.
+- Em **notícias e aberturas**, com o preço andando rápido.
+- Em **ativos com pouca liquidez** ou com quantidade grande.
+
+O slippage pode ser a seu favor, mas, nos stops, costuma ser contra: muita gente está saindo pelo mesmo lado e na mesma hora.
+
+## Como lidar
+
+1. **Meça.** No diário, anote o preço planejado e o executado de cada operação.
+2. **Some à conta.** Se a média é de 0,02 por unidade, use esse número no risco e nos testes.
+3. **Reduza.** Prefira ativos líquidos, quantidades menores e horários de mais movimento.
+
+Uma ordem limitada evita pagar além do limite, mas pode não executar. Para encerrar uma perda, ficar preso na posição costuma ser pior do que o slippage.
+
+<Mistake>
+Testar uma estratégia supondo que todo stop executa no preço exato. No papel, ela ganha. Na conta, o slippage pode consumir a vantagem inteira.
+</Mistake>
+
+<Exercise>
+Você planejou comprar a 22,00 com stop em 21,50. A compra saiu a 22,04, e o stop, a 21,45. De quanto era o risco planejado por unidade, e qual foi a perda real?
+
+<Fragment slot="answer">
+O risco planejado era 0,50. A perda foi 22,04 − 21,45 = 0,59, ou 18% maior.
+</Fragment>
+</Exercise>
