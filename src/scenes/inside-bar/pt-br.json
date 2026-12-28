@@ -1,0 +1,10 @@
+{
+  "title": "O candle que cabe dentro do anterior",
+  "alt.main": "Um candle grande vai de 42,9 a 46,1. Os dois seguintes ficam inteiros dentro dele. Depois, o preço passa de 46,1 e sobe até 48,4.",
+  "mhigh": "máxima",
+  "mlow": "mínima",
+  "s1": "<strong>O candle grande é chamado de candle-mãe.</strong> A máxima e a mínima dele são as referências.",
+  "s2": "<strong>Os dois seguintes cabem dentro dele.</strong> São inside bars: o mercado parou para respirar.",
+  "s3": "<strong>O preço passa da máxima do candle-mãe.</strong> A pausa acabou.",
+  "s4": "<strong>Aqui, a alta continuou.</strong> Muitas saídas falham e voltam para dentro. A aula 06.20 trata delas."
+}
