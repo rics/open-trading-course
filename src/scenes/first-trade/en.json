@@ -1,0 +1,12 @@
+{
+  "title": "Two trades, from start to finish",
+  "alt.main": "Candlestick chart. A buy at 50.4 is sold at 53.8, with a gain. A second buy, at 54.3, is sold at 51.4, with a loss.",
+  "buy": "buy 50.4",
+  "sell": "sell 53.8",
+  "buy2": "buy 54.3",
+  "sell2": "sell 51.4",
+  "s1": "<strong>Price moves all the time.</strong> Each candle sums up a period of trading.",
+  "s2": "<strong>Someone buys at 50.4.</strong> They have a reason, and already know at what price they leave if they are wrong.",
+  "s3": "<strong>They sell at 53.8.</strong> The difference, 3.4 per unit, is the gain before costs.",
+  "s4": "<strong>The next trade loses money.</strong> Bought at 54.3, sold at 51.4. Losing is part of the activity."
+}
