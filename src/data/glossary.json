@@ -1527,5 +1527,75 @@
       "term": "Equivolume",
       "definition": "A chart of boxes in which height is the range and width is the volume."
     }
+  },
+  {
+    "id": "leg",
+    "lessons": [
+      "04.07"
+    ],
+    "pt-br": {
+      "term": "Perna",
+      "definition": "Trecho entre um fundo e um topo confirmados, ou o contrário."
+    },
+    "en": {
+      "term": "Leg",
+      "definition": "The stretch between a confirmed low and a high, or the reverse."
+    }
+  },
+  {
+    "id": "channel",
+    "lessons": [
+      "04.16"
+    ],
+    "pt-br": {
+      "term": "Canal",
+      "definition": "Duas linhas paralelas que contêm os topos e os fundos do preço."
+    },
+    "en": {
+      "term": "Channel",
+      "definition": "Two parallel lines that contain price's highs and lows."
+    }
+  },
+  {
+    "id": "trend-line",
+    "lessons": [
+      "04.17"
+    ],
+    "pt-br": {
+      "term": "Linha de tendência",
+      "definition": "Linha que liga fundos ascendentes em uma alta ou topos descendentes em uma queda."
+    },
+    "en": {
+      "term": "Trend line",
+      "definition": "A line joining higher lows in a rise or lower highs in a fall."
+    }
+  },
+  {
+    "id": "price-acceptance",
+    "lessons": [
+      "04.22"
+    ],
+    "pt-br": {
+      "term": "Aceitação de preço",
+      "definition": "Quando o mercado permanece negociando em uma faixa de preço, em vez de voltar rápido."
+    },
+    "en": {
+      "term": "Price acceptance",
+      "definition": "When the market keeps trading in a price band instead of quickly returning."
+    }
+  },
+  {
+    "id": "previous-day-high-low",
+    "lessons": [
+      "04.24"
+    ],
+    "pt-br": {
+      "term": "Máxima e mínima do dia anterior",
+      "definition": "Extremos do dia que terminou, usados como referência no dia seguinte."
+    },
+    "en": {
+      "term": "Previous day's high and low",
+      "definition": "The extremes of the day that ended, used as references on the next one."
+    }
   }
 ]

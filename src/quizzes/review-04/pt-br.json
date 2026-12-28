@@ -1,5 +1,5 @@
 {
-  "title": "Oito perguntas sobre o Módulo 4",
+  "title": "Doze perguntas sobre o Módulo 4",
   "ask": "Se errar mais de duas, releia as aulas indicadas antes de seguir.",
   "items": [
     {
@@ -81,6 +81,46 @@
       ],
       "answer": 1,
       "why": "Cada timeframe mostra uma estrutura. (Aula 04.19)"
+    },
+    {
+      "q": "As pernas de alta andaram 9, 8 e 4 pontos. O que isso mostra?",
+      "options": [
+        "A tendência virou",
+        "A alta perde força",
+        "Nada muda"
+      ],
+      "answer": 1,
+      "why": "Perna menor é cansaço. A virada depende da estrutura. (Aula 04.07)"
+    },
+    {
+      "q": "Quantos toques uma linha de tendência precisa para ser levada a sério?",
+      "options": [
+        "Um",
+        "Dois",
+        "Três"
+      ],
+      "answer": 2,
+      "why": "Quaisquer dois pontos formam uma linha. (Aulas 04.17 e 04.18)"
+    },
+    {
+      "q": "O preço passou de 60 e negociou ali por dez candles. O que houve?",
+      "options": [
+        "Aceitação",
+        "Rejeição",
+        "Rompimento falso"
+      ],
+      "answer": 0,
+      "why": "Tempo no nível é o que separa as duas. (Aula 04.22)"
+    },
+    {
+      "q": "Onde pôr o alvo de uma compra perto de 100?",
+      "options": [
+        "Um pouco antes de 100",
+        "Em cima de 100",
+        "Um pouco depois de 100"
+      ],
+      "answer": 0,
+      "why": "Muitas ordens de realizar lucro ficam no número redondo. (Aula 04.23)"
     }
   ]
 }

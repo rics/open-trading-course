@@ -1,5 +1,5 @@
 {
-  "title": "Eight questions on Module 4",
+  "title": "Twelve questions on Module 4",
   "ask": "If you miss more than two, reread the lessons shown before moving on.",
   "items": [
     {
@@ -81,6 +81,46 @@
       ],
       "answer": 1,
       "why": "Each timeframe shows its own structure. (Lesson 04.19)"
+    },
+    {
+      "q": "The rising legs traveled 9, 8 and 4 points. What does that show?",
+      "options": [
+        "The trend has turned",
+        "The rise is losing strength",
+        "Nothing changes"
+      ],
+      "answer": 1,
+      "why": "A smaller leg is tiredness. A turn depends on the structure. (Lesson 04.07)"
+    },
+    {
+      "q": "How many touches does a trend line need to be taken seriously?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 2,
+      "why": "Any two points make a line. (Lessons 04.17 and 04.18)"
+    },
+    {
+      "q": "Price went past 60 and traded there for ten candles. What happened?",
+      "options": [
+        "Acceptance",
+        "Rejection",
+        "A false breakout"
+      ],
+      "answer": 0,
+      "why": "Time at the level is what separates the two. (Lesson 04.22)"
+    },
+    {
+      "q": "Where do you place the target of a buy near 100?",
+      "options": [
+        "Slightly before 100",
+        "Right at 100",
+        "Slightly after 100"
+      ],
+      "answer": 0,
+      "why": "Many take-profit orders sit at the round number. (Lesson 04.23)"
     }
   ]
 }
