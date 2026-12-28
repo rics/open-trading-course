@@ -1,0 +1,13 @@
+{
+  "title": "Passar dos dois lados não basta",
+  "tab.close": "Fecha no extremo",
+  "tab.middle": "Fecha no meio",
+  "alt.close": "Um candle passa da mínima e da máxima do anterior e fecha perto da própria máxima, em 56,4. O preço sobe em seguida.",
+  "alt.middle": "Um candle passa dos dois lados do anterior e fecha no meio, em 54,5. O preço fica parado.",
+  "phigh": "máxima anterior",
+  "plow": "mínima anterior",
+  "s1": "<strong>O candle perde a mínima anterior e fecha acima da máxima.</strong> Quem vendeu no rompimento de baixo ficou preso.",
+  "s2": "<strong>Fechar no extremo mostra quem venceu.</strong> Neste exemplo, a alta continuou.",
+  "m1": "<strong>Este também passa dos dois lados, mas fecha no meio.</strong> É um outside bar igual, pela definição.",
+  "m2": "<strong>Ninguém venceu, e o preço fica no lugar.</strong> O fechamento é que muda a leitura."
+}
