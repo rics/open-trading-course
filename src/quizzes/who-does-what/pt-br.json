@@ -1,0 +1,46 @@
+{
+  "title": "Quem faz isso?",
+  "ask": "Corretora, bolsa ou plataforma?",
+  "items": [
+    {
+      "q": "Recebe o seu dinheiro e guarda o registro da sua conta.",
+      "options": [
+        "Corretora",
+        "Bolsa",
+        "Plataforma"
+      ],
+      "answer": 0,
+      "why": "É com ela que você tem um contrato. Por isso a escolha dela é uma questão de segurança."
+    },
+    {
+      "q": "Junta as ordens de compra e de venda de todo mundo.",
+      "options": [
+        "Corretora",
+        "Bolsa",
+        "Plataforma"
+      ],
+      "answer": 1,
+      "why": "As ordens de todas as corretoras se encontram na bolsa."
+    },
+    {
+      "q": "Desenha o gráfico e tem o botão de comprar.",
+      "options": [
+        "Corretora",
+        "Bolsa",
+        "Plataforma"
+      ],
+      "answer": 2,
+      "why": "A plataforma é o programa. Ela pode ser da corretora ou de outra empresa."
+    },
+    {
+      "q": "Define a margem mínima que você precisa ter para um day trade alavancado.",
+      "options": [
+        "Corretora",
+        "Bolsa, sempre",
+        "Plataforma"
+      ],
+      "answer": 0,
+      "why": "No day trade, a corretora costuma definir a própria exigência e pode mudá-la."
+    }
+  ]
+}

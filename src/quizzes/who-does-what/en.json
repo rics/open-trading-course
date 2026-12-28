@@ -1,0 +1,46 @@
+{
+  "title": "Who does this?",
+  "ask": "Broker, exchange or platform?",
+  "items": [
+    {
+      "q": "Receives your money and keeps the record of your account.",
+      "options": [
+        "Broker",
+        "Exchange",
+        "Platform"
+      ],
+      "answer": 0,
+      "why": "Your contract is with the broker. That is why choosing one is a matter of safety."
+    },
+    {
+      "q": "Brings together everyone's buy and sell orders.",
+      "options": [
+        "Broker",
+        "Exchange",
+        "Platform"
+      ],
+      "answer": 1,
+      "why": "Orders from every broker meet at the exchange."
+    },
+    {
+      "q": "Draws the chart and has the buy button.",
+      "options": [
+        "Broker",
+        "Exchange",
+        "Platform"
+      ],
+      "answer": 2,
+      "why": "The platform is the software. It may belong to the broker or to another company."
+    },
+    {
+      "q": "Sets the minimum margin you need for a leveraged day trade.",
+      "options": [
+        "Broker",
+        "The exchange, always",
+        "Platform"
+      ],
+      "answer": 0,
+      "why": "For day trades, the broker usually sets its own requirement and can change it."
+    }
+  ]
+}
