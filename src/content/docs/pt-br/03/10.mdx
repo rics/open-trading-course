@@ -1,0 +1,50 @@
+---
+title: "Ponto e figura (Point & Figure)"
+lesson: "03.10"
+question: "Como ler um gráfico de ponto e figura?"
+description: "Colunas de X para alta e de O para queda, sem tempo no eixo. Veja a regra das três caixas."
+level: essential
+minutes: 4
+tags: ["gráficos", "tendência"]
+synonyms: ["Point and Figure", "P&F", "X e O"]
+prerequisites: ["03.06"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**O ponto e figura desenha X quando o preço sobe e O quando cai, e ignora o tempo.** Uma coluna nova só começa quando o preço volta uma distância mínima, em geral três caixas.
+
+## Mude o tamanho da caixa
+
+<ChartTypeLab type="pnf" />
+
+## A regra
+
+1. Defina a **caixa**, por exemplo 0,50.
+2. Defina a **reversão**, por exemplo 3 caixas.
+3. Em alta, acrescente um X a cada caixa completa.
+4. Se o preço cair 3 caixas do topo, comece ao lado uma coluna de O, uma caixa abaixo.
+
+## O que ele destaca
+
+Suportes e resistências ficam muito nítidos: colunas que param na mesma altura. O sinal clássico de compra é uma coluna de X que passa do topo da coluna de X anterior.
+
+É um dos tipos mais antigos, do tempo em que o gráfico era feito à mão. Hoje, seu maior valor é **treinar o olho para ignorar oscilações pequenas**.
+
+## Onde falha
+
+- O tamanho da caixa muda todos os sinais.
+- Não há tempo nem volume.
+- Os alvos por contagem de colunas são regras de bolso, não medidas.
+
+<Mistake>
+Ajustar a caixa até o passado ficar perfeito. Defina o valor antes e teste em um período que você ainda não olhou (aula 13.07).
+</Mistake>
+
+<Exercise>
+Caixa de 1, reversão de 3. A coluna de X chegou a 50. O preço cai a 48 e volta a 51. O que você desenha?
+
+<Fragment slot="answer">
+Só mais um X, em 51. A queda foi de duas caixas e não chegou às três da reversão.
+</Fragment>
+</Exercise>

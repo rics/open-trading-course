@@ -1,0 +1,51 @@
+---
+title: "Point & Figure"
+lesson: "03.10"
+question: "How do I read a point and figure chart?"
+description: "Columns of X for rises and O for falls, with no time on the axis. See the three-box rule."
+level: essential
+minutes: 4
+tags: ["charts", "trend"]
+synonyms: ["Point and Figure", "P&F", "X and O"]
+prerequisites: ["03.06"]
+sourceHash: "ea41001604eb"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**Point and figure draws an X when price rises and an O when it falls, and ignores time.** A new column only begins when price comes back a minimum distance, usually three boxes.
+
+## Change the box size
+
+<ChartTypeLab type="pnf" />
+
+## The rule
+
+1. Set the **box**, for example 0.50.
+2. Set the **reversal**, for example 3 boxes.
+3. In a rise, add an X for each completed box.
+4. If price falls 3 boxes from the top, begin a column of O beside it, one box lower.
+
+## What it highlights
+
+Supports and resistances become very sharp: columns that stop at the same height. The classic buy signal is a column of X that goes past the top of the previous column of X.
+
+It is one of the oldest types, from the days when charts were drawn by hand. Today its greatest value is **training the eye to ignore small swings**.
+
+## Where it fails
+
+- The box size changes every signal.
+- There is neither time nor volume.
+- Targets from counting columns are rules of thumb, not measurements.
+
+<Mistake>
+Adjusting the box until the past looks perfect. Set the value first and test it on a period you have not looked at yet (lesson 13.07).
+</Mistake>
+
+<Exercise>
+Box of 1, reversal of 3. The X column reached 50. Price falls to 48 and returns to 51. What do you draw?
+
+<Fragment slot="answer">
+Just one more X, at 51. The fall was two boxes and did not reach the three of the reversal.
+</Fragment>
+</Exercise>
