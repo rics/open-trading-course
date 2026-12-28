@@ -1,0 +1,13 @@
+{
+  "title": "O preço teórico do leilão",
+  "ask": "Ninguém negocia ainda. A bolsa procura o preço em que mais ordens se encontram.",
+  "buys": "Compra",
+  "sells": "Venda",
+  "price": "Preço",
+  "traded": "Negociaria",
+  "buyMarket": "Compras a mercado",
+  "sellMarket": "Vendas a mercado",
+  "fresh": "Outras ordens",
+  "note": "Ordens fictícias, sorteadas por computador. O último preço foi 10,00.",
+  "verdict": "<strong>Preço teórico: {p}. Quantidade: {q}.</strong> Sobrariam {l} de um dos lados. Mova as ordens a mercado e veja o preço mudar."
+}

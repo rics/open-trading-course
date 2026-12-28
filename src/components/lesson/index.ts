@@ -30,5 +30,8 @@ export { default as ExitLab } from '../charts/ExitLab.astro';
 export { default as IndicatorLab } from '../charts/IndicatorLab.astro';
 export { default as FibLab } from '../charts/FibLab.astro';
 export { default as MeasureLab } from '../charts/MeasureLab.astro';
+export { default as FlowLab } from '../charts/FlowLab.astro';
+export { default as FlowMap } from '../charts/FlowMap.astro';
+export { default as AuctionLab } from '../charts/AuctionLab.astro';
 export { default as Quiz } from './Quiz.astro';
 export { default as Checklist } from './Checklist.astro';

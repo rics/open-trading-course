@@ -1,0 +1,210 @@
+---
+/** Live order book and time & sales of a simulated market. Each scene tells one story of the order flow. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+import type { Flow } from '../../lib/flow';
+interface Props { scene?: Flow; show?: 'both' | 'book' | 'tape' }
+const { scene = 'free', show = 'both' } = Astro.props;
+const t = stringsFor('flow-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<flow-lab class="figure tool not-content" data-flow={scene} data-show={show} data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t[`title.${scene}`]}</p>
+	<p class="ask">{t[`ask.${scene}`]}</p>
+	<div class="screen">
+		{show !== 'tape' && (
+			<div class="ladder">
+				<div class="head"><span>{t.bids}</span><span>{t.price}</span><span>{t.asks}</span><span>{t.traded}</span></div>
+				{Array.from({ length: 13 }, () => <div class="row"><span class="bid"><i /><b /></span><button type="button" class="price" /><span class="ask-side"><i /><b /></span><span class="sum" /></div>)}
+			</div>
+		)}
+		{show !== 'book' && (
+			<div class="tape">
+				<div class="head"><span>{t.price}</span><span>{t.qty}</span><span>{t.aggressor}</span></div>
+				{Array.from({ length: show === 'tape' ? 10 : 13 }, () => <div class="row"><span /><span /><span /></div>)}
+			</div>
+		)}
+	</div>
+	{scene === 'aggression' && <label class="field">{t.lean}<output /><input name="lean" type="range" min="20" max="80" step="5" value="65" /></label>}
+	<label class="field">{t.speed}<output /><input name="speed" type="range" min="1" max="10" step="1" value={scene === 'training' ? 3 : 4} /></label>
+	<div class="buttons">
+		<button type="button" class="action" data-do="play">{t.play}</button>
+		{scene !== 'training' && <button type="button" class="plain" data-do="end">{t.end}</button>}
+		<button type="button" class="plain" data-do="fresh">{t.fresh}</button>
+		{scene === 'training' && (
+			<Fragment>
+				<button type="button" class="plain answer" data-side="1" hidden>{t.buyers}</button>
+				<button type="button" class="plain answer" data-side="-1" hidden>{t.sellers}</button>
+			</Fragment>
+		)}
+	</div>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</flow-lab>
+<script>
+	import { LENGTH, Market, delta, volume, type Flow } from '../../lib/flow';
+	class FlowLab extends HTMLElement {
+		#t: Record<string, string> = {};
+		#market = new Market();
+		#center = 0;
+		#timer = 0;
+		#answers: boolean[] = [];
+		get #flow() {
+			return this.dataset.flow as Flow;
+		}
+		connectedCallback() {
+			this.#t = JSON.parse(this.dataset.text!);
+			this.#button('play').addEventListener('click', () => (this.#timer ? this.#pause() : this.#play()));
+			this.querySelector('[data-do="end"]')?.addEventListener('click', () => {
+				this.#pause();
+				while (!this.#market.done) this.#market.step();
+				this.#draw();
+			});
+			this.#button('fresh').addEventListener('click', () => this.#fresh());
+			this.querySelectorAll('input').forEach((i) => i.addEventListener('input', () => {
+				this.#settings();
+				if (this.#timer) this.#play();
+			}));
+			this.querySelectorAll<HTMLButtonElement>('.answer').forEach((b) => b.addEventListener('click', () => this.#answer(Number(b.dataset.side))));
+			this.querySelectorAll<HTMLButtonElement>('.price').forEach((b, i) => {
+				b.disabled = this.#flow !== 'queue';
+				b.addEventListener('click', () => {
+					const m = this.#market;
+					const p = this.#center + 6 - i;
+					if (m.done || (m.mine && m.mine.left > 0)) return;
+					m.join(p);
+					this.#draw();
+				});
+			});
+			this.#fresh();
+		}
+		disconnectedCallback() {
+			clearInterval(this.#timer);
+		}
+		#button(name: string) {
+			return this.querySelector<HTMLButtonElement>(`[data-do="${name}"]`)!;
+		}
+		#settings() {
+			const lang = document.documentElement.lang;
+			this.querySelectorAll<HTMLInputElement>('input').forEach((i) => {
+				i.previousElementSibling!.textContent = i.name === 'lean' ? `${i.value}%` : `${(i.valueAsNumber * 1.5).toLocaleString(lang)}/s`;
+				if (i.name === 'lean') this.#market.lean = i.valueAsNumber / 100;
+			});
+		}
+		#fresh() {
+			this.#pause();
+			this.#market = new Market(this.#flow);
+			if (this.dataset.show === 'tape') for (let i = 0; i < 10; i++) this.#market.step();
+			this.#center = 0;
+			this.#settings();
+			this.#draw();
+		}
+		#play() {
+			if (this.#market.done) this.#fresh();
+			clearInterval(this.#timer);
+			this.#button('play').textContent = this.#t.pause;
+			this.#timer = window.setInterval(() => {
+				this.#market.step();
+				if (this.#market.done) this.#pause();
+				this.#draw();
+			}, 1000 / (this.querySelector<HTMLInputElement>('[name="speed"]')!.valueAsNumber * 1.5));
+		}
+		#pause() {
+			clearInterval(this.#timer);
+			this.#timer = 0;
+			this.#button('play').textContent = this.#t.play;
+		}
+		#answer(side: number) {
+			const m = this.#market;
+			const right = Math.sign(delta(m.prints)) === side;
+			this.#answers.push(right);
+			this.querySelectorAll<HTMLButtonElement>('.answer').forEach((b) => (b.hidden = true));
+			this.#say(right ? 'right' : 'wrong', { k: this.#answers.filter(Boolean).length, a: this.#answers.length });
+		}
+		#num = (v: number) => (v < 0 ? '\u2212' : '') + Math.abs(v).toLocaleString(document.documentElement.lang);
+		#price = (p: number) => this.#num(1000 + p * 5);
+		#say(key: string, extra: Record<string, string | number> = {}) {
+			const m = this.#market;
+			const at = m.special ? m.traded(m.special.p) : { buy: 0, sell: 0 };
+			const part = Math.floor(100 / 3);
+			const d = delta(m.prints);
+			const values: Record<string, string | number> = {
+				b: volume(m.prints, 1), s: volume(m.prints, -1), d: (d > 0 ? '+' : '') + this.#num(d), n: m.n, w: m.special ? this.#price(m.special.p) : '', v: at.buy + at.sell,
+				f: volume(m.prints.slice(0, part), 1), l: volume(m.prints.slice(part * 2, part * 3), 1), p: this.#price(m.prints.at(-1)?.p ?? 0),
+				o: m.mine ? this.#price(m.mine.p) : '', h: m.mine?.ahead ?? 0, ...extra,
+			};
+			this.querySelector('.verdict')!.innerHTML = this.#t[key].replace(/\{(\w)\}/g, (_, k) => (typeof values[k] === 'number' ? this.#num(values[k] as number) : String(values[k])));
+		}
+		#draw() {
+			const m = this.#market;
+			const last = m.prints.at(-1);
+			if (Math.abs(m.bid - this.#center) > 4) this.#center = m.bid;
+			this.querySelectorAll('.ladder .row').forEach((row, i) => {
+				const p = this.#center + 6 - i;
+				const [bid, price, ask, sum] = [...row.children] as HTMLElement[];
+				const size = m.size(p);
+				const fill = (cell: HTMLElement, on: boolean) => {
+					cell.querySelector('b')!.textContent = on ? String(size) : '';
+					cell.querySelector('i')!.style.width = on ? `${Math.min(100, (size / 140) * 100)}%` : '0';
+				};
+				fill(bid, p <= m.bid);
+				fill(ask, p >= m.ask);
+				price.textContent = this.#price(p);
+				const at = m.traded(p);
+				sum.textContent = at.buy + at.sell ? this.#num(at.buy + at.sell) : '';
+				row.className = `row${last?.p === p ? (last.side > 0 ? ' hit up' : ' hit down') : ''}${m.special?.p === p && !m.special.gone ? ' special' : ''}${m.mine?.p === p && m.mine.left ? ' mine' : ''}`;
+			});
+			const recent = m.prints.slice(-13).reverse();
+			this.querySelectorAll('.tape .row').forEach((row, i) => {
+				const print = recent[i];
+				const cells = row.children;
+				row.className = `row ${print ? (print.side > 0 ? 'up' : 'down') : ''}`;
+				cells[0].textContent = print ? this.#price(print.p) : '';
+				cells[1].textContent = print ? String(print.q) : '';
+				cells[2].textContent = print ? (print.side > 0 ? this.#t.buy : this.#t.sell) : '';
+			});
+			const training = this.#flow === 'training';
+			this.querySelectorAll<HTMLButtonElement>('.answer').forEach((b) => (b.hidden = !m.done));
+			if (this.#flow === 'queue') this.#say(!m.mine ? 'queue.start' : m.mine.left ? (m.done ? 'queue.left' : 'queue.wait') : 'queue.filled');
+			else if (m.done) this.#say(training ? 'question' : `end.${this.#flow}`);
+			else this.#say(training ? 'watch' : m.n > (this.dataset.show === 'tape' ? 10 : 0) ? 'so-far' : `start.${this.#flow}`, { t: LENGTH[this.#flow] });
+		}
+	}
+	customElements.define('flow-lab', FlowLab);
+</script>
+<style>
+	.screen { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.4rem; margin-top: 1rem; font-size: 0.9rem; line-height: 1.3; font-variant-numeric: tabular-nums; }
+	[data-show='book'] .screen, [data-show='tape'] .screen { grid-template-columns: 1fr; }
+	.ladder > div { display: grid; grid-template-columns: 1fr 4rem 1fr 3.6rem; align-items: center; height: 1.6rem; }
+	.tape > div { display: grid; grid-template-columns: 1fr 0.8fr 1.4fr; align-items: center; height: 1.6rem; }
+	.head { color: var(--otc-muted); font-size: 0.8rem; }
+	.ladder .head span:nth-child(2) { text-align: center; }
+	.ladder .head span:first-child, .ladder .head span:last-child, .sum { text-align: end; }
+	.ladder .head span:first-child { padding-inline-end: 0.5rem; }
+	.ladder .head span:nth-child(3) { padding-inline-start: 0.5rem; }
+	.bid, .ask-side { position: relative; height: 1.3rem; display: flex; align-items: center; padding-inline: 0.5rem; }
+	.bid { justify-content: end; }
+	.bid i, .ask-side i { position: absolute; inset-block: 0; border-radius: 2px; opacity: 0.28; }
+	.bid i { inset-inline-end: 0; background: var(--otc-up); }
+	.ask-side i { inset-inline-start: 0; background: var(--otc-down); }
+	.bid b, .ask-side b { position: relative; font-weight: 500; color: var(--otc-ink); }
+	.price { height: 1.45rem; padding: 0; border: 0; background: none; color: var(--otc-ink); font: inherit; text-align: center; }
+	.price:not(:disabled) { cursor: pointer; border-radius: 4px; text-decoration: underline; text-decoration-color: var(--otc-rule); text-underline-offset: 3px; }
+	.price:not(:disabled):hover { background: var(--otc-accent-soft); }
+	.sum { color: var(--otc-muted); }
+	.hit .price { font-weight: 700; border-radius: 4px; color: var(--otc-paper); }
+	.hit.up .price { background: var(--otc-up); }
+	.hit.down .price { background: var(--otc-down); }
+	.special, .mine { outline: 2px solid var(--otc-level); outline-offset: -1px; border-radius: 4px; }
+	.mine { outline-color: var(--otc-accent); }
+	.tape .row { color: var(--otc-muted); }
+	.tape .row.up { color: var(--otc-up); }
+	.tape .row.down { color: var(--otc-down); }
+	.buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: baseline; }
+	.plain { padding: 0.55rem 0.9rem; border: 1.5px solid var(--otc-rule); border-radius: 8px; background: none; color: var(--otc-ink); font: inherit; cursor: pointer; }
+	.plain[hidden] { display: none; }
+	@media (max-width: 40rem) {
+		.screen { grid-template-columns: 1fr; gap: 0.6rem; }
+		[data-show='both'] .tape .row:nth-child(n + 7) { display: none; }
+		.ladder > div { grid-template-columns: 1fr 3.6rem 1fr 3.4rem; }
+	}
+</style>

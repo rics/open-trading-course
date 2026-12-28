@@ -94,7 +94,7 @@ const last = scene.candles[n - 1];
 				</Fragment>
 			))}
 			{panel.bars?.map((v, i) => v !== null && (
-				<rect class={scene.candles[i].c >= scene.candles[i].o ? 'up' : 'down'} data-follow={i} x={x(i) - bw / 2} width={bw} y={Math.min(py(v), py(0))} height={Math.max(1, Math.abs(py(0) - py(v)))} />
+				<rect class={(panel.min < 0 ? v >= 0 : scene.candles[i].c >= scene.candles[i].o) ? 'up' : 'down'} data-follow={i} x={x(i) - bw / 2} width={bw} y={Math.min(py(v), py(0))} height={Math.max(1, Math.abs(py(0) - py(v)))} />
 			))}
 			{panel.lines?.map((l) => (
 				<g class={`overlay ${l.tone}`}>{pieces(l.values, py).map(({ i, ...p }) => <line data-follow={i} {...p} />)}</g>

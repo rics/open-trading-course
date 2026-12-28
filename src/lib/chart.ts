@@ -43,7 +43,7 @@ export interface Panel {
 	max: number;
 	label: string;
 	step?: number;
-	/** One value per candle. Bars take the colour of their candle. */
+	/** One value per candle. Bars take the colour of their candle, or of their sign when `min` is negative. */
 	bars?: (number | null)[];
 	lines?: { values: (number | null)[]; tone: Tone }[];
 	/** Horizontal references, such as 30 and 70 in the RSI. */

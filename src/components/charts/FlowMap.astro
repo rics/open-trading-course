@@ -1,0 +1,170 @@
+---
+/** Charts that split volume by price and by side, drawn from simulated trades. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+interface Props { kind: 'footprint' | 'delta' | 'cvd' | 'profile' | 'tpo' }
+const { kind } = Astro.props;
+const t = stringsFor('flow-map', toLocale(Astro.locals.starlightRoute.locale));
+---
+<flow-map class="figure tool not-content" data-kind={kind} data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t[`title.${kind}`]}</p>
+	<p class="ask">{t[`ask.${kind}`]}</p>
+	<svg viewBox="0 0 700 420" role="img" aria-label={t[`title.${kind}`]} />
+	<p class="verdict" role="status" />
+	<button type="button" class="action">{t.fresh}</button>
+	<p class="fictional">{t.note}</p>
+</flow-map>
+<script>
+	import { delta, flowBars, valueArea, volume, type FlowBar } from '../../lib/flow';
+	const [W, H] = [700, 420];
+	const tag = (name: string, a: Record<string, string | number>, text = '') => `<${name} ${Object.entries(a).map(([k, v]) => `${k}="${v}"`).join(' ')}>${text}</${name}>`;
+	class FlowMap extends HTMLElement {
+		#t: Record<string, string> = {};
+		connectedCallback() {
+			this.#t = JSON.parse(this.dataset.text!);
+			const kind = this.dataset.kind as 'footprint' | 'delta' | 'cvd' | 'profile' | 'tpo';
+			const draw = () => {
+				const { svg, ...values } = { footprint: () => this.#footprint(), delta: () => this.#delta(), cvd: () => this.#cvd(), profile: () => this.#profile(), tpo: () => this.#tpo() }[kind]();
+				this.querySelector('svg')!.innerHTML = svg;
+				const { key = kind, ...rest } = values as Record<string, string>;
+				this.querySelector('.verdict')!.innerHTML = this.#t[key].replace(/\{(\w)\}/g, (_, k) => rest[k]);
+			};
+			this.querySelector('button')!.addEventListener('click', draw);
+			draw();
+		}
+		#num = (v: number, sign = false) => (v < 0 ? '\u2212' : sign && v > 0 ? '+' : '') + Math.abs(v).toLocaleString(document.documentElement.lang);
+		#price = (p: number) => this.#num(1000 + p * 5);
+		/** Candles between y1 and y2, in the first `right` units of width. */
+		#candles(bars: FlowBar[], y1: number, y2: number, right: number) {
+			const [low, high] = [Math.min(...bars.map((b) => b.l)) - 0.6, Math.max(...bars.map((b) => b.h)) + 0.6];
+			const y = (p: number) => y2 - ((p - low) / (high - low)) * (y2 - y1);
+			const slot = right / bars.length;
+			const x = (i: number) => (i + 0.5) * slot;
+			const shapes = bars.map((b, i) => {
+				const [top, bottom] = [y(Math.max(b.o, b.c)), y(Math.min(b.o, b.c))];
+				return `<g class="${b.c >= b.o ? 'up' : 'down'}">${tag('path', { d: `M${x(i)} ${y(b.h)}V${top}M${x(i)} ${bottom}V${y(b.l)}` })}${tag('rect', { x: x(i) - slot * 0.32, width: slot * 0.64, y: top, height: Math.max(2, bottom - top) })}</g>`;
+			});
+			return { svg: shapes.join(''), x, y, slot, low, high };
+		}
+		#footprint() {
+			let bars: FlowBar[];
+			do bars = flowBars(3, 100, 0.5);
+			while (Math.max(...bars.map((b) => b.h)) - Math.min(...bars.map((b) => b.l)) > 12);
+			const [low, high] = [Math.min(...bars.map((b) => b.l)), Math.max(...bars.map((b) => b.h))];
+			const row = Math.min(36, 360 / (high - low + 1));
+			const y = (p: number) => 40 + (high - p) * row;
+			let strong = 0;
+			const svg = bars.map((b, i) => {
+				const x = 80 + i * 215;
+				const cells: string[] = [];
+				const at = new Map<number, { buy: number; sell: number }>();
+				for (let p = b.l; p <= b.h; p++) at.set(p, { buy: volume(b.prints.filter((k) => k.p === p), 1), sell: volume(b.prints.filter((k) => k.p === p), -1) });
+				const most = Math.max(...[...at.values()].map((v) => v.buy + v.sell));
+				for (const [p, v] of at) {
+					const below = at.get(p - 1)?.sell ?? 0;
+					const above = at.get(p + 1)?.buy ?? 0;
+					const [buys, sells] = [v.buy >= 20 && below > 0 && v.buy >= 3 * below, v.sell >= 20 && above > 0 && v.sell >= 3 * above];
+					strong += Number(buys) + Number(sells);
+					cells.push(tag('rect', { class: v.buy + v.sell === most ? 'cell poc' : 'cell', x, width: 180, y: y(p) + 1, height: row - 2 }));
+					cells.push(tag('text', { class: `n ${sells ? 'sell' : ''}`, x: x + 80, y: y(p) + row / 2 + 6, 'text-anchor': 'end' }, String(v.sell)), tag('text', { class: 'x', x: x + 90, y: y(p) + row / 2 + 6 }, '×'), tag('text', { class: `n ${buys ? 'buy' : ''}`, x: x + 100, y: y(p) + row / 2 + 6, 'text-anchor': 'start' }, String(v.buy)));
+				}
+				cells.push(tag('path', { class: b.c >= b.o ? 'body up' : 'body down', d: `M${x - 10} ${y(b.o) + row / 2}V${y(b.c) + row / 2 + (b.o === b.c ? 2 : 0)}` }));
+				cells.push(tag('text', { class: 'd', x: x + 90, y: 26 }, `Δ ${this.#num(delta(b.prints), true)}`));
+				return cells.join('');
+			});
+			const scale = Array.from({ length: high - low + 1 }, (_, i) => tag('text', { class: 'tick', x: 48, y: y(high - i) + row / 2 + 5, 'text-anchor': 'end' }, this.#price(high - i)));
+			return { svg: scale.join('') + svg.join(''), n: String(strong) };
+		}
+		#delta() {
+			const bars = flowBars(14, 60, 0.12);
+			const deltas = bars.map((b) => delta(b.prints));
+			const chart = this.#candles(bars, 15, 240, W - 60);
+			const top = Math.max(...deltas.map(Math.abs));
+			const zero = 330;
+			const columns = deltas.map((d, i) => `<g class="${d >= 0 ? 'up' : 'down'} fill">${tag('rect', { x: chart.x(i) - 15, width: 30, y: d >= 0 ? zero - (d / top) * 55 : zero, height: Math.max(1, (Math.abs(d) / top) * 55) })}${tag('text', { x: chart.x(i), y: d >= 0 ? zero - (d / top) * 55 - 5 : zero + (-d / top) * 55 + 16 }, this.#num(d, true))}</g>`);
+			const against = bars.filter((b, i) => b.c !== b.o && Math.sign(b.c - b.o) !== Math.sign(deltas[i]) && deltas[i] !== 0).length;
+			return { svg: chart.svg + tag('path', { class: 'axis', d: `M0 ${zero}H${W - 60}` }) + columns.join(''), key: against ? 'delta' : 'delta-none', a: String(against), n: String(bars.length) };
+		}
+		#cvd() {
+			const bars = flowBars(40, 50, 0.4);
+			let sum = 0;
+			const line = bars.map((b) => (sum += delta(b.prints)));
+			const chart = this.#candles(bars, 15, 250, W - 10);
+			const [lo, hi] = [Math.min(0, ...line), Math.max(0, ...line)];
+			const y = (v: number) => 400 - ((v - lo) / (hi - lo)) * 110;
+			const move = bars.at(-1)!.c - bars[0].o;
+			const same = Math.sign(move) === Math.sign(sum) || !move;
+			return { svg: chart.svg + tag('path', { class: 'axis', d: `M0 ${y(0)}H${W - 10}` }) + tag('path', { class: 'line', d: `M${line.map((v, i) => `${chart.x(i)} ${y(v)}`).join('L')}` }) + tag('text', { class: 'tick', x: 4, y: 278, 'text-anchor': 'start' }, 'CVD'), key: same ? 'cvd-same' : 'cvd-apart', c: this.#num(sum, true), m: this.#num(move * 5, true) };
+		}
+		#profile() {
+			const bars = flowBars(40, 60, 0.25);
+			const at = new Map<number, number>();
+			bars.flatMap((b) => b.prints).forEach((k) => at.set(k.p, (at.get(k.p) ?? 0) + k.q));
+			const area = valueArea(at);
+			const chart = this.#candles(bars, 15, 400, 440);
+			const most = Math.max(...at.values());
+			const row = chart.y(0) - chart.y(1);
+			const columns = [...at].map(([p, v]) => tag('rect', { class: p === area.poc ? 'poc-bar' : p >= area.low && p <= area.high ? 'area-bar' : 'bar', x: 460, width: (v / most) * 170, y: chart.y(p) - row / 2 + 0.8, height: Math.max(1, row - 1.6) }));
+			const line = (p: number, label: string, off = 0) => tag('path', { class: 'guide', d: `M0 ${chart.y(p) + off * row * 0.5}H640` }) + tag('text', { class: 'mark', x: 645, y: chart.y(p) + off * row * 0.5 + 5, 'text-anchor': 'start' }, label);
+			return { svg: columns.join('') + chart.svg + line(area.high, 'VAH', -1) + line(area.poc, 'POC') + line(area.low, 'VAL', 1), p: this.#price(area.poc), l: this.#price(area.low), h: this.#price(area.high), s: `${Math.round(area.share * 100)}%` };
+		}
+		#tpo() {
+			const letters = 'ABCDEFGHIJKLM';
+			let bars: FlowBar[];
+			do bars = flowBars(13, 130, 0.3);
+			while (Math.max(...bars.map((b) => b.h)) - Math.min(...bars.map((b) => b.l)) > 17);
+			const [low, high] = [Math.min(...bars.map((b) => b.l)), Math.max(...bars.map((b) => b.h))];
+			const at = new Map<number, number>();
+			const row = 400 / (high - low + 1);
+			const y = (p: number) => 10 + (high - p + 0.5) * row;
+			const cells: string[] = [];
+			for (let p = high; p >= low; p--) {
+				const list = bars.flatMap((b, i) => (b.l <= p && b.h >= p ? [letters[i]] : []));
+				at.set(p, list.length);
+				list.forEach((l, i) => cells.push(tag('text', { class: 'letter', x: 100 + i * 36, y: y(p) + 7 }, l)));
+				cells.push(tag('text', { class: 'tick', x: 58, y: y(p) + 5, 'text-anchor': 'end' }, this.#price(p)));
+			}
+			const area = valueArea(at);
+			const first = [bars[0], bars[1]];
+			const [open1, open2] = [Math.min(...first.map((b) => b.l)), Math.max(...first.map((b) => b.h))];
+			const band = tag('rect', { class: 'band', x: 80, width: 500, y: y(area.high) - row / 2, height: (area.high - area.low + 1) * row });
+			const poc = tag('rect', { class: 'poc', x: 80, width: 500, y: y(area.poc) - row / 2, height: row }) + tag('text', { class: 'mark', x: 590, y: y(area.poc) + 5, 'text-anchor': 'start' }, 'POC');
+			const initial = tag('path', { class: 'initial', d: `M74 ${y(open2) - row / 2}V${y(open1) + row / 2}` });
+			return { svg: band + poc + initial + cells.join(''), p: this.#price(area.poc), l: this.#price(area.low), h: this.#price(area.high), i: this.#price(open1), j: this.#price(open2) };
+		}
+	}
+	customElements.define('flow-map', FlowMap);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; overflow: visible; }
+	svg :global(text) { fill: var(--otc-ink); font-size: 16px; font-variant-numeric: tabular-nums; }
+	svg :global(text:not([text-anchor])) { text-anchor: middle; }
+	svg :global(.up path), svg :global(.down path) { stroke-width: 1.5; fill: none; }
+	svg :global(.up path) { stroke: var(--otc-up); }
+	svg :global(.down path) { stroke: var(--otc-down); }
+	svg :global(.up rect) { fill: var(--otc-paper); stroke: var(--otc-up); stroke-width: 1.5; }
+	svg :global(.down rect), svg :global(.down.fill rect) { fill: var(--otc-down); stroke: var(--otc-down); }
+	svg :global(.up.fill rect) { fill: var(--otc-up); }
+	svg :global(.fill text) { font-size: 14px; }
+	svg :global(.axis) { stroke: var(--otc-rule); }
+	svg :global(.line) { stroke: var(--otc-entry); stroke-width: 2.5; fill: none; }
+	svg :global(.tick) { fill: var(--otc-muted); font-size: 15px; }
+	svg :global(.cell) { fill: var(--otc-panel); }
+	svg :global(.cell.poc), svg :global(.poc) { fill: var(--otc-level); fill-opacity: 0.3; }
+	svg :global(.n) { font-size: 19px; }
+	svg :global(.x) { font-size: 14px; fill: var(--otc-muted); }
+	svg :global(.n.buy) { fill: var(--otc-up); font-weight: 700; }
+	svg :global(.n.sell) { fill: var(--otc-down); font-weight: 700; }
+	svg :global(.body) { stroke-width: 7; fill: none; }
+	svg :global(.body.up) { stroke: var(--otc-up); }
+	svg :global(.body.down) { stroke: var(--otc-down); }
+	svg :global(.d) { font-weight: 700; font-size: 18px; }
+	svg :global(.bar) { fill: var(--otc-muted); fill-opacity: 0.3; }
+	svg :global(.area-bar) { fill: var(--otc-muted); fill-opacity: 0.65; }
+	svg :global(.poc-bar) { fill: var(--otc-level); }
+	svg :global(.guide) { stroke: var(--otc-level); stroke-dasharray: 4 4; }
+	svg :global(.mark) { fill: var(--otc-level); font-weight: 600; }
+	svg :global(.band) { fill: var(--otc-panel); }
+	svg :global(.initial) { stroke: var(--otc-entry); stroke-width: 4; }
+	svg :global(.letter) { font-size: 20px; }
+</style>
