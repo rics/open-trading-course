@@ -3,7 +3,9 @@
 Free and open trading course in multiple languages, with short lessons and animated charts.
 Curso aberto e gratuito de trading em vários idiomas, com aulas curtas e gráficos animados.
 
-**In production.** Educational content only, not investment advice. / **Em produção.** Conteúdo educativo, não é recomendação de investimento.
+**Read it / Leia:** [English](https://rics.github.io/open-trading-course/en/) · [Português](https://rics.github.io/open-trading-course/pt-br/)
+
+Educational content only, not investment advice. / Conteúdo educativo, não é recomendação de investimento.
 
 ## Run it
 

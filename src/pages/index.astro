@@ -9,6 +9,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 		<meta name="viewport" content="width=device-width" />
 		{!LAUNCHED && <meta name="robots" content="noindex" />}
 		<title>Formação Livre em Trading / Open Trading Course</title>
+		<meta name="description" content="Curso aberto e gratuito de trading, em português e inglês. / Free and open trading course, in English and Portuguese." />
+		<meta property="og:title" content="Formação Livre em Trading / Open Trading Course" />
+		<meta property="og:description" content="Curso aberto e gratuito de trading, em português e inglês. / Free and open trading course, in English and Portuguese." />
+		<meta property="og:image" content={new URL(`${base}/share/pt-br.png`, Astro.site)} />
+		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="icon" href={`${base}/favicon.svg`} />
 		<script is:inline define:vars={{ base }}>
 			location.replace(`${base}/${/^pt/i.test(navigator.language) ? 'pt-br' : 'en'}/`);
