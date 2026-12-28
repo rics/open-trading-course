@@ -1,0 +1,12 @@
+{
+  "title": "The same rule, three people, a hundred trades",
+  "alt.main": "Three result curves in R over one hundred trades with the same rule. Ana ends at plus 27, Ben at plus 9 after passing through minus 12, and Carl at minus 6.",
+  "x": "trades, from 0 to 100",
+  "a": "Ana: +27R",
+  "b": "Ben: +9R",
+  "c": "Carl: −6R",
+  "s1": "<strong>Ana was lucky early and ended at +27R.</strong> She thinks she is good at this.",
+  "s2": "<strong>Ben spent 70 trades in the red before ending at +9R.</strong> Many people would have switched rules by the twentieth.",
+  "s3": "<strong>Carl ended at −6R without doing anything wrong.</strong> The rule is the same as the other two had.",
+  "source": "Simulation: 40% win rate, 2R gains, 1R losses and a cost of 0.05R per trade."
+}

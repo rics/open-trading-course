@@ -1,0 +1,12 @@
+{
+  "title": "A mesma regra, três pessoas, cem operações",
+  "alt.main": "Três curvas de resultado em R ao longo de cem operações com a mesma regra. Ana termina em mais 27, Beto em mais 9 depois de passar por menos 12, e Caio em menos 6.",
+  "x": "operações, de 0 a 100",
+  "a": "Ana: +27R",
+  "b": "Beto: +9R",
+  "c": "Caio: −6R",
+  "s1": "<strong>Ana teve sorte cedo e terminou com +27R.</strong> Ela acha que é boa nisso.",
+  "s2": "<strong>Beto ficou 70 operações no vermelho antes de terminar com +9R.</strong> Muita gente teria trocado de regra na vigésima.",
+  "s3": "<strong>Caio terminou com −6R, sem errar nada.</strong> A regra é a mesma dos outros dois.",
+  "source": "Simulação: 40% de acerto, ganho de 2R, perda de 1R e custo de 0,05R por operação."
+}

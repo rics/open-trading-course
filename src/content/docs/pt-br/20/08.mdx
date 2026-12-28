@@ -1,0 +1,59 @@
+---
+title: "Primeiros 100 trades: o que esperar"
+lesson: "20.08"
+question: "O que esperar das minhas primeiras 100 operações?"
+description: "Mesmo com uma regra que funciona, espere uma queda de 10R, sete perdas seguidas e semanas no vermelho. Os números antes de começar."
+level: essential
+minutes: 5
+tags: ["começo", "estatística"]
+synonyms: ["primeiros trades", "100 trades", "sequência de perdas", "drawdown inicial"]
+prerequisites: ["13.13", "20.07"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Espere passar boa parte do caminho no vermelho, mesmo com uma regra que funciona.** Quem não sabe disso antes troca de regra na pior hora.
+
+<LessonChart scene="first-hundred" />
+
+## O que é normal
+
+Simulamos cem operações, 40 mil vezes, com essa mesma regra, que é **boa** na média:
+
+| Em 100 operações | Metade das pessoas passa de | Uma em cada dez passa de |
+| --- | --- | --- |
+| Maior queda | 11R | 18R |
+| Maior sequência de perdas | 7 | 10 |
+
+E **16% terminam no prejuízo**, sem ter errado nada. Com 0,5% de risco por operação, uma queda de 11R tira cerca de 5,5% da conta. Com 3%, tira mais de um quarto dela.
+
+A simulação supõe que a regra funciona. A sua pode não funcionar, e é por isso que o risco é pequeno.
+
+## O que avaliar em cada fase
+
+- **De 1 a 20: você.** A ordem saiu certa? O stop estava lá? Você seguiu a regra?
+- **De 21 a 50: a execução.** Quanto custou cada operação, com slippage? Está perto do teste?
+- **De 51 a 100: a regra**, ainda com cuidado. Compare com a pior queda do histórico, e não com a sua expectativa.
+
+## O que vai parecer errado e é normal
+
+- Perder em um setup perfeito.
+- Ganhar em uma operação que quebrou a regra. É o resultado mais perigoso.
+- O preço ir ao alvo logo depois de bater no seu stop.
+- Tédio.
+
+## O que não é normal
+
+Quebrar o limite do dia, aumentar a mão para recuperar, esconder o resultado de alguém da família. Em qualquer um desses casos, pare e volte para a demo.
+
+<Mistake>
+Aumentar o risco depois de vinte operações boas. Nesse ponto, ainda não dá para separar sorte de método. A queda normal chega depois, com a posição maior.
+</Mistake>
+
+<Exercise>
+Você fez 25 operações, está em −6R e seguiu a regra em 24 delas. O que faz?
+
+<Fragment slot="answer">
+Continua igual. Está dentro do normal para uma regra boa, e também para uma ruim. Ainda não dá para saber. O que você pode avaliar, a execução, está ótima.
+</Fragment>
+</Exercise>

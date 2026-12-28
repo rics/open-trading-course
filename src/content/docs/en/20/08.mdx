@@ -1,0 +1,60 @@
+---
+title: "Your first 100 trades: what to expect"
+lesson: "20.08"
+question: "What should I expect from my first 100 trades?"
+description: "Even with a rule that works, expect a 10R fall, seven losses in a row and weeks in the red. The numbers, before you start."
+level: essential
+minutes: 5
+tags: ["getting started", "statistics"]
+synonyms: ["first trades", "100 trades", "losing streak", "early drawdown"]
+prerequisites: ["13.13", "20.07"]
+sourceHash: "4341b74b117c"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Expect to spend a good part of the way in the red, even with a rule that works.** People who do not know this in advance switch rules at the worst time.
+
+<LessonChart scene="first-hundred" />
+
+## What is normal
+
+We simulated a hundred trades, 40,000 times, with this same rule, which is **good** on average:
+
+| In 100 trades | Half of people go beyond | One in ten goes beyond |
+| --- | --- | --- |
+| Largest fall | 11R | 18R |
+| Longest losing streak | 7 | 10 |
+
+And **16% end at a loss** without doing anything wrong. At 0.5% risk per trade, an 11R fall takes about 5.5% of the account. At 3%, it takes more than a quarter of it.
+
+The simulation assumes the rule works. Yours may not, and that is why the risk is small.
+
+## What to judge at each stage
+
+- **1 to 20: you.** Did the order go out right? Was the stop there? Did you follow the rule?
+- **21 to 50: the execution.** What did each trade cost, slippage included? Is it close to the test?
+- **51 to 100: the rule**, still with care. Compare it with the worst fall in the history, not with your hopes.
+
+## What will feel wrong and is normal
+
+- Losing on a perfect setup.
+- Winning on a trade that broke the rule. It is the most dangerous result.
+- Price going to the target right after hitting your stop.
+- Boredom.
+
+## What is not normal
+
+Breaking the daily limit, raising your size to win it back, hiding the result from someone in your family. In any of these cases, stop and go back to demo.
+
+<Mistake>
+Raising the risk after twenty good trades. At that point you still cannot tell luck from method. The normal fall comes later, with the larger position.
+</Mistake>
+
+<Exercise>
+You have made 25 trades, you are at −6R and you followed the rule in 24 of them. What do you do?
+
+<Fragment slot="answer">
+Carry on as you are. It is within the normal range for a good rule, and also for a bad one. It is too early to know. What you can judge, the execution, is excellent.
+</Fragment>
+</Exercise>
