@@ -1,0 +1,10 @@
+{
+  "title": "O que a empresa vale e o que pagam por ela",
+  "alt.main": "Uma linha de valor sobe devagar. O preço oscila acima e abaixo dela.",
+  "x": "trimestres",
+  "v": "valor estimado",
+  "p": "preço",
+  "s1": "<strong>A análise fundamentalista estima esta linha.</strong> Ela depende de lucros futuros, então cada pessoa desenha a sua.",
+  "s2": "<strong>A análise técnica acompanha esta outra:</strong> o preço que as pessoas aceitam pagar hoje.",
+  "s3": "<strong>O preço passou mais de um ano longe do valor, duas vezes.</strong> Quem entrou certo na empresa e errado no momento esperou muito."
+}
