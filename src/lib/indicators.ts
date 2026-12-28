@@ -32,6 +32,18 @@ export function vwap(bars: Bar[], resets: (i: number) => boolean): Values {
 		return money / volume;
 	});
 }
+/** Typical distance between price and the VWAP since the last reset, weighted by volume. */
+export function vwapDeviation(bars: Bar[], resets: (i: number) => boolean): Values {
+	const price = typical(bars);
+	let [money, squares, volume] = [0, 0, 0];
+	return bars.map((k, i) => {
+		if (resets(i)) [money, squares, volume] = [0, 0, 0];
+		money += price[i] * k.v!;
+		squares += price[i] ** 2 * k.v!;
+		volume += k.v!;
+		return Math.sqrt(Math.max(0, squares / volume - (money / volume) ** 2));
+	});
+}
 /** Up and down changes turned into a scale from 0 to 100. */
 const balance = (up: Values, down: Values) => up.map((u, i) => (u + down[i] === 0 ? 50 : (100 * u) / (u + down[i])));
 const changes = (v: Values, side: number) => v.map((x, i) => (i ? Math.max(0, (x - v[i - 1]) * side) : NaN));
