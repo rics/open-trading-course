@@ -1,0 +1,17 @@
+{
+  "title": "Os mesmos fundos, marcados de dois jeitos",
+  "tab.line": "Com uma linha",
+  "tab.zone": "Com uma faixa",
+  "alt.line": "Uma linha em 85,8 é ultrapassada por dois fundos, em 85,1 e 85,5.",
+  "alt.zone": "Uma faixa de 85,1 a 86,2 contém os três fundos.",
+  "line": "linha em 85,8",
+  "over": "passou 0,7",
+  "over2": "passou 0,3",
+  "zone": "suporte de 85,1 a 86,2",
+  "a1": "<strong>O primeiro fundo para em 85,8.</strong> Uma linha exata parece perfeita.",
+  "a2": "<strong>O segundo passa da linha em 0,7.</strong> Rompeu? O preço logo volta a subir.",
+  "a3": "<strong>O terceiro passa em 0,3.</strong> Quem usou a linha com stop colado saiu duas vezes, no pior momento.",
+  "b1": "<strong>Comece por um fundo.</strong> A marca ainda é só um rascunho.",
+  "b2": "<strong>Alargue até pegar as mínimas e os corpos próximos.</strong> A faixa vai de 85,1 a 86,2.",
+  "b3": "<strong>Os três fundos cabem.</strong> A pergunta deixa de ser \"tocou?\" e passa a ser \"segurou a região?\"."
+}
