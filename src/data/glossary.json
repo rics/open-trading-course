@@ -700,5 +700,76 @@
       "term": "Context",
       "definition": "What surrounds a candle: direction, area and room to the next obstacle."
     }
+  },
+  {
+    "id": "impulse",
+    "lessons": [
+      "04.05"
+    ],
+    "pt-br": {
+      "term": "Impulso",
+      "definition": "Trecho forte do movimento, a favor da tendência."
+    },
+    "en": {
+      "term": "Impulse",
+      "definition": "The strong stretch of a move, in the direction of the trend."
+    }
+  },
+  {
+    "id": "range",
+    "lessons": [
+      "04.04",
+      "04.15"
+    ],
+    "pt-br": {
+      "term": "Range",
+      "definition": "Mercado lateral com topo e fundo reconhecíveis."
+    },
+    "en": {
+      "term": "Range",
+      "definition": "A sideways market with a recognizable top and bottom."
+    }
+  },
+  {
+    "id": "false-breakout",
+    "lessons": [
+      "04.13"
+    ],
+    "pt-br": {
+      "term": "Rompimento falso",
+      "definition": "Fechamento fora de uma região, seguido de volta para dentro dela."
+    },
+    "en": {
+      "term": "False breakout",
+      "definition": "A close outside an area, followed by a return inside it."
+    }
+  },
+  {
+    "id": "retest",
+    "lessons": [
+      "04.14"
+    ],
+    "pt-br": {
+      "term": "Reteste",
+      "definition": "Volta do preço a uma região que ele acabou de romper."
+    },
+    "en": {
+      "term": "Retest",
+      "definition": "The return of price to an area it has just broken."
+    }
+  },
+  {
+    "id": "polarity",
+    "lessons": [
+      "04.11"
+    ],
+    "pt-br": {
+      "term": "Troca de polaridade",
+      "definition": "Quando um suporte perdido passa a funcionar como resistência, ou o contrário."
+    },
+    "en": {
+      "term": "Polarity change",
+      "definition": "When a lost support starts working as resistance, or the reverse."
+    }
   }
 ]

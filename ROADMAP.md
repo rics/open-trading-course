@@ -29,7 +29,7 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 - [x] Módulo 1 (15 aulas, quiz e prática)
 - [x] Módulo 2 (12 aulas, quiz e prática)
 - [x] Módulo 3 (1 aula; quiz e prática quando o módulo ficar completo)
-- [ ] Módulo 4 (15 aulas, quiz e prática)
+- [x] Módulo 4 (15 aulas, quiz e prática)
 - [ ] Módulo 5 (12 aulas, quiz e prática)
 - [ ] Módulo 6 (11 aulas, quiz e prática)
 - [ ] Módulo 7 (6 aulas, quiz e prática)

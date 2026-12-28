@@ -1,0 +1,86 @@
+{
+  "title": "Oito perguntas sobre o Módulo 4",
+  "ask": "Se errar mais de duas, releia as aulas indicadas antes de seguir.",
+  "items": [
+    {
+      "q": "Pela regra do curso, quando um topo está confirmado?",
+      "options": [
+        "No próprio candle da máxima",
+        "Depois de dois candles com máximas menores",
+        "Quando o preço volta ao início"
+      ],
+      "answer": 1,
+      "why": "A confirmação sempre chega com atraso. (Aula 04.01)"
+    },
+    {
+      "q": "Topos em 30, 33 e 36. Fundos em 27, 29 e 31. O que é isso?",
+      "options": [
+        "Tendência de alta",
+        "Tendência de baixa",
+        "Lateral"
+      ],
+      "answer": 0,
+      "why": "Topos e fundos sobem. (Aula 04.02)"
+    },
+    {
+      "q": "Em uma tendência de baixa, o que mostra que a sequência acabou?",
+      "options": [
+        "Um candle de alta",
+        "O preço passar do último topo",
+        "Três dias sem cair"
+      ],
+      "answer": 1,
+      "why": "Enquanto o último topo segura, a estrutura de baixa continua. (Aula 04.03)"
+    },
+    {
+      "q": "Um impulso foi de 60 a 70. O preço recua até 65. Quanto devolveu?",
+      "options": [
+        "5%",
+        "50%",
+        "65%"
+      ],
+      "answer": 1,
+      "why": "5 de 10 pontos. (Aula 04.06)"
+    },
+    {
+      "q": "A faixa de suporte vai de 20,0 a 20,6. Qual candle rompe pela regra?",
+      "options": [
+        "Mínima 19,5, fechamento 20,3",
+        "Mínima 19,4, fechamento 19,5",
+        "Mínima 19,9, fechamento 20,1"
+      ],
+      "answer": 1,
+      "why": "Só ele fecha fora da faixa. (Aula 04.12)"
+    },
+    {
+      "q": "O preço fechou acima da resistência e, dois candles depois, fechou de volta dentro dela. O que houve?",
+      "options": [
+        "Um reteste",
+        "Um rompimento falso",
+        "Uma nova tendência"
+      ],
+      "answer": 1,
+      "why": "No reteste, o preço volta à faixa, mas não fecha do outro lado. (Aulas 04.13 e 04.14)"
+    },
+    {
+      "q": "Onde um range oferece a melhor conta entre ganho e risco?",
+      "options": [
+        "No meio",
+        "Perto das bordas",
+        "Em qualquer lugar"
+      ],
+      "answer": 1,
+      "why": "Perto da borda, o stop fica curto e o alvo, longe. (Aula 04.15)"
+    },
+    {
+      "q": "O gráfico de 1 hora está em alta e o de 15 minutos, em baixa. Qual é a leitura mais provável?",
+      "options": [
+        "Um dos gráficos está errado",
+        "Uma correção dentro de uma alta",
+        "O preço vai despencar"
+      ],
+      "answer": 1,
+      "why": "Cada timeframe mostra uma estrutura. (Aula 04.19)"
+    }
+  ]
+}
