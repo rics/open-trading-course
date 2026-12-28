@@ -1,0 +1,22 @@
+{
+  "title": "At yesterday's high: back or onward?",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "Price goes beyond yesterday's high, at 53.8, and closes back at 53.2. Sell at 52.8, stop at 54.4 and target at 50.4, which is reached.",
+  "alt.bad": "Price goes beyond yesterday's high, at 53.8, and closes back at 53.2. Sell at 52.8. Price turns back and hits the stop at 54.4.",
+  "alt.skip": "Price goes beyond yesterday's high, closes above it and keeps rising.",
+  "entry": "sell 52.8",
+  "stop": "stop 54.4",
+  "target": "target 50.4",
+  "yh": "yesterday's high",
+  "s1": "<strong>Context.</strong> Yesterday's high is marked at 53.8. Today's price rises to it.",
+  "s2": "<strong>Signal.</strong> Price goes beyond yesterday's high and closes back below it, with a long wick.",
+  "s3": "<strong>Trigger.</strong> The next candle passes the low of the signal. The sale happens there.",
+  "s4": "<strong>Stop above the wick, target before today's low.</strong> Risk of 1.6 and gain of 2.4, or 1.5R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.5R, minus costs.",
+  "b5": "<strong>Price goes beyond yesterday's high again and hits the stop.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>The same arrival</strong> at yesterday's high.",
+  "k2": "<strong>The candle closes above it.</strong> There was no rejection. The sale is discarded.",
+  "k3": "<strong>Price carries on.</strong> Selling just because \"it reached the high\" would have been a mistake."
+}

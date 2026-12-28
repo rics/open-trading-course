@@ -1,0 +1,76 @@
+---
+title: "Previous day's high/low as a trigger"
+lesson: "14.24"
+question: "What do you do when price reaches yesterday's high or low?"
+description: "Complete rule for using the previous day's high and low as a trigger: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "day trading", "support and resistance"]
+synonyms: ["PDH", "PDL", "previous day high", "previous day low"]
+prerequisites: ["04.24", "06.19", "14.02"]
+sourceHash: "4c11d91ca2e8"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Yesterday's high is a level many people can see, with orders on both sides of it. This setup **waits for a candle to close and lets the close decide the side**.
+
+The complete rule below is for the rejection, with a sale. If the candle closes beyond the level, use the breakout rule (lesson 14.02).
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-previous-day" />
+
+## Context where it applies
+
+1. **Yesterday's high and low marked before the open.**
+2. **Price reaches the level for the first time today.**
+3. **Room within the day**: at least 1.5R fits before today's low.
+
+## Entry trigger
+
+1. Price goes beyond yesterday's high.
+2. In the same candle or the next, it **closes back** below it.
+3. Sell stop order one tick below the low of that candle, at 52.8, valid for the next candle.
+
+## Stop
+
+Above the wick: 54.4, with a risk of 1.6.
+
+## Target
+
+Before today's low: 50.4. That is 2.4 of gain, or 1.5R.
+
+## When not to trade
+
+- The candle closes beyond the level.
+- It is a strongly trending day, with the VWAP sloping well upward.
+- Price has already tested the level several times today.
+- Yesterday was a tiny day. Its high and low sit inside the noise.
+
+## The decision in one line
+
+| The candle... | You... |
+| --- | --- |
+| went beyond and closed back | look for the rejection |
+| went beyond and closed there | look for the breakout |
+| never got there | wait |
+
+## How to test it
+
+1. Record every arrival at the level, with the result of both paths.
+2. Separate by time of day. The first hour behaves differently from midday.
+3. Compare with an arbitrary level, drawn at random near price. If the results are the same, yesterday's high adds nothing in your market.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Leaving a limit sell order exactly at yesterday's high. On the days when price breaks out and carries on, it always gets filled.
+</Mistake>
+
+<Exercise>
+Price went beyond yesterday's high and the candle closed exactly on it. What now?
+
+<Fragment slot="answer">
+The rule asks for a close below, and that did not happen. It did not close beyond it either. Wait for the next candle. A good rule also says when there is no answer yet.
+</Fragment>
+</Exercise>
