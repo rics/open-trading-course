@@ -1,0 +1,51 @@
+---
+title: "Market Profile / TPO"
+lesson: "09.19"
+question: "O que é o Market Profile?"
+description: "Cada letra é meia hora, empilhada nos preços visitados. Mostra tempo em cada preço, e não volume."
+level: essential
+minutes: 4
+tags: ["fluxo", "leilão"]
+synonyms: ["Market Profile", "TPO", "initial balance", "Steidlmayer"]
+prerequisites: ["09.17"]
+---
+
+import { FlowMap, Mistake, Exercise } from '@lesson';
+
+**O Market Profile mostra quanto tempo o mercado passou em cada preço. Cada letra é um período de meia hora, chamado TPO.** Foi criado por **Peter Steidlmayer** na bolsa de Chicago, nos anos 1980.
+
+## Um dia em letras
+
+<FlowMap kind="tpo" />
+
+## Como ler
+
+- **Linhas longas:** o preço voltou ali em vários períodos. Foi aceito.
+- **Letras sozinhas na ponta:** visitou uma vez e saiu. Foi rejeitado.
+- **Primeira hora** (*initial balance*): a faixa de A e B. Muitos comparam o resto do dia com ela.
+
+## Tipos de dia
+
+| Dia | Formato |
+| --- | --- |
+| **Equilíbrio** | Barriga no meio, faixa inicial larga |
+| **Tendência** | Fino e comprido, as letras vão em fila |
+| **Dois equilíbrios** | Duas barrigas |
+
+Você só sabe o tipo no fim. Durante o dia, trabalhe com hipóteses.
+
+## TPO ou perfil de volume?
+
+Costumam ser parecidos. O TPO nasceu quando o volume por preço não estava disponível. Hoje, muitos preferem o volume. O TPO continua útil onde o volume não é confiável.
+
+<Mistake>
+Decorar os tipos de dia e tentar adivinhar o de hoje às dez da manhã. A graça do método é acompanhar, e não prever.
+</Mistake>
+
+<Exercise>
+No perfil acima, compare a faixa de A e B com a do dia inteiro. O dia cresceu para que lado?
+
+<Fragment slot="answer">
+Depende do sorteio. Se as letras seguintes saíram só para cima, houve extensão para cima, e a barriga se deslocou para lá.
+</Fragment>
+</Exercise>
