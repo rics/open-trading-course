@@ -1,0 +1,52 @@
+---
+title: "Preço médio a favor da posição (piramidar)"
+lesson: "11.09"
+question: "Vale aumentar uma posição que está ganhando?"
+description: "É o jeito mais seguro de crescer uma posição, se o stop de tudo subir junto. Mesmo assim, um recuo pode levar o lucro."
+level: essential
+minutes: 4
+tags: ["risco", "piramidar"]
+synonyms: ["pyramiding", "piramidar", "adicionar a favor"]
+prerequisites: ["11.08", "06.29"]
+---
+
+import { AddLab, Mistake, Exercise } from '@lesson';
+
+**Piramidar é aumentar a posição depois que o mercado deu razão.** O tamanho grande só existe nas operações que andam. O preço disso é uma média pior e um lucro mais frágil.
+
+## Os dois finais
+
+<AddLab mode="up" />
+
+## A regra que torna isso possível
+
+**A cada compra nova, o stop de tudo sobe.** O risco total nunca pode passar do que era na primeira entrada.
+
+| Etapa | Posição | Stop | Se der errado |
+| --- | --- | --- | --- |
+| Compra em 100 | 1 | 95 | −5 |
+| Compra em 105 | 2 | 100 | 0 − 5 = −5 |
+| Compra em 110 | 3 | 105 | +5 + 0 − 5 = 0 |
+
+## Como fazer
+
+1. Adicione só depois de uma **estrutura nova**: um recuo que segurou, um rompimento com fechamento.
+2. Partes **iguais ou menores** que a primeira. Uma pirâmide de cabeça para baixo cai com um sopro.
+3. Duas ou três adições no máximo.
+4. Decida antes de entrar.
+
+## Quando não serve
+
+Em alvos curtos, em mercado lateral e quando a adição não cabe em um stop técnico. É ferramenta de tendência longa (aula 10.14).
+
+<Mistake>
+Adicionar no topo, na empolgação, a maior parte da posição. A média sobe tanto que o primeiro recuo normal vira prejuízo.
+</Mistake>
+
+<Exercise>
+Compra em 50 com stop em 48. Em 54, você quer dobrar com stop em 52 para tudo. Qual é o resultado se o stop for atingido?
+
+<Fragment slot="answer">
+A primeira ganha 2, e a segunda perde 2: zero. O risco novo está pago pelo lucro que já existia.
+</Fragment>
+</Exercise>
