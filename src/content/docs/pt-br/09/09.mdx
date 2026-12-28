@@ -1,0 +1,50 @@
+---
+title: "Iceberg: ordem grande escondida em pedaços"
+lesson: "09.09"
+question: "O que é uma ordem iceberg?"
+description: "Uma ordem grande que mostra só um pedaço por vez. Compare o que a tela mostra com o que já foi negociado."
+level: essential
+minutes: 3
+tags: ["fluxo", "ordens"]
+synonyms: ["iceberg order", "quantidade aparente", "ordem escondida"]
+prerequisites: ["09.07"]
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**A iceberg é uma ordem grande que aparece em pedaços. Quando um acaba, o próximo entra na fila.** É permitida e serve para não assustar o mercado com o tamanho todo.
+
+## Compare a tela com o Total
+
+<FlowLab scene="iceberg" />
+
+## Como perceber
+
+- A quantidade em um preço é consumida e **volta** ao mesmo número.
+- O total negociado ali passa muito do que a tela mostrou.
+- O preço não anda, apesar da agressão. É uma forma de absorção.
+
+Na B3, o campo se chama **quantidade aparente**. Você define o total e quanto quer mostrar.
+
+## O que ela diz
+
+Que alguém quer um tamanho grande **naquele preço**. Não diz por quê. Pode ser um fundo comprando por semanas, uma proteção ou a saída de uma posição.
+
+## O que ela não diz
+
+- Quanto ainda falta.
+- Se quem pôs vai defender o preço ou desistir.
+
+Há também quem divida ordens com robôs, sem usar o recurso da bolsa. O efeito na tela é parecido.
+
+<Mistake>
+Comprar encostado em uma iceberg de compra, certo de que ela segura. Quando o último pedaço é executado, não há aviso.
+</Mistake>
+
+<Exercise>
+A tela mostra sempre 50 na venda a 30,10, e já saíram 900 ali. Quanto falta?
+
+<Fragment slot="answer">
+Não dá para saber. Pode ser zero. O que se sabe é que alguém vendeu pelo menos 900 sem subir o preço.
+</Fragment>
+</Exercise>
