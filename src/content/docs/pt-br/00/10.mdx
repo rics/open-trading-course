@@ -1,0 +1,47 @@
+---
+title: "Quanto dinheiro é preciso para operar de verdade"
+lesson: "00.10"
+question: "Quanto capital é preciso para operar com dinheiro real?"
+description: "O capital mínimo sai do risco por operação, e não da margem que a corretora exige. Veja como calcular o seu."
+level: essential
+minutes: 4
+tags: ["fundamentos", "risco", "capital"]
+synonyms: ["capital mínimo", "margem mínima", "quanto investir", "account size"]
+prerequisites: ["00.06"]
+---
+
+import { LessonChart, CapitalLab, Mistake, Exercise } from '@lesson';
+
+**O suficiente para que uma perda normal seja uma parte pequena da conta.** O valor muda para cada pessoa e mercado, porque depende de quanto você perde quando o stop é acionado.
+
+## O peso da mesma perda
+
+<LessonChart scene="capital-risk" />
+
+## A conta
+
+> Capital mínimo = perda no stop, com a menor posição possível ÷ risco máximo por operação
+
+Se a menor posição que você consegue abrir perde R$ 50 no stop, e você aceita arriscar 1% por operação, precisa de R$ 50 ÷ 0,01 = **R$ 5.000**.
+
+<CapitalLab />
+
+## Margem não é capital
+
+A corretora pode deixar você abrir uma posição com muito pouco dinheiro. Esse valor é a **margem**, uma garantia mínima. Ele responde "quanto preciso para apertar o botão?", e não "quanto preciso para aguentar uma sequência ruim?".
+
+## Que dinheiro pode entrar
+
+Só o que você pode perder inteiro sem mudar sua vida. Não entra reserva de emergência, dinheiro de contas a pagar, empréstimo nem dinheiro de outra pessoa.
+
+<Mistake>
+Começar com pouco dinheiro e compensar arriscando mais por operação. Com 20% de risco, cinco perdas seguidas zeram a conta, e cinco perdas seguidas são comuns.
+</Mistake>
+
+<Exercise>
+Use o simulador com um stop de R$ 80. Qual é a conta mínima com risco de 1%? E com 5%? Qual delas você conseguiria manter depois de dez perdas seguidas?
+
+<Fragment slot="answer">
+Com 1%, R$ 8.000. Com 5%, R$ 1.600. Depois de dez perdas de R$ 80, a primeira conta ainda tem 90% do capital, e a segunda, metade. Se a conta mínima ficou acima do que você tem, procure um mercado com posição menor ou continue na conta demo.
+</Fragment>
+</Exercise>

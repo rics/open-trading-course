@@ -1,0 +1,10 @@
+{
+  "title": "The same $100 loss in three accounts",
+  "alt.main": "Bars with the weight of a 100 dollar loss: 20% in a 500 account, 5% in a 2 thousand account and 1% in a 10 thousand account.",
+  "b1": "$500 account",
+  "b2": "$2,000",
+  "b3": "$10,000",
+  "s1": "<strong>In a $500 account, the loss takes 20%.</strong> Five losses in a row finish the money.",
+  "s2": "<strong>In a $2,000 account, it takes 5%.</strong> An ordinary bad run still does great damage.",
+  "s3": "<strong>In a $10,000 account, it takes 1%.</strong> You can be wrong many times and keep learning."
+}

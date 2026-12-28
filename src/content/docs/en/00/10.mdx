@@ -1,0 +1,48 @@
+---
+title: "How much money you need to trade for real"
+lesson: "00.10"
+question: "How much capital do you need to trade with real money?"
+description: "Minimum capital comes from the risk per trade, not from the margin the broker requires. See how to work out yours."
+level: essential
+minutes: 4
+tags: ["fundamentals", "risk", "capital"]
+synonyms: ["minimum capital", "account size", "minimum deposit", "capital mínimo"]
+prerequisites: ["00.06"]
+sourceHash: "0153299f4944"
+---
+
+import { LessonChart, CapitalLab, Mistake, Exercise } from '@lesson';
+
+**Enough for a normal loss to be a small part of the account.** The amount changes for each person and market, because it depends on how much you lose when the stop is hit.
+
+## The weight of the same loss
+
+<LessonChart scene="capital-risk" />
+
+## The math
+
+> Minimum capital = loss at the stop, with the smallest possible position ÷ maximum risk per trade
+
+If the smallest position you can open loses $50 at the stop, and you accept risking 1% per trade, you need $50 ÷ 0.01 = **$5,000**.
+
+<CapitalLab />
+
+## Margin is not capital
+
+The broker may let you open a position with very little money. That amount is the **margin**, a minimum guarantee. It answers "how much do I need to press the button?", not "how much do I need to survive a bad run?".
+
+## What money can go in
+
+Only what you can lose entirely without changing your life. That leaves out your emergency fund, bill money, loans and other people's money.
+
+<Mistake>
+Starting with little money and making up for it by risking more per trade. At 20% risk, five losses in a row empty the account, and five losses in a row are common.
+</Mistake>
+
+<Exercise>
+Use the simulator with a stop of $80. What is the minimum account at 1% risk? And at 5%? Which one could you keep going after ten losses in a row?
+
+<Fragment slot="answer">
+At 1%, $8,000. At 5%, $1,600. After ten losses of $80, the first account still has 90% of its capital, and the second has half. If the minimum account is more than you have, look for a market with smaller positions or stay on the demo account.
+</Fragment>
+</Exercise>
