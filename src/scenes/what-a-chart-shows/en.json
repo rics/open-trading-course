@@ -1,0 +1,10 @@
+{
+  "title": "What you can read on a chart",
+  "alt.main": "Price rises from 60 to 66, pulls back to 62.5, rises to 68 and returns to the area of 63.",
+  "zone": "area where the last fall stopped",
+  "now": "from here on, only guesses",
+  "s1": "<strong>Time runs across. Price runs up.</strong> Each figure sums up the trades of one period.",
+  "s2": "<strong>You can see the path.</strong> Price rose, pulled back and rose again, passing the previous high.",
+  "s3": "<strong>You can see where something happened.</strong> Price returned to the area where the last fall stopped.",
+  "s4": "<strong>You cannot see what comes next.</strong> The right edge is the present. The chart helps you prepare a plan, not guess the future."
+}

@@ -1,0 +1,10 @@
+{
+  "title": "O que dá para ler em um gráfico",
+  "alt.main": "Preço sobe de 60 a 66, recua a 62,5, sobe a 68 e volta para a região de 63.",
+  "zone": "região onde a queda parou antes",
+  "now": "daqui em diante, só hipóteses",
+  "s1": "<strong>Na horizontal, o tempo. Na vertical, o preço.</strong> Cada figura resume os negócios de um período.",
+  "s2": "<strong>Dá para ver o caminho.</strong> O preço subiu, recuou e subiu de novo, passando do topo anterior.",
+  "s3": "<strong>Dá para ver onde algo aconteceu.</strong> O preço voltou à região em que a última queda parou.",
+  "s4": "<strong>Não dá para ver o que vem depois.</strong> A borda direita é o presente. O gráfico ajuda a preparar um plano, não a adivinhar."
+}
