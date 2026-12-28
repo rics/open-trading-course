@@ -1,0 +1,16 @@
+{
+  "title": "The same minute, on two exchanges",
+  "tab.near": "Exchange A",
+  "tab.other": "Exchange B",
+  "alt.near": "A wick goes from 49 to 43.2 and back in the same candle.",
+  "alt.other": "At the same moment, the low was 47.4.",
+  "tight": "stop at 47.6",
+  "low": "low: 43.2",
+  "low2": "low: 47.4",
+  "a1": "<strong>Long, with the stop at 47.6.</strong>",
+  "a2": "<strong>A large sale empties the book of this exchange, and price touches 43.2.</strong> The market stop can fill anywhere along that wick.",
+  "a3": "<strong>After that, price goes on up without you.</strong> Now look at the other exchange.",
+  "b1": "<strong>The same coin, at the same time.</strong>",
+  "b2": "<strong>Here the low was 47.4.</strong> The stop filled too, but close to the price you set.",
+  "b3": "<strong>The wick of one exchange is not the whole market.</strong> Compare before drawing a conclusion."
+}

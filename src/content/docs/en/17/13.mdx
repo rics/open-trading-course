@@ -1,0 +1,62 @@
+---
+title: "Extreme volatility and long wicks"
+lesson: "17.13"
+question: "Why do crypto candles have such long wicks?"
+description: "Because the book is thin at times and there are many leveraged positions. See how that affects the stop and the size."
+level: essential
+minutes: 5
+tags: ["crypto", "volatility", "stop loss"]
+synonyms: ["wick", "crypto volatility", "flash crash"]
+prerequisites: ["17.10", "07.11"]
+reviewed: 2026-12-28
+sourceHash: "78e94bdcbf4f"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Because, in some minutes, there are no orders on the other side.** A large sale or a series of liquidations goes through the book, price plunges and soon comes back. The wick remains.
+
+<LessonChart scene="crypto-wick" />
+
+## What to do about the stop
+
+| Idea | Result |
+| --- | --- |
+| Tight stop, large position | Out on any wick |
+| No stop, "because it always comes back" | One day it does not, and the account is over |
+| **Stop outside the common area, smaller position** | The same risk in money, fewer pointless exits |
+
+Use the ATR (lesson 07.11) to measure what is common in that coin. A stop smaller than one ATR of your timeframe is inside the noise.
+
+## Limit or market stop?
+
+- **Market:** you get out, but it may be far away.
+- **Limit:** the price is what you asked for, but it may not fill, and you stay inside the fall.
+
+To protect the account, prefer getting out. The bad price is the cost of the insurance.
+
+## Reading the wick
+
+A long wick at an important level, with volume, is a rejection as in other markets (lesson 02.07). But look at the same coin on another exchange. If the wick exists on only one, it was a lack of liquidity, not a message from the market.
+
+## Orders far below
+
+On 10 October 2025, some coins lost more than 40% for a few minutes. Those with an old, forgotten buy order were filled. Some made money. Others bought a coin that never came back.
+
+<Mistake>
+Marking support at the bottom of a wick that existed on only one exchange. Use the area where real trading took place.
+</Mistake>
+
+<Exercise>
+A coin's daily ATR is 6%. You trade the daily chart with a 2% stop. What tends to happen?
+
+<Fragment slot="answer">
+The stop is at a third of an ordinary day's move. Most exits will come from noise. Use a wider stop and a position three times smaller.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [October 10 crypto crash explained](https://www.coingecko.com/learn/october-10-crypto-crash-explained) (CoinGecko).
+</Sources>
