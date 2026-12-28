@@ -1,0 +1,59 @@
+---
+title: "Mercado centralizado x descentralizado: onde o fluxo é confiável"
+lesson: "09.26"
+question: "Em que mercados o fluxo é confiável?"
+description: "Onde tudo passa por um só book. Em ações americanas, forex e cripto, você vê só uma parte."
+level: essential
+minutes: 4
+tags: ["fluxo", "mercados"]
+synonyms: ["centralized market", "decentralized", "dark pool", "balcão", "OTC"]
+prerequisites: ["09.03"]
+reviewed: 2026-12-28
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+**O fluxo só conta a história inteira quando todos negociam no mesmo lugar.** Quando o ativo é negociado em vários, o seu book mostra uma parte, que pode ser pequena.
+
+## Completo, parcial ou só da corretora?
+
+<Quiz set="reliable-flow" />
+
+## Por mercado
+
+| Mercado | Situação |
+| --- | --- |
+| **Futuros** (B3, CME) | Um book por contrato. O melhor caso |
+| **Ações no Brasil** | Concentradas na B3. Muito bom |
+| **Ações nos EUA** | Várias bolsas, e cerca de metade do volume fora delas: 49,9% em outubro de 2026 |
+| **Forex à vista** | Balcão, sem bolsa central. Gira US$ 9,6 trilhões por dia no mundo, somando todos os instrumentos |
+| **Cripto** | Dezenas de corretoras. Cada uma com o seu fluxo |
+
+## O que fazer nos outros casos
+
+- **Forex:** se quer fluxo, olhe o futuro da moeda em Chicago. Ele acompanha o preço à vista, com volume de verdade.
+- **Ações americanas:** use o volume consolidado e dê menos peso ao book.
+- **Cripto:** prefira a corretora com mais negócios no par, ou um agregador.
+
+## Pergunta para a corretora
+
+"O volume que vocês mostram é da bolsa ou de vocês?" A resposta muda o que dá para concluir.
+
+<Mistake>
+Aplicar um método de fluxo de futuros no volume do MetaTrader em forex. Aquele número costuma ser a contagem de mudanças de preço, e não a quantidade negociada.
+</Mistake>
+
+<Exercise>
+Você opera EUR/USD e quer ver absorção. Onde procurar?
+
+<Fragment slot="answer">
+No contrato futuro de euro em Chicago, comparando os horários. No gráfico à vista, use só o preço.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultados em 28 de dezembro de 2026:
+
+- [U.S. Cash Equities October Volume Briefing](https://www.cboe.com/insights/posts/market-metrics-that-matter-u-s-cash-equities-october-volume-briefing) (Cboe, 2026).
+- [OTC foreign exchange turnover in April 2025](https://www.bis.org/statistics/rpfx25_fx.htm) (BIS).
+</Sources>

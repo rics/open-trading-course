@@ -1,0 +1,36 @@
+{
+  "title": "Is the flow here reliable?",
+  "ask": "Think about how many places the asset trades in.",
+  "options": [
+    "Almost complete",
+    "Partial",
+    "Broker only"
+  ],
+  "items": [
+    {
+      "q": "E-mini S&P 500 futures in Chicago",
+      "answer": 0,
+      "why": "A single book, with every trade."
+    },
+    {
+      "q": "EUR/USD at your forex broker",
+      "answer": 2,
+      "why": "There is no central exchange. The flow is only the broker's."
+    },
+    {
+      "q": "A heavily traded US stock",
+      "answer": 1,
+      "why": "About half the volume goes through off-exchange venues. Those trades appear afterwards, without a book."
+    },
+    {
+      "q": "Bitcoin on a crypto exchange",
+      "answer": 1,
+      "why": "It is real, but only that exchange's. There are dozens of others."
+    },
+    {
+      "q": "Euro futures in Chicago",
+      "answer": 0,
+      "why": "An exchange contract, with a single book."
+    }
+  ]
+}
