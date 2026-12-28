@@ -1,0 +1,10 @@
+{
+  "title": "O robô no anúncio e na conta, em R",
+  "alt.main": "A linha do anúncio sobe sem parar. A da conta segue igual até o dia da compra e depois cai.",
+  "x": "meses",
+  "t": "o que o anúncio sugeria",
+  "r": "o que aconteceu",
+  "s1": "<strong>A curva do teste sobe sem quedas.</strong> As regras foram escolhidas olhando para esse mesmo passado.",
+  "s2": "<strong>No mês 12, ele é ligado em uma conta real.</strong> Aparecem custos, slippage e dias que o teste não viu.",
+  "s3": "<strong>A linha real para de subir.</strong> Isso acontece com muitos robôs, e não prova que todos falham. Prova que a curva do teste não basta."
+}

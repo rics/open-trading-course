@@ -1,0 +1,10 @@
+{
+  "title": "The robot in the ad and in the account, in R",
+  "alt.main": "The line in the ad rises without stopping. The one in the account is the same until the purchase and then falls.",
+  "x": "months",
+  "t": "what the ad suggested",
+  "r": "what happened",
+  "s1": "<strong>The test curve rises without falls.</strong> The rules were chosen while looking at that same past.",
+  "s2": "<strong>In month 12, it is switched on in a real account.</strong> Costs, slippage and days the test never saw appear.",
+  "s3": "<strong>The real line stops rising.</strong> This happens to many robots, and does not prove that all fail. It proves that the test curve is not enough."
+}
