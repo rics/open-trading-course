@@ -1,0 +1,10 @@
+{
+  "title": "It left upward, came back and fell",
+  "alt.main": "In a downtrend, price rises to the resistance, forms an inside bar, passes the high with a wick and falls.",
+  "zone": "resistance",
+  "trap": "false exit",
+  "low": "mother bar low",
+  "s1": "<strong>An inside bar at a resistance, within a fall.</strong>",
+  "s2": "<strong>Price passes the high and returns in the same candle.</strong> Whoever bought the exit is trapped.",
+  "s3": "<strong>When it loses the mother bar's low, the buyers get out.</strong> Their sales help the fall."
+}
