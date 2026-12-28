@@ -1,0 +1,58 @@
+---
+title: "Dollar index (DXY) and correlation between pairs"
+lesson: "16.16"
+question: "Is the dollar strong, or is it just the euro that is weak?"
+description: "DXY measures the dollar against six currencies and helps separate the two. See what is inside it and where it misleads."
+level: essential
+minutes: 5
+tags: ["forex", "dollar", "correlation"]
+synonyms: ["DXY", "dollar index", "USDX"]
+prerequisites: ["16.05", "11.10"]
+reviewed: 2026-12-28
+sourceHash: "3fe7d3109b56"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Look at DXY together with the pair.** It measures the dollar against a basket of six currencies. If EUR/USD falls and DXY barely moves, the problem is the euro. If both move, it is the dollar.
+
+<CalcLab kind="dxy" />
+
+## What is inside
+
+Euro 57.6%, yen 13.6%, pound 11.9%, Canadian dollar 9.1%, Swedish krona 4.2% and Swiss franc 3.6%. The basket has existed since 1973 and changed only once, in 1999, when the euro replaced several currencies.
+
+Notice what is **not** there: China, Mexico, Brazil. With more than half in the euro, DXY is almost EUR/USD upside down.
+
+## Pairs that move together
+
+| The dollar rises | What usually happens |
+| --- | --- |
+| EUR/USD, GBP/USD, AUD/USD | They fall |
+| USD/JPY, USD/CHF, USD/CAD | They rise |
+
+Three positions in these pairs can be a single one, with three names. Before opening the second, ask: *if the dollar moves against me, do I lose on both?* If so, split the risk between them (lesson 11.10).
+
+## Where DXY misleads
+
+- The relation **changes**. In crises, the yen and the franc sometimes rise along with the dollar.
+- It does not say who will lead. Using DXY as an entry signal for EUR/USD is almost looking at the same chart twice.
+- For smaller currencies, local interest rates and politics weigh as much as DXY.
+
+<Mistake>
+Buying EUR/USD, GBP/USD and AUD/USD with 1% each, thinking you diversified. It was a bet of almost 3% against the dollar.
+</Mistake>
+
+<Exercise>
+In the simulator, the dollar rises 1% against the euro and the index falls. What did you have to do with the others?
+
+<Fragment slot="answer">
+Bring the dollar down against the other three bars. The euro pulls 0.58 points up, and they add up to 42.4% of the weight, so they need to fall by well over 1%.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [U.S. Dollar Index](https://www.ice.com/publicdocs/ICE_USDX_Brochure.pdf) (ICE): composition and history.
+</Sources>

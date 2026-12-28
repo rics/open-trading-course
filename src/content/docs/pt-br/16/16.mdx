@@ -1,0 +1,57 @@
+---
+title: "Índice do dólar (DXY) e correlação entre pares"
+lesson: "16.16"
+question: "O dólar está forte ou é só o euro que está fraco?"
+description: "O DXY mede o dólar contra seis moedas e ajuda a separar as duas coisas. Veja o que ele tem dentro e onde engana."
+level: essential
+minutes: 5
+tags: ["forex", "dólar", "correlação"]
+synonyms: ["DXY", "índice do dólar", "dollar index", "USDX"]
+prerequisites: ["16.05", "11.10"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Olhe o DXY junto com o par.** Ele mede o dólar contra uma cesta de seis moedas. Se o EUR/USD cai e o DXY quase não se mexe, o problema é do euro. Se os dois se movem, é o dólar.
+
+<CalcLab kind="dxy" />
+
+## O que há dentro
+
+Euro 57,6%, iene 13,6%, libra 11,9%, dólar canadense 9,1%, coroa sueca 4,2% e franco suíço 3,6%. A cesta existe desde 1973 e só mudou uma vez, em 1999, quando o euro substituiu várias moedas.
+
+Repare no que **não** está lá: China, México, Brasil. Com mais da metade no euro, o DXY é quase um EUR/USD de cabeça para baixo.
+
+## Pares que andam juntos
+
+| Dólar sobe | O que costuma acontecer |
+| --- | --- |
+| EUR/USD, GBP/USD, AUD/USD | Caem |
+| USD/JPY, USD/CHF, USD/CAD | Sobem |
+
+Três posições nesses pares podem ser uma só, com três nomes. Antes de abrir a segunda, pergunte: *se o dólar andar contra mim, perco nas duas?* Se sim, divida o risco entre elas (aula 11.10).
+
+## Onde o DXY engana
+
+- A relação **muda**. Em crises, o iene e o franco às vezes sobem junto com o dólar.
+- Ele não diz quem vai liderar. Usar o DXY como sinal de entrada no EUR/USD é quase olhar o mesmo gráfico duas vezes.
+- Para o real, os juros daqui e a política local pesam tanto quanto o DXY (aula 18.17).
+
+<Mistake>
+Comprar EUR/USD, GBP/USD e AUD/USD com 1% em cada, achando que diversificou. Foi uma aposta de quase 3% contra o dólar.
+</Mistake>
+
+<Exercise>
+No simulador, o dólar sobe 1% contra o euro e o índice cai. O que você teve de fazer com as outras?
+
+<Fragment slot="answer">
+Derrubar o dólar contra as outras três barras. O euro puxa 0,58 ponto para cima, e elas somam 42,4% do peso, então precisam cair bem mais de 1%.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [U.S. Dollar Index](https://www.ice.com/publicdocs/ICE_USDX_Brochure.pdf) (ICE, em inglês): composição e história.
+</Sources>
