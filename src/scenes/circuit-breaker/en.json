@@ -1,0 +1,12 @@
+{
+  "title": "A day when the exchange halts",
+  "alt.main": "The index closes at 99.9, opens at 96.2 and falls to 89.9, 10% lower. Trading halts for 30 minutes, reopens at 89.2 and then recovers.",
+  "ref": "yesterday's close",
+  "l1": "−10%: 30 min",
+  "l2": "−15%: 1 hour",
+  "s1": "<strong>The reference is the previous day's close.</strong>",
+  "s2": "<strong>The index falls 10%, and trading halts for 30 minutes.</strong> No stock trades, and neither does your stop.",
+  "s3": "<strong>When it returns, price may come out somewhere else.</strong> Here, it reopened lower, at 89.2.",
+  "s4": "<strong>At −15% there would be another halt, of 1 hour.</strong> In this example, it did not get there. The pause does not say which way price goes next.",
+  "source": "Fictional data, using the rules of Brazil's B3."
+}
