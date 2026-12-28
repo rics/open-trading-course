@@ -1,0 +1,21 @@
+{
+  "title": "Pratique o replay",
+  "ask": "Avance um candle por vez. Quando a sua regra aparecer, compre ou venda. O stop vai além do extremo dos últimos 5 candles, e o alvo fica em 2R.",
+  "next": "Próximo candle",
+  "buy": "Comprar",
+  "sell": "Vender",
+  "fresh": "Novo gráfico",
+  "alt": "Gráfico de candles que avança um por vez.",
+  "wait": "Nenhuma operação aberta. O que você está esperando ver?",
+  "open": "<strong>{side} a {e}.</strong> Stop em {s}, alvo em {t}. Agora só avance.",
+  "long": "Compra",
+  "short": "Venda",
+  "stop": "<strong>Stop atingido: −1R.</strong> Anote se a entrada seguiu a sua regra.",
+  "target": "<strong>Alvo atingido: +2R.</strong> Anote se a entrada seguiu a sua regra.",
+  "end": "<strong>O gráfico acabou.</strong> A operação aberta foi encerrada com {r}.",
+  "over": "<strong>O gráfico acabou.</strong> Abra outro para continuar.",
+  "none": "Nenhuma operação ainda.",
+  "sum": "{n} operações, soma de {r}.",
+  "one": "1 operação, {r}.",
+  "note": "Gráfico sorteado por computador: serve para treinar o processo, e não para testar uma regra. Se stop e alvo caem no mesmo candle, vale o stop."
+}

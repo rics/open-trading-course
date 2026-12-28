@@ -1,0 +1,15 @@
+{
+  "title": "A mesma regra, em amostras de tamanhos diferentes",
+  "ask": "Cada ponto é uma pessoa que operou a mesma regra: 40% de acerto, ganho de 2R, perda de 1R. A média verdadeira é +0,2R.",
+  "rows": [
+    "20 operações",
+    "50 operações",
+    "200 operações"
+  ],
+  "zero": "0R",
+  "true": "+0,2R",
+  "draw": "Sortear outras 40 pessoas",
+  "alt": "Três faixas de pontos com o resultado médio de 40 pessoas. Quanto maior a amostra, mais perto da média verdadeira ficam os pontos.",
+  "verdict": "<strong>Com 20 operações, {a} das 40 pessoas estão no prejuízo.</strong> Com 200, são {c}. A regra é a mesma para todas.",
+  "note": "Simulação com sorteios independentes. O eixo mostra o resultado médio por operação."
+}

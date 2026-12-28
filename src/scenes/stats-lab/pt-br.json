@@ -1,0 +1,20 @@
+{
+  "title": "Calcule as suas estatísticas",
+  "ask": "Escreva os resultados em R, separados por espaço, na ordem em que aconteceram. Troque o exemplo pelos seus.",
+  "label": "Resultados em R",
+  "count": "Operações",
+  "win": "Taxa de acerto",
+  "gain": "Ganho médio",
+  "loss": "Perda média",
+  "edge": "Expectativa por operação",
+  "factor": "Fator de lucro",
+  "fall": "Maior queda",
+  "streak": "Pior sequência",
+  "losses": "{n} perdas",
+  "one": "1 perda",
+  "noloss": "sem perdas",
+  "few": "<strong>{n} operações ainda são poucas.</strong> Leia os números como um rascunho e continue anotando.",
+  "some": "<strong>{n} operações já mostram algo.</strong> Confira se a maior queda e a pior sequência cabem no seu plano.",
+  "empty": "Escreva pelo menos um resultado.",
+  "note": "Tudo é calculado no seu navegador. Nada é guardado nem enviado."
+}

@@ -1,0 +1,126 @@
+---
+/** Chart replay on random candles: the reader advances, enters and sees each trade end in R. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+const t = stringsFor('replay-lab', toLocale(Astro.locals.starlightRoute.locale));
+---
+<replay-lab class="figure tool not-content" data-text={JSON.stringify(t)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg class="chart" viewBox="0 0 700 360" role="img" aria-label={t.alt} />
+	<div class="buttons">
+		<button type="button" class="action" data-do="next">{t.next}</button>
+		<button type="button" class="plain" data-do="buy">{t.buy}</button>
+		<button type="button" class="plain" data-do="sell">{t.sell}</button>
+		<button type="button" class="plain" data-do="fresh">{t.fresh}</button>
+	</div>
+	<p class="verdict" role="status">{t.wait}</p>
+	<p class="total">{t.none}</p>
+	<p class="fictional">{t.note}</p>
+</replay-lab>
+<script>
+	import { atr, walk, type Candle } from '../../lib/chart';
+	const SHOWN = 40;
+	const TOTAL = 130;
+	interface Trade { side: 1 | -1; entry: number; stop: number; target: number; from: number }
+	class ReplayLab extends HTMLElement {
+		#candles: Candle[] = [];
+		#now = 0;
+		#trade: Trade | null = null;
+		#results: number[] = [];
+		#text: Record<string, string> = {};
+		connectedCallback() {
+			this.#text = JSON.parse(this.dataset.text!);
+			for (const b of this.querySelectorAll<HTMLButtonElement>('[data-do]')) b.addEventListener('click', () => this.#act(b.dataset.do!));
+			this.#fresh();
+		}
+		#fresh() {
+			const legs: [number, number][] = [];
+			let [count, price] = [0, 50];
+			while (count < TOTAL) {
+				const n = 3 + Math.floor(Math.random() * 7);
+				price = Math.max(20, price + (Math.random() - 0.5) * n * 1.8);
+				legs.push([n, Math.round(price * 10) / 10]);
+				count += n;
+			}
+			this.#candles = walk(50, legs, { seed: 1 + Math.floor(Math.random() * 1e5), wick: 0.6, noise: 0.6 }).slice(0, TOTAL);
+			this.#now = SHOWN - 1;
+			this.#trade = null;
+			this.#say(this.#text.wait);
+		}
+		#format = (v: number, digits = 1) => v.toLocaleString(document.documentElement.lang, { minimumFractionDigits: digits, maximumFractionDigits: digits });
+		#r = (v: number) => `${v > 0 ? '+' : ''}${this.#format(v, v % 1 ? 1 : 0).replace('-', '−')}R`;
+		#act(what: string) {
+			if (what === 'fresh') return this.#fresh();
+			if (what === 'next') return this.#next();
+			const side = what === 'buy' ? 1 : -1;
+			const seen = this.#candles.slice(0, this.#now + 1);
+			const entry = seen.at(-1)!.c;
+			const slack = atr(seen, 14).at(-1)! / 4;
+			const stop = side === 1 ? Math.min(...seen.slice(-5).map((k) => k.l)) - slack : Math.max(...seen.slice(-5).map((k) => k.h)) + slack;
+			this.#trade = { side, entry, stop, target: entry + (entry - stop) * 2, from: this.#now };
+			this.#say(this.#text.open.replace('{side}', side === 1 ? this.#text.long : this.#text.short).replace('{e}', this.#format(entry)).replace('{s}', this.#format(stop)).replace('{t}', this.#format(this.#trade.target)));
+		}
+		#next() {
+			const k = this.#candles[++this.#now];
+			const last = this.#now === TOTAL - 1;
+			const t = this.#trade;
+			if (!t) return this.#say(last ? this.#text.over : this.#text.wait);
+			const lost = t.side === 1 ? k.l <= t.stop : k.h >= t.stop;
+			const won = t.side === 1 ? k.h >= t.target : k.l <= t.target;
+			if (lost || won || last) {
+				const result = lost ? -1 : won ? 2 : Math.round(((k.c - t.entry) / (t.entry - t.stop)) * 10) / 10;
+				this.#results.push(result);
+				this.#say(lost ? this.#text.stop : won ? this.#text.target : this.#text.end.replace('{r}', this.#r(result)));
+				this.#trade = null;
+				return this.#draw(t);
+			}
+			this.#draw();
+		}
+		#say(html: string) {
+			this.querySelector('.verdict')!.innerHTML = html;
+			this.#draw();
+		}
+		#draw(shown = this.#trade) {
+			const start = this.#now - SHOWN + 1;
+			const seen = this.#candles.slice(start, this.#now + 1);
+			const levels = shown ? [shown.entry, shown.stop, shown.target] : [];
+			const [lo, hi] = [Math.min(...seen.map((k) => k.l), ...levels), Math.max(...seen.map((k) => k.h), ...levels)];
+			const y = (v: number) => (14 + ((hi - v) / (hi - lo)) * 332).toFixed(1);
+			const slot = 700 / (SHOWN + 2);
+			const bars = seen.map((k, i) => {
+				const x = (i + 0.5) * slot;
+				const [top, low] = [Math.max(k.o, k.c), Math.min(k.o, k.c)];
+				const height = Math.max(1.5, Number(y(low)) - Number(y(top)));
+				return `<g class="${k.c >= k.o ? 'up' : 'down'}"><path d="M${x.toFixed(1)} ${y(k.h)}V${y(top)}M${x.toFixed(1)} ${y(low)}V${y(k.l)}"/><rect x="${(x - slot * 0.32).toFixed(1)}" y="${y(top)}" width="${(slot * 0.64).toFixed(1)}" height="${height.toFixed(1)}"/></g>`;
+			});
+			const x0 = shown ? Math.max(0, shown.from - start + 0.5) * slot : 0;
+			const lines = levels.map((v, i) => `<line class="${['entry', 'stop', 'target'][i]}" x1="${x0.toFixed(1)}" x2="700" y1="${y(v)}" y2="${y(v)}"/>`);
+			this.querySelector('svg')!.innerHTML = bars.join('') + lines.join('');
+			const over = this.#now === TOTAL - 1;
+			this.querySelector<HTMLButtonElement>('[data-do=next]')!.disabled = over;
+			for (const w of ['buy', 'sell']) this.querySelector<HTMLButtonElement>(`[data-do=${w}]`)!.disabled = over || !!this.#trade;
+			const sum = Math.round(this.#results.reduce((a, b) => a + b, 0) * 10) / 10;
+			const n = this.#results.length;
+			this.querySelector('.total')!.textContent = n === 0 ? this.#text.none : (n === 1 ? this.#text.one : this.#text.sum).replace('{n}', String(n)).replace('{r}', this.#r(sum));
+		}
+	}
+	customElements.define('replay-lab', ReplayLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin: 1rem 0; }
+	.buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+	.buttons button { margin: 0 !important; }
+	.plain { padding: 0.55rem 1rem; border: 1px solid var(--otc-rule); border-radius: var(--otc-radius); background: transparent; color: var(--otc-ink); font: inherit; font-weight: 600; cursor: pointer; }
+	.plain:hover { border-color: var(--otc-accent); }
+	button:disabled { opacity: 0.4; cursor: not-allowed; }
+	.total { margin: 0.75rem 0 0; font-weight: 600; color: var(--otc-ink); }
+	svg :global(path), svg :global(rect) { stroke-width: 1.75; fill: none; }
+	svg :global(.up) { stroke: var(--otc-up); }
+	svg :global(.down) { stroke: var(--otc-down); }
+	svg :global(.down rect) { fill: var(--otc-down); }
+	svg :global(line) { stroke-width: 2.5; }
+	svg :global(.entry) { stroke: var(--otc-entry); }
+	svg :global(.stop) { stroke: var(--otc-stop); stroke-dasharray: 8 5; }
+	svg :global(.target) { stroke: var(--otc-target); stroke-dasharray: 2 4; }
+</style>
