@@ -1,0 +1,67 @@
+---
+title: "Abertura: rompimento do range inicial (ORB)"
+lesson: "14.21"
+question: "Como usar a faixa dos primeiros minutos para entrar no dia?"
+description: "Regra completa do rompimento do range de abertura, o ORB: contexto, gatilho, stop, alvo, quando não operar e como testar."
+level: intermediate
+minutes: 6
+tags: ["setups", "day trade", "rompimento"]
+synonyms: ["ORB", "opening range breakout", "rompimento da abertura", "range de abertura"]
+prerequisites: ["04.25", "14.02"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+Este setup **marca a máxima e a mínima dos primeiros 30 minutos e entra no lado que romper**. A abertura concentra negócios, e a faixa mostra onde os dois lados se mediram.
+
+O estudo mais conhecido sobre a ideia é o livro de Toby Crabel, de 1990. O tempo da faixa varia: 5, 15, 30 ou 60 minutos.
+
+## Veja a regra funcionando e falhando
+
+<LessonChart scene="setup-opening-range" />
+
+## Contexto em que vale
+
+1. **Meia hora completa.** Antes disso, a faixa ainda muda.
+2. **Tamanho normal**: a faixa tem entre 20% e 50% da variação média de um dia.
+3. **Mercado com volume** e custo baixo, porque o alvo cabe em poucas horas.
+
+## Gatilho de entrada
+
+1. Um candle de 5 minutos fecha fora da faixa.
+2. Ordem stop um tick além do extremo dele. Na compra, 51,8.
+3. Vale só o **primeiro** rompimento de cada lado, até o meio do pregão.
+
+## Stop
+
+No meio da faixa: 50,3, com risco de 1,5. Do outro lado da faixa, em 49,2, o stop aguenta mais, mas o risco vai para 2,6. Os dois são usados. Teste antes de escolher.
+
+## Alvo
+
+2R, em 54,8, ou o fim do pregão, o que vier primeiro. Muitos testes deste setup usam só a saída no fechamento.
+
+## Quando não operar
+
+- A primeira meia hora já andou quase a média de um dia inteiro.
+- A faixa é tão estreita que o stop cabe no ruído.
+- Há notícia importante marcada para logo depois.
+- O primeiro rompimento falhou, e você quer entrar no outro lado para recuperar.
+
+## Como testar
+
+1. Fixe o tempo da faixa e o horário limite antes de começar.
+2. Calcule o tamanho da faixa dividido pela variação média diária. Separe os resultados por esse número.
+3. Use os custos de day trade e um tick de slippage em cada lado.
+4. Junte pelo menos 100 casos, em R e com custos. Depois, repita em um período guardado (aula 13.11).
+
+<Mistake>
+Trocar o tempo da faixa conforme o dia: 15 minutos quando 30 não deu sinal. Com quatro tempos possíveis, sempre existe um que teria funcionado.
+</Mistake>
+
+<Exercise>
+Um ativo costuma andar 6 pontos por dia. A primeira meia hora foi de 100 a 105. A regra aceita o rompimento de 105?
+
+<Fragment slot="answer">
+Não. A faixa tem 5 pontos, 83% da variação média do dia. O limite é 50%. Pode até subir mais, mas a regra foi feita para dias com espaço sobrando.
+</Fragment>
+</Exercise>
