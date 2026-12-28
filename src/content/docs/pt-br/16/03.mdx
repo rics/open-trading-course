@@ -1,0 +1,60 @@
+---
+title: "CFD: o que é e o risco escondido"
+lesson: "16.03"
+question: "O que você compra quando opera um CFD?"
+description: "Um contrato com a corretora, e não a moeda ou a ação. Se você ganha, é ela quem paga. Entenda o conflito e os outros riscos."
+level: essential
+minutes: 5
+tags: ["forex", "CFD", "risco"]
+synonyms: ["CFD", "contrato por diferença", "contract for difference", "dealing desk"]
+prerequisites: ["16.02"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Você compra uma aposta com a corretora sobre a diferença de preço.** CFD quer dizer *contrato por diferença*. Você nunca tem o euro, a ação ou o ouro. Tem uma promessa de pagamento da empresa.
+
+<LessonChart scene="broker-quote" />
+
+## O risco escondido
+
+No mercado futuro, uma câmara garante os dois lados. No CFD, a outra parte é a própria corretora:
+
+- Ela pode **repassar** a sua posição a um banco e ganhar o spread.
+- Ou pode **ficar com ela**. Aí, o que você perde é lucro dela.
+
+Muitas fazem as duas coisas, conforme o cliente. Isso é permitido em vários países, desde que informado. Mas o incentivo existe, e é ela quem define o preço, o spread e a execução.
+
+## Futuro e CFD, lado a lado
+
+| | Futuro em bolsa | CFD |
+| --- | --- | --- |
+| Outra parte | Câmara | Corretora |
+| Preço | Um só, público | O da corretora |
+| Vencimento | Tem data | Em geral, não tem |
+| Custo de manter | Embutido no preço | Swap por noite |
+| Se a corretora quebra | A posição pode ser transferida | Você vira credor |
+
+## O que os reguladores acharam
+
+A autoridade europeia analisou contas de clientes comuns e encontrou de **74% a 89% com prejuízo**. Por causa disso, limitou a alavancagem, obrigou as corretoras a publicar o próprio número e proibiu bônus. Nos Estados Unidos, CFDs não podem ser oferecidos ao público. No Brasil, não há oferta autorizada.
+
+<Mistake>
+Acreditar em "spread zero" sem perguntar de onde vem o lucro da corretora. Ele vem de algum lugar, e pode ser da sua perda.
+</Mistake>
+
+<Exercise>
+Você ganhou US$ 5.000 em CFDs, e a corretora ficou com a outra parte. De quem é esse dinheiro? O que acontece se cem clientes ganharem ao mesmo tempo?
+
+<Fragment slot="answer">
+É da corretora. Se muitos ganham juntos, ela pode atrasar saques, alegar violação de regras ou quebrar. É o risco de contraparte.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Medidas sobre CFDs e opções binárias](https://www.esma.europa.eu/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options) (ESMA, 2018, em inglês): 74% a 89% das contas com perda.
+- [CFD e Forex, Série Alertas, 2024](https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/alertas/alerta_cvm_forex_2024.pdf/@@download/file) (CVM).
+</Sources>
