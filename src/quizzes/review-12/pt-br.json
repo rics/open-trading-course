@@ -1,0 +1,86 @@
+{
+  "title": "Oito perguntas sobre o núcleo do Módulo 12",
+  "ask": "Responda pensando em como você age, e não em como gostaria de agir.",
+  "items": [
+    {
+      "q": "Você seguiu a regra e perdeu 1R. Como classificar o dia?",
+      "options": [
+        "Bom, porque a execução foi correta",
+        "Ruim, porque perdeu",
+        "Neutro"
+      ],
+      "answer": 0,
+      "why": "Decisão e resultado são coisas diferentes. (Aula 12.13)"
+    },
+    {
+      "q": "O preço disparou sem você. Qual é a primeira pergunta?",
+      "options": [
+        "Quanto ainda pode subir?",
+        "Onde ficaria o meu stop?",
+        "Quem mais comprou?"
+      ],
+      "answer": 1,
+      "why": "Sem um stop que venha do gráfico, não há entrada. (Aula 12.03)"
+    },
+    {
+      "q": "Duas perdas seguidas e muita vontade de entrar de novo. O que fazer?",
+      "options": [
+        "Dobrar para recuperar",
+        "Sair da tela por 30 minutos",
+        "Trocar de ativo"
+      ],
+      "answer": 1,
+      "why": "A pausa interrompe a vingança antes que ela aumente o tamanho. (Aula 12.05)"
+    },
+    {
+      "q": "Como saber se você opera demais?",
+      "options": [
+        "Contando quantas operações não tinham setup",
+        "Comparando com um amigo",
+        "Se passou de cinco por dia"
+      ],
+      "answer": 0,
+      "why": "O número certo depende da sua regra. (Aula 12.06)"
+    },
+    {
+      "q": "O que é o efeito disposição?",
+      "options": [
+        "Vender ganhos cedo e segurar perdas",
+        "Acordar indisposto",
+        "Preferir ações a futuros"
+      ],
+      "answer": 0,
+      "why": "Foi medido em milhares de contas. (Aula 12.09)"
+    },
+    {
+      "q": "Qual é a melhor regra pessoal?",
+      "options": [
+        "Vou ter mais foco",
+        "Paro ao atingir −2R no dia",
+        "Só opero com certeza"
+      ],
+      "answer": 1,
+      "why": "Tem um número e pode ser conferida. (Aula 12.22)"
+    },
+    {
+      "q": "Quando fazer o mapa do dia?",
+      "options": [
+        "Antes da abertura",
+        "Nos primeiros minutos de pregão",
+        "Depois da primeira operação"
+      ],
+      "answer": 0,
+      "why": "Com o preço parado, você decide melhor. (Aula 12.18)"
+    },
+    {
+      "q": "Você quer parar e não consegue. O que fazer?",
+      "options": [
+        "Recuperar primeiro e parar depois",
+        "Contar a alguém e procurar ajuda gratuita",
+        "Diminuir o alvo"
+      ],
+      "answer": 1,
+      "why": "A aula 12.26 traz os lugares. Pedir cedo facilita. (Aulas 12.25 e 12.26)"
+    }
+  ]
+}

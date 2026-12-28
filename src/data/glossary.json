@@ -995,5 +995,61 @@
       "term": "Position trading",
       "definition": "A trade held for weeks or months, for as long as the large trend lasts."
     }
+  },
+  {
+    "id": "fomo",
+    "lessons": [
+      "12.03"
+    ],
+    "pt-br": {
+      "term": "FOMO",
+      "definition": "Medo de ficar de fora de um movimento, que leva a entradas atrasadas."
+    },
+    "en": {
+      "term": "FOMO",
+      "definition": "Fear of missing out on a move, which leads to late entries."
+    }
+  },
+  {
+    "id": "revenge-trading",
+    "lessons": [
+      "12.05"
+    ],
+    "pt-br": {
+      "term": "Vingança contra o mercado",
+      "definition": "Operar para recuperar uma perda, sem que haja um setup."
+    },
+    "en": {
+      "term": "Revenge trading",
+      "definition": "Trading to win back a loss, without a setup."
+    }
+  },
+  {
+    "id": "overtrading",
+    "lessons": [
+      "12.06"
+    ],
+    "pt-br": {
+      "term": "Overtrading",
+      "definition": "Fazer mais operações do que a sua regra pede."
+    },
+    "en": {
+      "term": "Overtrading",
+      "definition": "Making more trades than your rule asks for."
+    }
+  },
+  {
+    "id": "loss-aversion",
+    "lessons": [
+      "12.09"
+    ],
+    "pt-br": {
+      "term": "Aversão à perda",
+      "definition": "Sentir uma perda com mais força do que um ganho do mesmo tamanho."
+    },
+    "en": {
+      "term": "Loss aversion",
+      "definition": "Feeling a loss more strongly than a gain of the same size."
+    }
   }
 ]
