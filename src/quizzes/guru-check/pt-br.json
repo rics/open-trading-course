@@ -1,0 +1,36 @@
+{
+  "title": "O que essa frase vale?",
+  "ask": "Decida se ela prova alguma coisa.",
+  "items": [
+    {
+      "q": "\"Olha o meu print: +8.500 hoje.\"",
+      "options": [
+        "Prova que ele sabe operar",
+        "Não prova quase nada",
+        "Prova que o método funciona"
+      ],
+      "answer": 1,
+      "why": "Pode ser demo, um dia escolhido ou uma de várias contas. Faltam as perdas."
+    },
+    {
+      "q": "\"Registro 200 operações, com perdas, custos e a maior queda, conferidas por terceiros.\"",
+      "options": [
+        "É a informação certa para começar a avaliar",
+        "É garantia de ganho para mim",
+        "Não serve para nada"
+      ],
+      "answer": 0,
+      "why": "É raro e é o que se deve pedir. Ainda assim, não garante o futuro nem que você consiga executar."
+    },
+    {
+      "q": "\"Ganho mais com a sala do que operando.\"",
+      "options": [
+        "É desonesto dizer isso",
+        "É uma informação útil sobre o interesse dele",
+        "Mostra que ele opera mal"
+      ],
+      "answer": 1,
+      "why": "Quem vive de assinaturas precisa de assinantes. Saber disso ajuda a pesar o resto."
+    }
+  ]
+}
