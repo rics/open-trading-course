@@ -1,0 +1,11 @@
+{
+  "title": "Devagar nos nós altos, depressa nos baixos",
+  "alt.main": "O preço gira perto de 50, cruza rápido até 57, gira ali, volta rápido a 50 e sobe outra vez.",
+  "hvn1": "nó alto",
+  "lvn": "nó baixo",
+  "hvn2": "nó alto",
+  "s1": "<strong>O preço gira perto de 50.</strong> Muito volume: um nó alto.",
+  "s2": "<strong>Atravessa a faixa do meio em três candles e volta a girar perto de 57.</strong> O caminho ficou com pouco volume.",
+  "s3": "<strong>Na volta, cruza o mesmo vale depressa.</strong> Ali quase não há quem se interesse.",
+  "s4": "<strong>E para de novo no nó alto antes de reagir.</strong> Muitas vezes é assim. Nem sempre."
+}

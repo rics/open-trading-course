@@ -1,0 +1,11 @@
+{
+  "title": "Slow at high nodes, fast at low ones",
+  "alt.main": "Price rotates near 50, crosses quickly to 57, rotates there, returns quickly to 50 and rises again.",
+  "hvn1": "high node",
+  "lvn": "low node",
+  "hvn2": "high node",
+  "s1": "<strong>Price rotates near 50.</strong> A lot of volume: a high node.",
+  "s2": "<strong>It crosses the middle band in three candles and rotates again near 57.</strong> The path was left with little volume.",
+  "s3": "<strong>On the way back, it crosses the same valley quickly.</strong> Almost nobody is interested there.",
+  "s4": "<strong>And it stops again at the high node before reacting.</strong> It is often like this. Not always."
+}
