@@ -1,0 +1,68 @@
+---
+title: "False breakout of the inside bar"
+lesson: "14.08"
+question: "How do you trade the inside bar breakout that failed?"
+description: "Complete rule for the false breakout of the inside bar: context, trigger, stop, target, when not to trade and how to test it."
+level: intermediate
+minutes: 6
+tags: ["setups", "candles", "false breakout"]
+synonyms: ["fakey", "inside bar false break", "hikkake"]
+prerequisites: ["06.07", "14.07"]
+sourceHash: "2afbae4203ab"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+This setup **waits for the inside bar to break one way, fail and return, and then enters the other way**. The sellers who entered on the breakout have to buy back, and that can help the rise.
+
+The pattern is known as the *fakey* and is a relative of the *hikkake*, a name given by Daniel Chesler. To sell, flip it.
+
+## Watch the rule working and failing
+
+<LessonChart scene="setup-inside-bar-trap" />
+
+## Context where it applies
+
+1. **A support marked beforehand**, near the low of the mother bar.
+2. **In the direction of the larger trend.** The false breakout goes against it, and the entry goes with it.
+3. **A complete inside bar**, within the mother bar.
+
+## Entry trigger
+
+1. Price goes below the low of the mother bar.
+2. In the same candle or the next, it **closes back** inside the mother bar.
+3. Buy stop order one tick above the high of the candle that returned, at 52.1.
+
+## Stop
+
+Below the wick of the false breakout: 49.9. The risk is 2.2.
+
+## Target
+
+Just before the last high: 55.8. That is 3.7 of gain, or 1.7R.
+
+## When not to trade
+
+- The candle closes outside the mother bar. The breakout still stands.
+- There is no level where price turned back.
+- The return takes more than two candles.
+- The larger trend points to the side of the breakout.
+
+## How to test it
+
+1. Count every inside bar at a level and what came next: broke and ran, broke and returned, or never broke.
+2. Only the second group is this setup. The others show how often it appears.
+3. Note whether the return came in the same candle or the next, and compare.
+4. Collect at least 100 cases, in R and with costs. Then repeat on a reserved period (lesson 13.11).
+
+<Mistake>
+Buying while price is still outside, imagining that it will return. The signal is the return. Before it, there is only a fall.
+</Mistake>
+
+<Exercise>
+Price pierced the mother bar and returned. The order was at 52.1, but the next candle only reached 51.9 and closed at 51.2. What do you do?
+
+<Fragment slot="answer">
+Cancel. The order was valid for one candle, and price showed no strength to follow through. There was no trade, and the result is zero.
+</Fragment>
+</Exercise>

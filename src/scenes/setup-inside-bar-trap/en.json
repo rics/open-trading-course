@@ -1,0 +1,23 @@
+{
+  "title": "The inside bar trap",
+  "tab.good": "Reached the target",
+  "tab.bad": "Hit the stop",
+  "tab.skip": "Do not trade",
+  "alt.good": "At support, an inside bar breaks downward. The same candle returns and closes at 51.8. Buy at 52.1, stop at 49.9 and target at 55.8, which is reached.",
+  "alt.bad": "At support, an inside bar breaks downward. The same candle returns and closes at 51.8. Buy at 52.1. Price turns back and hits the stop at 49.9.",
+  "alt.skip": "The inside bar breaks downward, and the candle closes down there, at 50.6. Price keeps falling.",
+  "entry": "buy 52.1",
+  "stop": "stop 49.9",
+  "target": "target 55.8",
+  "zone": "support",
+  "mb": "mother bar low",
+  "s1": "<strong>Context.</strong> A correction of a rise to near support, with a mother bar and an inside bar.",
+  "s2": "<strong>Signal.</strong> Price breaks the low of the mother bar, reaches support and, in the same candle, closes back inside.",
+  "s3": "<strong>Trigger.</strong> Price passes the high of that candle. Whoever sold the breakout is trapped.",
+  "s4": "<strong>Stop below the wick, target before the last high.</strong> Risk of 2.2 and gain of 3.7, or 1.7R.",
+  "g5": "<strong>Price reaches the target.</strong> The result is +1.7R, minus costs.",
+  "b5": "<strong>The second fall goes past the wick and hits the stop.</strong> The result is −1R, plus costs.",
+  "k1": "<strong>The same arrangement:</strong> support, mother bar and inside bar.",
+  "k2": "<strong>Price leaves through the bottom and closes out there.</strong> The breakout was not undone. There is no buy signal.",
+  "k3": "<strong>The fall continues.</strong> Buying here would mean guessing that the trap would come."
+}
