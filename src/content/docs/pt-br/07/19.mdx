@@ -1,0 +1,47 @@
+---
+title: "RSI"
+lesson: "07.19"
+question: "RSI acima de 70 é hora de vender?"
+description: "Não por si só. O RSI mede quanto dos últimos movimentos foi de alta. Em tendência, ele mora no extremo."
+level: essential
+minutes: 4
+tags: ["indicadores", "momentum"]
+synonyms: ["RSI", "IFR", "índice de força relativa", "sobrecomprado", "sobrevendido"]
+prerequisites: ["07.03"]
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**O RSI compara as altas com as quedas recentes e põe o resultado entre 0 e 100.** Acima de 70, quase tudo foi alta. Isso mostra força, e força não é sinal de virada.
+
+No Brasil ele também se chama **IFR** (índice de força relativa). Foi criado por **J. Welles Wilder** em 1978.
+
+## Conte os extremos
+
+<IndicatorLab kind="rsi" />
+
+Em candles sorteados, a volta depois de um extremo acontece **mais ou menos metade das vezes**. O número 70 sozinho não prevê nada.
+
+## O contexto muda a leitura
+
+| Mercado | RSI em 30 a 40 | RSI acima de 70 |
+| --- | --- | --- |
+| **Alta** | Recuo, possível região de compra | Força. Não venda por isso |
+| **Baixa** | Fraqueza | Repique raro |
+| **Lateral** | Perto da borda de baixo | Perto da borda de cima |
+
+## Os nomes enganam
+
+"Sobrecomprado" sugere que o preço passou do limite. Não existe limite. Leia como **"subiu quase sem parar nos últimos 14 candles"**.
+
+<Mistake>
+Vender todo RSI acima de 70 em uma tendência de alta. É o jeito mais comum de perder dinheiro com este indicador.
+</Mistake>
+
+<Exercise>
+Diminua o período para 5 no exercício. O que acontece com as visitas aos extremos?
+
+<Fragment slot="answer">
+Aumentam muito. Com menos candles na conta, é mais fácil que quase todos sejam do mesmo lado.
+</Fragment>
+</Exercise>
