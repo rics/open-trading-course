@@ -1,0 +1,56 @@
+{
+  "title": "Looking after the key",
+  "ask": "Five real situations. What would you do?",
+  "items": [
+    {
+      "q": "The wallet's support asks for your 12 words to \"synchronize\".",
+      "options": [
+        "Send them, it is official support",
+        "Send only half",
+        "Do not send: it is a scam"
+      ],
+      "answer": 2,
+      "why": "No support needs them. Whoever has the words has the money."
+    },
+    {
+      "q": "Where do you keep the 12 words?",
+      "options": [
+        "A photo on the phone",
+        "An e-mail to yourself",
+        "Paper or metal, in two safe places"
+      ],
+      "answer": 2,
+      "why": "The phone and the e-mail are the first places an intruder looks."
+    },
+    {
+      "q": "The wallet device broke, and you have the words.",
+      "options": [
+        "You lost everything",
+        "You recover it on another device",
+        "You ask the blockchain for a new one"
+      ],
+      "answer": 1,
+      "why": "The coins are not in the device. They are on the network, and the words give access."
+    },
+    {
+      "q": "You have the device, but lost the words. It still works.",
+      "options": [
+        "All good",
+        "Move the balance to a new wallet now",
+        "Wait until it breaks"
+      ],
+      "answer": 1,
+      "why": "One defect, and it is over. Create another wallet, write down the words and transfer."
+    },
+    {
+      "q": "A website asks you to \"sign\" and receive free coins.",
+      "options": [
+        "Sign, it is free",
+        "Read what the signature authorizes and, if in doubt, refuse",
+        "Sign with a small amount"
+      ],
+      "answer": 1,
+      "why": "A signature can give permission to take everything."
+    }
+  ]
+}

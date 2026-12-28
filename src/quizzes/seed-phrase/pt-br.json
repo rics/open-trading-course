@@ -1,0 +1,56 @@
+{
+  "title": "Cuidando da chave",
+  "ask": "Cinco situações reais. O que você faria?",
+  "items": [
+    {
+      "q": "O suporte da carteira pede as suas 12 palavras para \"sincronizar\".",
+      "options": [
+        "Envia, é o suporte oficial",
+        "Envia só metade",
+        "Não envia: é golpe"
+      ],
+      "answer": 2,
+      "why": "Nenhum suporte precisa delas. Quem tem as palavras tem o dinheiro."
+    },
+    {
+      "q": "Onde guardar as 12 palavras?",
+      "options": [
+        "Foto no celular",
+        "E-mail para você mesmo",
+        "Papel ou metal, em dois lugares seguros"
+      ],
+      "answer": 2,
+      "why": "Celular e e-mail são os primeiros lugares que um invasor olha."
+    },
+    {
+      "q": "O aparelho da carteira quebrou, e você tem as palavras.",
+      "options": [
+        "Perdeu tudo",
+        "Recupera em outro aparelho",
+        "Pede um novo à blockchain"
+      ],
+      "answer": 1,
+      "why": "As moedas não estão no aparelho. Estão na rede, e as palavras dão acesso."
+    },
+    {
+      "q": "Você tem o aparelho, mas perdeu as palavras. Ele ainda funciona.",
+      "options": [
+        "Tudo certo",
+        "Mova o saldo para uma carteira nova agora",
+        "Espere quebrar"
+      ],
+      "answer": 1,
+      "why": "Um defeito, e acabou. Crie outra carteira, anote as palavras e transfira."
+    },
+    {
+      "q": "Um site pede para \"assinar\" e receber moedas grátis.",
+      "options": [
+        "Assina, é grátis",
+        "Lê o que a assinatura autoriza e, na dúvida, recusa",
+        "Assina com valor pequeno"
+      ],
+      "answer": 1,
+      "why": "Uma assinatura pode dar permissão para levar tudo."
+    }
+  ]
+}
