@@ -1,0 +1,14 @@
+{
+  "title": "Body inside body, or candle inside candle",
+  "tab.harami": "Harami",
+  "tab.inside": "Inside bar",
+  "alt.harami": "A large bearish candle and a small bullish one whose body is inside the previous body. Its upper wick goes past the first candle's high.",
+  "alt.inside": "The second candle stays entirely inside the first, wicks included.",
+  "body": "previous body",
+  "mh": "high",
+  "ml": "low",
+  "h1": "<strong>The small body fits inside the large body. It is a harami.</strong> Its wick goes past the first candle's high, so it is not an inside bar.",
+  "h2": "<strong>The fall lost strength, and price rose.</strong> With a different next candle, it could have continued.",
+  "i1": "<strong>Now the whole candle fits inside the previous one.</strong> It is an inside bar. Since it opens at the first one's close, the body sits on the edge.",
+  "i2": "<strong>The mother candle's lines work as a trigger.</strong> The harami has no rule as direct as that."
+}
