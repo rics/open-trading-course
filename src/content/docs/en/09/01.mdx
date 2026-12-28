@@ -1,0 +1,52 @@
+---
+title: "What tape reading is"
+lesson: "09.01"
+question: "What is tape reading?"
+description: "It is reading trades and orders as they happen. Watch price change because a queue ran out."
+level: essential
+minutes: 4
+tags: ["order flow", "tape reading"]
+synonyms: ["order flow", "reading the tape"]
+prerequisites: ["01.02", "06.02"]
+sourceHash: "647dc6dc495a"
+---
+
+import { FlowLab, Mistake, Exercise } from '@lesson';
+
+**Tape reading is reading orders and trades at the moment they happen.** The chart shows that price rose. The flow shows **who was in a hurry** and how much quantity stood in the way.
+
+The name comes from the *ticker tape*, the paper strip that printed exchange trades in the 19th century.
+
+## Watch price being born
+
+<FlowLab />
+
+Price does not rise because "there are more buyers". It rises when the **ask queue at that price runs out**.
+
+## The three screens
+
+| Screen | What it shows | Lesson |
+| --- | --- | --- |
+| **Book** | Orders that are waiting | 09.02 |
+| **Time & sales** | Trades that already happened | 09.04 |
+| **Footprint and delta** | A summary of both per candle | 09.13 |
+
+## What to expect
+
+- It serves decisions of **seconds and minutes**.
+- It demands a market with a lot of trading and complete data.
+- Almost everything is noise. The work is finding the few moments that matter.
+
+It is an execution tool for those who already have context (Modules 4 to 6). It replaces none of them.
+
+<Mistake>
+Opening the book before knowing what level price is at. Without a place, the numbers race by and say nothing.
+</Mistake>
+
+<Exercise>
+In the simulation, both sides have the same chance. Even so, price moved. Why?
+
+<Fragment slot="answer">
+Because luck and the size of the queues create runs. Not every move has someone determined behind it.
+</Fragment>
+</Exercise>
