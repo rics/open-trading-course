@@ -1,0 +1,23 @@
+{
+  "title": "How much price gives back",
+  "tab.shallow": "Shallow",
+  "tab.deep": "Deep",
+  "tab.broken": "Turned into a fall",
+  "alt.shallow": "After rising 8 points, price gives back 2.5 and rises again.",
+  "alt.deep": "After rising 8 points, price gives back 4.6 and rises again.",
+  "alt.broken": "After rising 8 points, price gives back 6.6, reacts weakly and loses the last low.",
+  "up": "impulse: +8",
+  "shallow": "gave back 31%",
+  "deep": "gave back 58%",
+  "gone": "gave back 83%",
+  "low": "last low, 71.6",
+  "a1": "<strong>Price rises 8 points, from 72 to 80.</strong> A pause would be natural.",
+  "a2": "<strong>It gives back 2.5 points, or 31%.</strong> Those who want to buy did not wait for a much better price.",
+  "a3": "<strong>In this case, the rise went on.</strong> Shallow corrections often appear in strong trends.",
+  "b1": "<strong>The same impulse.</strong> From 72 to 80.",
+  "b2": "<strong>Now it gives back 4.6 points, or 58%.</strong> More than half, but still far from the last low.",
+  "b3": "<strong>The rise went on, in less of a hurry.</strong> The structure held.",
+  "c1": "<strong>Again, a rise of 8 points.</strong> So far, it is just like the others.",
+  "c2": "<strong>It gives back 6.6 points, or 83%.</strong> Almost everything, and quickly.",
+  "c3": "<strong>Price loses the last low.</strong> What looked like a correction was the end of the trend."
+}
