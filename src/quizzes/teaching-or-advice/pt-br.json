@@ -1,0 +1,30 @@
+{
+  "title": "Ensino ou recomendação?",
+  "ask": "Decida o que cada frase é.",
+  "options": [
+    "Ensino",
+    "Recomendação"
+  ],
+  "items": [
+    {
+      "q": "“Um suporte é uma região onde a queda já parou antes.”",
+      "answer": 0,
+      "why": "Explica um conceito. Não diz o que fazer com um ativo."
+    },
+    {
+      "q": "“Compre a ação X até sexta, com alvo em 30.”",
+      "answer": 1,
+      "why": "Indica ativo, momento e preço. É uma recomendação."
+    },
+    {
+      "q": "“Neste gráfico fictício, a entrada seria em 102,6 e o stop em 100,1.”",
+      "answer": 0,
+      "why": "É um exemplo com dados inventados, para mostrar como a regra funciona."
+    },
+    {
+      "q": "“Pelo seu perfil, você deveria colocar metade do dinheiro em day trade.”",
+      "answer": 1,
+      "why": "Orienta uma pessoa específica sobre o dinheiro dela. Este curso não faz isso."
+    }
+  ]
+}

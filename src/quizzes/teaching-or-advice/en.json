@@ -1,0 +1,30 @@
+{
+  "title": "Teaching or recommendation?",
+  "ask": "Decide what each sentence is.",
+  "options": [
+    "Teaching",
+    "Recommendation"
+  ],
+  "items": [
+    {
+      "q": "“Support is a region where a fall has stopped before.”",
+      "answer": 0,
+      "why": "It explains a concept. It does not say what to do with an asset."
+    },
+    {
+      "q": "“Buy stock X by Friday, with a target of 30.”",
+      "answer": 1,
+      "why": "It names an asset, a time and a price. That is a recommendation."
+    },
+    {
+      "q": "“On this fictional chart, the entry would be 102.6 and the stop 100.1.”",
+      "answer": 0,
+      "why": "It is an example with invented data, to show how the rule works."
+    },
+    {
+      "q": "“Given your profile, you should put half your money into day trading.”",
+      "answer": 1,
+      "why": "It guides a specific person about their own money. This course does not do that."
+    }
+  ]
+}
