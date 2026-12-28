@@ -1,0 +1,9 @@
+{
+  "title": "Um espaço que três candles não preencheram",
+  "alt.main": "Um candle grande sobe de 50,8 a 53,4. Entre a máxima do anterior e a mínima do seguinte, sobra um espaço que o preço visita depois.",
+  "gap": "fair value gap",
+  "s1": "<strong>Três candles, um grande no meio.</strong> Compare a máxima do primeiro com a mínima do terceiro.",
+  "s2": "<strong>Entre 51,1 e 53,2 só o candle do meio negociou.</strong> Esse espaço é o fair value gap.",
+  "s3": "<strong>Depois, o preço volta até ali.</strong> É comum, porque quase todo movimento rápido tem um recuo.",
+  "s4": "<strong>Desta vez, reagiu.</strong> Em outras, atravessa direto. O espaço sozinho não diz qual será."
+}

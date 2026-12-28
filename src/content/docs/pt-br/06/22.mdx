@@ -1,0 +1,46 @@
+---
+title: "Fair value gap / imbalance: o que é e o que não prova"
+lesson: "06.22"
+question: "Um fair value gap prova alguma coisa?"
+description: "Ele mostra que o preço andou rápido. Veja o mesmo padrão surgir em gráficos sorteados, sem nenhuma instituição."
+level: essential
+minutes: 5
+tags: ["price action", "senso crítico"]
+synonyms: ["FVG", "imbalance", "desequilíbrio", "ineficiência"]
+prerequisites: ["06.02", "06.10"]
+---
+
+import { LessonChart, RandomPatternLab, Mistake, Exercise } from '@lesson';
+
+**O fair value gap (FVG) é o espaço entre a máxima do primeiro candle e a mínima do terceiro, quando o do meio é muito grande.** Mostra velocidade. Não prova que uma instituição passou por ali nem que o preço precisa voltar.
+
+## Como marcar
+
+<LessonChart scene="fair-value-gap" />
+
+## O teste: gráficos sorteados
+
+Quem ensina FVG costuma dizer que o preço volta para "preencher a ineficiência". Veja o que acontece em gráficos que um computador sorteou:
+
+<RandomPatternLab kind="gap" />
+
+Eles aparecem e são visitados **mesmo sem ninguém operando**. Portanto, "o preço voltou ao FVG" não é, por si só, sinal de nada. O que você precisaria mostrar é que ele **reage** ali mais do que em um lugar qualquer.
+
+## Um uso honesto
+
+- Como **régua de velocidade**: muitos FVGs a favor mostram um movimento forte.
+- Como **região de recuo**, junto com estrutura e nível, igual a qualquer outra zona.
+
+O termo foi popularizado por Michael Huddleston (ICT). A ideia de desequilíbrio é bem mais antiga (aula 06.02).
+
+<Mistake>
+Entrar em todo toque de FVG com stop do outro lado. Em uma tendência forte, há dezenas deles, e muitos são atravessados sem reação.
+</Mistake>
+
+<Exercise>
+Primeiro candle: máxima 100. Terceiro: mínima 99,5. Há FVG de alta?
+
+<Fragment slot="answer">
+Não. A mínima do terceiro ficou abaixo da máxima do primeiro. Os pavios se sobrepõem, e não sobrou espaço.
+</Fragment>
+</Exercise>
