@@ -1,0 +1,11 @@
+{
+  "title": "De 5 em 5 pontos",
+  "alt.main": "Livro do mini-índice, com preços de 5 em 5 pontos. Uma compra executa a 167.005, e o preço sobe um tick.",
+  "bidHead": "querem comprar",
+  "askHead": "querem vender",
+  "mine": "você comprou 1 contrato",
+  "one": "+1 tick: R$ 1,00",
+  "s1": "<strong>O preço só existe de 5 em 5 pontos.</strong> Entre a melhor compra e a melhor venda há um tick de spread.",
+  "s2": "<strong>Você compra a mercado, a 167.005.</strong> Se vendesse na mesma hora, receberia 167.000. Já começa com menos R$ 1.",
+  "s3": "<strong>O preço sobe um tick, e você empata no papel.</strong> Ainda faltam as taxas."
+}

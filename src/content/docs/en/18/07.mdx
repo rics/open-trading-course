@@ -1,0 +1,59 @@
+---
+title: "Tick and point value in WIN"
+lesson: "18.07"
+question: "How much is one tick worth in the mini index?"
+description: "R$1.00 per contract: 5 points of R$0.20. Learn to go from points to money without a calculator."
+level: essential
+minutes: 3
+tags: ["futures", "mini index"]
+synonyms: ["WIN tick", "point value", "points to money"]
+prerequisites: ["18.02"]
+reviewed: 2026-12-28
+sourceHash: "5f08e39502dd"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**One tick is 5 points and is worth R$1.00 per contract.** Each point is worth R$0.20. Price never stops at 167,003: it goes from 167,000 to 167,005.
+
+<LessonChart scene="win-ticks" />
+
+## Mental math
+
+**Divide the points by 5.** The result is the money per contract, in reais.
+
+| Points | 1 contract | 5 contracts |
+| --- | --- | --- |
+| 50 | R$10 | R$50 |
+| 100 | R$20 | R$100 |
+| 250 | R$50 | R$250 |
+| 500 | R$100 | R$500 |
+| 1,000 | R$200 | R$1,000 |
+
+## From money to points
+
+Want to know how many points fit in R$60 with 2 contracts? That is R$30 per contract, times 5: **150 points**.
+
+## What this changes
+
+- The **spread** of one tick costs R$1 on each round trip at market.
+- A 50-point target is R$10. Fees and spread already take about 15% of it.
+- The stop and the target must be multiples of 5, or the platform rejects the order.
+
+<Mistake>
+Talking in points and forgetting the contracts. "I only lost 200 points" with 10 contracts is R$400.
+</Mistake>
+
+<Exercise>
+You buy 3 contracts at 167,250 and sell at 166,900. What is the result, before fees?
+
+<Fragment slot="answer">
+350 points ÷ 5 = R$70 per contract. With 3, a loss of R$210.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Ibovespa futures and mini index](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/renda-variavel/mercado-de-acoes/futuro-de-ibovespa.htm) (B3, in Portuguese).
+</Sources>

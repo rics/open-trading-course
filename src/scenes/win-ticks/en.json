@@ -1,0 +1,11 @@
+{
+  "title": "Five points at a time",
+  "alt.main": "Mini index book, with prices every 5 points. A buy fills at 167,005, and price rises one tick.",
+  "bidHead": "want to buy",
+  "askHead": "want to sell",
+  "mine": "you bought 1 contract",
+  "one": "+1 tick: R$1.00",
+  "s1": "<strong>Price only exists every 5 points.</strong> Between the best bid and the best ask there is one tick of spread.",
+  "s2": "<strong>You buy at market, at 167,005.</strong> If you sold right away, you would get 167,000. You already start R$1 down.",
+  "s3": "<strong>Price rises one tick, and you break even on paper.</strong> Fees are still missing."
+}
