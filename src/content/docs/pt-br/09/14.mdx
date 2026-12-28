@@ -1,0 +1,52 @@
+---
+title: "Delta: diferença entre agressão compradora e vendedora"
+lesson: "09.14"
+question: "O que é o delta?"
+description: "Compras a mercado menos vendas a mercado. Resume a pressa de um candle em um número."
+level: essential
+minutes: 4
+tags: ["fluxo", "delta"]
+synonyms: ["volume delta", "delta", "saldo de agressão"]
+prerequisites: ["09.13"]
+---
+
+import { FlowMap, Mistake, Exercise } from '@lesson';
+
+**Delta é a quantidade comprada a mercado menos a vendida a mercado em um período.** Positivo: os compradores tiveram mais pressa. Negativo: os vendedores.
+
+> 640 comprados a mercado − 500 vendidos = delta de +140
+
+## Compare delta e candle
+
+<FlowMap kind="delta" />
+
+## Quatro combinações
+
+| Candle | Delta | Leitura |
+| --- | --- | --- |
+| Alta | Positivo | Normal: a pressa moveu o preço |
+| Alta | Negativo | Subiu apesar das vendas: pouca oferta, ou compra passiva |
+| Baixa | Negativo | Normal |
+| Baixa | Positivo | Caiu apesar das compras: alguém absorveu |
+
+As duas linhas "estranhas" são as interessantes, **se acontecerem em um nível**.
+
+## Tamanho relativo
+
++500 é muito? Compare com o volume do candle. Delta de 500 em 1.000 negociados é enorme. Em 50.000, é nada.
+
+## De onde vem o dado
+
+A plataforma precisa saber quem agrediu em cada negócio. Quando a bolsa informa, é confiável. Quando não, a plataforma **estima** pelo preço, e erra.
+
+<Mistake>
+Ler delta positivo como "entrou mais dinheiro na compra". Comprou-se e vendeu-se a mesma quantidade. O delta só diz quem teve pressa.
+</Mistake>
+
+<Exercise>
+Um candle negociou 2.000, com 1.150 de compra agressiva. Qual é o delta? Quanto ele é do volume?
+
+<Fragment slot="answer">
+1.150 − 850 = +300, ou 15% do volume.
+</Fragment>
+</Exercise>

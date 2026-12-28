@@ -1,0 +1,53 @@
+---
+title: "Delta: the difference between buying and selling aggression"
+lesson: "09.14"
+question: "What is delta?"
+description: "Buying at market minus selling at market. It sums up the hurry of a candle in one number."
+level: essential
+minutes: 4
+tags: ["order flow", "delta"]
+synonyms: ["volume delta", "delta"]
+prerequisites: ["09.13"]
+sourceHash: "0347405205b6"
+---
+
+import { FlowMap, Mistake, Exercise } from '@lesson';
+
+**Delta is the quantity bought at market minus the quantity sold at market in a period.** Positive: buyers were in more of a hurry. Negative: sellers were.
+
+> 640 bought at market − 500 sold = delta of +140
+
+## Compare delta and candle
+
+<FlowMap kind="delta" />
+
+## Four combinations
+
+| Candle | Delta | Reading |
+| --- | --- | --- |
+| Bullish | Positive | Normal: the hurry moved price |
+| Bullish | Negative | It rose despite the selling: little supply, or passive buying |
+| Bearish | Negative | Normal |
+| Bearish | Positive | It fell despite the buying: someone absorbed it |
+
+The two "strange" lines are the interesting ones, **if they happen at a level**.
+
+## Relative size
+
+Is +500 a lot? Compare it with the candle's volume. A delta of 500 out of 1,000 traded is enormous. Out of 50,000, it is nothing.
+
+## Where the data comes from
+
+The platform needs to know who was the aggressor in each trade. When the exchange reports it, it is reliable. When it does not, the platform **estimates** it from price, and makes mistakes.
+
+<Mistake>
+Reading a positive delta as "more money went into buying". The same quantity was bought and sold. Delta only says who was in a hurry.
+</Mistake>
+
+<Exercise>
+A candle traded 2,000, with 1,150 of aggressive buying. What is the delta? What share of volume is it?
+
+<Fragment slot="answer">
+1,150 − 850 = +300, or 15% of volume.
+</Fragment>
+</Exercise>
