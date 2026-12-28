@@ -1,0 +1,12 @@
+{
+  "title": "The same four hours in three timeframes",
+  "tab.m5": "5 minutes",
+  "tab.m15": "15 minutes",
+  "tab.h1": "1 hour",
+  "alt.m5": "48 five-minute candles, with many swings between 100 and 106.5.",
+  "alt.m15": "The same prices in 16 fifteen-minute candles.",
+  "alt.h1": "The same prices in 4 one-hour candles.",
+  "a": "<strong>48 candles.</strong> A lot of detail, and many small swings that lead nowhere.",
+  "b": "<strong>16 candles.</strong> The moves are still there, with less noise.",
+  "c": "<strong>4 candles.</strong> Only the summary: price left 100 and ended at 106.5."
+}
