@@ -1,0 +1,16 @@
+{
+  "title": "The same candle in two places",
+  "tab.with": "With context",
+  "tab.without": "Without context",
+  "alt.with": "A rejection candle at support, inside an uptrend. Price rises.",
+  "alt.without": "The same candle in the middle of a range. Price goes back and forth.",
+  "zone": "support",
+  "top": "top of the range",
+  "bottom": "bottom of the range",
+  "a1": "<strong>An uptrend, a pullback to support.</strong> Here it already makes sense to wait for something.",
+  "a2": "<strong>A rejection candle appears.</strong> It answers the question the context asked.",
+  "a3": "<strong>In this example, the rise went on.</strong> And, had it failed, the stop had a clear place: below support.",
+  "b1": "<strong>Price is in the middle of a range.</strong> Far from the top and far from the bottom.",
+  "b2": "<strong>An identical candle appears.</strong> What did it reject? Nothing is marked there.",
+  "b3": "<strong>Price wanders and returns to the bottom.</strong> Without a place, the shape of the candle said little."
+}

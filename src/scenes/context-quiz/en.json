@@ -1,0 +1,14 @@
+{
+  "title": "Does the context help a buy?",
+  "ask": "The circled candle is almost the same in all three. Look around it before answering.",
+  "q": " ",
+  "opt.0": "It helps",
+  "opt.1": "It is in the middle of nowhere",
+  "opt.2": "It is against it",
+  "alt.a": "A rejection at support, inside an uptrend.",
+  "alt.b": "A rejection in the middle of a range.",
+  "alt.c": "A rejection in a downtrend, right below a resistance.",
+  "why.a": "An uptrend and a pullback to the previous high. There is a reason to expect buyers there.",
+  "why.b": "The candle is far from both edges. There is little room up to the top, and the stop has nothing to lean on.",
+  "why.c": "Highs and lows are falling, and there is a resistance right above. A buy would have little room, and go against the move."
+}
