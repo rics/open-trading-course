@@ -1,0 +1,30 @@
+{
+  "title": "Você depositaria aqui?",
+  "ask": "Julgue cada situação antes de enviar dinheiro.",
+  "options": [
+    "Pode seguir verificando",
+    "Sinal de alerta"
+  ],
+  "items": [
+    {
+      "q": "O CNPJ do site aparece no cadastro da CVM, com o mesmo nome e situação ativa.",
+      "answer": 0,
+      "why": "É o primeiro passo, e não o último. Falta confirmar que o site e os contatos são mesmo dessa empresa."
+    },
+    {
+      "q": "O gerente pede um Pix para a conta de uma pessoa física, “para liberar mais rápido”.",
+      "answer": 1,
+      "why": "O dinheiro deve ir para uma conta em seu nome na instituição, pelos canais oficiais dela. Conta de terceiros é motivo para parar."
+    },
+    {
+      "q": "A empresa diz que é regulada em outro país e que por isso não precisa de registro aqui.",
+      "answer": 1,
+      "why": "Licença estrangeira não autoriza a oferta ao público no Brasil. A aula 16.04 explica."
+    },
+    {
+      "q": "Para sacar, você precisa antes pagar uma “taxa de liberação”.",
+      "answer": 1,
+      "why": "Cobrar para devolver o seu próprio dinheiro é um padrão clássico de golpe. Não pague e registre a ocorrência."
+    }
+  ]
+}
