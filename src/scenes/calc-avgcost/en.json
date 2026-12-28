@@ -1,0 +1,15 @@
+{
+  "title": "Average cost of two purchases",
+  "ask": "Buy at two prices and sell a part.",
+  "n1": "1st purchase, shares",
+  "p1": "Price of the 1st purchase",
+  "n2": "2nd purchase, shares",
+  "p2": "Price of the 2nd purchase",
+  "sold": "Shares sold",
+  "price": "Selling price",
+  "avgBar": "Average cost",
+  "priceBar": "Selling price",
+  "verdict": "<strong>Average cost of {avg}. Selling {n} shares gives a gain of {gain}.</strong> The total sold is {total}. The {left} you keep have the same average cost.",
+  "loss": "<strong>Average cost of {avg}. Selling {n} shares gives a loss of {gain}.</strong> It can offset future gains from regular trades. The {left} you keep have the same average cost.",
+  "note": "Costs left out. In the real calculation, fees are added to the purchase price and taken from the selling price."
+}

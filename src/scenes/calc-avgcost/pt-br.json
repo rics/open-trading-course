@@ -1,0 +1,15 @@
+{
+  "title": "Preço médio de duas compras",
+  "ask": "Compre em dois preços e venda uma parte.",
+  "n1": "1ª compra, ações",
+  "p1": "Preço da 1ª",
+  "n2": "2ª compra, ações",
+  "p2": "Preço da 2ª",
+  "sold": "Ações vendidas",
+  "price": "Preço de venda",
+  "avgBar": "Preço médio",
+  "priceBar": "Preço de venda",
+  "verdict": "<strong>Preço médio de {avg}. Vender {n} ações dá um ganho de {gain}.</strong> O total vendido é {total}. As {left} que ficam mantêm o mesmo preço médio.",
+  "loss": "<strong>Preço médio de {avg}. Vender {n} ações dá um prejuízo de {gain}.</strong> Ele pode abater ganhos futuros de operação comum. As {left} que ficam mantêm o mesmo preço médio.",
+  "note": "Sem custos. Na conta de verdade, as taxas entram no preço de compra e saem do preço de venda."
+}

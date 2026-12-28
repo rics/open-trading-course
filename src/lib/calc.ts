@@ -303,4 +303,42 @@ export const CALCS: Record<string, Calc> = {
 			return { bars: [{ id: 'accountBar', amount: [account, 'brl0'], tone: 'level' }, { id: 'dayBar', amount: [day, 'brl0'], tone: 'down' }], text: pct > 3 ? 'heavy' : 'verdict', out: { day: [day, 'brl0'], pct: [pct, 'pct1'], each: [contracts * stop * 0.2, 'brl0'], days: [(account * 0.2) / day, 'dec1'] } };
 		},
 	},
+	/** Monthly day trade tax on B3: 20% after earlier day trade losses, minus the 1% already withheld. */
+	daytax: {
+		fields: [f('gain', 0, 20000, 100, 3000, 'brl0'), f('past', 0, 20000, 100, 1000, 'brl0'), f('held', 0, 500, 5, 40, 'brl0')],
+		solve: ({ gain, past, held }) => {
+			const base = Math.max(0, gain - past);
+			const tax = base * 0.2;
+			const due = Math.max(0, tax - held);
+			return { bars: [{ id: 'gainBar', amount: [gain, 'brl0'], tone: 'up' }, { id: 'baseBar', amount: [base, 'brl0'], tone: 'level' }, { id: 'dueBar', amount: [due, 'brl0'], tone: 'down' }], text: base === 0 ? 'none' : due === 0 ? 'covered' : due < 10 ? 'small' : 'verdict', out: { base: [base, 'brl0'], tax: [tax, 'brl'], due: [due, 'brl'], left: [Math.max(0, past - gain), 'brl0'], over: [Math.max(0, held - tax), 'brl'] } };
+		},
+	},
+	/** Weighted average cost of two purchases, and the result of selling part of them. */
+	avgcost: {
+		fields: [f('n1', 100, 1000, 100, 300, 'int'), f('p1', 5, 60, 1, 20, 'brl'), f('n2', 100, 1000, 100, 200, 'int'), f('p2', 5, 60, 1, 25, 'brl'), f('sold', 100, 2000, 100, 200, 'int'), f('price', 5, 60, 1, 24, 'brl')],
+		solve: ({ n1, p1, n2, p2, sold, price }) => {
+			const avg = (n1 * p1 + n2 * p2) / (n1 + n2);
+			const n = Math.min(sold, n1 + n2);
+			const gain = n * (price - avg);
+			return { bars: [{ id: 'avgBar', amount: [avg, 'brl'], tone: 'level' }, { id: 'priceBar', amount: [price, 'brl'], tone: gain < 0 ? 'down' : 'up' }], text: gain < 0 ? 'loss' : 'verdict', out: { avg: [avg, 'brl'], n: [n, 'int'], gain: [Math.abs(gain), 'brl0'], left: [n1 + n2 - n, 'int'], total: [n * price, 'brl0'] } };
+		},
+	},
+	/** Late payment fine on federal tax: 0.33% a day, up to 20%. Selic interest is left out. */
+	latefine: {
+		fields: [f('tax', 50, 10000, 50, 800, 'brl0'), f('days', 1, 120, 1, 20, 'int')],
+		solve: ({ tax, days }) => {
+			const pct = Math.min(20, days * 0.33);
+			return { bars: [{ id: 'taxBar', amount: [tax, 'brl0'], tone: 'level' }, { id: 'fineBar', amount: [(tax * pct) / 100, 'brl'], tone: 'down' }], text: pct >= 20 ? 'cap' : 'verdict', out: { pct: [pct, 'pct1'], fine: [(tax * pct) / 100, 'brl'], total: [tax * (1 + pct / 100), 'brl'] } };
+		},
+	},
+	/** Investment abroad: the gain is measured in reais, so the exchange rate is part of it. */
+	abroad: {
+		fields: [f('put', 500, 20000, 500, 5000, 'usd0'), f('change', -50, 100, 5, 10, 'pct'), f('buy', 4, 8, 0.1, 5, 'brl'), f('sell', 4, 8, 0.1, 5.6, 'brl')],
+		solve: ({ put, change, buy, sell }) => {
+			const paid = put * buy;
+			const got = put * (1 + change / 100) * sell;
+			const gain = got - paid;
+			return { bars: [{ id: 'paidBar', amount: [paid, 'brl0'], tone: 'level' }, { id: 'gotBar', amount: [got, 'brl0'], tone: gain < 0 ? 'down' : 'up' }], text: gain <= 0 ? 'loss' : change <= 0 ? 'currency' : 'verdict', out: { usd: [(put * change) / 100, 'usd0'], gain: [Math.abs(gain), 'brl0'], tax: [Math.max(0, gain) * 0.15, 'brl0'] } };
+		},
+	},
 };

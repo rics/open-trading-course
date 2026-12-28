@@ -1,0 +1,15 @@
+{
+  "title": "O imposto do mês no day trade",
+  "ask": "Escolha o ganho líquido do mês, os prejuízos de day trade guardados e o que a corretora já reteve.",
+  "gain": "Ganho líquido",
+  "past": "Prejuízo anterior",
+  "held": "IRRF já retido",
+  "gainBar": "Ganho do mês",
+  "baseBar": "Base do imposto",
+  "dueBar": "DARF a pagar",
+  "verdict": "<strong>20% de {base} são {tax}. Tirando o que já foi retido, o DARF é de {due}.</strong>",
+  "none": "<strong>Os prejuízos anteriores cobrem o ganho. Não há imposto.</strong> Sobram {left} de prejuízo para os próximos meses.",
+  "covered": "<strong>O imposto é de {tax}, e o IRRF já cobre tudo.</strong> Sobram {over} para abater até dezembro.",
+  "small": "<strong>O DARF seria de {due}. Valores abaixo de R$ 10 não são pagos sozinhos.</strong> Eles se acumulam para o mês seguinte.",
+  "note": "Simplificação para estudo. Não use para calcular o seu imposto."
+}
