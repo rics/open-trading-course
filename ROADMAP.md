@@ -26,7 +26,19 @@ Arquivo de retomada. Quem abrir o projeto depois de uma pausa começa por aqui e
 ### 3. Núcleo comum: 120 aulas
 Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. Só as aulas ★ de cada um.
 - [x] Módulo 0 (13 aulas, quiz e prática)
-- [ ] Módulos 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20
+- [x] Módulo 1 (15 aulas, quiz e prática)
+- [ ] Módulo 2 (12 aulas, quiz e prática)
+- [ ] Módulo 3 (1 aula, quiz e prática)
+- [ ] Módulo 4 (15 aulas, quiz e prática)
+- [ ] Módulo 5 (12 aulas, quiz e prática)
+- [ ] Módulo 6 (11 aulas, quiz e prática)
+- [ ] Módulo 7 (6 aulas, quiz e prática)
+- [ ] Módulo 8 (1 aula, quiz e prática)
+- [ ] Módulo 10 (7 aulas, quiz e prática)
+- [ ] Módulo 12 (10 aulas, quiz e prática)
+- [ ] Módulo 13 (9 aulas, quiz e prática)
+- [ ] Módulo 14 (4 aulas, quiz e prática)
+- [ ] Módulo 20 (4 aulas, quiz e prática)
 
 ### 4. Demais módulos e lançamento: 353 aulas
 - [ ] Aulas restantes dos módulos do núcleo

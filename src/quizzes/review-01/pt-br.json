@@ -1,0 +1,86 @@
+{
+  "title": "Oito perguntas sobre o Módulo 1",
+  "ask": "Se errar mais de duas, releia as aulas indicadas antes de seguir.",
+  "items": [
+    {
+      "q": "O bid está em 40,00 e o ask em 40,06. Você compra a mercado e vende na hora, sem o preço mudar. Qual é o resultado por unidade?",
+      "options": [
+        "Zero",
+        "−0,06",
+        "+0,06"
+      ],
+      "answer": 1,
+      "why": "Você compra no ask e vende no bid, e perde o spread. (Aula 01.03)"
+    },
+    {
+      "q": "Qual destes é o melhor sinal de boa liquidez?",
+      "options": [
+        "Spread pequeno e muita quantidade em cada preço",
+        "Candles com pavios longos",
+        "Preço baixo por unidade"
+      ],
+      "answer": 0,
+      "why": "Preço baixo não tem relação com liquidez. (Aula 01.04)"
+    },
+    {
+      "q": "O candle médio anda 2,0 pontos. O que esperar de um stop a 0,5 da entrada?",
+      "options": [
+        "Que ele proteja melhor",
+        "Que ele seja acionado por oscilação normal",
+        "Que ele nunca seja acionado"
+      ],
+      "answer": 1,
+      "why": "A distância precisa respeitar a volatilidade. (Aula 01.05)"
+    },
+    {
+      "q": "Você vendeu a 80 e recomprou a 74. O que aconteceu, antes dos custos?",
+      "options": [
+        "Perdeu 6 por unidade",
+        "Ganhou 6 por unidade",
+        "Empatou"
+      ],
+      "answer": 1,
+      "why": "Na venda, você ganha quando recompra mais barato. (Aula 01.07)"
+    },
+    {
+      "q": "O preço está em 15,00. Uma compra limitada a 14,50 foi enviada. Quando ela executa?",
+      "options": [
+        "Na hora, a 15,00",
+        "Só se alguém vender a 14,50 ou menos",
+        "Quando o preço passar de 15,50"
+      ],
+      "answer": 1,
+      "why": "A limitada nunca paga mais que o limite. (Aula 01.10)"
+    },
+    {
+      "q": "O stop está em 20,00 e o mercado abre a 18,70. Por quanto você deve sair?",
+      "options": [
+        "20,00",
+        "Perto de 18,70",
+        "O stop é cancelado"
+      ],
+      "answer": 1,
+      "why": "Não houve negócios em 20,00. O gap pulou o stop. (Aula 01.16)"
+    },
+    {
+      "q": "Conta alavancada 25 vezes. Qual variação contrária zera a conta?",
+      "options": [
+        "4%",
+        "25%",
+        "2,5%"
+      ],
+      "answer": 0,
+      "why": "100% ÷ 25 = 4%. A corretora encerra antes disso. (Aula 01.17)"
+    },
+    {
+      "q": "Uma regra ganha R$ 5 por operação antes dos custos, e cada operação custa R$ 6. Como melhorar o resultado?",
+      "options": [
+        "Fazer mais operações",
+        "Reduzir o custo ou melhorar a regra",
+        "Dobrar o tamanho da posição"
+      ],
+      "answer": 1,
+      "why": "Com média negativa, volume e tamanho só aumentam a perda. (Aula 01.19)"
+    }
+  ]
+}

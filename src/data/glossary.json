@@ -448,5 +448,187 @@
       "term": "Pyramid scheme",
       "definition": "Scheme that pays existing members with money from newcomers."
     }
+  },
+  {
+    "id": "bid",
+    "lessons": [
+      "01.03"
+    ],
+    "pt-br": {
+      "term": "Bid",
+      "definition": "O maior preço que alguém oferece para comprar neste momento."
+    },
+    "en": {
+      "term": "Bid",
+      "definition": "The highest price someone is offering to buy at right now."
+    }
+  },
+  {
+    "id": "ask",
+    "lessons": [
+      "01.03"
+    ],
+    "pt-br": {
+      "term": "Ask",
+      "definition": "O menor preço que alguém aceita para vender neste momento."
+    },
+    "en": {
+      "term": "Ask",
+      "definition": "The lowest price someone accepts to sell at right now."
+    }
+  },
+  {
+    "id": "spread",
+    "lessons": [
+      "01.03"
+    ],
+    "pt-br": {
+      "term": "Spread",
+      "definition": "A distância entre o bid e o ask. É um custo para quem negocia com pressa."
+    },
+    "en": {
+      "term": "Spread",
+      "definition": "The distance between the bid and the ask. It is a cost for those who trade in a hurry."
+    }
+  },
+  {
+    "id": "liquidity",
+    "lessons": [
+      "01.04"
+    ],
+    "pt-br": {
+      "term": "Liquidez",
+      "definition": "A facilidade de comprar ou vender uma quantidade sem mudar o preço."
+    },
+    "en": {
+      "term": "Liquidity",
+      "definition": "How easily you can buy or sell a quantity without changing the price."
+    }
+  },
+  {
+    "id": "volatility",
+    "lessons": [
+      "01.05"
+    ],
+    "pt-br": {
+      "term": "Volatilidade",
+      "definition": "O tamanho da oscilação do preço em um período, sem importar a direção."
+    },
+    "en": {
+      "term": "Volatility",
+      "definition": "The size of price swings in a period, whatever the direction."
+    }
+  },
+  {
+    "id": "long",
+    "lessons": [
+      "01.06"
+    ],
+    "pt-br": {
+      "term": "Comprado (long)",
+      "definition": "Quem comprou e ganha se o preço subir."
+    },
+    "en": {
+      "term": "Long",
+      "definition": "Having bought, with a gain if price rises."
+    }
+  },
+  {
+    "id": "short",
+    "lessons": [
+      "01.07"
+    ],
+    "pt-br": {
+      "term": "Vendido (short)",
+      "definition": "Quem vendeu primeiro e ganha se recomprar mais barato."
+    },
+    "en": {
+      "term": "Short",
+      "definition": "Having sold first, with a gain if you buy back cheaper."
+    }
+  },
+  {
+    "id": "market-order",
+    "lessons": [
+      "01.09"
+    ],
+    "pt-br": {
+      "term": "Ordem a mercado",
+      "definition": "Ordem que executa na hora, ao preço disponível."
+    },
+    "en": {
+      "term": "Market order",
+      "definition": "An order filled right away, at the available price."
+    }
+  },
+  {
+    "id": "limit-order",
+    "lessons": [
+      "01.10"
+    ],
+    "pt-br": {
+      "term": "Ordem limitada",
+      "definition": "Ordem que só executa no preço definido ou em um melhor."
+    },
+    "en": {
+      "term": "Limit order",
+      "definition": "An order filled only at the set price or better."
+    }
+  },
+  {
+    "id": "stop-order",
+    "lessons": [
+      "01.11"
+    ],
+    "pt-br": {
+      "term": "Ordem stop",
+      "definition": "Ordem guardada que só é enviada quando o preço chega a um gatilho."
+    },
+    "en": {
+      "term": "Stop order",
+      "definition": "An order held until price reaches a trigger."
+    }
+  },
+  {
+    "id": "gap",
+    "lessons": [
+      "01.16"
+    ],
+    "pt-br": {
+      "term": "Gap",
+      "definition": "Salto no preço, sem negócios nos valores do meio."
+    },
+    "en": {
+      "term": "Gap",
+      "definition": "A jump in price, with no trades at the values in between."
+    }
+  },
+  {
+    "id": "leverage",
+    "lessons": [
+      "01.17"
+    ],
+    "pt-br": {
+      "term": "Alavancagem",
+      "definition": "Relação entre o tamanho da posição e o dinheiro da conta."
+    },
+    "en": {
+      "term": "Leverage",
+      "definition": "The ratio between the position size and the money in the account."
+    }
+  },
+  {
+    "id": "margin-call",
+    "lessons": [
+      "01.18"
+    ],
+    "pt-br": {
+      "term": "Chamada de margem",
+      "definition": "Pedido para depositar mais garantia quando o saldo fica abaixo do mínimo."
+    },
+    "en": {
+      "term": "Margin call",
+      "definition": "A request to deposit more collateral when the balance falls below the minimum."
+    }
   }
 ]
