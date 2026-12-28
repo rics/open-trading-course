@@ -1,0 +1,17 @@
+{
+  "title": "The same filter in two markets",
+  "tab.trend": "Trending",
+  "tab.range": "Sideways",
+  "alt.trend": "Price stays above the 12-period average for the whole rise.",
+  "alt.range": "Price crosses the average four times in twenty candles.",
+  "avg": "average of 12",
+  "pull": "pullback",
+  "pull2": "pullback",
+  "a1": "<strong>Price is above the average, and it is rising.</strong> The filter says: look only for buys.",
+  "a2": "<strong>Pullbacks come near the average and stop.</strong> Those who follow the filter did not try to sell any top.",
+  "a3": "<strong>In a trend, the filter does little and helps a lot:</strong> it keeps you from fighting the move.",
+  "b1": "<strong>Now the average is almost flat.</strong> That is the first warning.",
+  "b2": "<strong>Price crosses up and, five candles later, down.</strong> Buying at 51 and leaving at 48.6 costs 2.4.",
+  "b3": "<strong>And it crosses again, up and down.</strong> Each crossing is a small loss.",
+  "b4": "<strong>In a sideways market, the filter keeps changing its mind.</strong> A flat average is the signal not to use it."
+}

@@ -1,0 +1,48 @@
+---
+title: "Price above/below the average as a trend filter"
+lesson: "07.09"
+question: "How do you use an average as a trend filter?"
+description: "Price above a rising average: look for buys. Below a falling one: sells. Flat average: the filter does not apply."
+level: essential
+minutes: 4
+tags: ["indicators", "trend"]
+synonyms: ["trend filter", "above the 200-day average", "price and average", "filtro de tendência"]
+prerequisites: ["07.06", "04.02"]
+sourceHash: "1e1d50d2fec3"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**The filter is a simple rule: I only look for buys with price above a rising average, and for sells with price below a falling one.** It does not tell you when to enter. It tells you which side not to fight.
+
+## See where it helps and where it hurts
+
+<LessonChart scene="average-filter" />
+
+## The complete rule
+
+| Price | Average | Look for |
+| --- | --- | --- |
+| Above | Rising | Buys only |
+| Below | Falling | Sells only |
+| Either side | Almost flat | Nothing from the filter |
+
+The third row is the one people forget, and the one that saves the most money.
+
+## Define "rising"
+
+To avoid arguing with the chart, write a criterion. For example: the average is higher than it was five candles ago, by more than half an average candle.
+
+Many people use the average on the **larger timeframe** and look for entries on the smaller one (lesson 04.19).
+
+<Mistake>
+Buying every time price crosses above the average. The filter chooses the direction. The crossing on its own has no place, no stop and no room.
+</Mistake>
+
+<Exercise>
+Price is above the 20-period average, but the average has been at the same value for ten candles. What does the filter tell you to do?
+
+<Fragment slot="answer">
+Nothing. The average is flat, and the market is probably sideways. Use the edges of the range (lesson 04.15) or stay out.
+</Fragment>
+</Exercise>

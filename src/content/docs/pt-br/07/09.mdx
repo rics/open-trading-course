@@ -1,0 +1,47 @@
+---
+title: "Preço acima/abaixo da média como filtro de tendência"
+lesson: "07.09"
+question: "Como usar a média como filtro de tendência?"
+description: "Preço acima de uma média que sobe: procure compras. Abaixo de uma que cai: vendas. Média reta: o filtro não serve."
+level: essential
+minutes: 4
+tags: ["indicadores", "tendência"]
+synonyms: ["filtro de tendência", "trend filter", "acima da média de 200", "preço e média"]
+prerequisites: ["07.06", "04.02"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O filtro é uma regra simples: só procuro compras com o preço acima de uma média que sobe, e vendas com o preço abaixo de uma média que cai.** Ele não diz quando entrar. Diz de que lado não brigar.
+
+## Veja onde ajuda e onde atrapalha
+
+<LessonChart scene="average-filter" />
+
+## A regra completa
+
+| Preço | Média | Procurar |
+| --- | --- | --- |
+| Acima | Subindo | Só compras |
+| Abaixo | Caindo | Só vendas |
+| Qualquer lado | Quase reta | Nada pelo filtro |
+
+A terceira linha é a que as pessoas esquecem, e é a que mais economiza dinheiro.
+
+## Defina "subindo"
+
+Para não discutir com o gráfico, escreva um critério. Por exemplo: a média está mais alta do que há cinco candles, e a diferença passa de meio candle médio.
+
+Muitas pessoas usam a média no **timeframe maior** e procuram entradas no menor (aula 04.19).
+
+<Mistake>
+Comprar toda vez que o preço cruza a média para cima. O filtro escolhe a direção. O cruzamento sozinho não tem lugar, nem stop, nem espaço.
+</Mistake>
+
+<Exercise>
+O preço está acima da média de 20, mas ela está no mesmo valor há dez candles. O que o filtro manda fazer?
+
+<Fragment slot="answer">
+Nada. A média está reta, e o mercado provavelmente está de lado. Use as bordas do range (aula 04.15) ou fique de fora.
+</Fragment>
+</Exercise>
