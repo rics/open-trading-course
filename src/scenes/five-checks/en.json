@@ -1,0 +1,14 @@
+{
+  "title": "Five checks in under a minute",
+  "alt.main": "An uptrend, a pullback to support, a signal, an entry at 35.0, a stop at 33.2 and a target at 37.9.",
+  "c1": "higher high",
+  "zone": "support",
+  "entry": "buy 35.0",
+  "stop": "stop 33.2",
+  "target": "target 37.9",
+  "s1": "<strong>1. Direction: check.</strong> Higher highs and higher lows.",
+  "s2": "<strong>2. Place: check.</strong> Price is at the support marked beforehand.",
+  "s3": "<strong>3. Signal: check.</strong> A rejection candle, already closed.",
+  "s4": "<strong>4. Math: 2.9 of gain for 1.8 of risk, or 1.6R.</strong> The plan asks for at least 1.5R. Check, just barely.",
+  "s5": "<strong>5. Me: calm, within the daily limit, size calculated?</strong> Only then does the order go to the market."
+}
