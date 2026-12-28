@@ -3263,5 +3263,106 @@
       "term": "RLP",
       "definition": "A service in which the broker or a partner takes the other side of the client’s order, at the book price or better."
     }
+  },
+  {
+    "id": "irrf",
+    "lessons": [
+      "19.05",
+      "19.06"
+    ],
+    "pt-br": {
+      "term": "IRRF",
+      "definition": "Imposto de renda retido na fonte. No day trade, 1% do ganho do dia. É um adiantamento, e não o imposto inteiro."
+    },
+    "en": {
+      "term": "Withholding tax (IRRF)",
+      "definition": "Income tax withheld at source in Brazil. For day trades, 1% of the day's gain. It is an advance, not the whole tax."
+    }
+  },
+  {
+    "id": "average-cost",
+    "lessons": [
+      "19.06"
+    ],
+    "pt-br": {
+      "term": "Preço médio",
+      "definition": "Média ponderada do que você pagou por um ativo. É o custo usado para calcular o ganho na venda."
+    },
+    "en": {
+      "term": "Average cost",
+      "definition": "Weighted average of what you paid for an asset. It is the cost used to work out the gain when you sell."
+    }
+  },
+  {
+    "id": "jcp",
+    "lessons": [
+      "19.07",
+      "15.06"
+    ],
+    "pt-br": {
+      "term": "Juros sobre capital próprio (JCP)",
+      "definition": "Forma de distribuir lucro que chega com 17,5% de imposto já descontado."
+    },
+    "en": {
+      "term": "Interest on equity (JCP)",
+      "definition": "A Brazilian way of distributing profit that arrives with 17.5% tax already deducted."
+    }
+  },
+  {
+    "id": "decripto",
+    "lessons": [
+      "19.09"
+    ],
+    "pt-br": {
+      "term": "DeCripto",
+      "definition": "Informe mensal à Receita de operações com cripto feitas sem corretora brasileira, acima de R$ 35 mil no mês."
+    },
+    "en": {
+      "term": "DeCripto",
+      "definition": "Monthly report to Brazil's tax authority on crypto transactions made without a Brazilian exchange, above R$35,000 a month."
+    }
+  },
+  {
+    "id": "tax-regime",
+    "lessons": [
+      "19.01",
+      "19.02"
+    ],
+    "pt-br": {
+      "term": "Regime de tributação",
+      "definition": "Conjunto de regras que define alíquota, prazo e isenção. Depende de onde você operou e se fechou no mesmo dia."
+    },
+    "en": {
+      "term": "Tax regime",
+      "definition": "The set of rules that defines rate, deadline and exemption. In Brazil it depends on where you traded and whether you closed the same day."
+    }
+  },
+  {
+    "id": "carne-leao",
+    "lessons": [
+      "19.11"
+    ],
+    "pt-br": {
+      "term": "Carnê-leão",
+      "definition": "Imposto mensal sobre rendimentos recebidos de pessoa física ou do exterior, pela tabela progressiva."
+    },
+    "en": {
+      "term": "Carnê-leão",
+      "definition": "Brazil's monthly tax on income received from individuals or from abroad, using the progressive table."
+    }
+  },
+  {
+    "id": "iof",
+    "lessons": [
+      "19.10"
+    ],
+    "pt-br": {
+      "term": "IOF",
+      "definition": "Imposto sobre operações financeiras. No trading, aparece na compra de moeda estrangeira."
+    },
+    "en": {
+      "term": "IOF",
+      "definition": "Brazil's tax on financial transactions. In trading, it shows up when you buy foreign currency."
+    }
   }
 ]

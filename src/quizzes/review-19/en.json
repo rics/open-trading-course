@@ -1,0 +1,86 @@
+{
+  "title": "Review of the tax module",
+  "ask": "Eight questions, in mixed order.",
+  "items": [
+    {
+      "q": "You sold R$19,000 in stocks this month, all swing trades, with a R$2,000 gain. How much do you pay?",
+      "options": [
+        "Nothing",
+        "R$300",
+        "R$400"
+      ],
+      "answer": 0,
+      "why": "The total sold stayed within R$20,000. (Lesson 19.04)"
+    },
+    {
+      "q": "You made a net R$1,000 this month day trading WIN. What is the tax?",
+      "options": [
+        "Zero, because it is small",
+        "R$150",
+        "R$200"
+      ],
+      "answer": 2,
+      "why": "20%, with no exemption. (Lesson 19.05)"
+    },
+    {
+      "q": "You lost R$600 day trading and made R$600 swing trading an ETF. Now what?",
+      "options": [
+        "It cancels out, no tax",
+        "You pay 15% of the R$600",
+        "You pay 20% of the R$600"
+      ],
+      "answer": 1,
+      "why": "One kind does not offset the other. The loss is carried forward. (Lesson 19.06)"
+    },
+    {
+      "q": "You swapped R$40,000 of bitcoin for USDT at a Brazilian exchange. Is that a sale?",
+      "options": [
+        "No, it did not become reais",
+        "Yes, and it passed the monthly limit",
+        "Only when you withdraw"
+      ],
+      "answer": 1,
+      "why": "The swap counts at its value in reais. (Lesson 19.08)"
+    },
+    {
+      "q": "You sold US$500 of stocks at a foreign broker, with a gain. Is there an exemption?",
+      "options": [
+        "Yes, up to R$35,000",
+        "Yes, up to R$20,000",
+        "No"
+      ],
+      "answer": 2,
+      "why": "Abroad there is no monthly exemption. (Lesson 19.10)"
+    },
+    {
+      "q": "When is the DARF for a March gain due?",
+      "options": [
+        "At the end of March",
+        "On the last business day of April",
+        "With the annual return"
+      ],
+      "answer": 1,
+      "why": "Last business day of the following month. (Lesson 19.03)"
+    },
+    {
+      "q": "The 1% withheld on day trades is:",
+      "options": [
+        "The whole tax",
+        "An advance",
+        "A fine"
+      ],
+      "answer": 1,
+      "why": "You deduct it from the 20%. (Lesson 19.05)"
+    },
+    {
+      "q": "Who has to file DeCripto?",
+      "options": [
+        "Everyone who holds crypto",
+        "Those who passed R$35,000 in the month without a Brazilian exchange",
+        "Only those who made a profit"
+      ],
+      "answer": 1,
+      "why": "Profit does not matter. (Lesson 19.09)"
+    }
+  ]
+}
