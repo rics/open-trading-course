@@ -1,0 +1,51 @@
+---
+title: "Ganância e alvo que nunca chega"
+lesson: "12.04"
+question: "Como a ganância estraga uma operação boa?"
+description: "Movendo o alvo quando ele chega. A saída precisa ser decidida antes, inclusive a de quem quer deixar correr."
+level: essential
+minutes: 3
+tags: ["psicologia", "alvo"]
+synonyms: ["greed", "ganância"]
+prerequisites: ["12.09", "06.29"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Ganância, no trading, tem um gesto típico: mudar o alvo quando o preço chega nele.** Naquele momento, você está ganhando, o candle é forte, e tudo parece dizer "mais".
+
+## Veja o gesto
+
+<LessonChart scene="moving-target" />
+
+## Deixar correr também é um plano
+
+Não é proibido querer mais. É proibido decidir na hora. Escolha **antes** uma destas:
+
+- **Alvo fixo**, no próximo nível.
+- **Trailing:** o stop sobe por uma regra (aula 06.29).
+- **Metade e metade:** uma parte no alvo, outra no trailing.
+
+Se nenhuma satisfaz, a terceira costuma acalmar, ao custo de ganhar menos nas grandes.
+
+## Outros lugares onde ela aparece
+
+- Aumentar o tamanho "porque essa é certeza".
+- Trocar um método que dá +0,1R por um que promete dobrar a conta.
+- Recusar um dia bom porque não foi ótimo.
+
+## Um antídoto
+
+Anote o que aconteceu **depois** das suas saídas, por trinta operações. Você vai ver que às vezes seguiu, às vezes voltou. A média mostra se o seu alvo está curto, e a lembrança só mostra o que doeu.
+
+<Mistake>
+Mudar o alvo e justificar com uma análise nova. A análise nova sempre concorda com a posição aberta.
+</Mistake>
+
+<Exercise>
+Olhe as suas últimas dez saídas no alvo. Em quantas o preço andou mais 1R depois? E em quantas voltou à entrada?
+
+<Fragment slot="answer">
+Se quase todas seguiram, teste um alvo maior no histórico. Se está dividido, o alvo está bom.
+</Fragment>
+</Exercise>

@@ -1,0 +1,12 @@
+{
+  "title": "The target that moves",
+  "alt.main": "A buy at 50.80 with a target at 56. Price reaches the target, which is changed to 58.60, and then returns to 50.40.",
+  "in": "buy",
+  "stop": "stop",
+  "plan": "planned target",
+  "new": "new target",
+  "s1": "<strong>A buy at 50.80, a stop at 49.60, a target at 56.</strong> That is more than 4R.",
+  "s2": "<strong>Price reaches the target.</strong> The plan ended here, with the profit in hand.",
+  "s3": "<strong>\"It is strong. It will reach 58.60.\"</strong> The new target does not come from the chart. It comes from wanting.",
+  "s4": "<strong>It all comes back.</strong> A 4R gain becomes a small loss, and an enormous memory."
+}
