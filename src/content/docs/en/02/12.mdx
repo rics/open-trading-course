@@ -1,0 +1,48 @@
+---
+title: "Marubozu"
+lesson: "02.12"
+question: "What is a marubozu and what does it show?"
+description: "A candle that is almost all body and closes at the extreme. It shows one side in charge, and charges latecomers a high price."
+level: essential
+minutes: 3
+tags: ["candles"]
+synonyms: ["marubozu", "full body candle", "shaven candle"]
+prerequisites: ["02.09"]
+sourceHash: "878e69717647"
+---
+
+import { LessonChart, CandleLab, Mistake, Exercise } from '@lesson';
+
+**A marubozu is a candle with almost no wicks: it opens at one end and closes at the other.** The name is Japanese and suggests a shaven head. It is the extreme form of the strong candle (lesson 02.09).
+
+## From birth to pullback
+
+<LessonChart scene="marubozu" />
+
+## The measurement
+
+The body takes up **95% or more** of the range. In practice, a tiny wick does not change the reading.
+
+<CandleLab open={9} high={91} low={8} close={90} />
+
+## What to ask
+
+1. **Where did it come from?** Leaving a range or a level, it means more than on its own in the middle of the chart.
+2. **Is it large for this asset?** Compare it with the previous 20.
+3. **Was there news?** The move may have spent itself in one minute.
+
+## The entry problem
+
+The close is far from any logical place for a stop. In the example, buying at 34.0 with a stop below 31.4 risks more than 2.6 points. Waiting for the pullback improves the math, and sometimes it does not come.
+
+<Mistake>
+Buying at the close of a huge marubozu for fear of missing the rest. You pay the candle's highest price, with the widest possible stop.
+</Mistake>
+
+<Exercise>
+A bearish marubozu opened at 62.0 and closed at 58.0. Where is the middle of the body? What would a return to 61.8 show?
+
+<Fragment slot="answer">
+The middle is at 60.0. A return to 61.8 undoes almost the whole candle: the selling pressure did not hold.
+</Fragment>
+</Exercise>

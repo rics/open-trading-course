@@ -1,0 +1,10 @@
+{
+  "title": "Um corpo do começo ao fim",
+  "alt.main": "Depois de um range entre 30 e 31,6, um candle vai de 31,4 a 34,0 quase sem pavios. O preço recua até a metade dele e volta a subir.",
+  "full": "marubozu",
+  "half": "metade",
+  "s1": "<strong>O candle abre na mínima e fecha na máxima.</strong> Os compradores dominaram do primeiro ao último minuto.",
+  "s2": "<strong>O preço recua em seguida.</strong> É comum: quem comprou no início realiza parte do ganho.",
+  "s3": "<strong>O recuo para perto da metade do corpo.</strong> Muita gente usa esse ponto como referência.",
+  "s4": "<strong>Neste exemplo, a alta continuou.</strong> Se o preço tivesse devolvido o corpo inteiro, a força teria sumido."
+}

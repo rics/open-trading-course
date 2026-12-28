@@ -1,0 +1,47 @@
+---
+title: "Marubozu"
+lesson: "02.12"
+question: "O que é um marubozu e o que ele mostra?"
+description: "Um candle quase todo corpo, que fecha no extremo. Mostra domínio de um lado, e cobra um preço alto de quem entra tarde."
+level: essential
+minutes: 3
+tags: ["candles"]
+synonyms: ["marubozu", "candle cheio", "full body candle"]
+prerequisites: ["02.09"]
+---
+
+import { LessonChart, CandleLab, Mistake, Exercise } from '@lesson';
+
+**Marubozu é um candle quase sem pavios: abre em uma ponta e fecha na outra.** O nome é japonês e lembra uma cabeça raspada. É a forma extrema do candle de força (aula 02.09).
+
+## Do nascimento ao recuo
+
+<LessonChart scene="marubozu" />
+
+## A medida
+
+O corpo ocupa **95% ou mais** da amplitude. Na prática, um pavio minúsculo não muda a leitura.
+
+<CandleLab open={9} high={91} low={8} close={90} />
+
+## O que perguntar
+
+1. **De onde ele saiu?** Partindo de um range ou de um nível, tem mais significado do que solto no meio do gráfico.
+2. **É grande para este ativo?** Compare com os 20 anteriores.
+3. **Houve notícia?** O movimento pode ter se esgotado em um minuto.
+
+## O problema da entrada
+
+O fechamento está longe de qualquer ponto lógico para o stop. No exemplo, comprar a 34,0 com stop abaixo de 31,4 arrisca mais de 2,6 pontos. Esperar o recuo melhora a conta, e às vezes ele não vem.
+
+<Mistake>
+Comprar no fechamento de um marubozu enorme, com medo de perder o resto. Você paga o preço mais caro do candle, com o maior stop possível.
+</Mistake>
+
+<Exercise>
+Um marubozu de baixa abriu a 62,0 e fechou a 58,0. Onde fica a metade do corpo? O que mostraria uma volta até 61,8?
+
+<Fragment slot="answer">
+A metade fica em 60,0. Uma volta até 61,8 desfaz quase todo o candle: a pressão de venda não se manteve.
+</Fragment>
+</Exercise>
