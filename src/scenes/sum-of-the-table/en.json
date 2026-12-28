@@ -1,0 +1,15 @@
+{
+  "title": "Ten people, one day of futures contracts",
+  "alt.main": "Gains add up to 140 and losses to 140. After 30 of costs, the result of the group is −30.",
+  "a": "gains",
+  "b": "losses",
+  "c": "costs",
+  "d": "total",
+  "na": "3 people",
+  "nb": "7 people",
+  "nc": "fees",
+  "nd": "the group",
+  "s1": "<strong>Before costs, gains and losses are equal.</strong> In a futures contract, every unit someone gains came from someone else.",
+  "s2": "<strong>Costs come out of both sides.</strong> Winners and losers pay fees.",
+  "s3": "<strong>Added up, the group lost 30.</strong> To win here, being equal to the average is not enough: you have to beat it, by more than the costs."
+}

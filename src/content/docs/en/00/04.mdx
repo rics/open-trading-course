@@ -1,0 +1,51 @@
+---
+title: "Where the winners' money comes from"
+lesson: "00.04"
+question: "When someone wins at trading, where does the money come from?"
+description: "In futures, one person's gain is another's loss, minus costs. In stocks, there is an important difference."
+level: essential
+minutes: 4
+tags: ["foundations"]
+synonyms: ["zero-sum game", "negative sum", "who pays the winners"]
+prerequisites: ["00.02"]
+sourceHash: "3879e49fc08b"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**In the short term, the winners' money comes largely from the losers.** And a slice of it stays with those who charge the costs.
+
+## In futures contracts
+
+<LessonChart scene="sum-of-the-table" />
+
+This is called **zero-sum** before costs and **negative-sum** after them. It applies to index futures, currency futures and other derivatives.
+
+## Stocks are different, over time
+
+A company can make profits, grow and pay dividends. In that case, many shareholders can win together over the years, because the value came from the business.
+
+In a *day trade*, almost none of that happens. Between 10 and 11 in the morning, the company did not change size. The gain comes from someone who bought higher or sold lower.
+
+## Who is on the other side
+
+- Funds and companies protecting themselves from a risk, and willing to pay for it.
+- Long-term investors, who do not mind a few cents.
+- Market makers, who earn the spread.
+- Other traders, many with more data, speed and experience than you.
+
+## The useful question
+
+Before trading a rule, try to answer: **why would someone repeatedly accept being on the other side of this trade?** Sometimes there is a good answer, such as the hurry of someone who must get out. If there is none, distrust the test result.
+
+<Mistake>
+Thinking that "the market gives money to everyone who is disciplined". Discipline is necessary and does not create money. In a negative-sum game the average loses, by definition.
+</Mistake>
+
+<Exercise>
+A thousand people make 10 trades a day in a futures contract, and each trade costs 2. How much does the whole group lose per day, at least?
+
+<Fragment slot="answer">
+That is 10,000 trades × 2 = 20,000 a day, if they all trade only with one another. Some will win, and the losses of the others will cover those gains plus the 20,000.
+</Fragment>
+</Exercise>
