@@ -1,0 +1,12 @@
+{
+  "title": "Dez dias dentro de uma operação",
+  "alt.main": "Compra a 63,4 no gráfico diário, um gap contra no quinto dia e alvo de 68,6 atingido no décimo.",
+  "entry": "compra 63,4",
+  "stop": "stop 61,4",
+  "target": "alvo 68,6",
+  "gap": "gap contra",
+  "s1": "<strong>Cada candle é um dia.</strong> A compra sai a 63,4, com stop em 61,4 e alvo em 68,6.",
+  "s2": "<strong>Três dias a favor.</strong> Você olha o gráfico uma vez, depois do fechamento.",
+  "s3": "<strong>O mercado abre 2,4 abaixo do fechamento anterior.</strong> Quase todo o ganho some em uma noite, e o stop continua no lugar.",
+  "s4": "<strong>No décimo dia, o alvo é atingido: 2,6R.</strong> Se o gap abrisse abaixo de 61,4, a perda seria maior do que 1R."
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Ten days inside one trade",
+  "alt.main": "A buy at 63.4 on the daily chart, a gap against it on day five and the 68.6 target hit on day ten.",
+  "entry": "buy 63.4",
+  "stop": "stop 61.4",
+  "target": "target 68.6",
+  "gap": "gap against",
+  "s1": "<strong>Each candle is one day.</strong> The buy fills at 63.4, with a stop at 61.4 and a target at 68.6.",
+  "s2": "<strong>Three days in your favor.</strong> You look at the chart once, after the close.",
+  "s3": "<strong>The market opens 2.4 below the previous close.</strong> Almost all the gain vanishes overnight, and the stop stays where it was.",
+  "s4": "<strong>On day ten, the target is hit: 2.6R.</strong> Had the gap opened below 61.4, the loss would have been larger than 1R."
+}
