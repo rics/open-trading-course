@@ -1,0 +1,12 @@
+{
+  "title": "Price falls 3%. How much does the account lose?",
+  "alt.main": "With a 3% fall in price, the account loses 3% without leverage, 15% at 5x, 30% at 10x and 60% at 20x.",
+  "l1": "1x",
+  "l5": "5x",
+  "l10": "10x",
+  "l20": "20x",
+  "s1": "<strong>Without leverage, the account falls the same 3%.</strong> The money is all yours.",
+  "s2": "<strong>At 5 times, it is 15%.</strong> The position is five times larger than the account.",
+  "s3": "<strong>At 10 times, it is 30%.</strong> To get back to where you started, you would need to gain 43%.",
+  "s4": "<strong>At 20 times, it is 60%.</strong> Another 2% fall would take the account to zero."
+}

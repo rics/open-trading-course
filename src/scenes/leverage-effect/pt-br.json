@@ -1,0 +1,12 @@
+{
+  "title": "O preço cai 3%. Quanto a conta perde?",
+  "alt.main": "Com uma queda de 3% no preço, a conta perde 3% sem alavancagem, 15% com 5x, 30% com 10x e 60% com 20x.",
+  "l1": "1x",
+  "l5": "5x",
+  "l10": "10x",
+  "l20": "20x",
+  "s1": "<strong>Sem alavancagem, a conta cai os mesmos 3%.</strong> O dinheiro é todo seu.",
+  "s2": "<strong>Com 5 vezes, são 15%.</strong> A posição é cinco vezes maior que a conta.",
+  "s3": "<strong>Com 10 vezes, são 30%.</strong> Para voltar ao ponto inicial, você precisaria ganhar 43%.",
+  "s4": "<strong>Com 20 vezes, são 60%.</strong> Bastaria mais 2% de queda para a conta zerar."
+}
