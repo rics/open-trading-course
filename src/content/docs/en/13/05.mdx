@@ -1,0 +1,49 @@
+---
+title: "Manual backtest: chart replay"
+lesson: "13.05"
+question: "How do you test a rule on the past without coding?"
+description: "In a replay, you move the chart forward candle by candle and decide without seeing the future. Practice here and learn to record the test."
+level: essential
+minutes: 6
+tags: ["testing", "method"]
+synonyms: ["backtest", "bar replay", "manual testing", "teste no histórico"]
+prerequisites: ["13.01"]
+sourceHash: "0f1c7c4cfda5"
+---
+
+import { ReplayLab, Mistake, Exercise } from '@lesson';
+
+**A manual backtest means applying your rule to a past chart, one candle at a time, without seeing what comes next.** Many platforms have a *replay* feature for this. It is the cheapest way to gain experience.
+
+## Practice the process
+
+<ReplayLab />
+
+The chart above is random, so no rule beats it consistently. It is there to train the rhythm: wait, decide, leave it alone, write it down.
+
+## How to run your test
+
+1. **Write the rule first**, with measurements. Use the plan from lesson 13.01.
+2. **Choose the period first**, and include rising, falling and sideways phases.
+3. **Move forward without going back.** Saw the future by accident? Skip that stretch.
+4. **Record every** occurrence, including those you would rather not have taken.
+5. **Subtract the costs** (lesson 13.10).
+6. Go on to **at least 50 trades**, preferably 100.
+
+## The traps
+
+- **Looking ahead.** The full chart on the screen has already contaminated the decision.
+- **Picking cases.** Skipping the ugly ones "because I would not enter" invents a result.
+- **Changing the rule midway.** Changed it? Start the count again from zero.
+
+<Mistake>
+Testing on the same stretch until the rule is perfect. It will have memorized that stretch. Keep a period you have never looked at and use it once, at the end.
+</Mistake>
+
+<Exercise>
+Make twenty trades in the simulator, with a rule written in one sentence. How many followed the sentence exactly?
+
+<Fragment slot="answer">
+That is the number that matters, not the total in R. If it was fewer than twenty, the rule is vague or haste is winning, and it is good to find that out for free.
+</Fragment>
+</Exercise>

@@ -1,0 +1,48 @@
+---
+title: "Backtest manual: replay de gráfico"
+lesson: "13.05"
+question: "Como testar uma regra no passado sem programar?"
+description: "No replay, você avança o gráfico candle a candle e decide sem ver o futuro. Pratique aqui e aprenda a registrar o teste."
+level: essential
+minutes: 6
+tags: ["teste", "método"]
+synonyms: ["backtest", "bar replay", "replay", "teste manual"]
+prerequisites: ["13.01"]
+---
+
+import { ReplayLab, Mistake, Exercise } from '@lesson';
+
+**Backtest manual é aplicar a sua regra a um gráfico passado, um candle por vez, sem ver o que vem depois.** Muitas plataformas têm uma função de *replay* para isso. É o jeito mais barato de ganhar experiência.
+
+## Pratique o processo
+
+<ReplayLab />
+
+O gráfico acima é sorteado, então nenhuma regra ganha dele de forma consistente. Ele serve para treinar o ritmo: esperar, decidir, não mexer, anotar.
+
+## Como fazer o seu teste
+
+1. **Escreva a regra antes**, com medidas. Use o plano da aula 13.01.
+2. **Escolha o período antes**, e inclua fases de alta, de queda e de lado.
+3. **Avance sem voltar.** Viu o futuro por engano? Pule aquele trecho.
+4. **Anote todas** as ocorrências, inclusive as que você não gostaria de ter feito.
+5. **Desconte os custos** (aula 13.10).
+6. Vá até **pelo menos 50 operações**, de preferência 100.
+
+## As armadilhas
+
+- **Olhar à frente.** O gráfico completo na tela já contaminou a decisão.
+- **Escolher casos.** Pular os feios "porque eu não entraria" inventa um resultado.
+- **Mudar a regra no meio.** Mudou? Recomece a contagem do zero.
+
+<Mistake>
+Testar em cima do mesmo trecho até a regra ficar perfeita. Ela terá decorado aquele trecho. Guarde um período que você nunca olhou e use uma vez, no fim.
+</Mistake>
+
+<Exercise>
+Faça vinte operações no simulador, com uma regra escrita em uma frase. Quantas seguiram a frase exatamente?
+
+<Fragment slot="answer">
+O número que importa é esse, e não a soma em R. Se foi menos de vinte, a regra está vaga ou a pressa está ganhando, e é bom descobrir isso de graça.
+</Fragment>
+</Exercise>
