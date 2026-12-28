@@ -1,0 +1,61 @@
+---
+title: "Mini-dólar (WDO): o que ele representa"
+lesson: "18.03"
+question: "O que é o mini-dólar (WDO)?"
+description: "Um contrato futuro de 10 mil dólares, cotado em reais por mil dólares. Cada ponto vale R$ 10."
+level: essential
+minutes: 4
+tags: ["futuros", "mini-dólar", "Brasil"]
+synonyms: ["WDO", "mini dólar", "dólar futuro"]
+prerequisites: ["18.01"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**É um contrato futuro sobre 10 mil dólares.** A cotação aparece em reais por **mil** dólares: 5.650 quer dizer R$ 5,65. Cada ponto vale **R$ 10**. Com o dólar nesse preço, um contrato representa R$ 56.500.
+
+<CalcLab kind="minidollar" />
+
+## Ficha do contrato
+
+| | WDO |
+| --- | --- |
+| Representa | US$ 10.000 |
+| Variação mínima | 0,5 ponto, ou R$ 5,00 |
+| Vencimento | Primeiro dia útil de cada mês |
+| Encerramento | Em dinheiro |
+| Margem mínima de day trade | R$ 140 por contrato |
+
+## Ele não é "menor" que o WIN
+
+O nome confunde. Em valor, um WDO é maior do que um WIN: R$ 56 mil contra R$ 33 mil. E um ponto dele vale cinquenta vezes mais. Quem troca de um para o outro sem refazer a conta de contratos erra o risco.
+
+## O que move o WDO
+
+- O dólar no mundo e os juros dos Estados Unidos.
+- Os juros no Brasil, que atraem ou afastam dinheiro.
+- Preocupação com as contas do governo.
+- Exportadores e importadores, com datas e valores próprios.
+
+Ele costuma andar no sentido contrário ao do índice: quando há medo, o dólar sobe e a bolsa cai. Costuma, mas não sempre (aula 18.17).
+
+<Mistake>
+Usar no WDO o mesmo número de pontos de stop do WIN. Vinte pontos no WIN são R$ 4. No WDO, são R$ 200.
+</Mistake>
+
+<Exercise>
+O WDO vai de 5.650 a 5.638. Quanto ganha quem estava vendido em 1 contrato? Quanto isso é em porcentagem do dólar?
+
+<Fragment slot="answer">
+12 pontos × R$ 10 = R$ 120. O dólar caiu 0,21%.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Futuro míni de dólar comercial](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3).
+- [Margem mínima requerida para minicontratos](https://b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/regras-e-parametros-de-negociacao/margem-minima-requerida-e-guia-educacional-para-minicontratos/) (B3).
+- [Fechamento de 23 de dezembro de 2026](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/) (InfoMoney).
+</Sources>
