@@ -1,0 +1,13 @@
+{
+  "title": "Quanto tempo até 100 operações?",
+  "ask": "Conte só as que seguem a regra. As outras não ensinam nada sobre ela.",
+  "week": "Operações por semana",
+  "kept": "Dentro da regra",
+  "off": "Semanas de folga por ano",
+  "allBar": "Por mês, todas",
+  "goodBar": "Por mês, dentro da regra",
+  "verdict": "<strong>Cerca de {months} meses para juntar 100 operações válidas.</strong> São {good} por mês.",
+  "slow": "<strong>Cerca de {months} meses. É muito tempo para esperar uma resposta.</strong> Compense com um bom teste no histórico.",
+  "fast": "<strong>Cerca de {months} meses. A resposta chega rápido, e os custos também.</strong> Confira quanto cada operação custa em R.",
+  "note": "Conta simples. Cem operações reduzem a sorte, mas não a eliminam."
+}

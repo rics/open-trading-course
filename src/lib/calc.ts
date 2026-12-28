@@ -341,4 +341,14 @@ export const CALCS: Record<string, Calc> = {
 			return { bars: [{ id: 'paidBar', amount: [paid, 'brl0'], tone: 'level' }, { id: 'gotBar', amount: [got, 'brl0'], tone: gain < 0 ? 'down' : 'up' }], text: gain <= 0 ? 'loss' : change <= 0 ? 'currency' : 'verdict', out: { usd: [(put * change) / 100, 'usd0'], gain: [Math.abs(gain), 'brl0'], tax: [Math.max(0, gain) * 0.15, 'brl0'] } };
 		},
 	},
+	/** Weeks needed to reach 100 trades that follow the rule. */
+	hundred: {
+		fields: [f('week', 1, 50, 1, 5, 'int'), f('kept', 40, 100, 5, 80, 'pct'), f('off', 0, 16, 1, 6, 'int')],
+		solve: ({ week, kept, off }) => {
+			const good = (week * kept) / 100;
+			const weeks = 100 / good;
+			const months = (weeks * 52) / (52 - off) / 4.33;
+			return { bars: [{ id: 'allBar', amount: [week * 4.33, 'dec1'], tone: 'level' }, { id: 'goodBar', amount: [good * 4.33, 'dec1'], tone: 'up' }], text: months > 18 ? 'slow' : months < 2 ? 'fast' : 'verdict', out: { months: [months, 'dec1'], good: [good * 4.33, 'dec1'] } };
+		},
+	},
 };
