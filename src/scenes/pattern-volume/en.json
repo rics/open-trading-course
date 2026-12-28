@@ -1,0 +1,14 @@
+{
+  "title": "Volume dries up and then decides",
+  "tab.high": "Breaks with volume",
+  "tab.low": "Breaks without volume",
+  "alt.high": "A triangle with falling volume and a high-volume breakout.",
+  "alt.low": "The same triangle, broken on low volume, which fails.",
+  "vol": "volume",
+  "line": "ceiling",
+  "s1": "<strong>During the pattern, volume falls.</strong> Fewer people want to trade in that band.",
+  "s2": "<strong>At the breakout, volume more than doubles the recent average.</strong> New people came in.",
+  "s3": "<strong>This time, it went on.</strong> High volume improves the story, and some cases still fail.",
+  "l2": "<strong>Price passed the ceiling on the same volume as before.</strong> Few people believed it.",
+  "l3": "<strong>It went back inside.</strong> Some breakouts without volume do work too."
+}

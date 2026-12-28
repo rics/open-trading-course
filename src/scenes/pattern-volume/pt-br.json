@@ -1,0 +1,14 @@
+{
+  "title": "O volume seca e depois decide",
+  "tab.high": "Rompe com volume",
+  "tab.low": "Rompe sem volume",
+  "alt.high": "Triângulo com volume caindo e rompimento com volume alto.",
+  "alt.low": "O mesmo triângulo, rompido com volume baixo, que falha.",
+  "vol": "volume",
+  "line": "teto",
+  "s1": "<strong>Durante o padrão, o volume diminui.</strong> Menos gente quer negociar nessa faixa.",
+  "s2": "<strong>No rompimento, o volume passa do dobro da média recente.</strong> Entrou gente nova.",
+  "s3": "<strong>Desta vez, seguiu.</strong> Volume alto melhora a história, e ainda assim há casos que falham.",
+  "l2": "<strong>O preço passou do teto com o mesmo volume de antes.</strong> Pouca gente acreditou.",
+  "l3": "<strong>Voltou para dentro.</strong> Também há rompimentos sem volume que funcionam."
+}
