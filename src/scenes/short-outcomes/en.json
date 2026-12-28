@@ -1,0 +1,17 @@
+{
+  "title": "A sale at 40: what happens at each price",
+  "alt.main": "If price goes to 0, a gain of 40. At 20, a gain of 20. At 60, a loss of 20. At 100, a loss of 60. At 140, a loss of 100.",
+  "a": "goes to 0",
+  "b": "to 20",
+  "c": "to 60",
+  "d": "to 100",
+  "e": "to 140",
+  "na": "the most",
+  "nb": "falls",
+  "nc": "rises",
+  "nd": "rises",
+  "ne": "no ceiling",
+  "s1": "<strong>You sold at 40 and price fell.</strong> The maximum gain is 40, if the stock goes to zero.",
+  "s2": "<strong>Price rose.</strong> At 60 the loss is 20. At 100 it is already larger than the largest possible gain.",
+  "s3": "<strong>There is no ceiling for the rise, or for the loss.</strong> That is why a sale without a stop is more dangerous than a buy without a stop."
+}

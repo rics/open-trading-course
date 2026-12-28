@@ -1,0 +1,17 @@
+{
+  "title": "Venda a 40: o que acontece em cada preço",
+  "alt.main": "Se o preço for a 0, ganho de 40. A 20, ganho de 20. A 60, perda de 20. A 100, perda de 60. A 140, perda de 100.",
+  "a": "vai a 0",
+  "b": "a 20",
+  "c": "a 60",
+  "d": "a 100",
+  "e": "a 140",
+  "na": "o máximo",
+  "nb": "cai",
+  "nc": "sobe",
+  "nd": "sobe",
+  "ne": "sem teto",
+  "s1": "<strong>Você vendeu a 40 e o preço caiu.</strong> O ganho máximo é 40, se a ação for a zero.",
+  "s2": "<strong>O preço subiu.</strong> A 60 a perda é 20. A 100 ela já é maior do que o maior ganho possível.",
+  "s3": "<strong>Não existe teto para a alta, nem para a perda.</strong> Por isso uma venda sem stop é mais perigosa do que uma compra sem stop."
+}
