@@ -1,0 +1,104 @@
+{
+  "title": "Dez perguntas sobre o Módulo 11",
+  "ask": "Responda sem consultar as aulas.",
+  "items": [
+    {
+      "q": "Acerto de 60% com ganho de 0,5R e perda de 1R. A regra",
+      "options": [
+        "Ganha",
+        "Perde",
+        "Empata"
+      ],
+      "answer": 1,
+      "why": "0,6 × 0,5 − 0,4 = −0,1R. (Aula 11.01)"
+    },
+    {
+      "q": "O que mais reduz a chance de perder metade da conta?",
+      "options": [
+        "Arriscar menos por operação",
+        "Operar mais vezes",
+        "Aumentar o alvo"
+      ],
+      "answer": 0,
+      "why": "O risco por operação pesa mais do que tudo. (Aula 11.02)"
+    },
+    {
+      "q": "Na queda da conta, a primeira pergunta é",
+      "options": [
+        "Quanto falta para recuperar?",
+        "Eu segui o plano?",
+        "Que estratégia nova testar?"
+      ],
+      "answer": 1,
+      "why": "A resposta separa azar de execução ruim. (Aula 11.03)"
+    },
+    {
+      "q": "Uma meta diária de lucro muda",
+      "options": [
+        "A vantagem da regra",
+        "O número de operações que você faz"
+      ],
+      "answer": 1,
+      "why": "E pode tirar operações boas dos melhores dias. (Aula 11.04)"
+    },
+    {
+      "q": "O martingale quebra a conta porque",
+      "options": [
+        "Uma sequência longa de perdas acaba acontecendo",
+        "O acerto é baixo",
+        "A corretora proíbe"
+      ],
+      "answer": 0,
+      "why": "E dobrar esgota a conta em sete perdas. (Aula 11.06)"
+    },
+    {
+      "q": "Em uma grade, a perda costuma ficar",
+      "options": [
+        "No extrato, já realizada",
+        "Nas posições em aberto"
+      ],
+      "answer": 1,
+      "why": "Some as duas colunas. (Aula 11.07)"
+    },
+    {
+      "q": "Entrar em partes é legítimo quando",
+      "options": [
+        "O tamanho total e o stop foram definidos antes",
+        "O preço caiu bastante",
+        "O ativo é bom"
+      ],
+      "answer": 0,
+      "why": "Sem isso, é preço médio na perda. (Aula 11.08)"
+    },
+    {
+      "q": "Ao piramidar, a cada nova compra",
+      "options": [
+        "O stop de tudo sobe",
+        "O stop fica onde estava",
+        "O alvo diminui"
+      ],
+      "answer": 0,
+      "why": "O risco total não pode crescer. (Aula 11.09)"
+    },
+    {
+      "q": "Comprado em cinco bancos com 1% cada, o risco é",
+      "options": [
+        "1%",
+        "Perto de 5%",
+        "Zero, por diversificação"
+      ],
+      "answer": 1,
+      "why": "São quase a mesma aposta. (Aula 11.10)"
+    },
+    {
+      "q": "O preço abre longe, abaixo do seu stop. Você sai",
+      "options": [
+        "No preço do stop",
+        "No primeiro preço disponível",
+        "Não sai"
+      ],
+      "answer": 1,
+      "why": "O stop vira ordem a mercado. (Aula 11.12)"
+    }
+  ]
+}

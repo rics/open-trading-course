@@ -2353,5 +2353,75 @@
       "term": "Mean reversion",
       "definition": "A style that bets on price returning to the center of a band."
     }
+  },
+  {
+    "id": "grid",
+    "lessons": [
+      "11.07"
+    ],
+    "pt-br": {
+      "term": "Grade (grid)",
+      "definition": "Ordens espalhadas em degraus, que compram na queda e vendem um degrau acima."
+    },
+    "en": {
+      "term": "Grid",
+      "definition": "Orders spread over steps, buying on the way down and selling one step higher."
+    }
+  },
+  {
+    "id": "pyramiding",
+    "lessons": [
+      "11.09"
+    ],
+    "pt-br": {
+      "term": "Piramidar",
+      "definition": "Aumentar uma posição que está ganhando, com o stop de tudo subindo junto."
+    },
+    "en": {
+      "term": "Pyramiding",
+      "definition": "Adding to a winning position, with the stop for everything rising along."
+    }
+  },
+  {
+    "id": "correlation",
+    "lessons": [
+      "11.10"
+    ],
+    "pt-br": {
+      "term": "Correlação",
+      "definition": "Medida de −1 a +1 de quanto dois ativos andam juntos."
+    },
+    "en": {
+      "term": "Correlation",
+      "definition": "A measure from −1 to +1 of how much two assets move together."
+    }
+  },
+  {
+    "id": "exposure",
+    "lessons": [
+      "11.11"
+    ],
+    "pt-br": {
+      "term": "Exposição",
+      "definition": "Valor da posição dividido pela conta."
+    },
+    "en": {
+      "term": "Exposure",
+      "definition": "The value of the position divided by the account."
+    }
+  },
+  {
+    "id": "kelly",
+    "lessons": [
+      "11.14"
+    ],
+    "pt-br": {
+      "term": "Critério de Kelly",
+      "definition": "Fração da conta que daria o crescimento mais rápido se o acerto fosse conhecido."
+    },
+    "en": {
+      "term": "Kelly criterion",
+      "definition": "The fraction of the account that would give the fastest growth if the win rate were known."
+    }
   }
 ]
