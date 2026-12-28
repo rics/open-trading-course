@@ -1,0 +1,48 @@
+---
+title: "Donchian Channel"
+lesson: "07.16"
+question: "How does the Donchian channel work?"
+description: "It marks the highest high and lowest low of the last candles. It is the simplest breakout rule there is."
+level: essential
+minutes: 4
+tags: ["indicators", "breakout"]
+synonyms: ["Donchian Channel", "Turtle Traders", "20-day high"]
+prerequisites: ["04.12", "07.03"]
+sourceHash: "9ce7f8e728ac"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**The Donchian channel is the high and low of the last N candles.** When price goes past the edge, it made the highest or lowest price of the period. No formula is simpler.
+
+It is named after **Richard Donchian**, one of the first managers to follow trends with rules.
+
+## Change the period
+
+<IndicatorLab kind="donchian" />
+
+## The famous rule
+
+In the 1980s, **Richard Dennis** and **William Eckhardt** trained a group of novices, the **Turtle Traders**, with rules based on this channel:
+
+- enter on a 20- or 55-day breakout;
+- exit on an opposite 10- or 20-day breakout;
+- risk little per trade and diversify across many markets.
+
+The rule became public and widely copied. Its performance since then is debated. Treat the story as an example of a **complete method**, not as a recipe.
+
+## What to expect
+
+Many breakouts fail. The system lives on a few long moves, with small losses between them. It demands patience through bad runs (lesson 05.08).
+
+<Mistake>
+Copying only the entry. What made the method work was the whole: size, exit and many markets at the same time.
+</Mistake>
+
+<Exercise>
+Change the period from 5 to 55 in the exercise. What happens to the number of breakouts?
+
+<Fragment slot="answer">
+It falls a lot. Long periods give fewer signals, later and with a more distant stop.
+</Fragment>
+</Exercise>
