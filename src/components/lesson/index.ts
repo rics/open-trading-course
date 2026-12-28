@@ -24,5 +24,6 @@ export { default as SampleLab } from '../charts/SampleLab.astro';
 export { default as StatsLab } from '../charts/StatsLab.astro';
 export { default as PlanBuilder } from './PlanBuilder.astro';
 export { default as ChartTypeLab } from '../charts/ChartTypeLab.astro';
+export { default as TrendLineLab } from '../charts/TrendLineLab.astro';
 export { default as Quiz } from './Quiz.astro';
 export { default as Checklist } from './Checklist.astro';

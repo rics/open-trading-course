@@ -1,0 +1,86 @@
+---
+/** Interactive exercise: draw a rising trend line through two lows and see what it is worth. */
+import { stringsFor } from '../../scenes';
+import { toLocale } from '../../i18n/ui';
+import { walk } from '../../lib/chart';
+const t = stringsFor('trend-line-lab', toLocale(Astro.locals.starlightRoute.locale));
+const candles = walk(50, [[6, 54], [5, 51.6], [7, 58], [6, 54], [6, 59.5], [5, 55.9], [8, 63], [6, 57.6], [3, 58.6]], { seed: 5, wick: 0.4, noise: 0.4 });
+const [WIDTH, HEIGHT, LO, HI] = [700, 300, 49, 64.5];
+const slot = WIDTH / candles.length;
+const y = (v: number) => ((HI - v) / (HI - LO)) * HEIGHT;
+const last = candles.length - 1;
+---
+<trend-line-lab class="figure tool not-content" data-text={JSON.stringify(t)} data-candles={JSON.stringify(candles)}>
+	<p class="figure-title">{t.title}</p>
+	<p class="ask">{t.ask}</p>
+	<svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} role="img" aria-label={t.alt} data-lo={LO} data-hi={HI}>
+		{candles.map((k, i) => {
+			const x = (i + 0.5) * slot;
+			const [top, low] = [Math.max(k.o, k.c), Math.min(k.o, k.c)];
+			return (
+				<g class={k.c >= k.o ? 'up' : 'down'}>
+					<path d={`M${x} ${y(k.h)}V${y(top)}M${x} ${y(low)}V${y(k.l)}`} />
+					<rect x={x - slot * 0.33} y={y(top)} width={slot * 0.66} height={Math.max(1, y(low) - y(top))} />
+				</g>
+			);
+		})}
+		<path class="trend" /><circle r="7" /><circle r="7" />
+	</svg>
+	<label class="field">{t.first}<output /><input type="range" min="0" max={last} step="1" value="3" /></label>
+	<label class="field">{t.second}<output /><input type="range" min="0" max={last} step="1" value="23" /></label>
+	<p class="verdict" role="status" />
+	<p class="fictional">{t.note}</p>
+</trend-line-lab>
+<script>
+	import type { Candle } from '../../lib/chart';
+	/** How far from the line a low still counts as a touch. */
+	const NEAR = 0.45;
+	class TrendLineLab extends HTMLElement {
+		connectedCallback() {
+			const t = JSON.parse(this.dataset.text!);
+			const candles: Candle[] = JSON.parse(this.dataset.candles!);
+			const svg = this.querySelector('svg')!;
+			const [lo, hi] = [Number(svg.dataset.lo), Number(svg.dataset.hi)];
+			const { width, height } = svg.viewBox.baseVal;
+			const point = (i: number, v: number) => [((i + 0.5) / candles.length) * width, ((hi - v) / (hi - lo)) * height];
+			const inputs = [...this.querySelectorAll('input')];
+			const update = () => {
+				const picks = inputs.map((input) => Number(input.value));
+				this.querySelectorAll('output').forEach((output, k) => (output.textContent = String(picks[k] + 1)));
+				this.querySelectorAll('circle').forEach((ring, k) => {
+					const [x, y] = point(picks[k], candles[picks[k]].l);
+					ring.setAttribute('cx', String(x));
+					ring.setAttribute('cy', String(y));
+				});
+				const [a, b] = picks;
+				const slope = b === a ? 0 : (candles[b].l - candles[a].l) / (b - a);
+				const line = (i: number) => candles[a].l + slope * (i - a);
+				const valid = b > a && slope > 0;
+				this.querySelector('.trend')!.setAttribute('d', valid ? `M${point(a, line(a)).join(' ')}L${point(candles.length - 1, line(candles.length - 1)).join(' ')}` : '');
+				const isLow = (i: number) => candles.slice(Math.max(0, i - 2), i + 3).every((k) => k.l >= candles[i].l);
+				const inside = candles.map((k, i) => i > a && i < b && k.c < line(i)).filter(Boolean).length;
+				const broken = candles.findIndex((k, i) => i > b && k.c < line(i));
+				const end = broken < 0 ? candles.length : broken;
+				const touches = candles.filter((k, i) => i >= a && i < end && (i === a || i === b || (isLow(i) && Math.abs(k.l - line(i)) <= NEAR))).length;
+				const kind = b <= a ? 'order' : slope <= 0 ? 'falling' : inside ? 'forced' : !isLow(a) || !isLow(b) ? 'loose' : touches < 3 ? 'draft' : 'tested';
+				this.querySelector('.verdict')!.innerHTML = [t[kind], valid && !inside && broken > 0 ? t.broken : ''].join(' ')
+					.replace('{n}', String(inside))
+					.replace('{k}', String(touches))
+					.replace('{b}', String(broken + 1));
+			};
+			inputs.forEach((input) => input.addEventListener('input', update));
+			update();
+		}
+	}
+	customElements.define('trend-line-lab', TrendLineLab);
+</script>
+<style>
+	svg { display: block; width: 100%; margin-top: 1rem; overflow: visible; }
+	path, rect { stroke-width: 1.4; fill: none; vector-effect: non-scaling-stroke; }
+	.up { stroke: var(--otc-up); }
+	.down { stroke: var(--otc-down); }
+	.down rect { fill: var(--otc-down); }
+	.trend { stroke: var(--otc-entry); stroke-width: 2.5; }
+	circle { fill: none; stroke: var(--otc-entry); stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+	.field { margin-top: 0.75rem; }
+</style>
