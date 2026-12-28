@@ -1,0 +1,52 @@
+---
+title: "Ichimoku: an overview of its parts"
+lesson: "07.26"
+question: "How do I read Ichimoku without getting lost?"
+description: "Five lines, but three questions are enough: is price above the cloud? Do the lines agree? Is the cloud thick?"
+level: essential
+minutes: 5
+tags: ["indicators", "trend"]
+synonyms: ["Ichimoku Kinko Hyo", "cloud", "kumo", "tenkan", "kijun"]
+prerequisites: ["07.08"]
+sourceHash: "1dcdc610f67b"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**Ichimoku puts direction, pace and support areas into a single drawing.** It looks complicated, and almost all of it is "the middle of the band" over different periods. It was created by the Japanese journalist **Goichi Hosoda** and published in the 1960s.
+
+## The main parts
+
+<IndicatorLab kind="ichimoku" />
+
+| Line | What it is |
+| --- | --- |
+| **Tenkan** | The midpoint between the high and low of 9 candles |
+| **Kijun** | The same, with 26 |
+| **Senkou A** | Average of Tenkan and Kijun, drawn 26 candles ahead |
+| **Senkou B** | The midpoint of 52 candles, also ahead |
+| **Chikou** | The close, drawn 26 candles back |
+
+The **cloud** (kumo) is the space between A and B.
+
+## Three questions
+
+1. **Where is price?** Above the cloud, a bullish context. Below, bearish. Inside, wait.
+2. **Is Tenkan above Kijun?** It is similar to a moving average crossover.
+3. **Is the cloud thick?** The thicker it is, the larger the price band was there, and the harder it usually is to cross.
+
+## Limits
+
+The cloud ahead is **not a forecast**: it is an old calculation drawn further to the right. And 9, 26 and 52 come from the six-day trading week in Japan at the time.
+
+<Mistake>
+Using the five lines as five confirmations. They all come from the same highs and lows.
+</Mistake>
+
+<Exercise>
+Draw until price is inside the cloud. What do Tenkan and Kijun do in that stretch?
+
+<Fragment slot="answer">
+They usually cross often. Inside the cloud, the market has no side, and the other signals lose value.
+</Fragment>
+</Exercise>
