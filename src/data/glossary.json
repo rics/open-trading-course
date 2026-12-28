@@ -2801,5 +2801,159 @@
       "term": "Short squeeze",
       "definition": "A sharp rise fed by short sellers who are forced to buy back."
     }
+  },
+  {
+    "id": "forex",
+    "lessons": [
+      "16.02"
+    ],
+    "pt-br": {
+      "term": "Forex",
+      "definition": "Mercado em que uma moeda é trocada por outra, fora de bolsa, durante quase 24 horas nos dias úteis."
+    },
+    "en": {
+      "term": "Forex",
+      "definition": "The market where one currency is exchanged for another, outside exchanges, for almost 24 hours on business days."
+    }
+  },
+  {
+    "id": "cfd",
+    "lessons": [
+      "16.03"
+    ],
+    "pt-br": {
+      "term": "CFD",
+      "definition": "Contrato por diferença: acordo com a corretora para receber ou pagar a variação do preço, sem ter o ativo."
+    },
+    "en": {
+      "term": "CFD",
+      "definition": "Contract for difference: an agreement with the broker to receive or pay the change in price, without owning the asset."
+    }
+  },
+  {
+    "id": "currency-pair",
+    "lessons": [
+      "16.05"
+    ],
+    "pt-br": {
+      "term": "Par de moedas",
+      "definition": "Preço de uma moeda em outra. A primeira é a base, e a segunda, a cotada."
+    },
+    "en": {
+      "term": "Currency pair",
+      "definition": "The price of one currency in another. The first is the base, and the second the quote."
+    }
+  },
+  {
+    "id": "pip",
+    "lessons": [
+      "16.07"
+    ],
+    "pt-br": {
+      "term": "Pip",
+      "definition": "Unidade de movimento no Forex: 0,0001 na maioria dos pares e 0,01 nos pares com iene."
+    },
+    "en": {
+      "term": "Pip",
+      "definition": "The unit of movement in Forex: 0.0001 in most pairs and 0.01 in pairs with the yen."
+    }
+  },
+  {
+    "id": "lot",
+    "lessons": [
+      "16.08"
+    ],
+    "pt-br": {
+      "term": "Lote",
+      "definition": "No Forex, 100.000 unidades da moeda base. O mini lote tem 10.000, e o micro, 1.000."
+    },
+    "en": {
+      "term": "Lot",
+      "definition": "In Forex, 100,000 units of the base currency. A mini lot has 10,000, and a micro lot 1,000."
+    }
+  },
+  {
+    "id": "stop-out",
+    "lessons": [
+      "16.10"
+    ],
+    "pt-br": {
+      "term": "Stop out",
+      "definition": "Fechamento automático de posições pela corretora quando a garantia não cobre mais a perda."
+    },
+    "en": {
+      "term": "Stop out",
+      "definition": "Automatic closing of positions by the broker when the collateral no longer covers the loss."
+    }
+  },
+  {
+    "id": "swap",
+    "lessons": [
+      "16.11"
+    ],
+    "pt-br": {
+      "term": "Swap (rollover)",
+      "definition": "Valor pago ou recebido por noite em uma posição de câmbio, ligado à diferença de juros entre as moedas."
+    },
+    "en": {
+      "term": "Swap (rollover)",
+      "definition": "The amount paid or received per night on a currency position, linked to the gap in interest rates."
+    }
+  },
+  {
+    "id": "carry-trade",
+    "lessons": [
+      "16.12"
+    ],
+    "pt-br": {
+      "term": "Carry trade",
+      "definition": "Tomar emprestado em uma moeda de juros baixos e aplicar em outra de juros altos."
+    },
+    "en": {
+      "term": "Carry trade",
+      "definition": "Borrowing in a currency with low interest and investing in one with high interest."
+    }
+  },
+  {
+    "id": "trading-session",
+    "lessons": [
+      "16.13"
+    ],
+    "pt-br": {
+      "term": "Sessão",
+      "definition": "Parte do dia em que um centro financeiro está no expediente: Ásia, Londres ou Nova York."
+    },
+    "en": {
+      "term": "Trading session",
+      "definition": "The part of the day when a financial center is at work: Asia, London or New York."
+    }
+  },
+  {
+    "id": "dxy",
+    "lessons": [
+      "16.16"
+    ],
+    "pt-br": {
+      "term": "DXY",
+      "definition": "Índice do dólar contra seis moedas. O euro tem peso de 57,6%."
+    },
+    "en": {
+      "term": "DXY",
+      "definition": "An index of the dollar against six currencies. The euro has a weight of 57.6%."
+    }
+  },
+  {
+    "id": "payrolls",
+    "lessons": [
+      "16.18"
+    ],
+    "pt-br": {
+      "term": "Payroll (NFP)",
+      "definition": "Relatório mensal de empregos dos Estados Unidos, uma das notícias que mais mexem com o câmbio."
+    },
+    "en": {
+      "term": "Payrolls (NFP)",
+      "definition": "The monthly jobs report of the United States, one of the releases that moves currencies the most."
+    }
   }
 ]
