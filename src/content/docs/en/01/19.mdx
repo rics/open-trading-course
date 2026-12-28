@@ -1,0 +1,59 @@
+---
+title: "Trading costs: commission, exchange fees, spread and slippage"
+lesson: "01.19"
+question: "How much does each trade cost, counting everything?"
+description: "Commission and fees show up on the statement. Spread and slippage do not. See how to add it all up and what it does to a small edge."
+level: essential
+minutes: 5
+tags: ["costs", "execution"]
+synonyms: ["exchange fees", "hidden costs", "zero commission", "custos operacionais"]
+prerequisites: ["01.03", "01.15"]
+reviewed: 2026-12-28
+sourceHash: "6547b153a5bb"
+---
+
+import { LessonChart, CostLab, Mistake, Exercise, Sources } from '@lesson';
+
+**The cost of trading is what shows on the statement plus what is hidden in the price.** A zero-commission broker still has spread and slippage.
+
+## The full bill
+
+<LessonChart scene="trade-costs" />
+
+## What goes into the sum
+
+| Cost | Who receives it | Where it shows |
+| --- | --- | --- |
+| Commission | Broker | On the statement |
+| Exchange fees | Exchange | On the statement |
+| Spread | Whoever is on the other side | Inside the price |
+| Slippage | Whoever is on the other side | Inside the price |
+| Cost of holding | Broker or market | Swap, borrowing fee or funding, if it lasts for days |
+
+**A real example:** in December 2026, B3, the Brazilian exchange, charges those who trade up to R$3 million a month 0.0300% of the traded value on regular stock trades. For day trades, the first band is 0.0230%. It is charged on the purchase and on the sale. A day trade of R$10,000 pays about R$4.60 in fees, not counting commission, spread and slippage. Look up the same table for your own market.
+
+Taxes come later, on the result, and depend on where you live.
+
+## The effect over many trades
+
+<CostLab />
+
+Set the cost above the average result and increase the number of trades: the loss grows. Those who trade a lot need a larger edge just to break even.
+
+<Mistake>
+Choosing a broker by its commission alone. A wider spread on every trade can cost far more than the fee you stopped paying.
+</Mistake>
+
+<Exercise>
+A rule gains $12 per trade on average, before costs. The total cost is $9, and you make 80 trades a month. How much is left? And if the cost goes up to $13?
+
+<Fragment slot="answer">
+With a cost of $9, $3 × 80 = $240 is left. With $13, the same rule loses $80 a month. A difference of $4 per trade changed the sign of the result.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on December 28, 2026. Fees change, so check again before doing your own math:
+
+- [Fees for stocks and investment funds, spot market](https://www.b3.com.br/pt_br/produtos-e-servicos/tarifas/listados-a-vista-e-derivativos/renda-variavel/tarifas-de-acoes-e-fundos-de-investimento/a-vista/) (B3, Brazil, in Portuguese): percentages by volume band, regular trades and day trades.
+</Sources>

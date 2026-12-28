@@ -1,0 +1,12 @@
+{
+  "title": "O custo de uma única operação",
+  "alt.main": "Barras com corretagem de 2, taxas de 1, spread de 5, slippage de 4 e total de 12.",
+  "l1": "Corretagem",
+  "l2": "Taxas",
+  "l3": "Spread",
+  "l4": "Slippage",
+  "l5": "Total",
+  "s1": "<strong>Estes aparecem na nota.</strong> Corretagem de 2 e taxas da bolsa de 1, na entrada e na saída somadas.",
+  "s2": "<strong>Estes não aparecem em lugar nenhum.</strong> Spread de 5 e slippage de 4 já vêm embutidos nos preços.",
+  "s3": "<strong>O total é 12, e só um quarto dele estava na nota.</strong> Em uma operação que busca 60, um quinto do ganho já foi embora."
+}
