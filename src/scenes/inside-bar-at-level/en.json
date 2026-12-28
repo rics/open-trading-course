@@ -1,0 +1,10 @@
+{
+  "title": "A pause in a place that matters",
+  "alt.main": "A rise to 54.8, a pullback to the support at 52, an inside bar and another rise.",
+  "zone": "support",
+  "in": "entry",
+  "out": "stop",
+  "s1": "<strong>A rise, a pullback and a support.</strong> Context comes before the candle.",
+  "s2": "<strong>Inside bar: the whole candle fits inside the previous one.</strong> Sellers stopped making progress. There is no buyer yet.",
+  "s3": "<strong>Passing the mother candle's high gives the direction.</strong> The stop goes below its low and below the area."
+}

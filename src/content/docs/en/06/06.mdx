@@ -1,0 +1,50 @@
+---
+title: "Inside bar: how to read the pause"
+lesson: "06.06"
+question: "What does an inside bar say in each place?"
+description: "It is a pause. At a level in line with the trend, it can open an entry. In the middle of a range, it says nothing."
+level: essential
+minutes: 4
+tags: ["price action", "candles"]
+synonyms: ["inside bar strategy", "mother bar"]
+prerequisites: ["02.17", "06.03"]
+sourceHash: "c2ab28d1e351"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**An inside bar is a pause: neither side managed to go past the previous candle.** It does not point in a direction. What does is the place where it appears and the side from which price leaves.
+
+The shape is in lesson 02.17. The previous, larger candle is called the **mother bar**.
+
+## In line with the trend, at a level
+
+<LessonChart scene="inside-bar-at-level" />
+
+## Three places, three readings
+
+| Where | Reading |
+| --- | --- |
+| A pullback in line with the trend, at a level | The pullback's sellers stopped. The most useful case |
+| Right after a strong impulse | Rest. Continuation is common, and the stop is far |
+| The middle of a range | Nothing. Candles inside candles are the rule there |
+
+## How to use it
+
+1. **Entry** past the mother bar's high, for a buy.
+2. **Stop** past the mother bar's low, with some room.
+3. **Expiry:** if price does not leave within two or three candles, cancel.
+
+Using the inside bar's own high gives an earlier entry and more false signals (lesson 06.07).
+
+<Mistake>
+Placing orders on both sides and letting the market choose, without looking at the context. In a sideways market, both tend to be triggered, one after the other.
+</Mistake>
+
+<Exercise>
+Mother bar: high 45, low 43. Inside bar: 44.5 and 43.6. The trend is up and there is support at 43. Where do entry and stop go?
+
+<Fragment slot="answer">
+Entry slightly above 45 and stop below 43 with some room, such as 42.7. The risk would be about 2.3.
+</Fragment>
+</Exercise>
