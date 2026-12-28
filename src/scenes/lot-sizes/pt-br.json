@@ -1,0 +1,10 @@
+{
+  "title": "Dólares por pip no EUR/USD",
+  "alt.main": "Um lote dá 10 dólares por pip, um mini lote 1 dólar e um micro lote 10 centavos.",
+  "a": "lote: 100.000",
+  "b": "mini: 10.000",
+  "c": "micro: 1.000",
+  "s1": "<strong>Um lote são 100.000 unidades: 10 dólares por pip.</strong> Um dia comum, de 70 pips, mexe 700 dólares.",
+  "s2": "<strong>Um mini lote são 10.000: 1 dólar por pip.</strong> Na plataforma, aparece como 0,10.",
+  "s3": "<strong>Um micro lote são 1.000: 10 centavos por pip.</strong> Aparece como 0,01. É por aqui que se começa."
+}

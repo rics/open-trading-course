@@ -1,0 +1,52 @@
+---
+title: "Lote, mini lote e micro lote"
+lesson: "16.08"
+question: "Que tamanho tem um lote no Forex?"
+description: "Um lote são 100 mil unidades da primeira moeda. Veja os três tamanhos e por que a maioria das contas só comporta o menor."
+level: essential
+minutes: 4
+tags: ["forex", "tamanho"]
+synonyms: ["lote", "mini lote", "micro lote", "standard lot"]
+prerequisites: ["16.07"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Um lote são 100.000 unidades da moeda base.** Comprar 1 lote de EUR/USD é controlar 100 mil euros. Por isso existem o mini e o micro.
+
+<LessonChart scene="lot-sizes" />
+
+## Os tamanhos
+
+| Nome | Na plataforma | Unidades | Um stop de 30 pips custa |
+| --- | --- | --- | --- |
+| Lote | 1,00 | 100.000 | US$ 300 |
+| Mini lote | 0,10 | 10.000 | US$ 30 |
+| Micro lote | 0,01 | 1.000 | US$ 3 |
+
+## Que conta comporta o quê
+
+Com risco de 1% e stop de 30 pips:
+
+- **US$ 300:** um micro lote, e só.
+- **US$ 3.000:** um mini lote.
+- **US$ 30.000:** um lote.
+
+A alavancagem deixa abrir muito mais do que isso com US$ 300. Poder abrir não quer dizer que caiba.
+
+## O lote não vale o mesmo em tudo
+
+Em ouro, índices e cripto, a corretora define o que é "1 lote", e a definição muda de uma para outra. Um lote de ouro costuma ser de 100 onças. Antes de operar um produto novo, abra a janela de **especificações do contrato** e veja o tamanho e o valor de cada variação mínima.
+
+<Mistake>
+Digitar 1 em vez de 0,1. É um dos erros mais caros do mercado, e a plataforma não pergunta se você tem certeza. Defina um tamanho padrão pequeno.
+</Mistake>
+
+<Exercise>
+A sua conta tem US$ 800, com risco de 1%. O stop é de 40 pips no EUR/USD. Que tamanho?
+
+<Fragment slot="answer">
+US$ 8 ÷ 40 pips = US$ 0,20 por pip: dois micro lotes, ou 0,02.
+</Fragment>
+</Exercise>

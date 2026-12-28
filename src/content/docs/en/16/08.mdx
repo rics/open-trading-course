@@ -1,0 +1,53 @@
+---
+title: "Standard lot, mini lot and micro lot"
+lesson: "16.08"
+question: "How big is a lot in Forex?"
+description: "A lot is 100,000 units of the first currency. See the three sizes and why most accounts can only hold the smallest."
+level: essential
+minutes: 4
+tags: ["forex", "size"]
+synonyms: ["standard lot", "mini lot", "micro lot", "lot size"]
+prerequisites: ["16.07"]
+reviewed: 2026-12-28
+sourceHash: "e91187207723"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A lot is 100,000 units of the base currency.** Buying 1 lot of EUR/USD means controlling 100,000 euros. That is why the mini and the micro exist.
+
+<LessonChart scene="lot-sizes" />
+
+## The sizes
+
+| Name | On the platform | Units | A 30-pip stop costs |
+| --- | --- | --- | --- |
+| Standard lot | 1.00 | 100,000 | $300 |
+| Mini lot | 0.10 | 10,000 | $30 |
+| Micro lot | 0.01 | 1,000 | $3 |
+
+## Which account can hold what
+
+With 1% risk and a 30-pip stop:
+
+- **$300:** one micro lot, and that is it.
+- **$3,000:** one mini lot.
+- **$30,000:** one standard lot.
+
+Leverage lets you open much more than that with $300. Being able to open it does not mean it fits.
+
+## A lot is not the same in everything
+
+In gold, indices and crypto, the broker defines what "1 lot" is, and the definition changes from one to another. A lot of gold is usually 100 ounces. Before trading a new product, open the **contract specifications** window and look at the size and the value of each minimum change.
+
+<Mistake>
+Typing 1 instead of 0.1. It is one of the most expensive mistakes in the market, and the platform does not ask if you are sure. Set a small default size.
+</Mistake>
+
+<Exercise>
+Your account has $800, with 1% risk. The stop is 40 pips in EUR/USD. What size?
+
+<Fragment slot="answer">
+$8 ÷ 40 pips = $0.20 per pip: two micro lots, or 0.02.
+</Fragment>
+</Exercise>
