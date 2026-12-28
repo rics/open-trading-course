@@ -1,0 +1,61 @@
+---
+title: "Fechamento e ajuste: o que acontece no fim do dia"
+lesson: "18.15"
+question: "O que acontece no fim do pregão dos futuros?"
+description: "Primeiro vem a janela do ajuste, depois o leilão das ações e, por último, a zeragem de quem esqueceu a posição aberta."
+level: essential
+minutes: 4
+tags: ["futuros", "rotina"]
+synonyms: ["fechamento", "ajuste", "zeragem", "after"]
+prerequisites: ["18.10", "18.11"]
+reviewed: 2026-12-28
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+**Primeiro sai o ajuste, depois as ações fecham, e no fim a corretora encerra os day trades esquecidos.** O pregão continua, mas cada etapa tira gente do mercado.
+
+<Quiz set="end-of-day" />
+
+## A sequência em dezembro de 2026
+
+| Horário | O que ocorre |
+| --- | --- |
+| 15h50 às 16h00 | Média que define o ajuste do dólar mais próximo |
+| Fim da tarde | Janela do ajuste do índice, definida pela B3 |
+| 17h55 às 18h00 | Leilão de fechamento das ações |
+| Minutos antes do fim | Zeragem dos day trades, no horário **da sua corretora** |
+| 18h25 e 18h30 | Fecham WIN e WDO |
+
+## Fechamento e ajuste não são o mesmo preço
+
+O ajuste é uma média de negócios. O fechamento é o último. No dia seguinte, os traders podem estar olhando um ou outro. Marque os dois e veja qual é mais respeitado no seu gráfico.
+
+## A zeragem da corretora
+
+Ela fecha a mercado, em um horário em que há poucas ordens, e costuma cobrar uma taxa. Procure o horário exato no site da sua corretora e coloque um alarme **trinta minutos antes**.
+
+## O fim do seu dia
+
+O seu pregão termina quando a janela que você escolheu termina. Feche a plataforma, escreva o registro e tire uma imagem do gráfico. São dez minutos que valem mais do que a última operação.
+
+<Mistake>
+Transformar um day trade perdedor em "swing". O tamanho foi calculado para algumas horas, e não para o gap de amanhã.
+</Mistake>
+
+<Exercise>
+A sua corretora zera às 18h10 e cobra R$ 5 por contrato. Você tem 4 contratos esquecidos. Qual é o custo mínimo do esquecimento?
+
+<Fragment slot="answer">
+R$ 20, mais o spread e o slippage de uma ordem a mercado no fim do pregão.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Manual de Apreçamento: Futuros](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3).
+- [Ofício Circular 055/2026: novos horários de negociação](https://www.b3.com.br/data/files/BE/16/C1/59/2F881A10F75B881AAC094EA8/OC%20055-2026-VNC%20NOVOS%20HORARIOS%20DE%20NEGOCIACAO_PT.pdf) (B3).
+- [Horário da bolsa em dezembro de 2026](https://www.traderbrasil.com/blog/horario-bolsa-de-valores-b3-que-horas-abre-e-fecha.php) (Trader Brasil).
+- [Alavancagem, margem e zeragem compulsória](https://investidorinvest.com.br/trader/alavancagem-e-zeragem) (InvestidorInvest).
+</Sources>

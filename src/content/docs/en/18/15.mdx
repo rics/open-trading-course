@@ -1,0 +1,62 @@
+---
+title: "Close and settlement: what happens at the end of the day"
+lesson: "18.15"
+question: "What happens at the end of the futures session?"
+description: "First comes the settlement window, then the stock auction and, last, forced closing for those who forgot an open position."
+level: essential
+minutes: 4
+tags: ["futures", "routine"]
+synonyms: ["market close", "settlement", "forced closing"]
+prerequisites: ["18.10", "18.11"]
+reviewed: 2026-12-28
+sourceHash: "3ac0fc854aaa"
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+**First the settlement comes out, then stocks close, and at the end the broker closes the forgotten day trades.** The session goes on, but each step takes people out of the market.
+
+<Quiz set="end-of-day" />
+
+## The sequence in December 2026
+
+| Brasília time | What happens |
+| --- | --- |
+| 15:50 to 16:00 | The average that sets the settlement of the nearest dollar contract |
+| Late afternoon | Index settlement window, set by B3 |
+| 17:55 to 18:00 | Closing auction of stocks |
+| Minutes before the end | Day trades are closed, at **your broker's** time |
+| 18:25 and 18:30 | WIN and WDO close |
+
+## The close and the settlement are not the same price
+
+Settlement is an average of trades. The close is the last one. The next day, traders may be watching either. Mark both and see which one is respected more on your chart.
+
+## Closing by the broker
+
+It closes at market, at a time with few orders, and usually charges a fee. Find the exact time on your broker's website and set an alarm **thirty minutes earlier**.
+
+## The end of your day
+
+Your session ends when the window you chose ends. Close the platform, write your record and save an image of the chart. Those ten minutes are worth more than the last trade.
+
+<Mistake>
+Turning a losing day trade into a "swing". The size was calculated for a few hours, not for tomorrow's gap.
+</Mistake>
+
+<Exercise>
+Your broker closes positions at 18:10 and charges R$5 per contract. You have 4 forgotten contracts. What is the minimum cost of forgetting?
+
+<Fragment slot="answer">
+R$20, plus the spread and slippage of a market order at the end of the session.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Pricing manual: futures](https://www.b3.com.br/data/files/61/77/F2/FC/59D32A100E75222AAC094EA8/Manual%20de%20Aprecamento%20-%20Futuros%20-%20V65.pdf) (B3, in Portuguese).
+- [Circular 055/2026: new trading hours](https://www.b3.com.br/data/files/BE/16/C1/59/2F881A10F75B881AAC094EA8/OC%20055-2026-VNC%20NOVOS%20HORARIOS%20DE%20NEGOCIACAO_PT.pdf) (B3, in Portuguese).
+- [Exchange hours in December 2026](https://www.traderbrasil.com/blog/horario-bolsa-de-valores-b3-que-horas-abre-e-fecha.php) (Trader Brasil, in Portuguese).
+- [Leverage, margin and forced closing](https://investidorinvest.com.br/trader/alavancagem-e-zeragem) (InvestidorInvest, in Portuguese).
+</Sources>
