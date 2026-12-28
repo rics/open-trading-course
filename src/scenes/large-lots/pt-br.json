@@ -1,0 +1,10 @@
+{
+  "title": "A mesma quantidade, duas aparências",
+  "alt.main": "Um negócio de 400, e depois 80 negócios de 5 que somam 400.",
+  "c1": "negócios",
+  "o1": "quantidade",
+  "c2": "negócios",
+  "o2": "quantidade",
+  "s1": "<strong>Um negócio de 400.</strong> Salta aos olhos na lista.",
+  "s2": "<strong>Oitenta negócios de 5: também 400.</strong> Um robô dividiu a ordem, e o filtro de lotes grandes não mostrou nada."
+}

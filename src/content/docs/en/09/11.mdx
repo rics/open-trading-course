@@ -1,0 +1,48 @@
+---
+title: "Large lots: how to spot them without fooling yourself"
+lesson: "09.11"
+question: "Does a large lot show what the big players are doing?"
+description: "It shows a large trade, and that is all. It does not say if it is an entry, exit or hedge, and those who want to hide split the order."
+level: essential
+minutes: 4
+tags: ["order flow", "volume"]
+synonyms: ["block trade", "big lots", "institutional money"]
+prerequisites: ["09.09"]
+sourceHash: "5d0b36f7c99a"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**A large lot is a fact: someone traded that at that price. The reason does not appear.** It may be an entry, an exit, a hedge for another position or a contract roll.
+
+## The same quantity, two appearances
+
+<LessonChart scene="large-lots" />
+
+## What is large?
+
+It depends on the asset. Define it with data: look at the trades of a few days and separate the **largest 1%**. That is your filter. A number copied from a video does not fit another market, nor the same one a year from now.
+
+## How to use it
+
+1. Mark **where** large lots appeared, not only when.
+2. See whether price **advanced** after them.
+3. If price returns to the area, observe again.
+
+## Three illusions
+
+- **"The institution bought."** For it to buy, someone sold the same quantity. Perhaps another institution.
+- **"They know something."** Funds also make mistakes and have obligations that are not opinions.
+- **"I will go along."** You do not know their horizon, total size or exit.
+
+<Mistake>
+Entering in the direction of every large lot that flashes. You arrive later, pay a worse price and do not know why you entered.
+</Mistake>
+
+<Exercise>
+A buy of 3,000 appears exactly at the day's high, and price falls right after. Give two explanations.
+
+<Fragment slot="answer">
+It may be the stop of someone short, which became a market purchase at the worst price. Or a purchase absorbed by a passive seller. Neither is a "bullish sign".
+</Fragment>
+</Exercise>
