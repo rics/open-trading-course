@@ -1,0 +1,35 @@
+{
+  "title": "Dá para cumprir esta regra?",
+  "ask": "Uma boa regra permite que outra pessoa diga se você cumpriu.",
+  "options": [
+    "Clara",
+    "Vaga"
+  ],
+  "items": [
+    {
+      "q": "\"Vou ter mais paciência.\"",
+      "answer": 1,
+      "why": "Ninguém consegue conferir. Diga o que vai fazer enquanto espera."
+    },
+    {
+      "q": "\"Depois de duas perdas seguidas, fecho a plataforma por 30 minutos.\"",
+      "answer": 0,
+      "why": "Tem um gatilho, uma ação e um tempo."
+    },
+    {
+      "q": "\"Não arrisco mais de 0,5% por operação.\"",
+      "answer": 0,
+      "why": "É um número. Cumpriu ou não cumpriu."
+    },
+    {
+      "q": "\"Só entro quando tiver certeza.\"",
+      "answer": 1,
+      "why": "Certeza não existe em trading. A regra não serve para nada."
+    },
+    {
+      "q": "\"Não opero entre 10 minutos antes e 10 depois de decisões de juros.\"",
+      "answer": 0,
+      "why": "O horário é conhecido, e a conferência é fácil."
+    }
+  ]
+}
