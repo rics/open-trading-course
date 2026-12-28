@@ -1,0 +1,46 @@
+{
+  "title": "Qual é a reação mais provável?",
+  "ask": "Quatro notícias. Pense no primeiro minuto, e não no resto do dia.",
+  "items": [
+    {
+      "q": "A criação de empregos nos Estados Unidos vem muito acima do esperado.",
+      "options": [
+        "WDO tende a subir",
+        "WDO tende a cair",
+        "Nada muda no Brasil"
+      ],
+      "answer": 0,
+      "why": "Economia forte lá sugere juros mais altos lá, e o dólar ganha força."
+    },
+    {
+      "q": "O Copom mantém a Selic, como todos esperavam.",
+      "options": [
+        "Grande movimento garantido",
+        "Pouco no número; o texto pode mexer",
+        "WIN sobe"
+      ],
+      "answer": 1,
+      "why": "O que já era esperado está no preço. O comunicado sai depois do pregão, e a reação vem na manhã seguinte."
+    },
+    {
+      "q": "O minério de ferro cai 5% na China durante a madrugada.",
+      "options": [
+        "WIN tende a abrir mais fraco",
+        "Só afeta o WDO",
+        "Não afeta"
+      ],
+      "answer": 0,
+      "why": "Vale tem peso grande no Ibovespa."
+    },
+    {
+      "q": "O IPCA sai um pouco acima do esperado, e o WIN sobe.",
+      "options": [
+        "Erro do mercado: venda",
+        "A reação não segue manual",
+        "Compre já"
+      ],
+      "answer": 1,
+      "why": "Outras coisas acontecem ao mesmo tempo. Não brigue com o preço por causa da teoria."
+    }
+  ]
+}

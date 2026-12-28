@@ -1,0 +1,46 @@
+{
+  "title": "What is the most likely reaction?",
+  "ask": "Four news items. Think of the first minute, not of the rest of the day.",
+  "items": [
+    {
+      "q": "US job creation comes in far above expectations.",
+      "options": [
+        "WDO tends to rise",
+        "WDO tends to fall",
+        "Nothing changes in Brazil"
+      ],
+      "answer": 0,
+      "why": "A strong economy there suggests higher rates there, and the dollar gains strength."
+    },
+    {
+      "q": "Brazil’s Central Bank keeps its rate, as everyone expected.",
+      "options": [
+        "A large move is guaranteed",
+        "Little from the number; the text may move price",
+        "WIN rises"
+      ],
+      "answer": 1,
+      "why": "What was expected is already in the price. The statement comes out after the session, and the reaction comes the next morning."
+    },
+    {
+      "q": "Iron ore falls 5% in China overnight.",
+      "options": [
+        "WIN tends to open weaker",
+        "It affects only WDO",
+        "No effect"
+      ],
+      "answer": 0,
+      "why": "Vale has a large weight in the Ibovespa."
+    },
+    {
+      "q": "Brazilian inflation comes out slightly above expectations, and WIN rises.",
+      "options": [
+        "The market is wrong: sell",
+        "Reactions do not follow a manual",
+        "Buy now"
+      ],
+      "answer": 1,
+      "why": "Other things happen at the same time. Do not fight price because of theory."
+    }
+  ]
+}
