@@ -1,0 +1,13 @@
+{
+  "risk": "risco",
+  "reward": "alvo",
+  "title": "Um pregão, um setup",
+  "alt.main": "Preço lateral por quase todo o dia, rompimento e reteste, seguido de alta.",
+  "edge": "topo da faixa",
+  "floor": "fundo",
+  "middle": "muitos sinais, nenhum bom",
+  "s1": "<strong>Duas horas de lateral.</strong> O plano pede rompimento com reteste. Nada a fazer.",
+  "s2": "<strong>Mais uma hora e meia.</strong> Aqui aparecem dez sinais tentadores no meio da faixa.",
+  "s3": "<strong>Rompe, volta e segura.</strong> É o desenho do plano, depois de 50 candles.",
+  "s4": "<strong>Uma operação no dia inteiro.</strong> Quem gastou o limite antes não pôde fazer esta."
+}
