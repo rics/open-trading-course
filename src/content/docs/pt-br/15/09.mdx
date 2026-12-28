@@ -1,0 +1,59 @@
+---
+title: "Índices: Ibovespa e o que ele representa"
+lesson: "15.09"
+question: "O Ibovespa subiu. Isso quer dizer que a bolsa subiu?"
+description: "O Ibovespa é uma média com pesos: poucas empresas grandes decidem o resultado. Entenda como ele é montado e como usar."
+level: essential
+minutes: 5
+tags: ["ações", "índices"]
+synonyms: ["Ibovespa", "IBOV", "índice Bovespa", "stock index"]
+prerequisites: ["15.03"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Quer dizer que a carteira do Ibovespa subiu.** Ela é uma média com pesos. As maiores empresas mandam, e as pequenas quase não aparecem.
+
+<CalcLab kind="index" />
+
+## Como o Ibovespa é montado
+
+- Entram as ações mais negociadas, até somar **85%** do índice de negociabilidade, com presença em pelo menos 95% dos pregões.
+- O **peso** é o valor de mercado das ações em circulação. Nenhuma empresa passa de **20%** na revisão.
+- A carteira é refeita **a cada quatro meses**, em janeiro, maio e setembro.
+- É um índice de **retorno total**: os proventos contam como se fossem reinvestidos.
+
+A partir da revisão de maio de 2027, BDRs de empresas brasileiras listadas fora do país também poderão entrar, com limite de 10% no conjunto.
+
+## O que são os pontos
+
+O número, sozinho, não tem unidade. O que importa é a variação. De 100 mil para 101 mil pontos, o índice subiu 1%, igual a uma carteira que foi de R$ 1.000 para R$ 1.010.
+
+## Como o trader usa
+
+1. **Contexto.** A maioria das ações acompanha o índice em dias fortes.
+2. **Comparação.** Uma ação que não cai quando o índice cai mostra força própria.
+3. **Medida.** Se a sua conta rendeu 8% no ano e o Ibovespa 20%, o trabalho custou caro.
+
+O índice não é negociado diretamente. Para operá-lo, existem os ETFs (aula 15.10) e os futuros (aula 18.02).
+
+<Mistake>
+Olhar só o índice e concluir que "tudo subiu". Em muitos dias, ele sobe com a maioria das ações em queda.
+</Mistake>
+
+<Exercise>
+No simulador, faça quatro das cinco empresas subirem e o índice cair. Qual você precisou derrubar?
+
+<Fragment slot="answer">
+A mineradora, que tem o maior peso. Com ela em −10%, são 3,5 pontos percentuais para compensar. As outras quatro precisariam subir mais de 5%, em média, para empatar.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Metodologia do Ibovespa](https://www.b3.com.br/data/files/9C/15/76/F6/3F6947102255C247AC094EA8/IBOV-Metodologia-pt-br__Novo_.pdf) (B3).
+- [Ibovespa B3](https://b3.com.br/pt_br/market-data-e-indices/indices/indices-amplos/ibovespa-b3.htm) (B3): revisão a cada quatro meses.
+- [Ibovespa terá BDRs de empresas brasileiras a partir de maio de 2027](https://www.b3.com.br/pt_br/noticias/ibovespa-b3-tera-bdrs-de-empresas-brasileiras-a-partir-de-maio-de-2027-entenda-as-novas-regras.htm) (B3, 2026).
+</Sources>
