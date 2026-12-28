@@ -1,0 +1,44 @@
+---
+title: "Demo account: what it is for"
+lesson: "00.11"
+question: "What can you learn on a demo account?"
+description: "A demo account is for learning the platform, practicing execution and testing whether you follow a rule, without risking money."
+level: essential
+minutes: 3
+tags: ["fundamentals", "practice"]
+synonyms: ["simulator", "paper trading", "practice account", "conta demo"]
+prerequisites: ["00.10"]
+sourceHash: "8b46445035f0"
+---
+
+import { LessonChart, Mistake, Exercise, Checklist } from '@lesson';
+
+**A demo account is a simulator: prices follow the market, but the money is not real.** It is for learning to use the platform and to follow a rule before you pay for your mistakes.
+
+## A practice trade
+
+<LessonChart scene="demo-practice" />
+
+## Three uses worth your time
+
+1. **Getting to know the platform.** Order types, quantity, cancelling, stops. The goal is to have no doubt about any button.
+2. **Practicing the rule.** Pick a single rule and follow it dozens of times, noting when you broke it.
+3. **Testing an idea live.** After the backtest, see whether the rule works with the market moving. Lesson 13.15 covers this.
+
+## How to make practice useful
+
+- Set the balance to the amount you intend to use, not the default $100,000.
+- Use the risk per trade you would really use.
+- Record everything in your journal, as if it were real.
+
+Profit on the demo is not the goal. The goal is the **percentage of trades in which you followed the rule**.
+
+<Mistake>
+Treating the demo as a game, with huge positions and no stop. You end up practicing the very behavior that will blow up the real account.
+</Mistake>
+
+<Exercise>
+Tick what you can already do on the platform without help.
+
+<Checklist title="Ready on the platform?" pending="{n} to go. Practice these on the demo before anything else." done="You know the basics of the platform. The next exercise is to follow a single rule many times." items={["Open a buy and a sell with the right quantity", "Send market, limit and stop orders", "Place a stop and a target together with the entry", "Cancel an order that has not been filled", "Close the position in one click", "Find the history with entry price, exit price and costs"]} />
+</Exercise>

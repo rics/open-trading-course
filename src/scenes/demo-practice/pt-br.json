@@ -1,0 +1,12 @@
+{
+  "title": "O que treinar na conta demo",
+  "alt.main": "Uma operação de treino: compra em 31,4, stop em 30,2 e alvo em 34,2. O preço sobe até o alvo, e a operação é anotada.",
+  "entry": "compra 31,4",
+  "stop": "stop 30,2",
+  "target": "alvo 34,2",
+  "s1": "<strong>Ler o gráfico sem pressa.</strong> Nenhum dinheiro está em jogo, então dá para observar.",
+  "s2": "<strong>Enviar a ordem certa.</strong> Compra ou venda, quantidade, tipo de ordem. Errar um botão aqui não custa nada.",
+  "s3": "<strong>Colocar stop e alvo na plataforma.</strong> Isso precisa virar um gesto automático antes do dinheiro real.",
+  "s4": "<strong>Deixar a operação seguir a regra.</strong> Sem mexer no stop nem sair antes da hora.",
+  "s5": "<strong>Anotar.</strong> Entrada, saída, motivo e se a regra foi seguida. Esta operação deu +2,3R."
+}

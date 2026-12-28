@@ -1,0 +1,43 @@
+---
+title: "Conta demo: para que serve"
+lesson: "00.11"
+question: "O que dá para aprender em uma conta demo?"
+description: "A conta demo serve para aprender a plataforma, treinar a execução e testar se você segue uma regra, sem arriscar dinheiro."
+level: essential
+minutes: 3
+tags: ["fundamentos", "prática"]
+synonyms: ["simulador", "conta de treino", "paper trading", "demo account"]
+prerequisites: ["00.10"]
+---
+
+import { LessonChart, Mistake, Exercise, Checklist } from '@lesson';
+
+**A conta demo é um simulador: o preço segue o mercado, mas o dinheiro é fictício.** Ela serve para aprender a operar a plataforma e a seguir uma regra antes de pagar pelos erros.
+
+## Uma operação de treino
+
+<LessonChart scene="demo-practice" />
+
+## Três usos que valem o tempo
+
+1. **Conhecer a plataforma.** Tipos de ordem, quantidade, cancelamento, stop. O objetivo é não ter dúvida sobre nenhum botão.
+2. **Treinar a regra.** Escolher uma única regra e segui-la dezenas de vezes, anotando quando você a quebrou.
+3. **Testar uma ideia ao vivo.** Depois do backtest, ver se a regra funciona com o mercado em movimento. A aula 13.15 trata disso.
+
+## Como tornar o treino útil
+
+- Configure o saldo com o valor que você pretende usar, e não com o padrão de R$ 100 mil.
+- Use o risco por operação que usaria de verdade.
+- Registre tudo no diário, como se fosse real.
+
+O lucro na demo não é a meta. A meta é a **porcentagem de operações em que você seguiu a regra**.
+
+<Mistake>
+Usar a demo como jogo, com posições enormes e sem stop. Você treina justamente o comportamento que vai quebrar a conta real.
+</Mistake>
+
+<Exercise>
+Marque o que você já consegue fazer na plataforma sem ajuda.
+
+<Checklist title="Pronto na plataforma?" pending="Faltam {n}. Treine esses pontos na demo antes de qualquer outra coisa." done="Você domina o básico da plataforma. O próximo treino é seguir uma única regra várias vezes." items={["Abrir uma compra e uma venda com a quantidade certa", "Enviar ordem a mercado, limitada e stop", "Colocar stop e alvo junto com a entrada", "Cancelar uma ordem que ainda não foi executada", "Zerar a posição em um clique", "Encontrar o histórico com preço de entrada, saída e custos"]} />
+</Exercise>
