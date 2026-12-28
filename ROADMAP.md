@@ -4,9 +4,11 @@ Arquivo de retomada. Quem abrir o projeto depois de uma pausa começa por aqui e
 
 ## Onde estamos
 
-**Etapa 4: demais módulos. As 120 aulas ★ do núcleo comum estão prontas nos dois idiomas. O Rics aprovou as piloto e mandou seguir com o resto do projeto.**
+**As 473 aulas estão prontas nos dois idiomas, com quiz e prática em todos os módulos. Falta a revisão do Módulo 19 por um contador e a publicação.**
 
-**Próxima ação:** escrever as aulas que faltam, na ordem que `npm run status` mostra, um módulo por vez. Ao completar um módulo, ampliar o quiz e a prática dele em `MM/review.mdx` para cobrir também as aulas novas.
+**Próxima ação:** o Rics escolheu publicar só com o curso completo (2026-12-28). Falta ele confirmar se a revisão do contador vem antes ou depois de o site ir ao ar. Sem essa confirmação, não publicar, não mudar `LAUNCHED` e não juntar o PR 1.
+
+**Manutenção:** as aulas com data de revisão (módulos 15 a 19 e algumas dos demais) foram conferidas em 28 de dezembro de 2026. Rever no começo de cada ano, principalmente impostos, custos, horários e margens. As regras da declaração de 2027 ainda não tinham saído nessa data (aulas 19.03 e 19.12).
 
 ## Etapas
 
@@ -21,7 +23,7 @@ Arquivo de retomada. Quem abrir o projeto depois de uma pausa começa por aqui e
 - [x] Primeira versão do guia de escrita (`docs/WRITING.md`)
 - [x] Verificações de links, numeração, textos dos gráficos e traduções desatualizadas (`npm run check`)
 - [x] Quiz de fim de módulo e página de exercício prático (modelo: `00/review.mdx`)
-- [ ] Glossário de tradução: cresce junto com cada aula
+- [x] Glossário de tradução, com os termos de todas as aulas
 
 ### 3. Núcleo comum: 120 aulas
 Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. Só as aulas ★ de cada um.
@@ -62,7 +64,7 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 - [x] Módulo 19 completo
 - [x] Módulo 20 completo
 - [ ] Revisão do Módulo 19 por um contador
-- [ ] Conferir de novo as aulas com data de revisão
+- [x] Revisão final do site: todas as páginas abertas em tela de celular, links das fontes e referências entre aulas (28/12/2026)
 - [ ] Mudar `LAUNCHED` para `true`, publicar e divulgar
 
 ## Decisões
@@ -74,5 +76,6 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 | 2026-12-28 | Versão clara e escura, e gráficos animados sempre que ajudarem a explicar. |
 | 2026-12-28 | Piloto aprovadas sem mudanças. Seguir com todo o projeto, sem esperar revisão de cada lote. |
 | 2026-12-28 | Site em Astro com Starlight. Repositório público durante a produção, fora dos buscadores (sugestão do Claude, sem objeção até aqui). |
+| 2026-12-28 | Publicar o site só quando o curso estiver completo. |
 
 O escopo aprovado e as decisões anteriores estão em `docs/plano-de-aulas.md`.
