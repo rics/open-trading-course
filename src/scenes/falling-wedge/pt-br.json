@@ -1,0 +1,15 @@
+{
+  "title": "Cunha descendente",
+  "tab.ok": "Confirmou e andou",
+  "tab.fail": "Confirmou e falhou",
+  "alt.ok": "Duas linhas caindo e se aproximando, rompimento para cima e alta até 57,1.",
+  "alt.fail": "O mesmo desenho, seguido de queda até 45.",
+  "s1": "<strong>As duas linhas caem, a de cima mais rápido.</strong> Cada fundo avança menos.",
+  "s2": "<strong>Fechou acima da linha e do último topo.</strong> Stop abaixo do último fundo.",
+  "line": "último topo",
+  "stop": "stop",
+  "target": "início da cunha",
+  "wedge": "cunha",
+  "e.ok": "<strong>Voltou à região em que a cunha começou.</strong>",
+  "e.fail": "<strong>O rompimento não teve continuação, e a queda seguiu.</strong>"
+}
