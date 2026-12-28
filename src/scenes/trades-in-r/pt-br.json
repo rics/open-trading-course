@@ -1,0 +1,16 @@
+{
+  "title": "Quatro operações na mesma régua",
+  "alt.main": "Operações com resultado de +2R, −1R, +1,5R e −1,4R, embora os valores em dinheiro sejam 100, −80, 45 e −70.",
+  "t1": "A",
+  "t2": "B",
+  "t3": "C",
+  "t4": "D",
+  "m1": "+100",
+  "m2": "−80",
+  "m3": "+45",
+  "m4": "−70",
+  "s1": "<strong>A arriscou 50 e ganhou 100.</strong> Dividindo pelo risco: +2R.",
+  "s2": "<strong>B arriscou 80 e perdeu 80.</strong> Foi uma perda normal: −1R.",
+  "s3": "<strong>C arriscou 30 e ganhou 45.</strong> Pouco dinheiro, mas uma boa operação: +1,5R.",
+  "s4": "<strong>D arriscou 50 e perdeu 70.</strong> −1,4R é um alerta: o stop escorregou ou foi movido."
+}

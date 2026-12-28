@@ -1,0 +1,16 @@
+{
+  "title": "Four trades on the same ruler",
+  "alt.main": "Trades with results of +2R, −1R, +1.5R and −1.4R, although the money amounts are 100, −80, 45 and −70.",
+  "t1": "A",
+  "t2": "B",
+  "t3": "C",
+  "t4": "D",
+  "m1": "+100",
+  "m2": "−80",
+  "m3": "+45",
+  "m4": "−70",
+  "s1": "<strong>A risked 50 and gained 100.</strong> Divided by the risk: +2R.",
+  "s2": "<strong>B risked 80 and lost 80.</strong> It was a normal loss: −1R.",
+  "s3": "<strong>C risked 30 and gained 45.</strong> Little money, but a good trade: +1.5R.",
+  "s4": "<strong>D risked 50 and lost 70.</strong> −1.4R is a warning: the stop slipped or was moved."
+}

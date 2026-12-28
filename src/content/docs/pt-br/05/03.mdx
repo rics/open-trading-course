@@ -1,0 +1,43 @@
+---
+title: "O R: medir tudo em múltiplos do risco"
+lesson: "05.03"
+question: "Como comparar operações de tamanhos diferentes?"
+description: "R é o valor que você arriscou. Medir tudo em R separa a qualidade da operação do tamanho da posição."
+level: essential
+minutes: 3
+tags: ["risco", "método"]
+synonyms: ["múltiplo de R", "R multiple", "risco inicial"]
+prerequisites: ["05.01", "05.02"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**R é o quanto você arriscou em uma operação.** Se o stop custa 50, então 1R = 50. Um ganho de 100 é +2R, e uma perda no stop é −1R.
+
+> Resultado em R = resultado em dinheiro ÷ risco inicial
+
+O termo ficou conhecido com Van Tharp, autor de livros sobre tamanho de posição.
+
+## Uma régua só
+
+<LessonChart scene="trades-in-r" />
+
+## O que o R mostra
+
+- **Compara o que é diferente.** Uma operação pequena e uma grande ficam na mesma escala.
+- **Denuncia o descuido.** Perdas maiores que −1R mostram stop movido, slippage ou gap.
+- **Resume um período.** "O mês fechou em +4R" diz mais do que um valor em dinheiro.
+
+Se você arrisca 1% por operação, cada R vale cerca de 1% da conta. Um mês de +4R significa perto de +4%, antes dos custos.
+
+<Mistake>
+Recalcular o R depois de mover o stop. O R é o risco **inicial**, definido na entrada. Se ele mudar junto com o stop, toda perda parecerá normal.
+</Mistake>
+
+<Exercise>
+Entrada em 12,00, stop em 11,60 e saída em 13,00, com 100 unidades. Qual é o risco em dinheiro, e qual foi o resultado em R?
+
+<Fragment slot="answer">
+O risco é 0,40 × 100 = 40, e esse é o 1R. O ganho foi 1,00 × 100 = 100, ou +2,5R.
+</Fragment>
+</Exercise>
