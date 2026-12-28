@@ -1,0 +1,61 @@
+---
+/**
+ * Questions with instant feedback: <Quiz set="gambling" />
+ * The text is in src/quizzes/<set>/<language>.json:
+ * { title, ask?, options?: string[], items: [{ q, options?, answer, why }] }
+ * `options` at the top is shared by every item; `answer` is the position of the right one, from 0.
+ */
+import { quizFor } from '../../quizzes';
+import { toLocale } from '../../i18n/ui';
+interface Props { set: string }
+const locale = toLocale(Astro.locals.starlightRoute.locale);
+const quiz = quizFor(Astro.props.set, locale);
+const t = {
+	'pt-br': { right: 'Certo.', wrong: 'Ainda não.', score: 'Você acertou {n} de {total} na primeira tentativa.', needJs: 'Resposta' },
+	en: { right: 'Right.', wrong: 'Not quite.', score: 'You got {n} of {total} right on the first try.', needJs: 'Answer' },
+}[locale];
+const long = quiz.items.some((i) => (i.options ?? quiz.options ?? []).some((o) => o.length > 28));
+---
+<otc-quiz class:list={['figure tool quiz not-content', { long }]} data-right={t.right} data-wrong={t.wrong} data-score={t.score}>
+	<p class="figure-title">{quiz.title}</p>
+	{quiz.ask && <p class="ask">{quiz.ask}</p>}
+	{quiz.items.map((item) => (
+		<fieldset class="item" data-answer={item.answer}>
+			<legend>{item.q}</legend>
+			<div class="options">{(item.options ?? quiz.options ?? []).map((o) => <button type="button">{o}</button>)}</div>
+			<div role="status"><p class="why" hidden><strong></strong> {item.why}</p></div>
+			<noscript><p class="why">{t.needJs}: {(item.options ?? quiz.options ?? [])[item.answer]}. {item.why}</p></noscript>
+		</fieldset>
+	))}
+	<p class="score" role="status"></p>
+</otc-quiz>
+<script>
+	class OtcQuiz extends HTMLElement {
+		connectedCallback() {
+			const items = [...this.querySelectorAll<HTMLElement>('.item')];
+			let done = 0;
+			let first = 0;
+			items.forEach((item) => {
+				const buttons = [...item.querySelectorAll('button')];
+				const why = item.querySelector<HTMLElement>('.why')!;
+				let tries = 0;
+				let solved = false;
+				buttons.forEach((b, i) =>
+					b.addEventListener('click', () => {
+						if (solved || b.classList.contains('wrong')) return;
+						tries++;
+						solved = i === Number(item.dataset.answer);
+						b.classList.add(solved ? 'right' : 'wrong');
+						why.hidden = false;
+						why.querySelector('strong')!.textContent = solved ? this.dataset.right! : this.dataset.wrong!;
+						if (!solved) return;
+						done++;
+						if (tries === 1) first++;
+						if (done === items.length) this.querySelector('.score')!.textContent = this.dataset.score!.replace('{n}', String(first)).replace('{total}', String(items.length));
+					}),
+				);
+			});
+		}
+	}
+	customElements.define('otc-quiz', OtcQuiz);
+</script>

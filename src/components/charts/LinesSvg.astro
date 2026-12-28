@@ -1,0 +1,44 @@
+---
+/** Lines that draw themselves from left to right: account curves, growth, comparisons. */
+import { LAYOUTS, formatNumber, type LineScene, type Strings } from '../../lib/chart';
+interface Props { scene: LineScene; t: Strings; layout: 'wide' | 'narrow'; lang: string }
+const { scene, t, layout, lang } = Astro.props;
+const text = (key: string) => {
+	if (!t[key]) throw new Error(`Missing chart text "${key}" for ${lang}`);
+	return t[key];
+};
+const L = { ...LAYOUTS[layout], h: layout === 'wide' ? 370 : 360, bottom: 34, right: 58 };
+const min = scene.min ?? 0;
+const right = L.w - L.right;
+const longest = Math.max(...scene.lines.map((l) => l.points.length)) - 1;
+const r = (n: number) => Math.round(n * 10) / 10;
+const x = (i: number) => r(L.left + (i / longest) * (right - L.left));
+const y = (v: number) => r(L.top + ((scene.max - v) / (scene.max - min)) * (L.h - L.top - L.bottom));
+const num = (v: number) => formatNumber(v, lang, scene.format);
+---
+<svg class={`chart ${layout}`} viewBox={`0 0 ${L.w} ${L.h}`} aria-hidden="true">
+	<g class="grid">
+		{scene.ticks.map((v) => (
+			<Fragment>
+				<line x1={L.left} x2={right} y1={y(v)} y2={y(v)} />
+				<text x={L.w - 2} y={y(v) + 4} text-anchor="end">{num(v)}</text>
+			</Fragment>
+		))}
+		<text x={(L.left + right) / 2} y={L.h - 8} text-anchor="middle">{text(scene.xLabel)}</text>
+	</g>
+	{min < 0 && <line class="zero" x1={L.left} x2={right} y1={y(0)} y2={y(0)} />}
+	{scene.limit && (
+		<g class="mark line level" data-step="1">
+			<line x1={L.left} x2={right} y1={y(scene.limit.value)} y2={y(scene.limit.value)} />
+			<text x={L.left + 2} y={y(scene.limit.value) - 7}>{text(scene.limit.label)}</text>
+		</g>
+	)}
+	{scene.lines.map((l) => (
+		<path class={`mark trace ${l.tone}`} data-step={l.step} pathLength="1" d={`M${l.points.map((p, i) => `${x(i)} ${y(p)}`).join('L')}`} />
+	))}
+	{scene.lines.map((l) => {
+		const last = l.points.length - 1;
+		const end = x(last);
+		return <text class={`mark trace-label ${l.tone}`} data-step={l.step} x={Math.min(end, right - 2)} y={y(l.points[last]) + (l.labelAt === 'below' ? 20 : -12)} text-anchor="end">{text(l.label)}</text>;
+	})}
+</svg>

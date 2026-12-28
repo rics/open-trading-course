@@ -30,5 +30,5 @@ export function translationState(locale, id) {
 export const files = LOCALES.flatMap((locale) =>
 	readdirSync(join(docs, locale), { withFileTypes: true })
 		.filter((d) => d.isDirectory())
-		.flatMap((d) => readdirSync(join(docs, locale, d.name)).map((f) => [locale, `${d.name}.${f.replace(/\.mdx$/, '')}`])),
+		.flatMap((d) => readdirSync(join(docs, locale, d.name)).filter((f) => /^\d\d\.mdx$/.test(f)).map((f) => [locale, `${d.name}.${f.replace(/\.mdx$/, '')}`])),
 );

@@ -4,9 +4,9 @@ Arquivo de retomada. Quem abrir o projeto depois de uma pausa começa por aqui e
 
 ## Onde estamos
 
-**Etapa 1: base do site e aulas-piloto. Aguardando a aprovação do Rics.**
+**Etapa 3: núcleo comum. O Rics aprovou as piloto e mandou seguir com o resto do projeto.**
 
-**Próxima ação:** receber os comentários sobre as aulas 04.08, 14.04 e 19.04, ajustar o molde e o visual e registrar a aprovação aqui. Depois, começar a etapa 2.
+**Próxima ação:** escrever as aulas ★ na ordem que `npm run status` mostra. Ao fechar as aulas ★ de um módulo, fazer o quiz e a prática dele em `MM/review.mdx`.
 
 ## Etapas
 
@@ -15,19 +15,18 @@ Arquivo de retomada. Quem abrir o projeto depois de uma pausa começa por aqui e
 - [x] Padrão de design com versão clara e escura (`docs/DESIGN.md`)
 - [x] Gráficos animados e exercícios interativos
 - [x] Aulas-piloto 04.08, 14.04 e 19.04 nos dois idiomas
-- [ ] Aprovação do molde e do visual
+- [x] Aprovação do molde e do visual
 
 ### 2. Padrões de produção
 - [x] Primeira versão do guia de escrita (`docs/WRITING.md`)
 - [x] Verificações de links, numeração, textos dos gráficos e traduções desatualizadas (`npm run check`)
-- [ ] Ajustar os guias com o que mudar na aprovação das piloto
-- [ ] Glossário de tradução com os termos do núcleo comum
-- [ ] Quiz de fim de módulo e página de exercício prático
+- [x] Quiz de fim de módulo e página de exercício prático (modelo: `00/review.mdx`)
+- [ ] Glossário de tradução: cresce junto com cada aula
 
 ### 3. Núcleo comum: 120 aulas
 Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. Só as aulas ★ de cada um.
-- [ ] Amostra para o Rics revisar: o primeiro lote, Módulo 0
-- [ ] Demais lotes
+- [x] Módulo 0 (13 aulas, quiz e prática)
+- [ ] Módulos 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20
 
 ### 4. Demais módulos e lançamento: 353 aulas
 - [ ] Aulas restantes dos módulos do núcleo
@@ -43,6 +42,7 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 | 2026-12-28 | Objetivo: recurso gratuito e completo para quem está aprendendo. Sem prazo. |
 | 2026-12-28 | O Rics revisa as aulas-piloto e uma amostra. O restante segue sem revisão aula a aula. |
 | 2026-12-28 | Versão clara e escura, e gráficos animados sempre que ajudarem a explicar. |
+| 2026-12-28 | Piloto aprovadas sem mudanças. Seguir com todo o projeto, sem esperar revisão de cada lote. |
 | 2026-12-28 | Site em Astro com Starlight. Repositório público durante a produção, fora dos buscadores (sugestão do Claude, sem objeção até aqui). |
 
 O escopo aprovado e as decisões anteriores estão em `docs/plano-de-aulas.md`.

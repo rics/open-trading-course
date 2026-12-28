@@ -1,0 +1,8 @@
+{
+  "title": "Quanto a conta precisa ter?",
+  "ask": "Informe quanto você perde quando o stop é acionado e quanto aceita arriscar por operação.",
+  "stop": "Perda no stop, com a menor posição possível",
+  "risk": "Risco máximo por operação",
+  "result": "<strong>Conta mínima: {c}.</strong> Com ela, dez perdas seguidas de {s} levariam embora cerca de {d} do capital.",
+  "note": "Exemplo simplificado: não inclui custos, margem exigida pela corretora nem perdas maiores que o stop."
+}

@@ -11,6 +11,10 @@ One lesson answers one question, in 3 to 7 minutes of reading.
 5. `<Mistake>`: the single most common mistake.
 6. `<Exercise>`: something to observe, ideally interactive, with a possible answer.
 
+Ready-made parts, all from `@lesson`: `LessonChart`, `Quiz` (text in `src/quizzes/<set>/`), `Checklist`, `ExpectancyLab`, `CapitalLab`, `StopLab`, `LevelFinder` and `TaxTool`.
+
+Each module closes with `MM/review.mdx`: a quiz of eight questions (`src/quizzes/review-MM/`) that points back to the lessons, and one practical exercise.
+
 The site adds the number, module, previous and next lesson, risk notice and, in Module 19, the accountant notice.
 
 **Setups (Module 14)** follow this order: context, trigger, stop, target, when not to trade, how to test. Rules must be precise enough for two people to mark the same trades.

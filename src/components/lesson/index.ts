@@ -6,3 +6,7 @@ export { default as TaxTool } from '../charts/TaxTool.astro';
 export { default as Mistake } from './Mistake.astro';
 export { default as Exercise } from './Exercise.astro';
 export { default as Sources } from './Sources.astro';
+export { default as ExpectancyLab } from '../charts/ExpectancyLab.astro';
+export { default as CapitalLab } from '../charts/CapitalLab.astro';
+export { default as Quiz } from './Quiz.astro';
+export { default as Checklist } from './Checklist.astro';

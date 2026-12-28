@@ -37,6 +37,11 @@ const written = new Map(entries.filter((e) => e.data.lesson).map((e) => [e.id, e
 const entryId = (locale: string, id: string) => `${locale}/${id.replace('.', '/')}`;
 /** The lesson's content entry in this locale, if it has been written. */
 export const lessonEntry = (locale: string, id: string) => written.get(entryId(locale, id));
+/** The quiz and practice page that closes a module, if it has been written. */
+export const moduleReview = (locale: string, module: number) => {
+	const path = `${String(module).padStart(2, '0')}/review`;
+	return entries.some((e) => e.id === `${locale}/${path}`) ? localeUrl(locale, path) : undefined;
+};
 /** True if the lesson has a page: its own, or the source-language fallback. */
 export const hasPage = (locale: string, id: string) =>
 	written.has(entryId(locale, id)) || written.has(entryId(SOURCE_LOCALE, id));

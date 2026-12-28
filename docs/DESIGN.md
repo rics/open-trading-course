@@ -35,4 +35,6 @@ Colour is never the only cue: every line has a label and its own stroke.
 - Text lives in the JSON of each language, with an `alt.*` description that tells the whole story in words.
 - Interactive tools use sliders and buttons that work by keyboard and touch, and answer in words.
 
-Scene marks: `zone`, `line` (entry, stop, target, level), `note`, `ring` and `box` (risk, reward). For new kinds of drawing, extend `src/lib/chart.ts` and `ChartSvg.astro` instead of making a one-off.
+Scene kinds: `candles`, `bars` (comparisons and results by trade) and `lines` (account curves and growth).
+
+Scene marks for candles: `zone`, `line` (entry, stop, target, level), `note`, `ring` and `box` (risk, reward). For new kinds of drawing, extend `src/lib/chart.ts` and `ChartSvg.astro` instead of making a one-off.

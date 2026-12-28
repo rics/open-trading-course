@@ -6,6 +6,7 @@
 import { Icon } from '@astrojs/starlight/components';
 import ChartSvg from './ChartSvg.astro';
 import BarsSvg from './BarsSvg.astro';
+import LinesSvg from './LinesSvg.astro';
 import { sceneFor } from '../../scenes';
 import { toLocale, ui } from '../../i18n/ui';
 
@@ -37,7 +38,9 @@ const captionId = (key: string) => {
 					{(['wide', 'narrow'] as const).map((layout) =>
 						v.scene.kind === 'candles'
 							? <ChartSvg scene={v.scene} t={t} layout={layout} lang={lang} />
-							: <BarsSvg scene={v.scene} t={t} layout={layout} lang={lang} />,
+							: v.scene.kind === 'bars'
+								? <BarsSvg scene={v.scene} t={t} layout={layout} lang={lang} />
+								: <LinesSvg scene={v.scene} t={t} layout={layout} lang={lang} />,
 					)}
 				</div>
 				<ol class="captions">{v.scene.steps.map((s) => <li set:html={captionId(s.text)} />)}</ol>

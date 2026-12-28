@@ -1,6 +1,6 @@
 ---
 import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
-import { hasPage, lessonUrl, localeUrl, modules } from '../../lib/course';
+import { hasPage, lessonUrl, localeUrl, moduleReview, modules } from '../../lib/course';
 import { toLocale, ui } from '../../i18n/ui';
 
 const route = Astro.locals.starlightRoute;
@@ -42,6 +42,7 @@ const pages = [
 						</li>
 					);
 				})}
+				{moduleReview(locale, m.module) && <li class="review"><a href={moduleReview(locale, m.module)} aria-current={path === moduleReview(locale, m.module) ? 'page' : undefined}><span class="n">✓</span><span>{t.review}</span></a></li>}
 			</ol>
 		</details>
 	))}
@@ -59,7 +60,7 @@ const pages = [
 				details,
 				wasOpen: details.open,
 				title: plain(details.querySelector('summary')!.textContent!),
-				items: [...details.querySelectorAll('li')].map((li) => ({ li, id: li.dataset.id!, text: plain(li.textContent!) })),
+				items: [...details.querySelectorAll<HTMLElement>('li[data-id]')].map((li) => ({ li, id: li.dataset.id!, text: plain(li.textContent!) })),
 			}));
 			let keywords: Record<string, string> | undefined;
 

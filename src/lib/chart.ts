@@ -31,15 +31,45 @@ export interface CandleScene {
 	/** Each step reveals candles up to `until` (index, inclusive) and shows its caption. */
 	steps: { until: number; text: string }[];
 }
-export interface BarScene {
-	kind: 'bars';
+/** How axis and value numbers are written. */
+export type NumberStyle = 'plain' | 'percent' | 'signed' | 'signedR';
+interface Axis {
+	/** Default 0. Use a negative value to show losses below the zero line. */
+	min?: number;
 	max: number;
 	ticks: number[];
-	limit: { value: number; label: string };
-	bars: { value: number; label: string; note: string; tone: 'up' | 'down'; step: number }[];
+	format?: NumberStyle;
+	/** Horizontal reference line with a label. */
+	limit?: { value: number; label: string };
+}
+export interface BarScene extends Axis {
+	kind: 'bars';
+	/** `label` and `note` are text keys. Leave them out when there are many bars. */
+	bars: { value: number; label?: string; note?: string; tone: 'up' | 'down' | 'neutral'; step: number }[];
 	steps: { text: string }[];
 }
-export type Scene = CandleScene | BarScene;
+export interface LineScene extends Axis {
+	kind: 'lines';
+	/** Each line is drawn from left to right when its step arrives. */
+	lines: { points: number[]; label: string; tone: 'up' | 'down' | 'entry' | 'level'; step: number; labelAt?: 'above' | 'below' }[];
+	/** Text key for what the horizontal axis counts. */
+	xLabel: string;
+	steps: { text: string }[];
+}
+export type Scene = CandleScene | BarScene | LineScene;
+
+export function formatNumber(v: number, lang: string, style: NumberStyle = 'plain'): string {
+	const sign = style.startsWith('signed') && v > 0 ? '+' : '';
+	const n = v.toLocaleString(lang, { maximumFractionDigits: 1 }).replace('-', '\u2212');
+	return `${sign}${n}${style === 'percent' ? '%' : style === 'signedR' ? 'R' : ''}`;
+}
+
+/** Running total of a list of results, starting at `start`. */
+export function cumulative(results: number[], start = 0): number[] {
+	const out = [start];
+	for (const r of results) out.push(Math.round((out.at(-1)! + r) * 100) / 100);
+	return out;
+}
 export type Strings = Record<string, string>;
 
 /** Builds candles from closes: `[close, upper wick, lower wick]`. Each open is the previous close. */
