@@ -1,0 +1,48 @@
+---
+title: "OBV"
+lesson: "07.24"
+question: "What does OBV add to price?"
+description: "It adds the volume of rising days and subtracts that of falling ones. The line's direction matters, the number does not."
+level: essential
+minutes: 3
+tags: ["indicators", "volume"]
+synonyms: ["On-Balance Volume", "OBV"]
+prerequisites: ["07.10"]
+sourceHash: "fc4d38f785a6"
+---
+
+import { IndicatorLab, Mistake, Exercise } from '@lesson';
+
+**OBV adds volume when the close rises and subtracts it when it falls.** If the line rises with price, there is more volume on rises than on falls. It was published by **Joseph Granville** in 1963.
+
+## Compare the directions
+
+<IndicatorLab kind="obv" />
+
+## How to read it
+
+- **Both rise:** participation follows.
+- **Price rises, OBV does not:** the rise happens on less volume. It is a divergence.
+- **Price still, OBV rising:** some read it as accumulation. It is a hypothesis.
+
+The **value** means nothing, because it depends on where the count began. Look only at the slope and the highs.
+
+## The flaw
+
+A day that closes 0.01 higher adds **all** the volume, as if it had been only buying. A single candle with huge volume shifts the whole line.
+
+## Why include it
+
+Unlike RSI and MACD, it uses **other information**: volume. In markets with reliable volume, it can be a genuine second factor (lesson 06.17).
+
+<Mistake>
+Saying "money is flowing in" because OBV rises. In every trade, the same amount goes in and out. OBV only shows on which days there was more trading.
+</Mistake>
+
+<Exercise>
+Closes 10, 11, 10.5 and 12. Volumes 100, 200, 150 and 300. Starting at 0, what is the final OBV?
+
+<Fragment slot="answer">
++200 − 150 + 300 = 350. The first day does not count, because there is no previous close.
+</Fragment>
+</Exercise>
