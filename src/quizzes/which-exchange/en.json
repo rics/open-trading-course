@@ -1,0 +1,46 @@
+{
+  "title": "Local or foreign?",
+  "ask": "Four situations. What changes for you? The examples use the rules of Brazil.",
+  "items": [
+    {
+      "q": "The exchange has a local company, appears among the applications under review at the Central Bank and offers local support.",
+      "options": [
+        "It is authorized",
+        "It can operate while it waits for an answer",
+        "It is illegal"
+      ],
+      "answer": 1,
+      "why": "An application made in time allows it to continue. Authorization is something else."
+    },
+    {
+      "q": "The contract is with a company in the Cayman Islands, with no company in your country, and the site is in your language.",
+      "options": [
+        "It may be outside your country's rules",
+        "It is the same as a local one",
+        "Only the price matters"
+      ],
+      "answer": 0,
+      "why": "In Brazil, since 2026, whoever serves residents needs a local company. Check the rule where you live."
+    },
+    {
+      "q": "You made money on a foreign exchange. What about tax?",
+      "options": [
+        "There is none",
+        "It is always the same",
+        "It may follow its own rule"
+      ],
+      "answer": 2,
+      "why": "Many countries, Brazil included, treat accounts abroad differently."
+    },
+    {
+      "q": "One exchange charges 0.5% per order, and the other 0.1%. In 10 trades of $1,000 a month, what is the difference?",
+      "options": [
+        "$8",
+        "$80",
+        "$800"
+      ],
+      "answer": 1,
+      "why": "That is 20 orders of $1,000: $100 against $20."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Nacional ou estrangeira?",
+  "ask": "Quatro situações. O que muda para quem mora no Brasil?",
+  "items": [
+    {
+      "q": "A exchange tem CNPJ, aparece nos pedidos em exame do Banco Central e atende em português.",
+      "options": [
+        "É autorizada",
+        "Pode funcionar enquanto espera a resposta",
+        "É ilegal"
+      ],
+      "answer": 1,
+      "why": "O pedido feito no prazo permite continuar. Autorização é outra coisa."
+    },
+    {
+      "q": "O contrato é com uma empresa das Ilhas Cayman, sem empresa no Brasil, e o site tem versão em português.",
+      "options": [
+        "Está fora da regra brasileira",
+        "É igual a uma nacional",
+        "Só importa o preço"
+      ],
+      "answer": 0,
+      "why": "Pela regra de 2026, quem atende brasileiros precisa de uma empresa constituída aqui."
+    },
+    {
+      "q": "Você ganhou dinheiro em uma exchange estrangeira. E o imposto?",
+      "options": [
+        "Não existe",
+        "É o mesmo dos dois lados",
+        "Tem regra própria"
+      ],
+      "answer": 2,
+      "why": "Exterior e Brasil seguem regras diferentes. (Aula 19.08)"
+    },
+    {
+      "q": "A exchange nacional cobra 0,5% por ordem, e a estrangeira, 0,1%. Em 10 operações de R$ 1.000 por mês, qual a diferença?",
+      "options": [
+        "R$ 8",
+        "R$ 80",
+        "R$ 800"
+      ],
+      "answer": 1,
+      "why": "São 20 ordens de R$ 1.000: R$ 100 contra R$ 20."
+    }
+  ]
+}
