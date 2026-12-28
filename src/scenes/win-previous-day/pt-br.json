@@ -1,0 +1,17 @@
+{
+  "title": "A máxima de ontem, testada hoje",
+  "tab.break": "Rompe",
+  "tab.fail": "Falha",
+  "alt.break": "O preço passa da máxima de ontem, volta até ela e segue subindo.",
+  "alt.fail": "O preço passa um pouco da máxima de ontem, volta para baixo e cai.",
+  "pdh": "máxima de ontem",
+  "pdl": "mínima de ontem",
+  "trap": "passou e voltou",
+  "a1": "<strong>Ontem terminou. Marque a máxima e a mínima.</strong>",
+  "a2": "<strong>Hoje, o preço vai até a máxima.</strong> Ali há stops de vendidos e ordens de quem espera rompimento.",
+  "a3": "<strong>Ele passa, volta e segura em cima do nível.</strong>",
+  "a4": "<strong>Segue.</strong> Agora veja a mesma chegada com outro fim.",
+  "b1": "<strong>O mesmo dia de ontem.</strong>",
+  "b2": "<strong>O preço passa por poucos pontos e volta.</strong> Os stops foram executados, e ninguém continuou.",
+  "b3": "<strong>Quem comprou o rompimento está preso, e a saída dele ajuda a queda.</strong>"
+}

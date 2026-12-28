@@ -1,0 +1,52 @@
+---
+title: "Previous day's high/low in WIN and WDO"
+lesson: "18.25"
+question: "Why mark yesterday's high and low in WIN and WDO?"
+description: "Because many people watch the same two prices. They work as target, trigger and warning, not as a guarantee."
+level: essential
+minutes: 4
+tags: ["futures", "levels"]
+synonyms: ["previous day high", "previous day low", "PDH", "PDL"]
+prerequisites: ["14.24", "18.06"]
+reviewed: 2026-12-28
+sourceHash: "3d4826a0e0e2"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Because almost everyone watches them, and orders are waiting there.** They are easy to mark, the same for everyone and never change during the day.
+
+<LessonChart scene="win-previous-day" />
+
+## What to mark before 9:00
+
+1. Yesterday's high and low, **of the active contract**.
+2. Settlement and close.
+3. Last week's high and low.
+4. After 9:00, the open of the day.
+
+That is seven lines at most. When two are close together, treat them as a zone.
+
+## Careful with three things
+
+- **Rollover.** On the day the contract changes, the new contract's high of yesterday is not the one you traded. Use the prices of the new one.
+- **End of the session.** A high made at 18:20, with few orders, is worth less than one from mid-morning.
+- **A very large day.** If yesterday moved three times the normal, price may not even come close to these lines today.
+
+## How to use them
+
+- **As a target:** if you are long halfway, yesterday's high is a natural place to leave.
+- **As a trigger:** a breakout with a retest, or a failure that comes back inside (lesson 14.24).
+- **As a warning:** buying 100 points below it leaves little room for the target.
+
+<Mistake>
+Selling only because price reached yesterday's high. The level warns that there will be a dispute, not who wins it.
+</Mistake>
+
+<Exercise>
+Yesterday's high is 168,400. Your setup gives a buy at 168,150, with a stop at 167,900. What is wrong with this entry?
+
+<Fragment slot="answer">
+The natural target is 250 points away, the same as the risk, and sellers are there. Better to wait for the breakout and retest, or for a lower entry.
+</Fragment>
+</Exercise>
