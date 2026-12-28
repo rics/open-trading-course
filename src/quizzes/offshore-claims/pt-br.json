@@ -1,0 +1,46 @@
+{
+  "title": "O que cada frase prova?",
+  "ask": "Quatro frases comuns em anúncios de corretoras no exterior.",
+  "items": [
+    {
+      "q": "\"Somos regulados na Austrália, então podemos atender brasileiros.\"",
+      "options": [
+        "Prova a autorização no Brasil",
+        "Não prova nada sobre o Brasil",
+        "Prova que o dinheiro está garantido"
+      ],
+      "answer": 1,
+      "why": "Cada licença vale no território de quem a deu. No Brasil, quem autoriza é a CVM."
+    },
+    {
+      "q": "\"O nosso grupo tem licença em Londres.\" O contrato é com uma empresa de Vanuatu.",
+      "options": [
+        "Vale a regra de Londres",
+        "Vale a regra de Vanuatu",
+        "Valem as duas"
+      ],
+      "answer": 1,
+      "why": "O que conta é a empresa que assina o seu contrato, e não a marca do grupo."
+    },
+    {
+      "q": "\"Aceitamos Pix.\"",
+      "options": [
+        "O Banco Central aprovou a corretora",
+        "Existe um intermediário de pagamento no caminho",
+        "O depósito tem seguro"
+      ],
+      "answer": 1,
+      "why": "Uma empresa de pagamentos recebeu o Pix. Ela não responde pela corretora."
+    },
+    {
+      "q": "\"Recebi o meu primeiro saque em um dia.\"",
+      "options": [
+        "A corretora é segura",
+        "Todo saque será assim",
+        "Um saque pequeno saiu"
+      ],
+      "answer": 2,
+      "why": "Pagar os primeiros saques, pequenos, é parte de muitos golpes. O teste é o saque grande."
+    }
+  ]
+}

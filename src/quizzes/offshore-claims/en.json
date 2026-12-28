@@ -1,0 +1,46 @@
+{
+  "title": "What does each sentence prove?",
+  "ask": "Four sentences often found in ads for offshore brokers.",
+  "items": [
+    {
+      "q": "\"We are regulated in Australia, so we can serve clients in Brazil.\"",
+      "options": [
+        "It proves authorization in Brazil",
+        "It proves nothing about Brazil",
+        "It proves the money is guaranteed"
+      ],
+      "answer": 1,
+      "why": "Each license is valid in the territory of whoever issued it. In Brazil, the CVM is the one that authorizes."
+    },
+    {
+      "q": "\"Our group is licensed in London.\" The contract is with a company in Vanuatu.",
+      "options": [
+        "London rules apply",
+        "Vanuatu rules apply",
+        "Both apply"
+      ],
+      "answer": 1,
+      "why": "What counts is the company that signs your contract, not the brand of the group."
+    },
+    {
+      "q": "\"We accept local bank transfers.\"",
+      "options": [
+        "The central bank approved the broker",
+        "There is a payment intermediary on the way",
+        "The deposit is insured"
+      ],
+      "answer": 1,
+      "why": "A payment company received the transfer. It does not answer for the broker."
+    },
+    {
+      "q": "\"I got my first withdrawal in one day.\"",
+      "options": [
+        "The broker is safe",
+        "Every withdrawal will be like this",
+        "One small withdrawal went through"
+      ],
+      "answer": 2,
+      "why": "Paying the first, small withdrawals is part of many scams. The test is the large one."
+    }
+  ]
+}
