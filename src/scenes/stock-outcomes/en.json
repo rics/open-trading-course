@@ -1,0 +1,12 @@
+{
+  "title": "A thousand dollars in a company, ten years later",
+  "alt.main": "A thousand becomes 2,600 if the company grows, 1,100 if it stands still and zero if it fails.",
+  "a": "you invest",
+  "b": "it grows",
+  "c": "stands still",
+  "d": "fails",
+  "s1": "<strong>You buy $1,000 in shares.</strong> A small part of the company is now yours.",
+  "s2": "<strong>The company grows.</strong> It earns more, and each piece is worth more. There is no ceiling.",
+  "s3": "<strong>The company stands still.</strong> Price barely moves for years.",
+  "s4": "<strong>The company fails.</strong> Creditors are paid first, and the stock can go to zero. The loss stops at $1,000."
+}
