@@ -1,0 +1,11 @@
+{
+  "title": "Onde as ordens de stop costumam esperar",
+  "alt.main": "Topos iguais em 55,3 e fundos iguais em 52,1.",
+  "highs": "topos iguais",
+  "lows": "fundos iguais",
+  "buys": "stops de vendidos",
+  "sells": "stops de comprados",
+  "s1": "<strong>Dois topos na mesma altura, dois fundos também.</strong> Todo mundo vê as duas linhas.",
+  "s2": "<strong>Quem vendeu protege a posição acima dos topos.</strong> O stop de uma venda é uma ordem de compra.",
+  "s3": "<strong>Quem comprou protege abaixo dos fundos.</strong> Esses stops são ordens de venda. O gráfico não mostra quantas: é uma suposição razoável."
+}
