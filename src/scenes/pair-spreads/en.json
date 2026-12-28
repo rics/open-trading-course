@@ -1,0 +1,10 @@
+{
+  "title": "What it costs to get in and out, in pips",
+  "alt.main": "A spread of 0.8 pips in a major pair, 2.2 in a minor and 28 in an exotic.",
+  "a": "major",
+  "b": "minor",
+  "c": "exotic",
+  "s1": "<strong>Major pair: 0.8 pips.</strong> Many banks compete for this price.",
+  "s2": "<strong>Minor pair, without the dollar: 2.2.</strong> For the bank, it is two exchanges in one.",
+  "s3": "<strong>Exotic pair: 28 pips.</strong> The first loss comes with the entry."
+}
