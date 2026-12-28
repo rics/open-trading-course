@@ -1,0 +1,49 @@
+---
+title: "Range bars (barras de range)"
+lesson: "03.07"
+question: "O que são range bars?"
+description: "Cada barra tem a mesma altura, da mínima à máxima. Aprenda a diferença para o Renko e quando elas ajudam."
+level: essential
+minutes: 4
+tags: ["gráficos", "volatilidade"]
+synonyms: ["range bar", "barra de amplitude", "Nicolellis"]
+prerequisites: ["03.06"]
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**Nas range bars, toda barra tem a mesma altura da mínima à máxima.** Quando o preço completa essa distância, a barra fecha e outra começa.
+
+A criação costuma ser atribuída ao trader brasileiro **Vicente Nicolellis**, nos anos 1990.
+
+## Mude a altura
+
+<ChartTypeLab type="range" />
+
+## Diferença para o Renko
+
+| | Range bar | Renko |
+| --- | --- | --- |
+| Mostra pavio | Sim | Em geral, não |
+| Para virar | Um tamanho a partir do extremo da barra | Dois tamanhos |
+| Barras alinhadas em grade | Não | Sim |
+
+A range bar guarda mais detalhe e reage mais cedo. O Renko é mais liso.
+
+## Para que serve
+
+- **Momentos parados** ocupam pouco espaço. O almoço de um pregão pode caber em duas barras.
+- **Momentos agitados** são abertos em várias barras, em vez de um candle enorme.
+- O risco de "uma barra" é **sempre conhecido**, o que facilita o tamanho da posição.
+
+<Mistake>
+Contar barras como se fossem minutos. Em uma notícia, dez barras podem nascer em poucos segundos, e não haverá tempo de reagir a cada uma.
+</Mistake>
+
+<Exercise>
+Range bars de 5 pontos. A barra atual tem mínima em 100. Em que preço ela fecha se o preço subir direto?
+
+<Fragment slot="answer">
+Em 105, que será a máxima e o fechamento. A próxima abre a partir dali.
+</Fragment>
+</Exercise>

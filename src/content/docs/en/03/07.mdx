@@ -1,0 +1,50 @@
+---
+title: "Range bars"
+lesson: "03.07"
+question: "What are range bars?"
+description: "Every bar has the same height, from low to high. Learn how they differ from Renko and when they help."
+level: essential
+minutes: 4
+tags: ["charts", "volatility"]
+synonyms: ["range bar", "constant range bars", "Nicolellis"]
+prerequisites: ["03.06"]
+sourceHash: "5af00eb44914"
+---
+
+import { ChartTypeLab, Mistake, Exercise } from '@lesson';
+
+**With range bars, every bar has the same height from low to high.** When price completes that distance, the bar closes and another begins.
+
+They are usually credited to the Brazilian trader **Vicente Nicolellis**, in the 1990s.
+
+## Change the height
+
+<ChartTypeLab type="range" />
+
+## How they differ from Renko
+
+| | Range bar | Renko |
+| --- | --- | --- |
+| Shows wicks | Yes | Usually not |
+| To turn | One size from the bar's extreme | Two sizes |
+| Bars aligned on a grid | No | Yes |
+
+A range bar keeps more detail and reacts sooner. Renko is smoother.
+
+## What they are good for
+
+- **Quiet moments** take up little space. A session's lunch hour may fit in two bars.
+- **Busy moments** are opened up into several bars, instead of one huge candle.
+- The risk of "one bar" is **always known**, which makes position size easier.
+
+<Mistake>
+Counting bars as if they were minutes. During a news release, ten bars can be born in a few seconds, and there will be no time to react to each one.
+</Mistake>
+
+<Exercise>
+Range bars of 5 points. The current bar has its low at 100. At what price does it close if price rises straight up?
+
+<Fragment slot="answer">
+At 105, which will be the high and the close. The next one opens from there.
+</Fragment>
+</Exercise>
