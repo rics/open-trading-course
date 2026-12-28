@@ -1,0 +1,18 @@
+{
+  "title": "Rompimento do canal de 20 candles",
+  "tab.good": "Deu lucro",
+  "tab.bad": "Deu prejuízo",
+  "alt.good": "Preço em range até romper a máxima dos últimos 20 candles. Compra a 52,3, stop inicial em 49,9 e saída a 56,2.",
+  "alt.bad": "Preço em range até romper a máxima dos últimos 20 candles. Compra a 52,3. O preço volta e aciona o stop em 49,9.",
+  "entry": "compra 52,3",
+  "stop": "stop 49,9",
+  "exit": "saída 56,2",
+  "top": "máxima dos últimos 20",
+  "low": "mínima dos últimos 10",
+  "s1": "<strong>Contexto.</strong> A linha de cima marca a maior máxima dos 20 candles anteriores. A de baixo, a menor mínima dos 10 anteriores.",
+  "s2": "<strong>Preparação.</strong> O preço chega perto da linha de cima. A ordem já está colocada um tick acima dela.",
+  "s3": "<strong>Gatilho.</strong> O preço faz uma máxima nova, e a compra é executada na hora.",
+  "s4": "<strong>Stop inicial a 2 ATR da entrada. A saída é a linha de baixo.</strong> O risco inicial é de 2,4.",
+  "g5": "<strong>O preço perde a mínima dos últimos 10 candles, e a operação termina.</strong> São 3,9 de ganho, ou +1,6R, menos os custos.",
+  "b5": "<strong>O rompimento não anda, e o stop inicial é acionado.</strong> O resultado é −1R, mais os custos."
+}

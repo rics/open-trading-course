@@ -1,0 +1,18 @@
+{
+  "title": "The 20-candle channel breakout",
+  "tab.good": "Made a profit",
+  "tab.bad": "Made a loss",
+  "alt.good": "Price in a range until it breaks the high of the last 20 candles. Buy at 52.3, initial stop at 49.9 and exit at 56.2.",
+  "alt.bad": "Price in a range until it breaks the high of the last 20 candles. Buy at 52.3. Price turns back and hits the stop at 49.9.",
+  "entry": "buy 52.3",
+  "stop": "stop 49.9",
+  "exit": "exit 56.2",
+  "top": "high of the last 20",
+  "low": "low of the last 10",
+  "s1": "<strong>Context.</strong> The upper line marks the highest high of the previous 20 candles. The lower one, the lowest low of the previous 10.",
+  "s2": "<strong>Preparation.</strong> Price gets close to the upper line. The order is already placed one tick above it.",
+  "s3": "<strong>Trigger.</strong> Price makes a new high, and the buy is filled right then.",
+  "s4": "<strong>Initial stop 2 ATR from the entry. The exit is the lower line.</strong> The initial risk is 2.4.",
+  "g5": "<strong>Price breaks the low of the last 10 candles, and the trade ends.</strong> That is 3.9 of gain, or +1.6R, minus costs.",
+  "b5": "<strong>The breakout goes nowhere, and the initial stop is hit.</strong> The result is −1R, plus costs."
+}
