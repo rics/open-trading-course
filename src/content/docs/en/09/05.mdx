@@ -1,0 +1,51 @@
+---
+title: "Passive order vs aggressive order"
+lesson: "09.05"
+question: "What is the difference between passive and aggressive orders?"
+description: "The passive one waits in the queue. The aggressive one accepts the other side's price now. Every trade has one of each."
+level: essential
+minutes: 4
+tags: ["order flow", "orders"]
+synonyms: ["passive order", "aggressive order", "maker", "taker"]
+prerequisites: ["09.04", "01.11"]
+sourceHash: "c3f26889c42a"
+---
+
+import { Quiz, Mistake, Exercise } from '@lesson';
+
+**The passive order waits in the book. The aggressive one executes at once against whoever is waiting.** Every trade joins one of each, and only the aggressive one makes price move.
+
+## Classify
+
+<Quiz set="passive-or-aggressive" />
+
+## What each one pays
+
+| | Passive | Aggressive |
+| --- | --- | --- |
+| **Price** | Better | Worse: it pays the spread |
+| **Certainty of execution** | None | Almost total |
+| **Risk** | Not being filled, or being filled when price comes hard against you | Slippage |
+| **Says about the person** | They are patient | They are in a hurry |
+
+In crypto, the terms are *maker* and *taker*, and fees usually differ.
+
+## The detail that confuses
+
+A **limit** order is not the same as a passive one. If the limit reaches the other side, it executes at once and is aggressive.
+
+## Why this matters in the flow
+
+The next lessons deal with the meeting of the two. Aggression with progress is movement. Aggression **without** progress means someone passive is holding.
+
+<Mistake>
+Always using market orders out of habit. With many trades a day, the spread paid every time becomes one of the largest costs.
+</Mistake>
+
+<Exercise>
+Price is at 50.00 by 50.01. You want to buy, without hurry, paying 50.00. Which order do you use, and what can go wrong?
+
+<Fragment slot="answer">
+A limit at 50.00: passive. Price may rise without filling it, or fill it precisely when it is about to fall.
+</Fragment>
+</Exercise>

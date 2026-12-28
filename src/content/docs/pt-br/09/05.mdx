@@ -1,0 +1,50 @@
+---
+title: "Ordem passiva x ordem agressiva"
+lesson: "09.05"
+question: "Qual é a diferença entre ordem passiva e agressiva?"
+description: "A passiva espera na fila. A agressiva aceita o preço do outro lado agora. Todo negócio tem uma de cada."
+level: essential
+minutes: 4
+tags: ["fluxo", "ordens"]
+synonyms: ["passive order", "aggressive order", "maker", "taker"]
+prerequisites: ["09.04", "01.11"]
+---
+
+import { Quiz, Mistake, Exercise } from '@lesson';
+
+**A ordem passiva espera no book. A agressiva executa na hora contra quem espera.** Todo negócio junta uma de cada, e só a agressiva faz o preço andar.
+
+## Classifique
+
+<Quiz set="passive-or-aggressive" />
+
+## O que cada uma paga
+
+| | Passiva | Agressiva |
+| --- | --- | --- |
+| **Preço** | Melhor | Pior: paga o spread |
+| **Certeza de execução** | Nenhuma | Quase total |
+| **Risco** | Não ser executada, ou ser quando o preço vem com força contra você | Slippage |
+| **Diz sobre a pessoa** | Tem paciência | Tem pressa |
+
+Em cripto, os termos são *maker* e *taker*, e as taxas costumam ser diferentes.
+
+## O detalhe que confunde
+
+Ordem **limitada** não é sinônimo de passiva. Se o limite alcança o outro lado, ela executa na hora e é agressiva.
+
+## Por que isso importa no fluxo
+
+As próximas aulas tratam do encontro das duas. Agressão com avanço é movimento. Agressão **sem** avanço quer dizer que alguém passivo está segurando.
+
+<Mistake>
+Usar sempre ordem a mercado por hábito. Em muitas operações por dia, o spread pago toda vez vira um dos maiores custos.
+</Mistake>
+
+<Exercise>
+O preço está em 50,00 por 50,01. Você quer comprar, sem pressa, pagando 50,00. Que ordem usa, e o que pode dar errado?
+
+<Fragment slot="answer">
+Uma limitada em 50,00: passiva. O preço pode subir sem executá-la, ou executá-la justamente quando vai cair.
+</Fragment>
+</Exercise>

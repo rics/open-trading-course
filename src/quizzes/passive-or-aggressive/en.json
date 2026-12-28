@@ -1,0 +1,35 @@
+{
+  "title": "Passive or aggressive?",
+  "ask": "The market is at 50.00 bid and 50.01 ask.",
+  "options": [
+    "Passive",
+    "Aggressive"
+  ],
+  "items": [
+    {
+      "q": "Buying at market",
+      "answer": 1,
+      "why": "It executes at once against the ask queue."
+    },
+    {
+      "q": "Buying with a limit at 49.98",
+      "answer": 0,
+      "why": "It joins the queue and waits."
+    },
+    {
+      "q": "Buying with a limit at 50.01",
+      "answer": 1,
+      "why": "It is a limit order, but it reaches the best ask. It executes at once."
+    },
+    {
+      "q": "Selling with a limit at 50.05",
+      "answer": 0,
+      "why": "It waits above the market."
+    },
+    {
+      "q": "A sell stop that triggered",
+      "answer": 1,
+      "why": "It becomes a market order and consumes the bid queue."
+    }
+  ]
+}
