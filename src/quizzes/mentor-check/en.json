@@ -1,0 +1,35 @@
+{
+  "title": "Keep talking or leave?",
+  "ask": "The kind of sentence you meet when you look for a mentor.",
+  "options": [
+    "Keep talking",
+    "Leave"
+  ],
+  "items": [
+    {
+      "q": "\"Before I charge you, I want to see your journal for the last two months.\"",
+      "answer": 0,
+      "why": "A teacher starts from your mistakes, not from a formula."
+    },
+    {
+      "q": "\"The group closes tonight at midnight. After that, the price doubles.\"",
+      "answer": 1,
+      "why": "Urgency is there to keep you from checking."
+    },
+    {
+      "q": "\"I show the full record, losses included, and it guarantees nothing.\"",
+      "answer": 0,
+      "why": "Transparency and limits. Check the record all the same."
+    },
+    {
+      "q": "\"You just need to open an account at this broker, through my link.\"",
+      "answer": 1,
+      "why": "They may earn from what you lose or churn. Always ask."
+    },
+    {
+      "q": "\"Give me access to the account and I will trade it for you.\"",
+      "answer": 1,
+      "why": "Managing other people's money requires registration. Never hand over your password."
+    }
+  ]
+}
