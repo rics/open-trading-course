@@ -1,0 +1,59 @@
+---
+title: "Risk management specific to stocks"
+lesson: "15.20"
+question: "Which risks exist only in stocks?"
+description: "Jumps in a single company, concentration and the lack of an exit. Add three limits to those you already use."
+level: essential
+minutes: 5
+tags: ["stocks", "risk"]
+synonyms: ["single-stock risk", "concentration", "stock risk management"]
+prerequisites: ["15.12", "15.13", "05.05"]
+sourceHash: "136277a89b9b"
+---
+
+import { LessonChart, Checklist, Mistake, Exercise } from '@lesson';
+
+**The risk of a single company.** An index rarely falls 20% from one day to the next. A stock can, and it happens to well-known companies.
+
+<LessonChart scene="stock-concentration" />
+
+## Three more limits
+
+Risk per trade still applies (lesson 05.05). In stocks, add these:
+
+1. **Limit per stock.** A cap on the money in a single company. Choose a number at which a 20% jump does not ruin your month.
+2. **Limit per industry.** Three banks are almost one position. Add them up before measuring.
+3. **Exit limit.** The position must fit in 1% of the day's volume (lesson 15.12).
+
+## The size is the smallest of the three
+
+A $30,000 account, 1% risk, entry at $20 and stop at $19.50.
+
+| Limit | Shares |
+| --- | --- |
+| $300 of risk with a $0.50 stop | 600 ($12,000) |
+| Up to 15% of the account per stock | 225 ($4,500) |
+| Up to 1% of a $2 million volume | 1,000 ($20,000) |
+
+The size is **225**. The tight stop asked for 40% of the account in a single company. That is how a 1% risk on paper becomes 8% on a bad morning.
+
+## Before each trade
+
+<Checklist
+	title="Only for stocks"
+	items={["The date of the next earnings report is written down", "No ex-date or split in the next few days", "The position respects the limit per stock", "The whole industry respects its limit", "The order fits in the day's volume", "I can take a 20% jump against me"]}
+	pending="Some items are missing. Solve them before sending the order."
+	done="All checked. The jump can still happen, and now it fits in the account."
+/>
+
+<Mistake>
+Using a very tight stop to buy a huge quantity. On paper, the risk is 1%. In a jump, what counts is the value of the position.
+</Mistake>
+
+<Exercise>
+A $50,000 account, with a limit of 10% per stock and 1% risk. Entry at $40, stop at $38. How many shares?
+
+<Fragment slot="answer">
+By risk: 500 ÷ 2 = 250 shares, or $10,000. By the limit per stock: $5,000, or 125 shares. The smaller one applies: 125.
+</Fragment>
+</Exercise>

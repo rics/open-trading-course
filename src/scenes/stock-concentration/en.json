@@ -1,0 +1,10 @@
+{
+  "title": "A 20% jump against you",
+  "alt.main": "With half the account in one stock, the loss is 10% of the account. With a quarter, 5%. With a tenth, 2%.",
+  "a": "50% in one stock",
+  "b": "25% in one stock",
+  "c": "10% in one stock",
+  "s1": "<strong>With half the account in one stock, one piece of news costs 10% of the account.</strong> The stop does not help, because price jumps over it.",
+  "s2": "<strong>With a quarter, 5%.</strong>",
+  "s3": "<strong>With a tenth, 2%.</strong> It is a bad day, not the end of the account."
+}
