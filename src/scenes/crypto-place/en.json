@@ -1,0 +1,11 @@
+{
+  "title": "The same sale, three calculations",
+  "alt.main": "Three bars with the tax. A sale of 30 thousand reais at a Brazilian exchange, with a gain of 5 thousand: zero. The same sale at a foreign exchange: 750 reais. A sale of 40 thousand at a Brazilian exchange, with a gain of 4 thousand: 600 reais.",
+  "a": "Brazil, sold 30k",
+  "b": "Abroad, sold 30k",
+  "c": "Brazil, sold 40k",
+  "s1": "<strong>Brazilian exchange, R$30,000 sold, gain of R$5,000: exempt.</strong> The month's total stayed within R$35,000.",
+  "s2": "<strong>Foreign exchange, the same sale: 15%, or R$750.</strong> There is no exemption abroad.",
+  "s3": "<strong>Brazilian exchange, R$40,000 sold, gain of R$4,000: R$600.</strong> It passed the limit, and the whole gain is taxed.",
+  "source": "A made-up example, in reais, for an individual. Assumes no other sales in the month and no losses."
+}

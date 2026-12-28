@@ -1,0 +1,63 @@
+---
+title: "Cripto: enquadramento no Brasil, no exterior e em autocustódia"
+lesson: "19.08"
+question: "Como o imposto trata cripto no Brasil, no exterior e na sua carteira?"
+description: "O que decide é onde a cripto está guardada ou é negociada. No Brasil há isenção mensal. No exterior, não."
+level: specialization
+minutes: 5
+tags: ["tributação", "cripto", "Brasil"]
+synonyms: ["imposto bitcoin", "isenção 35 mil", "autocustódia imposto", "Lei 14.754 cripto"]
+prerequisites: ["19.02", "17.11"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**O que decide é quem guarda ou negocia a cripto, e não onde ela foi criada.** O mesmo bitcoin muda de regra quando muda de corretora.
+
+<LessonChart scene="crypto-place" />
+
+## Os três lugares
+
+| Onde está | Regra | Isenção mensal |
+| --- | --- | --- |
+| Corretora no Brasil | Ganho de capital, a partir de 15% | Sim, com vendas de até R$ 35 mil |
+| Corretora no exterior | Aplicação no exterior, 15% na conta anual | Não |
+| Sua própria carteira | Não é considerada no exterior, se você mora no Brasil | Leia abaixo |
+
+## No Brasil
+
+- O limite é a **soma de tudo o que você vendeu no mês**, de todas as criptos. Passou de R$ 35 mil, todo o ganho paga.
+- As alíquotas vão de 15% a 22,5%. As maiores só aparecem em ganhos acima de R$ 5 milhões.
+- O pagamento é por DARF, código 4600, até o último dia útil do mês seguinte.
+
+## No exterior
+
+A conta é em reais, uma vez por ano, **sem isenção**. Perdas abatem outros ganhos no exterior. Os detalhes estão na aula 19.10.
+
+## Na sua carteira
+
+A Receita diz que cripto guardada por você mesmo, sem intermediário, não está no exterior. O enquadramento muda no momento em que você a **manda para uma corretora de fora e vende lá**. DeFi, staking e pontes ainda têm dúvidas em aberto: é assunto de contador.
+
+## Trocar também conta
+
+Trocar bitcoin por ether, ou por stablecoin, **é uma venda** para o imposto, mesmo sem passar por reais. Quem faz muitas trocas passa dos R$ 35 mil sem perceber: girar R$ 5 mil oito vezes no mês já soma R$ 40 mil.
+
+<Mistake>
+Achar que só há imposto quando o dinheiro volta para o banco. A troca entre criptos já conta como venda, pelo valor em reais do dia.
+</Mistake>
+
+<Exercise>
+Em um mês, na mesma corretora brasileira, você trocou R$ 20 mil de bitcoin por USDT e depois vendeu R$ 18 mil de ether. Está dentro do limite?
+
+<Fragment slot="answer">
+Não. As duas contam como venda e somam R$ 38 mil. O ganho das duas é tributado.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Perguntas e Respostas IRPF 2026, perguntas 473 e 653](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Perguntas e respostas sobre a Lei 14.754/2023, perguntas 16 a 23 e 45](https://www.gov.br/fazenda/pt-br/acesso-a-informacao/perguntas-frequentes/tributacao-offshore/perguntas-e-respostas-offshores-in-rfb-2-180-22-05-24.pdf) (Ministério da Fazenda).
+</Sources>
