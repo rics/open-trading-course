@@ -1,0 +1,12 @@
+{
+  "title": "Three questions for the same chart",
+  "alt.main": "An uptrend, a pullback to the previous high, a rejection candle and a new rise.",
+  "h1": "high",
+  "l1": "higher low",
+  "h2": "higher high",
+  "zone": "previous high",
+  "s1": "<strong>1. Where has price been heading?</strong> A higher high, a higher low: an uptrend.",
+  "s2": "<strong>2. Where is it now?</strong> It pulled back to the previous high, an area where price has reacted before.",
+  "s3": "<strong>3. What did it do on arrival?</strong> It fell, was rejected and closed near its high.",
+  "s4": "<strong>In this example, the rise went on.</strong> The three answers built a plan. None of them guaranteed the ending."
+}

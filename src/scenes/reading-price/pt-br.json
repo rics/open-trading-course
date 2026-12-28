@@ -1,0 +1,12 @@
+{
+  "title": "Três perguntas ao mesmo gráfico",
+  "alt.main": "Tendência de alta, recuo até o topo anterior, um candle de rejeição e nova alta.",
+  "h1": "topo",
+  "l1": "fundo mais alto",
+  "h2": "topo mais alto",
+  "zone": "topo anterior",
+  "s1": "<strong>1. Para onde o preço vem andando?</strong> Topo mais alto, fundo mais alto: tendência de alta.",
+  "s2": "<strong>2. Onde ele está agora?</strong> Recuou até o topo anterior, uma região em que já houve reação.",
+  "s3": "<strong>3. O que ele fez ao chegar?</strong> Caiu, foi rejeitado e fechou perto da máxima.",
+  "s4": "<strong>Neste exemplo, a alta seguiu.</strong> As três respostas montaram um plano. Nenhuma delas garantia o final."
+}
