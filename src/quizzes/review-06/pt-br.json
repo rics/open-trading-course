@@ -1,5 +1,5 @@
 {
-  "title": "Oito perguntas sobre o Módulo 6",
+  "title": "Doze perguntas sobre o Módulo 6",
   "ask": "Cada resposta aponta a aula para rever.",
   "items": [
     {
@@ -81,6 +81,46 @@
       ],
       "answer": 0,
       "why": "Com a operação aberta, quem decide é o medo ou a esperança. (Aula 06.31)"
+    },
+    {
+      "q": "O preço passou da máxima de ontem, foi 0,5 acima e fechou de volta abaixo dela. O nome disso é",
+      "options": [
+        "BOS",
+        "Varredura",
+        "CHoCH"
+      ],
+      "answer": 1,
+      "why": "Passou, acionou ordens e voltou. (Aula 06.19)"
+    },
+    {
+      "q": "Fair value gaps aparecem em candles sorteados. O que isso ensina?",
+      "options": [
+        "Que o padrão sozinho não prova nada",
+        "Que são inúteis",
+        "Que o sorteio é viciado"
+      ],
+      "answer": 0,
+      "why": "Falta mostrar que o preço reage ali mais do que em outro lugar. (Aula 06.22)"
+    },
+    {
+      "q": "Em um range, aparece um bom sinal no meio. O que fazer?",
+      "options": [
+        "Entrar com metade",
+        "Entrar com stop curto",
+        "Esperar uma borda"
+      ],
+      "answer": 2,
+      "why": "No meio, espaço e risco são parecidos. (Aula 06.26)"
+    },
+    {
+      "q": "Metade sai em +1R, e o resto sai na entrada. Qual foi o resultado?",
+      "options": [
+        "1R",
+        "0,5R",
+        "0R"
+      ],
+      "answer": 1,
+      "why": "0,5 × 1R + 0,5 × 0. (Aula 06.30)"
     }
   ]
 }

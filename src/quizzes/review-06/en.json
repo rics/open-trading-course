@@ -1,5 +1,5 @@
 {
-  "title": "Eight questions on Module 6",
+  "title": "Twelve questions on Module 6",
   "ask": "Each answer points to the lesson to review.",
   "items": [
     {
@@ -81,6 +81,46 @@
       ],
       "answer": 0,
       "why": "With the trade open, fear or hope decides. (Lesson 06.31)"
+    },
+    {
+      "q": "Price went past yesterday's high, 0.5 above it, and closed back below. What is that called?",
+      "options": [
+        "BOS",
+        "A sweep",
+        "CHoCH"
+      ],
+      "answer": 1,
+      "why": "It went past, triggered orders and returned. (Lesson 06.19)"
+    },
+    {
+      "q": "Fair value gaps appear in random candles. What does that teach?",
+      "options": [
+        "That the pattern alone proves nothing",
+        "That they are useless",
+        "That the draw is rigged"
+      ],
+      "answer": 0,
+      "why": "You still need to show that price reacts there more than elsewhere. (Lesson 06.22)"
+    },
+    {
+      "q": "In a range, a good signal appears in the middle. What do you do?",
+      "options": [
+        "Enter with half size",
+        "Enter with a short stop",
+        "Wait for an edge"
+      ],
+      "answer": 2,
+      "why": "In the middle, room and risk are similar. (Lesson 06.26)"
+    },
+    {
+      "q": "Half exits at +1R, and the rest exits at the entry. What was the result?",
+      "options": [
+        "1R",
+        "0.5R",
+        "0R"
+      ],
+      "answer": 1,
+      "why": "0.5 × 1R + 0.5 × 0. (Lesson 06.30)"
     }
   ]
 }

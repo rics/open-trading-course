@@ -1597,5 +1597,131 @@
       "term": "Previous day's high and low",
       "definition": "The extremes of the day that ended, used as references on the next one."
     }
+  },
+  {
+    "id": "mother-bar",
+    "lessons": [
+      "06.06"
+    ],
+    "pt-br": {
+      "term": "Candle-mãe",
+      "definition": "Candle maior que contém o inside bar seguinte."
+    },
+    "en": {
+      "term": "Mother bar",
+      "definition": "The larger candle that contains the inside bar that follows."
+    }
+  },
+  {
+    "id": "liquidity-sweep",
+    "lessons": [
+      "06.19"
+    ],
+    "pt-br": {
+      "term": "Varredura de liquidez",
+      "definition": "Passagem rápida por um topo ou fundo conhecido, que aciona ordens e fecha de volta."
+    },
+    "en": {
+      "term": "Liquidity sweep",
+      "definition": "A quick pass beyond a well-known high or low that triggers orders and closes back."
+    }
+  },
+  {
+    "id": "bos",
+    "lessons": [
+      "06.20"
+    ],
+    "pt-br": {
+      "term": "BOS (quebra de estrutura)",
+      "definition": "Passagem do último topo ou fundo a favor da tendência."
+    },
+    "en": {
+      "term": "BOS (break of structure)",
+      "definition": "Price passing the last high or low in line with the trend."
+    }
+  },
+  {
+    "id": "choch",
+    "lessons": [
+      "06.21"
+    ],
+    "pt-br": {
+      "term": "CHoCH (mudança de caráter)",
+      "definition": "Primeira quebra de estrutura contra a tendência."
+    },
+    "en": {
+      "term": "CHoCH (change of character)",
+      "definition": "The first break of structure against the trend."
+    }
+  },
+  {
+    "id": "fair-value-gap",
+    "lessons": [
+      "06.22"
+    ],
+    "pt-br": {
+      "term": "Fair value gap (FVG)",
+      "definition": "Espaço entre a máxima do primeiro e a mínima do terceiro de três candles, deixado por um movimento rápido."
+    },
+    "en": {
+      "term": "Fair value gap (FVG)",
+      "definition": "The space between the high of the first and the low of the third of three candles, left by a fast move."
+    }
+  },
+  {
+    "id": "order-block",
+    "lessons": [
+      "06.23"
+    ],
+    "pt-br": {
+      "term": "Order block",
+      "definition": "Último candle contrário antes de um movimento forte, usado para marcar a origem dele."
+    },
+    "en": {
+      "term": "Order block",
+      "definition": "The last opposite candle before a strong move, used to mark its origin."
+    }
+  },
+  {
+    "id": "smart-money-concepts",
+    "lessons": [
+      "06.24"
+    ],
+    "pt-br": {
+      "term": "Smart money concepts (SMC)",
+      "definition": "Vocabulário de estrutura e zonas que atribui os movimentos a grandes instituições."
+    },
+    "en": {
+      "term": "Smart money concepts (SMC)",
+      "definition": "A vocabulary of structure and zones that attributes moves to large institutions."
+    }
+  },
+  {
+    "id": "trailing-stop",
+    "lessons": [
+      "06.29"
+    ],
+    "pt-br": {
+      "term": "Trailing stop",
+      "definition": "Stop que acompanha o preço a favor e nunca recua."
+    },
+    "en": {
+      "term": "Trailing stop",
+      "definition": "A stop that follows price in your favor and never moves back."
+    }
+  },
+  {
+    "id": "partial-exit",
+    "lessons": [
+      "06.30"
+    ],
+    "pt-br": {
+      "term": "Saída parcial",
+      "definition": "Fechar uma parte da posição antes do alvo final."
+    },
+    "en": {
+      "term": "Partial exit",
+      "definition": "Closing part of the position before the final target."
+    }
   }
 ]
