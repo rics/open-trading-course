@@ -1,0 +1,37 @@
+---
+title: "Candle de alta e candle de baixa"
+lesson: "02.08"
+question: "O que a cor do candle realmente diz?"
+description: "Um candle é de alta quando fecha acima da própria abertura, e de baixa quando fecha abaixo. Isso não é o mesmo que o ativo ter subido no dia."
+level: essential
+minutes: 3
+tags: ["candles"]
+synonyms: ["candle verde", "candle vermelho", "bullish candle", "bearish candle"]
+prerequisites: ["02.05"]
+---
+
+import { LessonChart, Mistake, Exercise, Quiz } from '@lesson';
+
+**Candle de alta fecha acima da abertura. Candle de baixa fecha abaixo.** A cor compara o fechamento com a abertura do mesmo candle, e com mais nada.
+
+## Veja a diferença
+
+<LessonChart scene="up-and-down-candles" />
+
+## Cores mudam, a regra não
+
+Cada plataforma usa as suas cores: verde e vermelho, branco e preto, azul e laranja. Em alguns países da Ásia, vermelho é alta. Confira a configuração antes de ler. Neste curso, a forma também ajuda: **vazado é alta, cheio é baixa**.
+
+## O que a cor não diz
+
+- Não diz se o preço está acima do dia anterior.
+- Não diz quem está ganhando no timeframe maior.
+- Não diz o que vem depois. Uma sequência de candles de alta não deixa o próximo mais provável só por existir.
+
+<Mistake>
+Contar cores como se fossem um placar: "foram cinco vermelhos, agora vem verde". O candle seguinte não deve nada aos anteriores.
+</Mistake>
+
+<Exercise>
+<Quiz set="candle-color" />
+</Exercise>

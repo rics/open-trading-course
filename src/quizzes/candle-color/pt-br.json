@@ -1,0 +1,25 @@
+{
+  "title": "Alta ou baixa?",
+  "ask": "Olhe só para a abertura e o fechamento de cada candle.",
+  "options": [
+    "De alta",
+    "De baixa"
+  ],
+  "items": [
+    {
+      "q": "Abertura 10,0, máxima 12,0, mínima 9,8, fechamento 9,9.",
+      "answer": 1,
+      "why": "Fechou abaixo da abertura. A máxima alta não muda a cor."
+    },
+    {
+      "q": "Abertura 33,0, máxima 33,4, mínima 30,0, fechamento 33,2.",
+      "answer": 0,
+      "why": "Fechou acima da abertura, apesar da queda no meio do caminho."
+    },
+    {
+      "q": "Ontem fechou em 50,0. Hoje abriu em 47,0 e fechou em 48,5.",
+      "answer": 0,
+      "why": "O candle de hoje é de alta, porque compara com a própria abertura. Mesmo assim, o ativo caiu 1,5 no dia."
+    }
+  ]
+}

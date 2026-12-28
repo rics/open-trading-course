@@ -1,0 +1,15 @@
+{
+  "title": "O que a cor quer dizer",
+  "tab.basic": "O básico",
+  "tab.trap": "A pegadinha",
+  "alt.basic": "Um candle de alta de 20,0 a 21,2 e um de baixa de 21,2 a 20,4.",
+  "alt.trap": "O fechamento anterior foi 21,9. O candle seguinte abre em 19,6 e fecha em 20,6: é de alta, mas abaixo do anterior.",
+  "up": "fechou acima da abertura",
+  "down": "fechou abaixo",
+  "prev": "fechamento anterior 21,9",
+  "trap": "candle de alta",
+  "a1": "<strong>Candle de alta.</strong> Abriu a 20,0 e fechou a 21,2. Neste curso, o corpo é vazado.",
+  "a2": "<strong>Candle de baixa.</strong> Abriu a 21,2 e fechou a 20,4. O corpo é cheio.",
+  "b1": "<strong>O preço fecha em 21,9.</strong> Então o mercado fecha, e sai uma notícia ruim.",
+  "b2": "<strong>O próximo candle é de alta, mas o ativo caiu.</strong> Ele abriu em 19,6 e fechou em 20,6, ainda 1,3 abaixo do fechamento anterior."
+}
