@@ -1,0 +1,65 @@
+---
+title: "Tick e valor do ponto no WDO"
+lesson: "18.08"
+question: "Quanto vale um tick no mini-dólar?"
+description: "R$ 5,00 por contrato: meio ponto de R$ 10. Poucos pontos já são bastante dinheiro."
+level: essential
+minutes: 3
+tags: ["futuros", "mini-dólar"]
+synonyms: ["tick WDO", "valor do ponto", "pontos para reais"]
+prerequisites: ["18.03"]
+reviewed: 2026-12-28
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**Um tick é meio ponto e vale R$ 5,00 por contrato.** Um ponto vale R$ 10. Parece que o WDO "anda pouco", mas cada passo dele vale cinco passos do WIN.
+
+<LessonChart scene="wdo-ticks" />
+
+## Conta de cabeça
+
+**Multiplique os pontos por 10.**
+
+| Pontos | 1 contrato | 5 contratos |
+| --- | --- | --- |
+| 0,5 | R$ 5 | R$ 25 |
+| 2 | R$ 20 | R$ 100 |
+| 5 | R$ 50 | R$ 250 |
+| 10 | R$ 100 | R$ 500 |
+| 20 | R$ 200 | R$ 1.000 |
+
+## Do real para o ponto
+
+O dólar foi de R$ 5,650 a R$ 5,665. São **15 pontos**: cada milésimo de real na cotação é um ponto no contrato. Resultado: R$ 150 por contrato.
+
+## Comparando com o WIN
+
+| Mesmo risco de R$ 50 por contrato | Pontos |
+| --- | --- |
+| WIN | 250 |
+| WDO | 5 |
+
+Os dois podem ser equivalentes em um dia comum. Quem olha só o número de pontos acha um deles calmo e o outro nervoso, e se engana.
+
+## O peso do spread
+
+Um tick de spread custa R$ 5, mais as taxas. Em um alvo de 3 pontos, isso já é perto de um quarto do ganho. O scalp curto no WDO sofre muito com isso.
+
+<Mistake>
+Colocar stop de "só 3 pontos" no WDO sem olhar o ATR. São R$ 30, mas também são seis ticks, o que o preço faz sem motivo nenhum.
+</Mistake>
+
+<Exercise>
+Você vende 2 WDO a 5.662 e recompra a 5.655,5. Qual o resultado, sem taxas?
+
+<Fragment slot="answer">
+6,5 pontos × R$ 10 × 2 = ganho de R$ 130.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Futuro míni de dólar comercial](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/moedas/futuro-mini-de-taxa-de-cambio-de-reais-por-dolar-comercial.htm) (B3).
+</Sources>
