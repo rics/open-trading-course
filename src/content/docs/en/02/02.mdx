@@ -1,0 +1,50 @@
+---
+title: "Price axis and time axis"
+lesson: "02.02"
+question: "How do I read a chart's two axes?"
+description: "Time goes sideways, price goes up. See how to measure distances and why the screen can exaggerate a move."
+level: essential
+minutes: 3
+tags: ["charts"]
+synonyms: ["price axis", "time axis", "chart scale", "zoom"]
+prerequisites: ["02.01"]
+sourceHash: "9f6cfc138629"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**The horizontal axis shows time, and the vertical one shows price.** Every chart in this course follows that rule, except those in Module 3 that replace time with another measure.
+
+## The two axes at work
+
+<LessonChart scene="two-axes" />
+
+## Zoom misleads
+
+The platform stretches the price axis to fill the screen. That is why a 0.2% change can look like a cliff on a one-minute chart.
+
+Before deciding that something "crashed", **read the numbers on the axis** and turn them into a percentage:
+
+> change ÷ starting price × 100
+
+## Time has holes
+
+Most platforms hide nights, weekends and holidays. Two neighboring candles may be three days apart. In this course's charts, an empty vertical space between them is a gap (lesson 01.16).
+
+## Three habits
+
+1. First look at the **timeframe** in the corner of the screen.
+2. Then at the **current price**, on the right axis.
+3. Last, at what is to the **left**: the past gives meaning to the latest candle.
+
+<Mistake>
+Comparing two assets by the size of the move on screen. One may have risen 1% and the other 8%, with identical drawings. Compare percentages.
+</Mistake>
+
+<Exercise>
+On one chart, price goes from 80 to 84 and fills the screen. On another, it goes from 20 to 22 and fills half. Which rose more?
+
+<Fragment slot="answer">
+The second: 2 ÷ 20 = 10%. The first rose 4 ÷ 80 = 5%, even though it looks larger.
+</Fragment>
+</Exercise>

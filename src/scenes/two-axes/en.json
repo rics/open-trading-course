@@ -1,0 +1,10 @@
+{
+  "title": "Sideways is time, upward is price",
+  "alt.main": "Price reaches 23 on the third candle, falls, returns to 23 on the tenth and rises to 25.3.",
+  "mon": "morning",
+  "wed": "afternoon",
+  "same": "same price: 23.0",
+  "s1": "<strong>Each candle sits to the right of the previous one.</strong> Each covers the same amount of time, whether there was much trading or little.",
+  "s2": "<strong>Two points at the same height have the same price.</strong> Following the line to the right, you read 23.0.",
+  "s3": "<strong>The vertical distance is how much it changed.</strong> From 23.0 to 25.3 is 2.3, or 10%."
+}
