@@ -1,0 +1,58 @@
+---
+title: "Quarterly earnings and the risk of trading the day before"
+lesson: "15.14"
+question: "Is it worth holding a stock into earnings?"
+description: "In most cases, no: price can jump over the stop, in either direction. See the size of the jump and the three honest options."
+level: essential
+minutes: 4
+tags: ["stocks", "earnings", "risk"]
+synonyms: ["earnings", "quarterly results", "earnings gap"]
+prerequisites: ["15.13"]
+reviewed: 2026-12-28
+sourceHash: "40f4fc97f673"
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**For a technical setup, usually not.** Earnings come out with the market closed, and the open can go past your stop. The setup was not tested for that.
+
+<CalcLab kind="earnings" />
+
+## The jump is the rule
+
+A study of US stocks found jumps in about **91%** of after-hours sessions with an earnings announcement. Without one, it was close to 4%. The study measures whether there was a jump, not its direction.
+
+## Good profit, falling stock
+
+Yesterday's price already contains what people expected. What moves the stock is the **difference** between the result and the expectation, and what the company says about the future. A record profit below expectations brings the stock down.
+
+## The three options
+
+1. **Exit before.** This is the default for those who trade setups. You miss the jumps in your favor, and also those against you.
+2. **Reduce.** Keep a size at which a 20% jump fits your risk.
+3. **Hold everything.** Only if your plan calls for it and was tested with earnings included.
+
+Betting on the result is not one of them. That is a guess dressed as a trade.
+
+## When they come out
+
+In the United States, companies report every quarter, usually within a few weeks of its end. In Brazil, they have up to 45 days after the quarter and three months for the full year. The exact date is on the company's calendar. Write it down **before entering**.
+
+<Mistake>
+Remembering the date only when the position is already open and losing, and holding because "the results will be good".
+</Mistake>
+
+<Exercise>
+Your account has $20,000, and the risk per trade is 1%. You want to stay through earnings, and a 20% jump against you is possible. What is the maximum position?
+
+<Fragment slot="answer">
+The risk is $200. Divided by 20%, that is $1,000 in stock, or 5% of the account.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [Study of after-hours price jumps and earnings](https://arxiv.org/html/2601.08962v1) (arXiv, 2026): 91.06% of sessions with an announcement and 3.67% without.
+- [CVM Resolution 80](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/legislacao/resolucoes/anexos/001/resol080consolid.pdf) (Brazilian regulator, in Portuguese), articles 30 and 31: deadlines for quarterly and annual reports.
+</Sources>

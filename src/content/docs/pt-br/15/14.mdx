@@ -1,0 +1,57 @@
+---
+title: "Resultado trimestral e o risco de operar na véspera"
+lesson: "15.14"
+question: "Vale a pena ficar na ação na véspera do resultado?"
+description: "Na maioria dos casos, não: o preço pode saltar por cima do stop, para qualquer lado. Veja o tamanho do salto e as três opções honestas."
+level: essential
+minutes: 4
+tags: ["ações", "resultados", "risco"]
+synonyms: ["earnings", "balanço trimestral", "resultado trimestral", "ITR"]
+prerequisites: ["15.13"]
+reviewed: 2026-12-28
+---
+
+import { CalcLab, Mistake, Exercise, Sources } from '@lesson';
+
+**Para um setup técnico, em geral não.** O resultado sai com o mercado fechado, e a abertura pode passar por cima do seu stop. O setup não foi testado para isso.
+
+<CalcLab kind="earnings" />
+
+## O salto é a regra
+
+Um estudo com ações dos Estados Unidos encontrou saltos em cerca de **91%** das sessões fora do horário com anúncio de resultado. Sem anúncio, foram perto de 4%. O estudo mede se houve salto, e não para que lado.
+
+## Lucro bom, ação em queda
+
+O preço de ontem já tem dentro o que as pessoas esperavam. O que move a ação é a **diferença** entre o resultado e a expectativa, e o que a empresa fala do futuro. Lucro recorde abaixo do esperado derruba a ação.
+
+## As três opções
+
+1. **Sair antes.** É o padrão para quem opera setups. Você perde os saltos a favor, e também os contra.
+2. **Reduzir.** Fique com um tamanho em que um salto de 20% caiba no seu risco.
+3. **Manter tudo.** Só se o seu plano prevê isso e foi testado com resultados dentro.
+
+Apostar no resultado não é uma delas. Isso é um palpite com tamanho de operação.
+
+## Quando sai
+
+No Brasil, as empresas têm até 45 dias depois do fim do trimestre para publicar as informações, e três meses para as do ano. A data exata está no calendário da empresa. Anote-a **antes de entrar**.
+
+<Mistake>
+Lembrar da data só quando a posição já está aberta e no prejuízo, e segurar porque "o resultado vai ser bom".
+</Mistake>
+
+<Exercise>
+A sua conta tem R$ 20.000, e o risco por operação é de 1%. Você quer ficar durante o resultado, e um salto de 20% contra é possível. Qual o tamanho máximo da posição?
+
+<Fragment slot="answer">
+O risco é de R$ 200. Dividido por 20%, dá R$ 1.000 em ações, ou 5% da conta.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Estudo sobre saltos de preço fora do horário e resultados](https://arxiv.org/html/2601.08962v1) (arXiv, 2026, em inglês): 91,06% das sessões com anúncio e 3,67% sem.
+- [Resolução CVM 80](https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/legislacao/resolucoes/anexos/001/resol080consolid.pdf) (CVM), artigos 30 e 31: prazos das informações trimestrais e anuais.
+</Sources>
