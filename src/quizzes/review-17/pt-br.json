@@ -1,0 +1,86 @@
+{
+  "title": "Revisão do módulo de cripto",
+  "ask": "Oito perguntas, em ordem misturada.",
+  "items": [
+    {
+      "q": "Você vê 0,05 BTC na tela da exchange. O que você tem?",
+      "options": [
+        "As moedas na sua carteira",
+        "Uma promessa de entrega da exchange",
+        "Um seguro"
+      ],
+      "answer": 1,
+      "why": "Só é seu de fato depois do saque para uma carteira com a sua chave. (Aula 17.04)"
+    },
+    {
+      "q": "Uma exchange aparece na lista de pedidos do Banco Central. Ela está autorizada?",
+      "options": [
+        "Sim",
+        "Não, o pedido está em exame",
+        "Só para bitcoin"
+      ],
+      "answer": 1,
+      "why": "Pedido e autorização são listas diferentes. (Aula 17.03)"
+    },
+    {
+      "q": "Com alavancagem de 25 vezes, que queda liquida um comprado?",
+      "options": [
+        "Perto de 4%",
+        "Perto de 25%",
+        "Só com 100%"
+      ],
+      "answer": 0,
+      "why": "100 ÷ 25 = 4, menos a margem de manutenção. (Aula 17.10)"
+    },
+    {
+      "q": "Funding de 0,03% a cada 8 horas, com 10 vezes. Quanto da garantia por dia?",
+      "options": [
+        "0,03%",
+        "0,09%",
+        "0,9%"
+      ],
+      "answer": 2,
+      "why": "0,03 × 3 × 10. (Aula 17.09)"
+    },
+    {
+      "q": "Uma stablecoin paga 12% ao ano. A primeira pergunta é:",
+      "options": [
+        "Quando começa a pagar?",
+        "De onde vem esse dinheiro?",
+        "Aceita Pix?"
+      ],
+      "answer": 1,
+      "why": "Alguém está usando a sua moeda, e o risco é seu. (Aula 17.11)"
+    },
+    {
+      "q": "Volume de US$ 50 milhões e um livro quase vazio. O que isso sugere?",
+      "options": [
+        "Ótima liquidez",
+        "Volume falso",
+        "Alta próxima"
+      ],
+      "answer": 1,
+      "why": "O livro mostra o que existe para você sair. (Aula 17.14)"
+    },
+    {
+      "q": "O stop de 10% substitui um de 5%. O que fazer com o tamanho?",
+      "options": [
+        "Dobrar",
+        "Manter",
+        "Cortar pela metade"
+      ],
+      "answer": 2,
+      "why": "Assim o risco em dinheiro não muda. (Aula 17.18)"
+    },
+    {
+      "q": "Para sacar o seu lucro, a plataforma pede um depósito.",
+      "options": [
+        "Deposita o mínimo",
+        "É golpe",
+        "Espera uma semana e deposita"
+      ],
+      "answer": 1,
+      "why": "Não envie mais nada. (Aula 17.17)"
+    }
+  ]
+}

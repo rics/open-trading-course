@@ -2955,5 +2955,173 @@
       "term": "Payrolls (NFP)",
       "definition": "The monthly jobs report of the United States, one of the releases that moves currencies the most."
     }
+  },
+  {
+    "id": "blockchain",
+    "lessons": [
+      "17.01"
+    ],
+    "pt-br": {
+      "term": "Blockchain",
+      "definition": "Registro público de transações, copiado e conferido por muitos computadores."
+    },
+    "en": {
+      "term": "Blockchain",
+      "definition": "A public record of transactions, copied and checked by many computers."
+    }
+  },
+  {
+    "id": "altcoin",
+    "lessons": [
+      "17.02"
+    ],
+    "pt-br": {
+      "term": "Altcoin",
+      "definition": "Qualquer criptomoeda que não seja o bitcoin."
+    },
+    "en": {
+      "term": "Altcoin",
+      "definition": "Any cryptocurrency other than bitcoin."
+    }
+  },
+  {
+    "id": "exchange",
+    "lessons": [
+      "17.04"
+    ],
+    "pt-br": {
+      "term": "Exchange (cripto)",
+      "definition": "Empresa em que se compra, vende e guarda criptomoedas. Faz o papel de corretora, bolsa e cofre."
+    },
+    "en": {
+      "term": "Exchange (crypto)",
+      "definition": "A company where cryptocurrencies are bought, sold and held. It acts as broker, marketplace and vault."
+    }
+  },
+  {
+    "id": "self-custody",
+    "lessons": [
+      "17.06"
+    ],
+    "pt-br": {
+      "term": "Autocustódia",
+      "definition": "Guardar as próprias criptos, com a chave privada só com você."
+    },
+    "en": {
+      "term": "Self-custody",
+      "definition": "Holding your own crypto, with the private key only in your hands."
+    }
+  },
+  {
+    "id": "seed-phrase",
+    "lessons": [
+      "17.06"
+    ],
+    "pt-br": {
+      "term": "Frase de recuperação (seed)",
+      "definition": "As 12 ou 24 palavras que dão acesso total a uma carteira de cripto."
+    },
+    "en": {
+      "term": "Seed phrase",
+      "definition": "The 12 or 24 words that give full access to a crypto wallet."
+    }
+  },
+  {
+    "id": "perpetual",
+    "lessons": [
+      "17.08"
+    ],
+    "pt-br": {
+      "term": "Futuro perpétuo",
+      "definition": "Contrato sobre uma cripto que não vence e permite alavancagem."
+    },
+    "en": {
+      "term": "Perpetual future",
+      "definition": "A contract on a crypto that never expires and allows leverage."
+    }
+  },
+  {
+    "id": "funding-rate",
+    "lessons": [
+      "17.09"
+    ],
+    "pt-br": {
+      "term": "Funding rate",
+      "definition": "Valor que comprados e vendidos pagam uns aos outros para manter o perpétuo perto do preço à vista."
+    },
+    "en": {
+      "term": "Funding rate",
+      "definition": "The amount longs and shorts pay each other to keep a perpetual close to the spot price."
+    }
+  },
+  {
+    "id": "liquidation",
+    "lessons": [
+      "17.10"
+    ],
+    "pt-br": {
+      "term": "Liquidação forçada",
+      "definition": "Fechamento da posição pela exchange quando a garantia não cobre mais a perda."
+    },
+    "en": {
+      "term": "Liquidation",
+      "definition": "Closing of the position by the exchange when the margin no longer covers the loss."
+    }
+  },
+  {
+    "id": "stablecoin",
+    "lessons": [
+      "17.11"
+    ],
+    "pt-br": {
+      "term": "Stablecoin",
+      "definition": "Criptomoeda feita para acompanhar o valor de outra moeda, em geral o dólar."
+    },
+    "en": {
+      "term": "Stablecoin",
+      "definition": "A cryptocurrency made to follow the value of another currency, usually the dollar."
+    }
+  },
+  {
+    "id": "wash-trading",
+    "lessons": [
+      "17.14"
+    ],
+    "pt-br": {
+      "term": "Wash trading",
+      "definition": "Negócios falsos, com a mesma pessoa dos dois lados, para inflar o volume."
+    },
+    "en": {
+      "term": "Wash trading",
+      "definition": "Fake trades, with the same person on both sides, made to inflate volume."
+    }
+  },
+  {
+    "id": "halving",
+    "lessons": [
+      "17.15"
+    ],
+    "pt-br": {
+      "term": "Halving",
+      "definition": "Corte pela metade da recompensa em bitcoins novos, a cada 210 mil blocos."
+    },
+    "en": {
+      "term": "Halving",
+      "definition": "The cut by half in the reward of new bitcoins, every 210,000 blocks."
+    }
+  },
+  {
+    "id": "rug-pull",
+    "lessons": [
+      "17.17"
+    ],
+    "pt-br": {
+      "term": "Rug pull",
+      "definition": "Golpe em que o criador de uma moeda vende tudo ou retira a liquidez e some."
+    },
+    "en": {
+      "term": "Rug pull",
+      "definition": "A scam in which the creator of a coin sells everything or removes the liquidity and disappears."
+    }
   }
 ]

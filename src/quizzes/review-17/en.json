@@ -1,0 +1,86 @@
+{
+  "title": "Crypto module review",
+  "ask": "Eight questions, in mixed order.",
+  "items": [
+    {
+      "q": "You see 0.05 BTC on the exchange screen. What do you have?",
+      "options": [
+        "The coins in your wallet",
+        "A promise of delivery from the exchange",
+        "Insurance"
+      ],
+      "answer": 1,
+      "why": "It is really yours only after withdrawing to a wallet with your own key. (Lesson 17.04)"
+    },
+    {
+      "q": "An exchange appears on the Central Bank's list of applications. Is it authorized?",
+      "options": [
+        "Yes",
+        "No, the application is under review",
+        "Only for bitcoin"
+      ],
+      "answer": 1,
+      "why": "Applications and authorizations are different lists. (Lesson 17.03)"
+    },
+    {
+      "q": "With leverage of 25 times, what fall liquidates a long position?",
+      "options": [
+        "Close to 4%",
+        "Close to 25%",
+        "Only 100%"
+      ],
+      "answer": 0,
+      "why": "100 ÷ 25 = 4, minus the maintenance margin. (Lesson 17.10)"
+    },
+    {
+      "q": "Funding of 0.03% every 8 hours, at 10 times. How much of the margin per day?",
+      "options": [
+        "0.03%",
+        "0.09%",
+        "0.9%"
+      ],
+      "answer": 2,
+      "why": "0.03 × 3 × 10. (Lesson 17.09)"
+    },
+    {
+      "q": "A stablecoin pays 12% a year. The first question is:",
+      "options": [
+        "When does it start paying?",
+        "Where does that money come from?",
+        "How do I deposit?"
+      ],
+      "answer": 1,
+      "why": "Someone is using your coin, and the risk is yours. (Lesson 17.11)"
+    },
+    {
+      "q": "A volume of $50 million and an almost empty book. What does that suggest?",
+      "options": [
+        "Great liquidity",
+        "Fake volume",
+        "A rise ahead"
+      ],
+      "answer": 1,
+      "why": "The book shows what there is for you to get out. (Lesson 17.14)"
+    },
+    {
+      "q": "A 10% stop replaces a 5% one. What do you do with the size?",
+      "options": [
+        "Double it",
+        "Keep it",
+        "Cut it in half"
+      ],
+      "answer": 2,
+      "why": "That way the risk in money does not change. (Lesson 17.18)"
+    },
+    {
+      "q": "To withdraw your profit, the platform asks for a deposit.",
+      "options": [
+        "Deposit the minimum",
+        "It is a scam",
+        "Wait a week and deposit"
+      ],
+      "answer": 1,
+      "why": "Send nothing more. (Lesson 17.17)"
+    }
+  ]
+}
