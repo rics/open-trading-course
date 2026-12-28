@@ -1,0 +1,56 @@
+{
+  "title": "Cinco perguntas sobre o núcleo do Módulo 20",
+  "ask": "Cada resposta aponta a aula para rever.",
+  "items": [
+    {
+      "q": "Qual destes é um bom motivo para escolher um mercado?",
+      "options": [
+        "Nele se ganha mais com pouco",
+        "A menor posição cabe no meu risco",
+        "Um amigo opera nele"
+      ],
+      "answer": 1,
+      "why": "Horário e tamanho mínimo vêm antes de tudo. (Aula 20.01)"
+    },
+    {
+      "q": "Conta de 5.000, risco de 0,5%. A menor posição arrisca 35. Cabe?",
+      "options": [
+        "Sim",
+        "Não",
+        "Só com o stop mais perto"
+      ],
+      "answer": 1,
+      "why": "O limite é 25. Apertar o stop não resolve. (Aula 20.01)"
+    },
+    {
+      "q": "Qual é o melhor primeiro setup?",
+      "options": [
+        "O que mais rendeu no teste de alguém",
+        "Um simples, que apareça de 10 a 30 vezes por mês",
+        "Cinco setups, para diversificar"
+      ],
+      "answer": 1,
+      "why": "Você precisa de prática e de medida. (Aula 20.03)"
+    },
+    {
+      "q": "O que permite subir de degrau na conta real?",
+      "options": [
+        "Lucro nas últimas 30 operações",
+        "Seguir a regra em 90% de 30 operações",
+        "Uma semana perfeita"
+      ],
+      "answer": 1,
+      "why": "O lucro em 30 operações depende muito da sorte. (Aula 20.07)"
+    },
+    {
+      "q": "Falta um item no checklist final. O que fazer?",
+      "options": [
+        "Começar com pouco",
+        "Esperar e resolver",
+        "Marcar e corrigir depois"
+      ],
+      "answer": 1,
+      "why": "O mercado estará aberto na semana que vem. (Aula 20.13)"
+    }
+  ]
+}

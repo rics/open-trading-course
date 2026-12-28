@@ -1,0 +1,56 @@
+{
+  "title": "Five questions on the core of Module 20",
+  "ask": "Each answer points to the lesson to review.",
+  "items": [
+    {
+      "q": "Which of these is a good reason to choose a market?",
+      "options": [
+        "You earn more with less there",
+        "The smallest position fits my risk",
+        "A friend trades it"
+      ],
+      "answer": 1,
+      "why": "Hours and minimum size come before everything else. (Lesson 20.01)"
+    },
+    {
+      "q": "An account of 5,000, a risk of 0.5%. The smallest position risks 35. Does it fit?",
+      "options": [
+        "Yes",
+        "No",
+        "Only with a closer stop"
+      ],
+      "answer": 1,
+      "why": "The limit is 25. Tightening the stop does not solve it. (Lesson 20.01)"
+    },
+    {
+      "q": "What is the best first setup?",
+      "options": [
+        "The one that made the most in someone's test",
+        "A simple one, showing up 10 to 30 times a month",
+        "Five setups, to diversify"
+      ],
+      "answer": 1,
+      "why": "You need practice and measurement. (Lesson 20.03)"
+    },
+    {
+      "q": "What allows you to go up a step with real money?",
+      "options": [
+        "Profit over the last 30 trades",
+        "Following the rule in 90% of 30 trades",
+        "A perfect week"
+      ],
+      "answer": 1,
+      "why": "Profit over 30 trades depends heavily on luck. (Lesson 20.07)"
+    },
+    {
+      "q": "One item is missing from the final checklist. What do you do?",
+      "options": [
+        "Start small",
+        "Wait and solve it",
+        "Tick it and fix it later"
+      ],
+      "answer": 1,
+      "why": "The market will be open next week. (Lesson 20.13)"
+    }
+  ]
+}

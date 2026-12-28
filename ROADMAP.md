@@ -38,7 +38,7 @@ Um lote por módulo, na ordem: 0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14 e 20. S
 - [x] Módulo 12 (10 aulas, quiz e prática)
 - [x] Módulo 13 (9 aulas, quiz e prática)
 - [x] Módulo 14 (4 aulas, quiz e prática)
-- [ ] Módulo 20 (4 aulas, quiz e prática)
+- [x] Módulo 20 (4 aulas, quiz e prática)
 
 ### 4. Demais módulos e lançamento: 353 aulas
 - [ ] Aulas restantes dos módulos do núcleo
