@@ -1,0 +1,13 @@
+{
+  "title": "In how many trades each currency appears",
+  "alt.main": "Dollar in 89.2% of trades, euro in 28.9%, yen in 16.8%, pound in 10.2% and Brazilian real in 0.9%.",
+  "usd": "dollar",
+  "eur": "euro",
+  "jpy": "yen",
+  "gbp": "pound",
+  "brl": "real",
+  "source": "BIS, triennial survey, April 2025. All currencies add up to 200%, because each trade has two.",
+  "s1": "<strong>The dollar is in 89 of every 100 trades.</strong> It is the currency that connects all the others.",
+  "s2": "<strong>Euro, yen and pound come next.</strong>",
+  "s3": "<strong>The Brazilian real appears in less than 1%.</strong> Pairs with smaller currencies have wider spreads and fewer liquid hours."
+}
