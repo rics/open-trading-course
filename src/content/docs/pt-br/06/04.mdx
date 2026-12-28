@@ -1,0 +1,45 @@
+---
+title: "Sinal, gatilho e confirmação: três coisas diferentes"
+lesson: "06.04"
+question: "Em que momento exato eu entro?"
+description: "Sinal avisa, gatilho executa e confirmação reforça. Separar os três evita entrar cedo demais ou tarde demais."
+level: essential
+minutes: 4
+tags: ["price action", "entrada"]
+synonyms: ["trigger", "setup", "entry signal", "momento de entrada"]
+prerequisites: ["06.03", "01.09"]
+---
+
+import { LessonChart, Exercise, Quiz, Mistake } from '@lesson';
+
+**O sinal avisa. O gatilho coloca você na operação. A confirmação reforça a leitura.** Quem mistura os três costuma entrar "porque parecia que ia".
+
+## Veja os três momentos
+
+<LessonChart scene="signal-trigger-confirmation" />
+
+## As diferenças
+
+| | O que é | Exemplo |
+| --- | --- | --- |
+| **Sinal** | Uma condição que merece atenção | Candle de rejeição no suporte |
+| **Gatilho** | O evento exato que executa a ordem | Preço passa um tick da máxima dele |
+| **Confirmação** | Algo que reforça depois | Fechamento longe da região |
+
+Muitos sinais morrem sem gatilho. É bom que seja assim: o preço não mostrou força, e você não gastou nada.
+
+## Quanto esperar?
+
+Esperar mais dá mais evidência e um preço pior. Entrar antes dá um preço melhor e mais erros. **Não existe a escolha certa para todos.** Existe a que você escreveu e testou.
+
+## Escreva a sua
+
+"Se [sinal] em [lugar], entro quando [gatilho]. Se não acontecer em [prazo], cancelo."
+
+<Exercise>
+<Quiz set="signal-or-trigger" />
+</Exercise>
+
+<Mistake>
+Entrar no sinal, antes do gatilho, para "não perder". Você passa a operar também todos os casos em que o preço nem chegou a reagir.
+</Mistake>

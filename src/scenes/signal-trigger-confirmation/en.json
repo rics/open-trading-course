@@ -1,0 +1,12 @@
+{
+  "title": "An entry in slow motion",
+  "alt.main": "A rejection candle at support, an order filled at 62.0 and a close at 63.3 on the next candle.",
+  "zone": "support",
+  "trigger": "trigger 62.0",
+  "conf": "confirmation",
+  "s1": "<strong>Context: price has returned to support.</strong> There is nothing to do yet.",
+  "s2": "<strong>Signal: a rejection candle.</strong> It says \"get ready\". Its high is 61.9.",
+  "s3": "<strong>Trigger: price passes 62.0.</strong> The order waiting there is filled. Now you are long.",
+  "s4": "<strong>Confirmation: the next candle closes at 63.3.</strong> The reading got stronger, but those who waited for it pay more.",
+  "s5": "<strong>Price reaches 65.4.</strong> Did you enter at 62.0 or at 63.3? Both are valid, as long as they were written down beforehand."
+}
