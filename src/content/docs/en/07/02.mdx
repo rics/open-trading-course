@@ -1,0 +1,44 @@
+---
+title: "Indicators do not predict: they summarize the past"
+lesson: "07.02"
+question: "Can an indicator predict price?"
+description: "Indicators are calculations made from prices that already happened. See the delay in practice and what they are still good for."
+level: essential
+minutes: 4
+tags: ["indicators"]
+synonyms: ["lagging indicator", "leading indicator", "late signal", "indicador atrasado"]
+prerequisites: ["06.01"]
+sourceHash: "d37fb592692d"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**An indicator is a calculation made from past prices or volumes. It summarizes what happened, and does not tell you what comes next.** No formula adds information that was not in the data.
+
+## See the delay
+
+<LessonChart scene="indicator-lag" />
+
+## Why every indicator lags
+
+To smooth out noise, the math uses several candles. The more candles, the smoother the line and the later it turns. You can reduce the delay, and the cost is accepting more false alarms.
+
+Some indicators are sold as "leading". Usually they measure speed: they show that the move is **losing pace**. Price can lose pace and carry on in the same direction.
+
+## So what are they for?
+
+- **Measuring** what the eye estimates badly, such as the average size of candles.
+- **Standardizing** a decision. "Price above the 20-period average" is the same for everyone.
+- **Testing**, because a rule with numbers can be checked against the past.
+
+<Mistake>
+Buying an indicator that "does not repaint and is right 90% of the time". Be wary of any percentage without a sample, costs and a complete rule. A hand-picked chart always shows the wins.
+</Mistake>
+
+<Exercise>
+On the chart, someone buying when the average turned up would enter at roughly what price? How far above the low?
+
+<Fragment slot="answer">
+Near 55, about 3 points above the low of 52. That is the price of waiting: in return, this person did not try to guess the bottom.
+</Fragment>
+</Exercise>

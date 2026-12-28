@@ -1,0 +1,13 @@
+{
+  "title": "O preço vira, a média vira depois",
+  "alt.main": "O preço faz topo em 62 e a média de 9 só começa a cair quatro candles depois. No fundo, o atraso é de cinco candles.",
+  "avg": "média de 9",
+  "top": "topo do preço",
+  "low": "fundo do preço",
+  "s1": "<strong>A linha azul é a média dos últimos 9 fechamentos.</strong> Ela sobe porque os preços subiram.",
+  "s2": "<strong>O preço faz topo em 62.</strong> A média ainda sobe: a conta inclui candles antigos, mais baratos.",
+  "s3": "<strong>Quatro candles depois, a média começa a cair.</strong> O preço já está em 58.",
+  "s4": "<strong>O preço faz fundo em 52.</strong> A média segue caindo.",
+  "s5": "<strong>Cinco candles depois, ela vira para cima.</strong> O preço já está em 55.",
+  "s6": "<strong>A média não errou.</strong> Ela responde a outra pergunta: como foram os últimos 9 candles?"
+}

@@ -1,0 +1,43 @@
+---
+title: "Indicador não prevê: ele resume o passado"
+lesson: "07.02"
+question: "Um indicador consegue prever o preço?"
+description: "Indicadores são contas feitas com preços que já aconteceram. Veja o atraso na prática e para que eles servem mesmo assim."
+level: essential
+minutes: 4
+tags: ["indicadores"]
+synonyms: ["indicador atrasado", "lagging indicator", "sinal atrasado", "leading indicator"]
+prerequisites: ["06.01"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**Um indicador é uma conta feita com preços ou volumes passados. Ele resume o que houve, e não informa o que virá.** Nenhuma fórmula acrescenta uma informação que não estava nos dados.
+
+## Veja o atraso
+
+<LessonChart scene="indicator-lag" />
+
+## Por que todo indicador atrasa
+
+Para suavizar o ruído, a conta usa vários candles. Quanto mais candles, mais suave a linha e mais tarde ela vira. Dá para diminuir o atraso, e o custo é aceitar mais alarmes falsos.
+
+Alguns indicadores são vendidos como "antecipados". Em geral, medem velocidade: mostram que o movimento está **perdendo ritmo**. O preço pode perder ritmo e continuar na mesma direção.
+
+## Então para que servem?
+
+- **Medir** o que o olho estima mal, como o tamanho médio dos candles.
+- **Padronizar** uma decisão. "Preço acima da média de 20" é igual para todo mundo.
+- **Testar**, porque uma regra com números pode ser conferida no passado.
+
+<Mistake>
+Comprar um indicador "que não repinta e acerta 90%". Desconfie de qualquer porcentagem sem amostra, custos e regra completa. E um gráfico escolhido a dedo sempre mostra o acerto.
+</Mistake>
+
+<Exercise>
+No gráfico, quem comprasse quando a média virou para cima entraria em que preço, aproximadamente? Quanto acima do fundo?
+
+<Fragment slot="answer">
+Perto de 55, cerca de 3 pontos acima do fundo de 52. É o preço da espera: em troca, essa pessoa não tentou adivinhar o fundo.
+</Fragment>
+</Exercise>
