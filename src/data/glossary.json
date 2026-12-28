@@ -1723,5 +1723,243 @@
       "term": "Partial exit",
       "definition": "Closing part of the position before the final target."
     }
+  },
+  {
+    "id": "ema",
+    "lessons": [
+      "07.07"
+    ],
+    "pt-br": {
+      "term": "Média móvel exponencial (EMA)",
+      "definition": "Média que dá mais peso aos preços recentes."
+    },
+    "en": {
+      "term": "Exponential moving average (EMA)",
+      "definition": "An average that gives more weight to recent prices."
+    }
+  },
+  {
+    "id": "vwap",
+    "lessons": [
+      "07.12"
+    ],
+    "pt-br": {
+      "term": "VWAP",
+      "definition": "Preço médio da sessão, ponderado pelo volume."
+    },
+    "en": {
+      "term": "VWAP",
+      "definition": "The session's average price, weighted by volume."
+    }
+  },
+  {
+    "id": "bollinger-bands",
+    "lessons": [
+      "07.14"
+    ],
+    "pt-br": {
+      "term": "Bandas de Bollinger",
+      "definition": "Linhas a dois desvios-padrão de uma média de 20 candles."
+    },
+    "en": {
+      "term": "Bollinger Bands",
+      "definition": "Lines two standard deviations away from a 20-candle average."
+    }
+  },
+  {
+    "id": "keltner",
+    "lessons": [
+      "07.15"
+    ],
+    "pt-br": {
+      "term": "Canais de Keltner",
+      "definition": "Linhas a alguns ATRs de uma média exponencial."
+    },
+    "en": {
+      "term": "Keltner Channels",
+      "definition": "Lines a few ATRs away from an exponential average."
+    }
+  },
+  {
+    "id": "donchian",
+    "lessons": [
+      "07.16"
+    ],
+    "pt-br": {
+      "term": "Canal de Donchian",
+      "definition": "Maior máxima e menor mínima dos últimos candles."
+    },
+    "en": {
+      "term": "Donchian Channel",
+      "definition": "The highest high and lowest low of the last candles."
+    }
+  },
+  {
+    "id": "macd",
+    "lessons": [
+      "07.18"
+    ],
+    "pt-br": {
+      "term": "MACD",
+      "definition": "Distância entre uma média rápida e uma lenta, com uma linha de sinal."
+    },
+    "en": {
+      "term": "MACD",
+      "definition": "The distance between a fast and a slow average, with a signal line."
+    }
+  },
+  {
+    "id": "rsi",
+    "lessons": [
+      "07.19"
+    ],
+    "pt-br": {
+      "term": "RSI (IFR)",
+      "definition": "Oscilador de 0 a 100 que compara altas e quedas recentes."
+    },
+    "en": {
+      "term": "RSI",
+      "definition": "An oscillator from 0 to 100 that compares recent rises and falls."
+    }
+  },
+  {
+    "id": "divergence",
+    "lessons": [
+      "07.20"
+    ],
+    "pt-br": {
+      "term": "Divergência",
+      "definition": "Preço e indicador fazem topos ou fundos em direções contrárias."
+    },
+    "en": {
+      "term": "Divergence",
+      "definition": "Price and indicator make highs or lows in opposite directions."
+    }
+  },
+  {
+    "id": "stochastic",
+    "lessons": [
+      "07.21"
+    ],
+    "pt-br": {
+      "term": "Estocástico",
+      "definition": "Posição do fechamento dentro da faixa dos últimos candles, de 0 a 100."
+    },
+    "en": {
+      "term": "Stochastic",
+      "definition": "The position of the close within the band of the last candles, from 0 to 100."
+    }
+  },
+  {
+    "id": "adx",
+    "lessons": [
+      "07.23"
+    ],
+    "pt-br": {
+      "term": "ADX",
+      "definition": "Mede a força da tendência, sem indicar a direção."
+    },
+    "en": {
+      "term": "ADX",
+      "definition": "Measures the strength of the trend, without giving its direction."
+    }
+  },
+  {
+    "id": "obv",
+    "lessons": [
+      "07.24"
+    ],
+    "pt-br": {
+      "term": "OBV",
+      "definition": "Soma do volume dos dias de alta menos o dos dias de queda."
+    },
+    "en": {
+      "term": "OBV",
+      "definition": "The volume of rising days minus that of falling days, accumulated."
+    }
+  },
+  {
+    "id": "ichimoku",
+    "lessons": [
+      "07.26"
+    ],
+    "pt-br": {
+      "term": "Ichimoku",
+      "definition": "Conjunto de cinco linhas japonesas, com uma nuvem projetada à frente."
+    },
+    "en": {
+      "term": "Ichimoku",
+      "definition": "A set of five Japanese lines, with a cloud projected ahead."
+    }
+  },
+  {
+    "id": "pivot-points",
+    "lessons": [
+      "07.28"
+    ],
+    "pt-br": {
+      "term": "Pivot points",
+      "definition": "Níveis calculados com a máxima, a mínima e o fechamento do dia anterior."
+    },
+    "en": {
+      "term": "Pivot points",
+      "definition": "Levels calculated from the previous day's high, low and close."
+    }
+  },
+  {
+    "id": "fibonacci",
+    "lessons": [
+      "07.29"
+    ],
+    "pt-br": {
+      "term": "Retração de Fibonacci",
+      "definition": "Porcentagens usadas para medir quanto um recuo devolveu de uma perna."
+    },
+    "en": {
+      "term": "Fibonacci retracement",
+      "definition": "Percentages used to measure how much of a leg a pullback gave back."
+    }
+  },
+  {
+    "id": "elliott-wave",
+    "lessons": [
+      "07.32"
+    ],
+    "pt-br": {
+      "term": "Ondas de Elliott",
+      "definition": "Teoria de que tendências andam em cinco ondas e corrigem em três."
+    },
+    "en": {
+      "term": "Elliott waves",
+      "definition": "A theory that trends move in five waves and correct in three."
+    }
+  },
+  {
+    "id": "accumulation",
+    "lessons": [
+      "07.34"
+    ],
+    "pt-br": {
+      "term": "Acumulação",
+      "definition": "No método Wyckoff, faixa lateral em que grandes compradores montariam posição."
+    },
+    "en": {
+      "term": "Accumulation",
+      "definition": "In the Wyckoff method, a sideways range in which large buyers would build a position."
+    }
+  },
+  {
+    "id": "distribution",
+    "lessons": [
+      "07.34"
+    ],
+    "pt-br": {
+      "term": "Distribuição",
+      "definition": "No método Wyckoff, faixa lateral em que grandes vendedores desmontariam posição."
+    },
+    "en": {
+      "term": "Distribution",
+      "definition": "In the Wyckoff method, a sideways range in which large sellers would unwind a position."
+    }
   }
 ]

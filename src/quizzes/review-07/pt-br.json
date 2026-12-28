@@ -1,5 +1,5 @@
 {
-  "title": "Oito perguntas sobre o núcleo do Módulo 7",
+  "title": "Doze perguntas sobre o Módulo 7",
   "ask": "Cada resposta aponta a aula para rever.",
   "items": [
     {
@@ -81,6 +81,45 @@
       ],
       "answer": 0,
       "why": "O risco em dinheiro continua o mesmo. (Aula 07.11)"
+    },
+    {
+      "q": "RSI acima de 70 em uma tendência de alta mostra",
+      "options": [
+        "Hora de vender",
+        "Força",
+        "Erro do indicador"
+      ],
+      "answer": 1,
+      "why": "Em tendência, ele fica no extremo por muito tempo. (Aula 07.19)"
+    },
+    {
+      "q": "O que o ADX não informa?",
+      "options": [
+        "A força",
+        "A direção",
+        "Se está subindo"
+      ],
+      "answer": 1,
+      "why": "O lado vem de +DI e −DI. (Aula 07.23)"
+    },
+    {
+      "q": "Em gráficos sorteados, os recuos param mais em 61,8%?",
+      "options": [
+        "Sim",
+        "Não"
+      ],
+      "answer": 1,
+      "why": "A distribuição não tem picos ali. (Aula 07.31)"
+    },
+    {
+      "q": "Uma faixa lateral depois de uma queda é",
+      "options": [
+        "Sempre acumulação",
+        "Sempre pausa",
+        "Incerta até a saída"
+      ],
+      "answer": 2,
+      "why": "O nome só fica claro depois. (Aula 07.34)"
     }
   ]
 }

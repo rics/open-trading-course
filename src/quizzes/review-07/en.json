@@ -1,5 +1,5 @@
 {
-  "title": "Eight questions on the core of Module 7",
+  "title": "Twelve questions on Module 7",
   "ask": "Each answer points to the lesson to review.",
   "items": [
     {
@@ -81,6 +81,45 @@
       ],
       "answer": 0,
       "why": "The risk in money stays the same. (Lesson 07.11)"
+    },
+    {
+      "q": "RSI above 70 in an uptrend shows",
+      "options": [
+        "Time to sell",
+        "Strength",
+        "An indicator error"
+      ],
+      "answer": 1,
+      "why": "In a trend, it stays at the extreme for a long time. (Lesson 07.19)"
+    },
+    {
+      "q": "What does ADX not tell you?",
+      "options": [
+        "Strength",
+        "Direction",
+        "Whether it is rising"
+      ],
+      "answer": 1,
+      "why": "The side comes from +DI and −DI. (Lesson 07.23)"
+    },
+    {
+      "q": "On random charts, do pullbacks stop more often at 61.8%?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "why": "The distribution has no peaks there. (Lesson 07.31)"
+    },
+    {
+      "q": "A sideways range after a fall is",
+      "options": [
+        "Always accumulation",
+        "Always a pause",
+        "Uncertain until the exit"
+      ],
+      "answer": 2,
+      "why": "The name only becomes clear afterwards. (Lesson 07.34)"
     }
   ]
 }
