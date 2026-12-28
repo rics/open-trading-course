@@ -1,0 +1,19 @@
+{
+  "title": "Three doubts, three outcomes",
+  "tab.middle": "Inside a range",
+  "tab.top": "After a rise, then falls",
+  "tab.go": "After a rise, goes on",
+  "alt.middle": "The small-bodied candle appears inside a range and nothing changes.",
+  "alt.top": "The small-bodied candle appears after a rise and price falls.",
+  "alt.go": "The small-bodied candle appears after a rise and price keeps rising.",
+  "doubt": "indecision",
+  "a1": "<strong>Price moves sideways.</strong> Nobody was winning to begin with.",
+  "a2": "<strong>A body of 0.1 and wicks of 0.8.</strong> Open and close almost in the same place.",
+  "a3": "<strong>Nothing changed.</strong> Indecision in the middle of indecision does not say much.",
+  "b1": "<strong>Eight candles of a clear rise.</strong> Buyers are in control.",
+  "b2": "<strong>The indecision candle breaks the pace.</strong> Buyers could not move forward.",
+  "b3": "<strong>This time, price fell.</strong> The pause became a pullback.",
+  "c1": "<strong>Another clear rise.</strong> The situation looks like the previous one.",
+  "c2": "<strong>The same indecision candle.</strong> At this moment, the two cases cannot be told apart.",
+  "c3": "<strong>Price kept rising.</strong> The pause was only a pause."
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Três indecisões, três continuações",
+  "tab.middle": "No meio da lateral",
+  "tab.top": "Após alta, e cai",
+  "tab.go": "Após alta, e segue",
+  "alt.middle": "O candle de corpo pequeno aparece em uma lateral e nada muda.",
+  "alt.top": "O candle de corpo pequeno aparece depois de uma alta e o preço cai.",
+  "alt.go": "O candle de corpo pequeno aparece depois de uma alta e o preço continua subindo.",
+  "doubt": "indecisão",
+  "a1": "<strong>O preço anda de lado.</strong> Já não havia um lado vencendo.",
+  "a2": "<strong>Um corpo de 0,1 e pavios de 0,8.</strong> Abertura e fechamento quase no mesmo lugar.",
+  "a3": "<strong>Nada mudou.</strong> Indecisão no meio da indecisão não informa muito.",
+  "b1": "<strong>Oito candles de alta clara.</strong> Os compradores estão no controle.",
+  "b2": "<strong>O candle de indecisão quebra o ritmo.</strong> Os compradores não conseguiram avançar.",
+  "b3": "<strong>Desta vez, o preço caiu.</strong> A pausa virou recuo.",
+  "c1": "<strong>Outra alta clara.</strong> A situação é parecida com a anterior.",
+  "c2": "<strong>O mesmo candle de indecisão.</strong> Neste momento, não dá para diferenciar os dois casos.",
+  "c3": "<strong>O preço seguiu subindo.</strong> A pausa era só uma pausa."
+}
