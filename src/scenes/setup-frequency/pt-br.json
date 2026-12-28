@@ -1,0 +1,13 @@
+{
+  "title": "Quantas vezes por mês cada setup aparece",
+  "alt.main": "Exemplo com três setups: 3, 18 e 110 vezes por mês.",
+  "a": "raro",
+  "b": "moderado",
+  "c": "constante",
+  "na": "teste: 33 meses",
+  "nb": "teste: 6 meses",
+  "nc": "teste: 1 mês",
+  "s1": "<strong>Três vezes por mês.</strong> Pode ser bom, mas juntar 100 casos ao vivo levaria quase três anos.",
+  "s2": "<strong>Dezoito por mês.</strong> Você pratica quase todo dia e chega a 100 casos em cerca de seis meses.",
+  "s3": "<strong>Cento e dez por mês.</strong> A amostra vem rápido, mas os custos se repetem 110 vezes, e a chance de errar por cansaço também."
+}
