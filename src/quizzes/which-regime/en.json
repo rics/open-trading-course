@@ -1,0 +1,42 @@
+{
+  "title": "Which regime does this fall into?",
+  "ask": "Think about where you traded and whether you closed on the same day.",
+  "options": [
+    "B3, regular trade",
+    "B3, day trade",
+    "Crypto in Brazil",
+    "Abroad"
+  ],
+  "items": [
+    {
+      "q": "Bought WIN at 10 am and sold it at 11 am.",
+      "answer": 1,
+      "why": "Opened and closed on the same day, on the exchange."
+    },
+    {
+      "q": "Bought a stock on Monday and sold it on Thursday.",
+      "answer": 0,
+      "why": "Different days, on the exchange."
+    },
+    {
+      "q": "Bought bitcoin and sold it an hour later, at a foreign exchange.",
+      "answer": 3,
+      "why": "What decides is where the platform is."
+    },
+    {
+      "q": "Bought a bitcoin ETF on B3 and sold it the next month.",
+      "answer": 0,
+      "why": "The ETF is an exchange-listed asset. It does not follow the crypto rule."
+    },
+    {
+      "q": "Sold EUR/USD at a broker abroad and closed on the same day.",
+      "answer": 3,
+      "why": "Forex at a foreign broker is an investment abroad."
+    },
+    {
+      "q": "Sold ether at a Brazilian exchange.",
+      "answer": 2,
+      "why": "A capital gain, with a monthly limit."
+    }
+  ]
+}

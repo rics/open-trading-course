@@ -1,0 +1,67 @@
+---
+title: "Qual regime vale para você: o que operou, onde operou e se encerrou no mesmo dia"
+lesson: "19.02"
+question: "Qual regra de imposto vale para cada operação?"
+description: "Três perguntas levam ao regime certo: o que você operou, onde operou e se encerrou no mesmo dia. Com seis casos para praticar."
+level: specialization
+minutes: 4
+tags: ["tributação", "B3", "cripto"]
+synonyms: ["regime tributário trader", "day trade ou swing trade", "imposto por operação"]
+prerequisites: ["19.01"]
+reviewed: 2026-12-28
+---
+
+import { Quiz, Mistake, Exercise, Sources } from '@lesson';
+
+**Responda a três perguntas, nesta ordem: onde operou, o que operou e se fechou no mesmo dia.** A primeira já elimina a maior parte das dúvidas.
+
+<Quiz set="which-regime" />
+
+## 1. Onde?
+
+- **Na B3**, por uma corretora brasileira: siga para a pergunta 2.
+- **Em corretora estrangeira**, qualquer que seja o ativo: regime do exterior (aula 19.10).
+- **Em corretora de cripto brasileira**, ou na sua própria carteira: regras de cripto (aula 19.08).
+
+## 2. O quê?
+
+Ações têm uma isenção mensal que os outros ativos não têm. Cotas de **fundo imobiliário** pagam 20% sobre o ganho na venda, e não 15%. ETF, BDR, opções e minis seguem a alíquota geral.
+
+## 3. Fechou no mesmo dia?
+
+Na bolsa, a resposta separa day trade, com 20%, de operação comum, com 15%. **As duas contas são separadas**: o prejuízo de uma não abate o ganho da outra (aula 19.06).
+
+## Um mês, vários regimes
+
+É comum estar em mais de um. No mesmo mês, você pode ter:
+
+1. Um ganho de day trade em WIN, a 20%.
+2. Um prejuízo em swing de ações, que fica guardado.
+3. Uma venda de cripto dentro do limite, isenta.
+
+São três contas. Misturar tudo em um saldo só dá o imposto errado, para mais ou para menos.
+
+## Casos que confundem
+
+- **BDR**: a empresa é estrangeira, mas o recibo é negociado na B3. Regra da B3.
+- **ETF de cripto na B3**: regra da B3.
+- **Swing que virou day trade**: valeu o dia em que fechou. A intenção não conta.
+
+<Mistake>
+Usar a regra da corretora em que você começou. A isenção de ações não vale para o mini, e a de cripto no Brasil não vale na corretora de fora.
+</Mistake>
+
+<Exercise>
+Em março, você ganhou R$ 800 em day trade de ações, perdeu R$ 500 em swing de ações e ganhou R$ 300 em uma corretora de Forex no exterior. Quantas contas separadas existem?
+
+<Fragment slot="answer">
+Três. O day trade paga 20% de R$ 800, sem abater os R$ 500. O prejuízo do swing fica para ganhos futuros da mesma espécie. Os R$ 300 entram na conta anual do exterior.
+</Fragment>
+</Exercise>
+
+<Sources>
+Consultadas em 28 de dezembro de 2026:
+
+- [Perguntas e Respostas IRPF 2026, perguntas 653, 705, 706, 707 e 709](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf) (Receita Federal).
+- [Perguntas e respostas sobre a Lei 14.754/2023, perguntas 16 a 23 e 45](https://www.gov.br/fazenda/pt-br/acesso-a-informacao/perguntas-frequentes/tributacao-offshore/perguntas-e-respostas-offshores-in-rfb-2-180-22-05-24.pdf) (Ministério da Fazenda).
+</Sources>
