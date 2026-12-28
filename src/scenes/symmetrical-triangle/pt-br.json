@@ -1,0 +1,15 @@
+{
+  "title": "Triângulo simétrico: três finais",
+  "tab.up": "Para cima",
+  "tab.down": "Para baixo",
+  "tab.false": "Saída falsa",
+  "alt.up": "Topos caindo e fundos subindo, saída para cima até 61.",
+  "alt.down": "O mesmo triângulo, com saída para baixo até 47,8.",
+  "alt.false": "Saída para cima que volta e cai até 49.",
+  "s1": "<strong>Topos mais baixos e fundos mais altos.</strong> Os dois lados cedem, e a faixa encolhe.",
+  "u2": "<strong>Fechou acima da linha de cima.</strong>",
+  "u3": "<strong>Seguiu na direção da alta anterior.</strong>",
+  "d2": "<strong>Fechou abaixo da linha de baixo.</strong>",
+  "d3": "<strong>O mesmo desenho virou queda.</strong> Nada dentro dele avisava.",
+  "f3": "<strong>Voltou para dentro e caiu.</strong> É o rompimento falso da aula 04.12."
+}

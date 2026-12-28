@@ -1,0 +1,15 @@
+{
+  "title": "Symmetrical triangle: three endings",
+  "tab.up": "Upward",
+  "tab.down": "Downward",
+  "tab.false": "False exit",
+  "alt.up": "Falling highs and rising lows, an upward exit to 61.",
+  "alt.down": "The same triangle, with a downward exit to 47.8.",
+  "alt.false": "An upward exit that returns and falls to 49.",
+  "s1": "<strong>Lower highs and higher lows.</strong> Both sides give in, and the band shrinks.",
+  "u2": "<strong>It closed above the upper line.</strong>",
+  "u3": "<strong>It went on in the direction of the previous rise.</strong>",
+  "d2": "<strong>It closed below the lower line.</strong>",
+  "d3": "<strong>The same drawing became a fall.</strong> Nothing inside it gave warning.",
+  "f3": "<strong>It went back inside and fell.</strong> It is the false breakout of lesson 04.12."
+}

@@ -1,0 +1,50 @@
+---
+title: "Triângulo simétrico"
+lesson: "08.10"
+question: "Para que lado sai um triângulo simétrico?"
+description: "Não dá para saber. Ele mostra uma pausa cada vez mais apertada, e a saída decide."
+level: essential
+minutes: 4
+tags: ["padrões", "rompimento"]
+synonyms: ["symmetrical triangle", "compressão"]
+prerequisites: ["08.08", "08.09"]
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**O triângulo simétrico tem topos mais baixos e fundos mais altos ao mesmo tempo. É um equilíbrio que aperta, sem lado.** Quem tenta adivinhar a saída está apostando.
+
+## O mesmo desenho, três finais
+
+<LessonChart scene="symmetrical-triangle" />
+
+## Ficha
+
+| | |
+| --- | --- |
+| **O que define** | Dois topos descendentes e dois fundos ascendentes |
+| **Confirma** | Fechamento fora de uma das linhas |
+| **Falha** | Volta para dentro e passa do lado oposto |
+| **Alvo de referência** | Altura da parte mais larga |
+
+## O que se pode dizer
+
+- A **volatilidade** diminuiu. Fases assim costumam terminar em movimento maior (aula 07.11).
+- Em geral se espera continuação da tendência anterior. É uma preferência fraca, e não uma regra.
+- Quanto mais perto do bico, menos o rompimento vale: a faixa ficou tão estreita que qualquer ruído sai dela.
+
+## Dois planos, nenhum palpite
+
+Escreva **os dois**: o que faz se sair por cima e o que faz se sair por baixo. Quando acontecer, você executa um deles. Se não gosta de um dos lados, a resposta para ele é "nada".
+
+<Mistake>
+Pôr uma ordem de compra em cima e uma de venda embaixo sem pensar na saída falsa. Em um dia ruim, as duas são executadas, e as duas perdem.
+</Mistake>
+
+<Exercise>
+A parte mais larga vai de 100 a 108. O preço fecha fora em 105. Qual é a projeção para cima?
+
+<Fragment slot="answer">
+105 + 8 = 113.
+</Fragment>
+</Exercise>

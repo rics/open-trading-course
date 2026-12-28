@@ -1,0 +1,51 @@
+---
+title: "Symmetrical triangle"
+lesson: "08.10"
+question: "Which way does a symmetrical triangle exit?"
+description: "There is no way to know. It shows a tighter and tighter pause, and the exit decides."
+level: essential
+minutes: 4
+tags: ["patterns", "breakout"]
+synonyms: ["symmetrical triangle", "compression"]
+prerequisites: ["08.08", "08.09"]
+sourceHash: "8c8db85e8c52"
+---
+
+import { LessonChart, Mistake, Exercise } from '@lesson';
+
+**The symmetrical triangle has lower highs and higher lows at the same time. It is a balance that tightens, with no side.** Whoever tries to guess the exit is betting.
+
+## The same drawing, three endings
+
+<LessonChart scene="symmetrical-triangle" />
+
+## Summary card
+
+| | |
+| --- | --- |
+| **What defines it** | Two falling highs and two rising lows |
+| **Confirms** | A close outside one of the lines |
+| **Fails** | Price goes back inside and passes the opposite side |
+| **Reference target** | The height of the widest part |
+
+## What can be said
+
+- **Volatility** has decreased. Phases like this usually end in a larger move (lesson 07.11).
+- People generally expect the previous trend to continue. It is a weak preference, not a rule.
+- The closer to the tip, the less the breakout is worth: the band became so narrow that any noise leaves it.
+
+## Two plans, no guess
+
+Write **both**: what you do if it exits upward and what you do if it exits downward. When it happens, you execute one. If you do not like one of the sides, the answer for it is "nothing".
+
+<Mistake>
+Placing a buy order above and a sell order below without thinking about the false exit. On a bad day, both are filled, and both lose.
+</Mistake>
+
+<Exercise>
+The widest part runs from 100 to 108. Price closes outside at 105. What is the upward projection?
+
+<Fragment slot="answer">
+105 + 8 = 113.
+</Fragment>
+</Exercise>
