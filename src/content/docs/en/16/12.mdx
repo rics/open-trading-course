@@ -1,0 +1,59 @@
+---
+title: "Carry trade in plain language"
+lesson: "16.12"
+question: "What is a carry trade, and why does it sometimes blow up?"
+description: "It is borrowing in a low-interest currency and investing in a high-interest one. It earns slowly and loses fast."
+level: essential
+minutes: 5
+tags: ["forex", "interest rates"]
+synonyms: ["carry trade", "interest rate differential", "funding currency"]
+prerequisites: ["16.11"]
+reviewed: 2026-12-28
+sourceHash: "4fc88052d03e"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**It is borrowing in a currency with low interest and investing in one with high interest.** Whoever does it earns the difference, as long as the exchange rate does not move against them.
+
+<LessonChart scene="carry-crash" />
+
+## An example with round numbers
+
+Interest of 1% in one currency and 11% in another. You borrow in the first and invest in the second: 10% a year.
+
+- If the exchange rate stands still, you earn 10%.
+- If the second currency falls 10%, you break even.
+- If it falls 25%, you lose 15%, and that can happen in a few weeks.
+
+With leverage of 5 times, the last case takes 75% of the account.
+
+## Why the fall is fast
+
+When many people are in the same trade, any scare makes everyone leave together. The exit brings the currency down, the fall triggers stops and margin calls, and that creates more exits.
+
+It happened in **August 2024**, with trades funded in yen. The BIS estimated these positions at around 250 billion dollars. The moves were violent, and the market recovered within days. Those who were leveraged were not there to see it.
+
+## A currency on the receiving end
+
+Brazil usually has much higher interest rates than rich countries. In December 2026, its policy rate was 13.75%, and that of the United States was 4% to 4.25%. This attracts carry trades to the Brazilian real, and helps explain why it can plunge on days of fear abroad.
+
+<Mistake>
+Seeing twelve months of small, steady gains and concluding that the risk is low. The risk is in the month that has not happened yet.
+</Mistake>
+
+<Exercise>
+A strategy gains 0.8% a month for 20 months and loses 14% in one. What is the approximate result, without compounding?
+
+<Fragment slot="answer">
+20 × 0.8 = 16%, minus 14%, leaves 2% in 21 months. The 20-month record did not show that.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [The market turbulence and carry trade unwind of August 2024](https://www.bis.org/publ/bisbull90.htm) (BIS).
+- [Fed decision of 9 December 2026](https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf) (Federal Reserve).
+- [Copom keeps the Selic at 13.75%](https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75) (O Tempo, 9 December 2026, in Portuguese).
+</Sources>
