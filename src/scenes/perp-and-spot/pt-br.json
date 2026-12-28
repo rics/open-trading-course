@@ -1,0 +1,10 @@
+{
+  "title": "O contrato e a moeda",
+  "alt.main": "O perpétuo fica acima do spot na alta e abaixo dele na queda, sempre voltando para perto.",
+  "x": "dias",
+  "s": "spot",
+  "p": "perpétuo",
+  "s1": "<strong>O spot é o preço da moeda.</strong>",
+  "s2": "<strong>Na alta, muita gente quer estar comprada com alavancagem, e o perpétuo passa do spot.</strong> Os comprados pagam funding.",
+  "s3": "<strong>Na queda, ele fica abaixo, e quem paga são os vendidos.</strong> É essa cobrança que puxa um preço para perto do outro."
+}

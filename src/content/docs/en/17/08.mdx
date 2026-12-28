@@ -1,0 +1,65 @@
+---
+title: "Perpetual futures: what they are"
+lesson: "17.08"
+question: "What is a perpetual future?"
+description: "A contract on a crypto that never expires and allows leverage. It is the most traded product and the one that liquidates the most beginners."
+level: essential
+minutes: 5
+tags: ["crypto", "derivatives"]
+synonyms: ["perpetual futures", "perp", "perpetual swap"]
+prerequisites: ["17.07"]
+reviewed: 2026-12-28
+sourceHash: "a0da3bd991bd"
+---
+
+import { LessonChart, Mistake, Exercise, Sources } from '@lesson';
+
+**It is a contract that follows the price of a crypto and has no end date.** You leave some margin and control a larger amount. You do not receive the coin at any point.
+
+<LessonChart scene="perp-and-spot" />
+
+## How it stays close to the real price
+
+An ordinary future expires, and on that day its price meets that of the coin. A perpetual does not expire. Instead, one side pays the other, a few times a day. That is **funding**, the subject of the next lesson.
+
+## The prices on the screen
+
+| Price | What it is for |
+| --- | --- |
+| Last | That of the last trade on that exchange |
+| Index | The average of spot on several exchanges |
+| **Mark** | The one that decides your liquidation |
+
+Check which one triggers your stop. If it is the "last", a wick on that exchange can fill it.
+
+## Isolated and cross margin
+
+- **Isolated:** only that position's margin is at risk.
+- **Cross:** the whole futures account backs all the positions. One loss can take the rest.
+
+Many platforms come with cross turned on.
+
+## Regulation
+
+Rules differ by country. In Brazil, offering crypto derivatives requires CVM authorization, and the Central Bank license does not cover it. The regulated path there is the **B3 bitcoin future**, code BIT: each contract represents 0.01 bitcoin and settles in cash. In other countries, look for contracts on a supervised exchange.
+
+This course explains perpetuals so that you recognize the risk, not to recommend using them.
+
+<Mistake>
+Opening a perpetual thinking you bought bitcoin. You have a contract with the exchange, and it can be closed without asking you.
+</Mistake>
+
+<Exercise>
+A contract represents 0.01 bitcoin. With bitcoin at $50,000, how much is one contract worth? If it falls 5%, how much do you lose when long one?
+
+<Fragment slot="answer">
+$500 per contract. The 5% fall costs $25.
+</Fragment>
+</Exercise>
+
+<Sources>
+Checked on 28 December 2026:
+
+- [CVM limits exchanges: the central bank license does not cover derivatives](https://www.spacemoney.com.br/investimentos/criptomoedas/cvm-limita-exchanges-licenca-bc-acoes-tokenizadas/) (SpaceMoney, July 2026, in Portuguese).
+- [Bitcoin futures](https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/criptoativos/futuro-de-bitcoin-em-reais.htm) (B3, in Portuguese): code, size and expiry.
+</Sources>

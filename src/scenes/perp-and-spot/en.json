@@ -1,0 +1,10 @@
+{
+  "title": "The contract and the coin",
+  "alt.main": "The perpetual stays above spot on the way up and below it on the way down, always coming back close.",
+  "x": "days",
+  "s": "spot",
+  "p": "perpetual",
+  "s1": "<strong>Spot is the price of the coin.</strong>",
+  "s2": "<strong>On the way up, many people want to be long with leverage, and the perpetual goes above spot.</strong> Longs pay funding.",
+  "s3": "<strong>On the way down, it stays below, and shorts pay.</strong> This charge is what pulls one price close to the other."
+}
