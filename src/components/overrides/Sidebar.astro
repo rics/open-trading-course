@@ -23,6 +23,7 @@ const pages = [
 	<ul class="pages">
 		{pages.map((p) => <li><a href={p.href} aria-current={path === p.href ? 'page' : undefined}>{p.label}</a></li>)}
 	</ul>
+	<p class="legend"><b aria-hidden="true">★</b>{t.coreLegend}</p>
 	{modules.map((m) => (
 		<details open={current?.startsWith(`${pad(m.module)}.`)}>
 			<summary><span class="n">{pad(m.module)}</span><span>{m.title[locale]}</span></summary>
@@ -110,17 +111,21 @@ const pages = [
 	.hint, .none { margin: 0.4rem 0 0; font-size: 0.8rem; color: var(--otc-muted); }
 	ul, ol { list-style: none; padding: 0; margin: 0; }
 	.pages { margin-bottom: 0.75rem; }
-	summary { display: flex; gap: 0.6rem; padding: 0.5rem; border-radius: 6px; cursor: pointer; font-weight: 600; color: var(--otc-ink); }
+	summary { display: flex; gap: 0.6rem; padding: 0.5rem; border-radius: 6px; cursor: pointer; font-weight: 700; color: var(--otc-ink); }
 	summary::-webkit-details-marker { display: none; }
 	summary:hover, a:hover { background: var(--otc-panel); }
 	.n { flex: none; width: 1.4rem; color: var(--otc-muted); font-weight: 500; font-variant-numeric: tabular-nums; }
 	li .n { width: 2.1rem; font-size: 0.78rem; }
-	details ol { margin: 0.1rem 0 0.6rem; }
+	/* Lessons sit under their module: indented along a line, lighter and quieter. */
+	details ol { margin: 0.1rem 0 0.75rem 1.1rem; padding-inline-start: 0.5rem; border-inline-start: 1.5px solid var(--otc-rule); }
 	a, .soon { display: flex; align-items: baseline; gap: 0.5rem; padding: 0.35rem 0.5rem; border-radius: 6px; text-decoration: none; color: var(--otc-text); }
 	.pages a { font-weight: 600; color: var(--otc-ink); }
 	.soon { color: var(--otc-muted); }
 	b { margin-inline-start: 0.35em; font-weight: 400; font-size: 0.8em; color: var(--otc-level); }
-	ol a { font-weight: 600; color: var(--otc-ink); }
+	ol a { font-weight: 400; color: var(--otc-muted); }
+	ol a:hover { color: var(--otc-ink); }
+	.legend { margin: 0 0 0.5rem; padding: 0 0.5rem; font-size: 0.8rem; color: var(--otc-muted); }
+	.legend b { margin-inline: 0 0.4em; font-size: 1em; }
 	course-index [aria-current='page'], course-index [aria-current='page']:hover { background: var(--otc-accent); color: var(--otc-on-accent); }
 	course-index [aria-current='page'] :is(.n, b) { color: inherit; }
 </style>
